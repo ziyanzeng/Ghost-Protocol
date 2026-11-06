@@ -1,0 +1,43 @@
+"""Editor generator for an engine-native Blueprint Functional Test."""
+FT=create('Testing/FT_DeathAndReset','/Script/FunctionalTesting.FunctionalTest')
+FBASE='/Script/FunctionalTesting.FunctionalTest'
+var(FT,'Victim','object','None',ACT)
+var(FT,'OldRun','int',0)
+var(FT,'Passed','bool','false')
+var(FT,'ReceivedEvents','int',0)
+var(FT,'PayloadValid','bool','false')
+g=Graph(FT)
+callback=g.node('custom',name='ReceiveEnemyReward',inputs=[param('RunNumber','int'),param('Number','int'),param('EnemyKind','int'),param('Killer','object',CTRL)])
+g.event('ReceiveStartTest',FBASE);g.set('ReceivedEvents',0);g.set('PayloadValid',False)
+director=getactor(g,D)
+def check():
+    d=g.cast(director,cls(D));player=g.pure(GAME,'GetPlayerPawn',PlayerIndex=0)
+    binding=g.node('add_delegate',name='OnEnemyDied',**{'class':cls(D)})
+    g.bind(binding,{'self':d,'Delegate':callback.out('OutputDelegate')});g.exec(binding)
+    g.call('StartRun',d,cls(D),TargetPlayer=player)
+    g.set('OldRun',g.get('RunId',d,cls(D)))
+    victim=g.call('SpawnKind',d,cls(D),KindToSpawn=0,Location='(X=-1400,Y=1400,Z=96)').out('Spawned')
+    g.set('Victim',victim)
+    def hits():
+        for _ in range(2):g.do(GAME,'ApplyDamage',DamagedActor=g.get('Victim'),BaseDamage=10000,DamageCauser=player)
+        once=and_(g,eq(g,g.get('DeathNotifications',d,cls(D)),1),eq(g,length(g,g.get('ActiveEnemies',d,cls(D))),0))
+        g.set('Passed',and_(g,once,and_(g,eq(g,g.get('ReceivedEvents'),1),g.get('PayloadValid'))))
+        g.call('ReportEnemyDeath',d,cls(D),Enemy=g.get('Victim'),EnemyRun=g.get('OldRun'),Number=1,EnemyKind=0)
+        g.set('Passed',and_(g,g.get('Passed'),eq(g,g.get('DeathNotifications',d,cls(D)),1)))
+        g.call('StartRun',d,cls(D),TargetPlayer=player)
+        # A late notification from the previous run must never grant a reward.
+        g.call('ReportEnemyDeath',d,cls(D),Enemy=g.get('Victim'),EnemyRun=g.get('OldRun'),Number=1,EnemyKind=0)
+        clean=and_(g,eq(g,g.get('DeathNotifications',d,cls(D)),0),eq(g,length(g,g.get('ActiveEnemies',d,cls(D))),0))
+        g.set('Passed',and_(g,g.get('Passed'),and_(g,clean,eq(g,g.get('ReceivedEvents'),1))));g.call('StopRun',d,cls(D))
+        g.if_(g.get('Passed'),lambda:g.do(FBASE,'FinishTest',TestResult='Succeeded',Message='Duplicate lethal hits, duplicate report and stale-run notification passed.'),lambda:g.do(FBASE,'FinishTest',TestResult='Failed',Message='Death-event or reset contract failed.'))
+    g.if_(g.valid(g.get('Victim')),hits,lambda:g.do(FBASE,'FinishTest',TestResult='Failed',Message='Fixture enemy did not spawn.'))
+g.if_(g.valid(director),check,lambda:g.do(FBASE,'FinishTest',TestResult='Failed',Message='WaveDirector missing.'))
+g.tail=[callback.out('then')]
+g.set('ReceivedEvents',g.op('Add_IntInt',g.get('ReceivedEvents'),1))
+g.set('PayloadValid',and_(g,eq(g,callback.out('RunNumber'),g.get('OldRun')),and_(g,eq(g,callback.out('Number'),1),eq(g,callback.out('EnemyKind'),0))))
+g.build();save_all()
+actors=unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
+if not any(a.get_class()==unreal.load_class(None,cls(FT)) for a in actors.get_all_level_actors()):
+    test=actors.spawn_actor_from_class(unreal.load_class(None,cls(FT)),unreal.Vector(0,0,400))
+    test.set_actor_label('GroupB_DeathAndReset_Contract')
+unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_current_level()

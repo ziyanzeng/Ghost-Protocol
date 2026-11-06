@@ -1,0 +1,218 @@
+{
+  "passed": true,
+  "duration_seconds": 64.56729912757874,
+  "checks": [
+    {
+      "test": "PIE fixture uses test player and director",
+      "passed": true
+    },
+    {
+      "test": "basic enemy moves on NavMesh",
+      "passed": true,
+      "enemy": {
+        "location": "<Struct 'Vector' {x: -815.996604, y: 316.783888, z: 90.149998}>",
+        "health": 100.0,
+        "kind": 0,
+        "state": "CHASE",
+        "can_attack": false,
+        "nav_failure": false
+      }
+    },
+    {
+      "test": "enemy routes around wall and reaches melee range",
+      "passed": true,
+      "enemy": {
+        "location": "<Struct 'Vector' {x: 1007.236803, y: 103.958842, z: 90.150004}>",
+        "health": 100.0,
+        "kind": 0,
+        "state": "ATTACK",
+        "can_attack": true,
+        "nav_failure": false
+      }
+    },
+    {
+      "test": "melee applies once during cooldown",
+      "passed": true,
+      "hp": 90.0
+    },
+    {
+      "test": "melee repeats after cooldown",
+      "passed": true,
+      "hp": 80.0
+    },
+    {
+      "test": "duplicate lethal hits emit one event",
+      "passed": true,
+      "events": 1
+    },
+    {
+      "test": "dead enemy cannot attack",
+      "passed": true
+    },
+    {
+      "test": "melee cannot damage through wall",
+      "passed": true
+    },
+    {
+      "test": "shooter windup and hitscan damage",
+      "passed": true,
+      "enemy": {
+        "location": "<Struct 'Vector' {x: 1113.728851, y: 858.470226, z: 90.149998}>",
+        "health": 80.0,
+        "kind": 3,
+        "state": "AIMING",
+        "can_attack": true,
+        "nav_failure": false
+      },
+      "hp": 92.0
+    },
+    {
+      "test": "shooter cannot damage through wall",
+      "passed": true,
+      "enemy": {
+        "location": "<Struct 'Vector' {x: -325.682370, y: 184.273050, z: 90.149998}>",
+        "health": 80.0,
+        "kind": 3,
+        "state": "CHASE",
+        "can_attack": false,
+        "nav_failure": false
+      }
+    },
+    {
+      "test": "spawn distance check rejects player proximity",
+      "passed": true
+    },
+    {
+      "test": "spawn collision or off-nav check rejects wall",
+      "passed": true
+    },
+    {
+      "test": "disabled spawn point rejected",
+      "passed": true
+    },
+    {
+      "test": "failed spawn does not consume pending count",
+      "passed": true
+    },
+    {
+      "test": "pending enemies prevent premature wave clear",
+      "passed": true
+    },
+    {
+      "test": "unexpected destruction requeues without reward",
+      "passed": true
+    },
+    {
+      "test": "gate change preserves alternate-route pursuit",
+      "passed": true,
+      "enemy": {
+        "location": "<Struct 'Vector' {x: 993.726356, y: -119.077640, z: 90.150003}>",
+        "health": 100.0,
+        "kind": 0,
+        "state": "ATTACK",
+        "can_attack": true,
+        "nav_failure": false
+      }
+    },
+    {
+      "test": "complete obstruction raises navigation diagnostic",
+      "passed": true,
+      "enemy": {
+        "location": "<Struct 'Vector' {x: -1099.430861, y: 0.000000, z: 90.149998}>",
+        "health": 100.0,
+        "kind": 0,
+        "state": "STUCK / CHECK NAV",
+        "can_attack": false,
+        "nav_failure": true
+      }
+    },
+    {
+      "test": "debug gun raycasts kill enemy",
+      "passed": true,
+      "health": 0.0
+    },
+    {
+      "test": "ten waves clear with correct per-wave counts",
+      "passed": true,
+      "wave_counts": {
+        "1": 5,
+        "2": 8,
+        "3": 11,
+        "4": 14,
+        "5": 17,
+        "6": 20,
+        "7": 23,
+        "8": 26,
+        "9": 29,
+        "10": 32
+      }
+    },
+    {
+      "test": "simultaneous enemy cap respected",
+      "passed": true,
+      "max_alive": 2
+    },
+    {
+      "test": "mixed waves exercise all enemy variants",
+      "passed": true,
+      "counts": {
+        "0": 99,
+        "1": 47,
+        "2": 26,
+        "3": 13
+      }
+    },
+    {
+      "test": "count and reward event totals agree",
+      "passed": true,
+      "events": 185,
+      "spawned": 185
+    },
+    {
+      "test": "cap saturation rejects both direct and scheduled spawns",
+      "passed": true
+    },
+    {
+      "test": "live enemy cannot forge a death notification",
+      "passed": true
+    },
+    {
+      "test": "fixed random seed reproduces composition",
+      "passed": true,
+      "sequence": [
+        0,
+        3,
+        0,
+        1,
+        0,
+        2,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "test": "configurable composition weights select shooter",
+      "passed": true
+    },
+    {
+      "test": "reset clears actors/timers and stale events in phase 1",
+      "passed": true
+    },
+    {
+      "test": "reset clears actors/timers and stale events in phase 2",
+      "passed": true
+    },
+    {
+      "test": "player death stops run and outstanding enemy attack",
+      "passed": true
+    }
+  ],
+  "engine": "Unreal Engine 5.8.2",
+  "platform": "macOS / Apple Silicon",
+  "checked_at": "2026-11-05 America/Chicago",
+  "custom_authoring_plugin_loaded": false
+}
