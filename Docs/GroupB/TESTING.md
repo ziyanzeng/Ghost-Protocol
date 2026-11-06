@@ -1,0 +1,70 @@
+# 验收与平衡记录
+
+## TDD 覆盖
+
+以下按团队计划的编号分组，共 14 个子功能；“实现”不代表其他组正式工程的联调已验收。
+
+| TDD | 本分支实现 | 验收证据 |
+|---|---|---|
+| F003a、b、c、d、h（5 项） | 共享敌人属性、玩家追踪、NavMesh 追击、近战、伤害/死亡/清理、表现入口 | 绕墙追击、冷却、墙体阻挡、死亡去重、停止攻击 |
+| F003e、f、g（3 项） | Fast、Tank、Shooter 子类配置与射手前摇/hitscan | 变体混合波次、射手命中与遮挡 |
+| F004a、b、c、e（4 项） | 合法生成、预算/注册表、开始/清波、增长/休息、并发上限 | 无效生成、待生成不提前清波、10 波计数、上限饱和、重开 |
+| F004d（1 项） | 可配置混合权重与固定随机种子 | 四种敌人均出现、指定权重、两次种子序列一致 |
+| F010f（1 项） | 本清单、真实 PIE 回归脚本、Blueprint Functional Test、接口说明 | Group B 检查已执行；团队全流程和人工三波验收仍待各组参与 |
+
+## 可重复运行
+
+自动测试在真实 UE PIE 中调用 Blueprint，使用实际 NavMesh、碰撞、射线和计时器，不是外部算法模拟。10 波测试将生成间隔缩短为 0.06 秒、休息缩短为 0.2 秒，并自动施加致命伤害；因此证明的是计数/状态循环，不代替正常节奏的人工战斗平衡。
+
+在一个新编辑器会话中运行（macOS，先关闭这个工程原有编辑器）：
+
+```sh
+ENGINE_ROOT="${UE_ENGINE:-/Applications/UE_5.8}"
+"$ENGINE_ROOT/Engine/Binaries/Mac/UnrealEditor.app/Contents/MacOS/UnrealEditor" \
+  "$PWD/Ghost_Protocol_Game.uproject" /Game/GroupB/Testing/L_GroupB_AITest \
+  -EnablePlugins=PythonScriptPlugin,EditorScriptingUtilities \
+  -ExecutePythonScript="$PWD/Tools/GroupB/run_checks.py" -unattended
+```
+
+该入口只启用引擎自带工具，不加载 GroupBEditor。结果写到忽略的 `Saved/GroupB/runtime-checks.json` 和 `functional-result.json`；异常会写 `runtime-checks-error.txt` / `checks-launch-error.txt`。测试约需 1–2 分钟，结束后留下开启无敌的可玩新局。
+
+正常 PIE 内按 **F5** 可独立执行地图中 `FT_DeathAndReset`，通过后停止本局，按 **R** 恢复。该 Blueprint 真正绑定 `OnEnemyDied`，检查接收次数和 Run/Enemy/Kind 载荷，不只检查 Director 内部计数。
+
+## 人工游玩清单
+
+以下项目需要人实际操作确认；自动检查结果不能替代这些勾选。
+
+- [ ] 默认参数下连续打完三波，检查压力、伤害反馈和 10 秒休息节奏。
+- [ ] 用 G 交替切换门，跟着敌人走过两条通道；按 P/导航调试查看门洞区域。
+- [ ] 在窄处和墙角停留，确认 20 个敌人时没有长期拥堵或穿墙攻击。
+- [ ] 在射手瞄准期间躲入掩体、离开射程，确认没有隔墙命中。
+- [ ] 分别在出怪中、战斗中、休息中按 R，确认初始波次、血量和计数恢复。
+- [ ] 关闭无敌后死亡，敌人停止；重开后恢复行为。
+- [ ] 另一台机器拉取 LFS 后打开实验场，复核输入、渲染与导航。
+
+## 正式跨组集成清单
+
+- [ ] A：正式枪械能用 Apply Damage 伤害四类敌人；正式玩家能接受近战/hitscan，Visibility 碰撞正确。
+- [ ] A：攻击、受伤、死亡反馈各触发正确动画/声音；不重复结算伤害。
+- [ ] C：一次致命伤害只奖励一次；同帧多次伤害、尸体销毁和 ResetRun 不重复奖励。
+- [ ] C：HUD 正确显示 Pending、Alive、BreakRemaining；停止/重开没有遗留事件订阅。
+- [ ] D：正式场地所有生成点通过距离、净空和完整路径检查。
+- [ ] D：lockdown 关门后仍有通路；恢复后能重新寻路；完全封路明确报告失败。
+- [ ] D：正式玩家死亡/结束关卡调用 StopRun，重试调用 StartRun 或 ResetRun 后 StartRun。
+- [ ] 全员：武器升级、奖励、关门、混合波次组成的完整游戏循环回归。各组修复自己的缺陷。
+
+## 首轮平衡基线
+
+初始数值是行为验证基线，不是最终难度。Basic 需 4 发测试枪；Fast 3 发；Tank 12 发；Shooter 4 发，后续随波次 HP 增长。首波 5 个，2–3 波加入 Fast，4 波起加入 Tank/Shooter。正式枪械伤害确定后重新校准击杀时间。
+
+调参时记录：波次、玩家武器伤害/升级、敌人权重、平均清波时间、最低 HP、死亡原因、卡住位置。优先保证路径和计数正确，再改节奏；不能用自动清除卡住敌人的方式让验收通过。
+
+## 已修复的实际问题
+
+- 门网格进入静态导航烘焙后，开门仍无路：将网格设为不影响导航，改用完整覆盖门洞的 NavModifier。
+- 地图导航在运行时仍为 Static：在公共配置显式设置 DynamicModifiersOnly，重新载入验证。
+- 纯随机节点重复求值导致选择不稳定：每次选择缓存一次随机数，固定种子复测。
+- 重开留下延迟销毁尸体：ResetRun 清理所有 EnemyBase（包含已死亡且未销毁的实例），不发奖励。
+- 截图脚本错误使用 Rotator 的位置参数，导致相机朝向天空：改用明确的 pitch/yaw/roll 关键字；同时修正出生朝向和灯光角度。实验场灯光改为 Movable，不依赖烘焙。
+- 冷却回归原来只等待 1.1 秒，可能早于 Behavior Tree 的下一次刷新：改为等待 1.5 秒，仍检查同一冷却窗口内不能重复扣血。
+- 从 Python 直接调用 FunctionalTestingManager 的 CDO 会触发 UE 5.8 世界上下文断言：自动检查使用原生 `ftest start`，手动使用 Blueprint F5 入口。

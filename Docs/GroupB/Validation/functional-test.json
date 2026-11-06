@@ -1,0 +1,9 @@
+[
+  {
+    "test": "FT_DeathAndReset_C_0",
+    "result": "<FunctionalTestResult.SUCCEEDED: 5>",
+    "passed": true,
+    "received_events": 1,
+    "payload_valid": true
+  }
+]
