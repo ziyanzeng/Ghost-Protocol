@@ -8,4 +8,4 @@ if [[ ! -d "$EDITOR" ]]; then
   exit 1
 fi
 open -n -a "$EDITOR" --args "$PROJECT_ROOT/Ghost_Protocol_Game.uproject" \
-  /Game/GroupB/Testing/L_GroupB_AITest -game -windowed -ResX=1280 -ResY=800
+  /Game/GroupB/Testing/L_GroupB_CombatRing -game -windowed -ResX=1280 -ResY=800
