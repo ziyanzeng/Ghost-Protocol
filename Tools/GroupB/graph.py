@@ -130,8 +130,8 @@ class Graph:
     def valid(self,p):return self.pure(SYS,'IsValid',Object=p)
     def now(self):return self.pure(GAME,'GetTimeSeconds')
     def loc(self,p=None):return self.pure(ACT,'K2_GetActorLocation',**({'self':p} if p else {}))
-    def build(self):
+    def build(self, clear=True, remove_guids=()):
         self.node('comment',text=f'Group B — {self.name}. Runtime logic is implemented in this Blueprint graph.',x=-400,y=-240,w=2500,h=130)
-        result=run('graph',self.bp,graph=self.name,clear=True,nodes=self.nodes,links=self.links)
+        result=run('graph',self.bp,graph=self.name,clear=clear,remove_guids=list(remove_guids),nodes=self.nodes,links=self.links)
         (OUT/(self.bp.rsplit('/',1)[-1]+'-'+self.name+'.json')).write_text(json.dumps(result,indent=2))
         return result
