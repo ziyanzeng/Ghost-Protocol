@@ -2,13 +2,15 @@
 
 分支：`featur/enemies`。UE 5.8，已在 macOS UE 5.8.2 验证。
 
+当前演示入口是 **`GroupB/Testing/L_GroupB_CombatRing`**：外径 100 米、中央障碍直径 20 米，使用合入 main 的 Shooter 玩家、手枪和步枪。双击 `Play-Enemy-Lab.command` 进入该地图。**Shift 冲刺、Q 切枪、I 测试无敌、Enter 重开**。详见 [环形战斗联调](COMBAT_RING.md)。下文保留旧实验场说明；旧地图及 gate 检查不属于本轮验收。
+
 这是可直接运行的 Blueprint 灰模实验场：基础、快速、坦克、射手敌人，Behavior Tree 追击/攻击，波次生成、休息、增长和唯一死亡通知。所有游戏逻辑在 `Content/GroupB` 的 Blueprint 中。原 First Person 地图、玩家资产和默认启动地图保留。
 
 ## 打开实验场
 
 1. 首次拉取分支后运行 `git lfs pull`，确认 `.uasset` 和 `.umap` 已下载。
 2. 打开 `Ghost_Protocol_Game.uproject`，在 Content Browser 打开 `GroupB/Testing/L_GroupB_AITest`。
-3. 点击 Play，点击游戏视口获得输入。Mac 也可以双击仓库根目录的 `Play-Enemy-Lab.command`，直接打开独立游戏窗口；引擎不在 `/Applications/UE_5.8` 时可设置 `UE_ENGINE`。
+3. 点击 Play，点击游戏视口获得输入。根目录的 `Play-Enemy-Lab.command` 现在启动新环形地图；引擎不在 `/Applications/UE_5.8` 时可设置 `UE_ENGINE`。
 
 | 输入 | 操作 |
 |---|---|
@@ -67,7 +69,7 @@ HUD 可读取 `WaveIndex`、`ActiveEnemies.Length`、`PendingSpawns`、`BreakRem
 
 门用 NavModifier 的 Null / Default 区域切换，网格碰撞不直接参与烘焙；修改器完整覆盖门洞并留出胶囊宽度。项目 `Config/DefaultEngine.ini` 增加 `RuntimeGeneration=DynamicModifiersOnly`，这是本分支唯一的公共配置改动；新地图需要提前构建导航。若正式关卡移动几何体而不仅切换导航区域，需要 D 决定是否改为完整 Dynamic 模式。完全封路属于失败场景，必须由关卡恢复通路。
 
-这些接口和测试替身已实现；A 的正式战斗/音画、C 的真实货币/HUD、D 的正式地图/lockdown 尚需各组接入，不能将本实验场结果算作全团队 Final 回归完成。
+这些接口和测试替身已实现；本轮环形场地已接入 A 添加的 Shooter 玩家／枪械基础。敌人音画、C 的真实货币/HUD、D 的正式地图/lockdown 仍需各组接入，不能将实验场结果算作全团队 Final 回归完成。
 
 ## 验证与协作
 
@@ -96,6 +98,6 @@ ENGINE_ROOT="${UE_ENGINE:-/Applications/UE_5.8}"
 
 - [Epic Behavior Tree Quick Start](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---quick-start-guide)：参考 Controller / Blackboard / BT / NavMesh 结构；本项目自己实现 Service、攻击任务和生成计数。
 - [Matt Aspland：Enemy Horde Wave System](https://www.youtube.com/watch?v=gP2ozW0dLZ0)：作为波次循环参考；未导入教程资产，另行实现失败重试、去重、上限和重开。
-- [Epic First Person 模板](https://dev.epicgames.com/documentation/en-us/unreal-engine/first-person-template-in-unreal-engine)：继承仓库已有模板；未整体导入 Arena Shooter、StateTree 或 EQS。
+- [Epic First Person 模板](https://dev.epicgames.com/documentation/en-us/unreal-engine/first-person-template-in-unreal-engine)：初版实验场继承仓库已有模板。本轮合入 Michael 添加的 Arena Shooter，使用其玩家与枪械；波次敌人仍使用 Group B Behavior Tree，不启用模板 StateTree/EQS NPC 生成器。
 - [Epic Functional Testing](https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine)：使用原生 Blueprint FunctionalTest。
 - [团队 TDD](https://docs.google.com/spreadsheets/d/1jspS4jMX-dfv03hyrFvjCi13FWNVDR6P/edit)、[分工文档](https://docs.google.com/document/d/1b2jffKBwP_tv8FVHfJ04r-YDaNc05RkH/edit)。
