@@ -1,90 +1,90 @@
-# Group B：Enemy / Wave Lab
+# Group B: Enemy / Wave Lab
 
-分支：`featur/enemies`。UE 5.8，已在 macOS UE 5.8.2 验证。
+Branch: `featur/enemies`. UE 5.8 project, validated on macOS UE 5.8.2.
 
-当前演示入口是 **`GroupB/Testing/L_GroupB_CombatRing`**：外径 100 米、中央障碍直径 20 米，使用合入 main 的 Shooter 玩家、手枪和步枪。双击 `Play-Enemy-Lab.command` 进入该地图。**Shift 冲刺、Q 切枪、I 测试无敌、Enter 重开**。详见 [环形战斗联调](COMBAT_RING.md)。下文保留旧实验场说明；旧地图及 gate 检查不属于本轮验收。
+The current demo is **`GroupB/Testing/L_GroupB_CombatRing`**: 100 m outer diameter and a 20 m central obstacle, using the Shooter player, pistol and rifle integrated from main. Double-click `Play-Enemy-Lab.command` to open it. **Shift** dashes, **Q** switches weapons, **I** toggles test invulnerability, and **Enter** restarts. See [combat ring integration](COMBAT_RING.md). The instructions below retain the old lab workflow; that map and its gate checks are outside this integration's acceptance scope.
 
-这是可直接运行的 Blueprint 灰模实验场：基础、快速、坦克、射手敌人，Behavior Tree 追击/攻击，波次生成、休息、增长和唯一死亡通知。所有游戏逻辑在 `Content/GroupB` 的 Blueprint 中。原 First Person 地图、玩家资产和默认启动地图保留。
+This runnable Blueprint graybox lab includes Basic, Fast, Tank and Shooter enemies, Behavior Tree pursuit/attacks, wave spawning, breaks, scaling and a unique death notification. All gameplay logic is in the Blueprints under `Content/GroupB`. The original First Person map, player assets and default startup map are retained.
 
-## 打开实验场
+## Open the Lab
 
-1. 首次拉取分支后运行 `git lfs pull`，确认 `.uasset` 和 `.umap` 已下载。
-2. 打开 `Ghost_Protocol_Game.uproject`，在 Content Browser 打开 `GroupB/Testing/L_GroupB_AITest`。
-3. 点击 Play，点击游戏视口获得输入。根目录的 `Play-Enemy-Lab.command` 现在启动新环形地图；引擎不在 `/Applications/UE_5.8` 时可设置 `UE_ENGINE`。
+1. After first pulling the branch, run `git lfs pull` and confirm that `.uasset` and `.umap` files have downloaded.
+2. Open `Ghost_Protocol_Game.uproject`, then open `GroupB/Testing/L_GroupB_AITest` in the Content Browser.
+3. Press Play and click the game viewport to capture input. The root `Play-Enemy-Lab.command` now launches the new ring map. Set `UE_ENGINE` if the engine is not installed at `/Applications/UE_5.8`.
 
-| 输入 | 操作 |
+| Input | Action |
 |---|---|
-| WASD / 鼠标 / Space | 移动、转向、跳跃，沿用团队模板 |
-| 鼠标左键 | 临时 hitscan 枪，每次 25 伤害 |
-| 1 / 2 / 3 / 4 | 在前方 NavMesh 上添加 Basic / Fast / Tank / Shooter；仍受存活上限约束 |
-| I | 测试无敌开关，默认关闭 |
-| G | 交换南北门开闭状态；必须保留一条通路 |
-| R | 重新加载实验场，开始新局 |
-| F5 | 运行死亡通知/重开契约测试，通过后按 R 开始新局 |
-| P（编辑状态） | 显示 NavMesh；PIE 内可用控制台 `show Navigation` |
+| WASD / Mouse / Space | Move, look and jump using the team template |
+| Left mouse button | Temporary hitscan gun, 25 damage per shot |
+| 1 / 2 / 3 / 4 | Add Basic / Fast / Tank / Shooter on the NavMesh ahead; still subject to the alive cap |
+| I | Toggle test invulnerability, off by default |
+| G | Swap north/south gate states; one route must remain open |
+| R | Reload the lab and start a new run |
+| F5 | Run the death notification/reset contract test; press R afterward for a new run |
+| P (editor) | Show NavMesh; in PIE use the console command `show Navigation` |
 
-第一次建议按 I，观察敌人从墙的另一侧绕行；随后关闭无敌测试攻击。HUD 显示 HP、波次、存活、待生成、死亡通知数、休息时间、生成失败次数和卡住诊断。敌人头顶显示状态与 HP；红线是射手瞄准前摇。敌人没有复杂模型、动画或音效。
+For a first inspection, press I and watch enemies navigate around the wall, then disable invulnerability to test attacks. The HUD shows HP, wave, alive, pending, death notifications, break time, failed spawns and stuck diagnostics. Enemy labels show state and HP; the red line indicates Shooter windup. Enemies have no complex models, animations or audio.
 
-## 资产入口与默认参数
+## Assets and Default Parameters
 
-| 资产 | 职责 |
+| Asset | Responsibility |
 |---|---|
-| `Enemies/BP_EnemyBase` | Character 胶囊、移动、追踪目标、伤害、死亡、表现通知 |
-| `Enemies/BP_EnemyBasic/Fast/Tank/Shooter` | 子类参数；方块只作外观 |
-| `AI/BP_EnemyController`、`BB_Enemy`、`BT_Enemy` | 控制器与唯一行为树：停止 → 攻击 → 完整路径追击 |
-| `AI/BTS_UpdateIntent`、`BTT_Attack` | Blueprint Service / Task，检查目标、距离、视线、攻击冷却 |
-| `Waves/BP_WaveDirector` | 本局和波次状态、生成预算、去重注册表、奖励通知源 |
-| `Waves/BP_EnemySpawnPoint` | 可摆放、可关闭的合法生成点 |
-| `Testing/BP_TestPlayer`、`BP_TestGameMode`、`BP_DebugHUD` | 仅实验场使用的枪、血量和调试画面 |
-| `Testing/BP_TestGate` | 碰撞门 + NavModifier；测试关门换路 |
-| `Testing/FT_DeathAndReset` | 引擎原生 Blueprint Functional Test |
+| `Enemies/BP_EnemyBase` | Character capsule, movement, target tracking, damage, death and presentation events |
+| `Enemies/BP_EnemyBasic/Fast/Tank/Shooter` | Subclass parameters; cubes are visual only |
+| `AI/BP_EnemyController`, `BB_Enemy`, `BT_Enemy` | Controller and single behavior tree: stop -> attack -> pursue along a complete path |
+| `AI/BTS_UpdateIntent`, `BTT_Attack` | Blueprint Service / Task checking target, distance, visibility and attack cooldown |
+| `Waves/BP_WaveDirector` | Run/wave state, spawn budget, deduplicated registry and reward event source |
+| `Waves/BP_EnemySpawnPoint` | Placeable, disableable spawn points with validity checks |
+| `Testing/BP_TestPlayer`, `BP_TestGameMode`, `BP_DebugHUD` | Lab-only gun, health and debug display |
+| `Testing/BP_TestGate` | Collision gate + NavModifier for rerouting tests |
+| `Testing/FT_DeathAndReset` | Native Blueprint Functional Test |
 
-在子类 Class Defaults 调整敌人属性；选中地图里的 `GroupB_WaveDirector` 调整波次属性，均在 **Group B** 分类中。
+Adjust enemy attributes in subclass Class Defaults. Select `GroupB_WaveDirector` in the map to adjust wave attributes. Both use the **Group B** category.
 
-| 类型 / Kind | HP | 伤害 | 速度 cm/s | 攻击距离 cm | 冷却 s |
+| Type / Kind | HP | Damage | Speed cm/s | Attack range cm | Cooldown s |
 |---|---:|---:|---:|---:|---:|
 | Basic / 0 | 100 | 10 | 300 | 160 | 1.0 |
 | Fast / 1 | 70 | 7 | 450 | 160 | 0.8 |
 | Tank / 2 | 300 | 20 | 180 | 180 | 1.4 |
-| Shooter / 3 | 80 | 8 | 280 | 1400 | 1.5，另有 0.5 秒瞄准前摇 |
+| Shooter / 3 | 80 | 8 | 280 | 1400 | 1.5, plus a 0.5-second aiming windup |
 
-- 首波 5，随后每波 +3；同时存活上限 20；生成间隔 0.75 秒；休息 10 秒。
-- 生成点距玩家至少 1000 cm，必须落在 NavMesh、有胶囊净空且存在通向玩家的完整路径。
-- 每波 HP +10%、伤害 +8%、速度 +2%，速度倍率最多 1.25。公式按首波属性线性增长。
-- 第 1 波只有 Basic；第 2–3 波 Fast 概率由 `EarlyFastPercent` 控制，默认 25%。第 4 波起 `BasicWeight/FastWeight/TankWeight/ShooterWeight` 默认 55/25/12/8；负权重按 0，全部为 0 时回退 Basic。
-- `MixedWaves=false` 可只生成 Basic；`RandomSeed=415` 便于复现。调试生成会增加当前注册表，不消耗正常波次预算。
-- `Phase`：0 停止，1 战斗/生成，2 休息。仅 `PendingSpawns==0` 且注册表为空时清波。
+- Wave 1 has 5 enemies, then +3 per wave; simultaneous alive cap 20; spawn interval 0.75 seconds; break 10 seconds.
+- Spawn points must be at least 1000 cm from the player, on the NavMesh, with capsule clearance and a complete path to the player.
+- Each wave adds 10% HP, 8% damage and 2% speed, linearly relative to wave 1. The speed multiplier is capped at 1.25.
+- Wave 1 is Basic only. Waves 2-3 use `EarlyFastPercent`, default 25%. From wave 4, `BasicWeight/FastWeight/TankWeight/ShooterWeight` default to 55/25/12/8. Negative weights count as 0; all-zero weights fall back to Basic.
+- `MixedWaves=false` spawns Basic only; `RandomSeed=415` supports reproducibility. Debug spawns enter the current registry without consuming the normal wave budget.
+- `Phase`: 0 stopped, 1 combat/spawning, 2 break. A wave clears only when `PendingSpawns==0` and the registry is empty.
 
-`ActiveEnemies` 是使用 AddUnique / RemoveItem 维护的 Actor 数组，按集合语义使用。生成失败保留预算；意外销毁的敌人补回预算并打印诊断，不发击杀奖励。死亡后立即移出注册表，尸体 1.5 秒后清理。卡住超过约 5 秒会重试寻路并显示诊断，不自动击杀。
+`ActiveEnemies` is an Actor array maintained with AddUnique / RemoveItem and used as a set. Failed spawns preserve the budget. Unexpected destruction restores the budget and prints diagnostics without rewarding a kill. Death removes the enemy from the registry immediately; the corpse is cleaned up after 1.5 seconds. An enemy stuck for about 5 seconds retries pathfinding and displays diagnostics; it is not automatically killed.
 
-## 对接其他组
+## Cross-Group Interfaces
 
-**A：伤害和表现。** 对敌人调用标准 `Apply Damage`，`Event AnyDamage` 处理扣血与死亡；敌人攻击同样使用 `Apply Damage`。正式玩家胶囊必须阻挡 Visibility trace。敌人的 `OnAttackFeedback`、`OnHurtFeedback`、`OnDeathFeedback` dispatcher 是动画和声音接入点。临时枪、0.2 秒受击保护和测试玩家血量仅存在于实验场。正式玩家死亡时由流程调用 `StopRun`。
+**A: Damage and presentation.** Use standard `Apply Damage` on enemies; `Event AnyDamage` handles health and death. Enemy attacks also use `Apply Damage`. The integrated player capsule must block Visibility traces. Enemy dispatchers `OnAttackFeedback`, `OnHurtFeedback` and `OnDeathFeedback` are animation/audio hooks. The temporary gun, 0.2-second damage protection and test player health are lab-only. The game flow must call `StopRun` when the integrated player dies.
 
-**C：货币和 HUD。** 只绑定 WaveDirector 的 `OnEnemyDied(RunNumber:int, Number:int, EnemyKind:int, Killer:Controller)` 发奖励；不要绑定 Actor Destroyed 或敌人表现通知发钱。`(RunNumber, Number)` 是一局内唯一标识，Killer 可以为空。Director 校验本局、存活注册表和真实死亡状态，先移除再广播；重复伤害/报告、过期通知、重开清场均不额外广播。订阅方在自己的 EndPlay 解绑，替换 Director 后重新绑定。金额由 C 计算。
+**C: Currency and HUD.** Award rewards only from WaveDirector's `OnEnemyDied(RunNumber:int, Number:int, EnemyKind:int, Killer:Controller)`, not Actor Destroyed or enemy presentation events. `(RunNumber, Number)` identifies an enemy within a run; Killer may be null. The Director validates the current run, alive registry and actual death state, removes the enemy, then broadcasts. Duplicate damage/reports, stale notifications and reset cleanup do not broadcast extra events. Subscribers unbind in their own EndPlay and rebind when replacing the Director. Group C determines reward amounts.
 
-HUD 可读取 `WaveIndex`、`ActiveEnemies.Length`、`PendingSpawns`、`BreakRemaining`、`Phase`，或监听 `OnWaveStarted(WaveNumber)`、`OnWaveCleared(WaveNumber)`。
+The HUD can read `WaveIndex`, `ActiveEnemies.Length`, `PendingSpawns`, `BreakRemaining` and `Phase`, or subscribe to `OnWaveStarted(WaveNumber)` and `OnWaveCleared(WaveNumber)`.
 
-**D：关卡和流程。** 摆放 Director、若干 SpawnPoint 和覆盖场地的 NavMeshBoundsVolume。需要外部控制时关闭 `AutoStart`。调用 `StartRun(TargetPlayer)` 自动清旧局并增加 RunId；`StopRun()` 停止生成和所有敌人攻击；`ResetRun()` 清场并留在停止状态。正式地图仅放一个 Director。`SpawnKind`、`TrySpawn` 和 `ReportEnemyDeath` 为内部/调试入口，关卡流程应使用前三个入口。
+**D: Levels and flow.** Place a Director, SpawnPoints and a NavMeshBoundsVolume covering the arena. Disable `AutoStart` for external control. `StartRun(TargetPlayer)` clears the old run and increments RunId; `StopRun()` stops spawning and all enemy attacks; `ResetRun()` clears the arena and remains stopped. Use one Director per production map. `SpawnKind`, `TrySpawn` and `ReportEnemyDeath` are internal/debug entry points; level flow should use the first three methods.
 
-门用 NavModifier 的 Null / Default 区域切换，网格碰撞不直接参与烘焙；修改器完整覆盖门洞并留出胶囊宽度。项目 `Config/DefaultEngine.ini` 增加 `RuntimeGeneration=DynamicModifiersOnly`，这是本分支唯一的公共配置改动；新地图需要提前构建导航。若正式关卡移动几何体而不仅切换导航区域，需要 D 决定是否改为完整 Dynamic 模式。完全封路属于失败场景，必须由关卡恢复通路。
+Gates switch NavModifier areas between Null and Default; gate mesh collision does not participate directly in baking. Modifiers cover the entire opening with capsule clearance. `Config/DefaultEngine.ini` adds `RuntimeGeneration=DynamicModifiersOnly`, the branch's only shared configuration change. New maps need navigation built in advance. If production levels move geometry rather than only switching navigation areas, Group D must decide whether full Dynamic mode is required. Complete blockage is a failure case; the level must restore a route.
 
-这些接口和测试替身已实现；本轮环形场地已接入 A 添加的 Shooter 玩家／枪械基础。敌人音画、C 的真实货币/HUD、D 的正式地图/lockdown 仍需各组接入，不能将实验场结果算作全团队 Final 回归完成。
+These interfaces and test doubles are implemented. The ring integrates Group A's Shooter player/weapons foundation. Enemy presentation and Group D's production map/lockdown still require their owners' integration. Group C integration status is documented separately for each branch; lab results do not establish completion of the team's Final regression.
 
-## 验证与协作
+## Validation and Collaboration
 
-见 [验收与 TDD 对照](TESTING.md) 和 `Validation/` 下的实测结果。Group B 维护清单与平衡记录；各组执行自己负责的检查并修复各自缺陷。
+See [acceptance and TDD coverage](TESTING.md) and measured results under `Validation/`. Group B maintains the checklist and balance records; each group runs its own checks and fixes its own defects.
 
-改数值优先修改子类或 Director Defaults；改行为在 Blueprint 图中编辑。多人不要同时编辑同一 `.uasset` / `.umap`，保留仓库原有 Git LFS 规则。
+Prefer subclass or Director Defaults for tuning values, and Blueprint graphs for behavior changes. Avoid simultaneous edits to the same `.uasset` / `.umap`; retain the repository's Git LFS rules.
 
-## 可选开发工具与来源
+## Optional Development Tools and References
 
-`Tools/GroupBEditor` 是本地编辑器资产生成工具，使用 C++ 调用 Unreal 的 Blueprint 编辑 API。它只生成普通 Blueprint/Behavior Tree 资产；不包含运行时游戏逻辑，也没有启用到 `.uproject`。玩游戏、编辑现有 Blueprint 不需要编译它。
+`Tools/GroupBEditor` is a local editor asset-generation tool using C++ and Unreal's Blueprint editing APIs. It generates ordinary Blueprint/Behavior Tree assets only, contains no runtime gameplay logic and is not enabled in `.uproject`. Playing or editing existing Blueprints does not require compiling it.
 
-`Tools/GroupB/build_all.py` 可重建本目录资产；**会覆盖 Group B 图和测试地图中的手工修改**，运行前先提交修改。`editor_session.py` 是开发时使用的本地 Python 命令队列，正常启动不运行。
+`Tools/GroupB/build_all.py` can rebuild these assets; **it overwrites manual edits to Group B graphs and test maps**. Commit changes before running it. `editor_session.py` is a local development Python command queue and does not run during normal startup.
 
 ```sh
-# 可选：只为重新生成资产编译编辑器工具。先关闭这个工程的编辑器。
+# Optional: build the editor tool only to regenerate assets. Close this project's editor first.
 ENGINE_ROOT="${UE_ENGINE:-/Applications/UE_5.8}"
 "$ENGINE_ROOT/Engine/Build/BatchFiles/RunUAT.sh" BuildPlugin \
   -Plugin="$PWD/Tools/GroupBEditor/GroupBEditor.uplugin" \
@@ -96,8 +96,8 @@ ENGINE_ROOT="${UE_ENGINE:-/Applications/UE_5.8}"
   -ExecutePythonScript="$PWD/Tools/GroupB/build_all.py" -unattended
 ```
 
-- [Epic Behavior Tree Quick Start](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---quick-start-guide)：参考 Controller / Blackboard / BT / NavMesh 结构；本项目自己实现 Service、攻击任务和生成计数。
-- [Matt Aspland：Enemy Horde Wave System](https://www.youtube.com/watch?v=gP2ozW0dLZ0)：作为波次循环参考；未导入教程资产，另行实现失败重试、去重、上限和重开。
-- [Epic First Person 模板](https://dev.epicgames.com/documentation/en-us/unreal-engine/first-person-template-in-unreal-engine)：初版实验场继承仓库已有模板。本轮合入 Michael 添加的 Arena Shooter，使用其玩家与枪械；波次敌人仍使用 Group B Behavior Tree，不启用模板 StateTree/EQS NPC 生成器。
-- [Epic Functional Testing](https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine)：使用原生 Blueprint FunctionalTest。
-- [团队 TDD](https://docs.google.com/spreadsheets/d/1jspS4jMX-dfv03hyrFvjCi13FWNVDR6P/edit)、[分工文档](https://docs.google.com/document/d/1b2jffKBwP_tv8FVHfJ04r-YDaNc05RkH/edit)。
+- [Epic Behavior Tree Quick Start](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---quick-start-guide): reference for Controller / Blackboard / BT / NavMesh structure. This project implements its own service, attack task and spawn accounting.
+- [Matt Aspland: Enemy Horde Wave System](https://www.youtube.com/watch?v=gP2ozW0dLZ0): wave-loop reference. No tutorial assets were imported; retry, deduplication, caps and reset were implemented separately.
+- [Epic First Person Template](https://dev.epicgames.com/documentation/en-us/unreal-engine/first-person-template-in-unreal-engine): the original lab inherits the repository template. This integration uses the player and weapons from Michael's Arena Shooter addition. Wave enemies retain the Group B Behavior Tree; template StateTree/EQS NPC spawners are not enabled.
+- [Epic Functional Testing](https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine): native Blueprint FunctionalTest.
+- [Team TDD](https://docs.google.com/spreadsheets/d/1jspS4jMX-dfv03hyrFvjCi13FWNVDR6P/edit) and [responsibility assignments](https://docs.google.com/document/d/1b2jffKBwP_tv8FVHfJ04r-YDaNc05RkH/edit).
