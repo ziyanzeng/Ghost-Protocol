@@ -18,8 +18,9 @@ exec((ROOT/'Tools/GroupB/build_assets.py').read_text())
 CP='/Game/GroupB/Testing/BP_CombatPlayer'
 MAP='/Game/GroupB/Testing/L_GroupB_CombatRing'
 FP='/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter'
+SUITE=globals().get('CHECK_SUITE','combat')
 RESULTS=[];STARTED=time.monotonic()
-for filename in ['combat-checks.json','combat-checks-error.txt']:(QUEUE/filename).unlink(missing_ok=True)
+for filename in [f'{SUITE}-checks.json',f'{SUITE}-checks-error.txt']:(QUEUE/filename).unlink(missing_ok=True)
 unreal.EditorPythonScripting.set_keep_python_script_alive(True)
 
 def prop(actor,name):return actor.get_editor_property(name)
@@ -33,7 +34,7 @@ def refresh():
     DIRECTOR=unreal.GameplayStatics.get_actor_of_class(WORLD,unreal.load_class(None,cls(D))) if WORLD else None
 def record(name,ok,**details):
     RESULTS.append(dict(test=name,passed=bool(ok),**details))
-    (QUEUE/'combat-checks-progress.json').write_text(json.dumps(RESULTS,indent=2,default=str))
+    (QUEUE/f'{SUITE}-checks-progress.json').write_text(json.dumps(RESULTS,indent=2,default=str))
 def live():return list(prop(DIRECTOR,'ActiveEnemies'))
 def actors(asset):return list(unreal.GameplayStatics.get_all_actors_of_class(WORLD,unreal.load_class(None,cls(asset))))
 def hit(actor,amount=10000):return unreal.GameplayStatics.apply_damage(actor,amount,PC,PLAYER,None)
@@ -60,7 +61,11 @@ def checks():
         refresh()
         if PLAYER and DIRECTOR and prop(PLAYER,'CombatStarted'):break
         yield 0.2
-    record('fresh run uses Shooter child, pistol and rifle exactly once',PLAYER.get_class().get_name()=='BP_CombatPlayer_C' and len(prop(PLAYER,'Owned Weapons'))==2 and 'Pistol' in prop(PLAYER,'Current Weapon').get_class().get_name() and prop(DIRECTOR,'RunId')==1)
+    record('fresh run uses Shooter child, one pistol and zero wallet',PLAYER.get_class().get_name()=='BP_CombatPlayer_C' and len(prop(PLAYER,'Owned Weapons'))==1 and 'Pistol' in prop(PLAYER,'Current Weapon').get_class().get_name() and prop(DIRECTOR,'RunId')==1 and prop(prop(PC,'Wallet'),'Balance')==0)
+    # Transaction fixture for the two-weapon regression; end-to-end playthrough
+    # earns currency exclusively through real projectile kills.
+    call(prop(PC,'Wallet'),'AddCurrency',150);key('E');yield 0.1;key('E',False);yield 0.2
+    record('E purchases the rifle before two-weapon regression',len(prop(PLAYER,'Owned Weapons'))==2 and prop(prop(PC,'Wallet'),'Balance')==0)
     fixture_counts={p:len(actors(p)) for p in [D,SP,GATE,'/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPCSpawner']}
     record('map has one director, sixteen spawn points and no gates/template spawners',list(fixture_counts.values())==[1,16,0,0],counts=fixture_counts)
     reset();yield 0.4
@@ -138,16 +143,18 @@ def checks():
     # Ten accelerated waves validate state/counting, not human combat balance.
     reset();put(DIRECTOR,'SpawnInterval',0.06);put(DIRECTOR,'BreakSeconds',0.2);put(DIRECTOR,'MaxAlive',6)
     unreal.SystemLibrary.set_timer(DIRECTOR,'Pulse',0.05,True)
-    seen=set();counts={};kinds=set();maximum=0;deadline=time.monotonic()+100
+    seen=set();counts={};kinds=set();maximum=0;expected_tokens=0;deadline=time.monotonic()+100
     while prop(DIRECTOR,'WaveIndex')<=10 and time.monotonic()<deadline:
         wave=prop(DIRECTOR,'WaveIndex');maximum=max(maximum,len(live()))
         for e in live():
             ident=prop(e,'EnemyId')
-            if ident not in seen:seen.add(ident);counts[wave]=counts.get(wave,0)+1;kinds.add(prop(e,'Kind'))
+            if ident not in seen:
+                seen.add(ident);counts[wave]=counts.get(wave,0)+1;kinds.add(prop(e,'Kind'));expected_tokens+=[10,15,30,20][prop(e,'Kind')]
             hit(e)
         yield 0.1
     record('ten waves spawn and clear exactly 185 enemies',prop(DIRECTOR,'WaveIndex')==11 and all(counts.get(w)==5+3*(w-1) for w in range(1,11)) and prop(DIRECTOR,'DeathNotifications')==185,counts=counts)
     record('mixed waves and concurrent cap',kinds=={0,1,2,3} and maximum<=6,kinds=sorted(kinds),maximum=maximum)
+    record('ten-wave wallet equals the 185-enemy reward ledger',prop(prop(PC,'Wallet'),'Balance')==expected_tokens and prop(PC,'TokensEarned')==expected_tokens and len(prop(PC,'RewardedEnemyIds'))==185,expected=expected_tokens,balance=prop(prop(PC,'Wallet'),'Balance'))
     # Restart through the controller's actual Enter input across three phases.
     for phase in ['spawning','combat','break']:
         reset(auto=True)
@@ -158,7 +165,7 @@ def checks():
             call(DIRECTOR,'Pulse')
         old_player=PLAYER.get_path_name();key('Enter');yield 0.1;key('Enter',False);yield 1.0
         refresh()
-        record('Enter reloads clean run during '+phase,PLAYER is not None and prop(PLAYER,'Current HP')==prop(PLAYER,'Max HP') and len(prop(PLAYER,'Owned Weapons'))==2 and prop(DIRECTOR,'WaveIndex')==1 and prop(DIRECTOR,'RunId')==1 and prop(DIRECTOR,'DeathNotifications')==0 and len(actors('/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase'))==2 and len(actors(D))==1)
+        record('Enter reloads clean run during '+phase,PLAYER is not None and prop(PLAYER,'Current HP')==prop(PLAYER,'Max HP') and len(prop(PLAYER,'Owned Weapons'))==1 and prop(prop(PC,'Wallet'),'Balance')==0 and not prop(prop(PC,'Wallet'),'OwnedItemsIds') and prop(DIRECTOR,'WaveIndex')==1 and prop(DIRECTOR,'RunId')==1 and prop(DIRECTOR,'DeathNotifications')==0 and len(actors('/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase'))==1 and len(actors(D))==1)
     reset();e=spawn(3,(3000,900,96));call(e,'TryAttack');put(PLAYER,'GodMode',False);hit(PLAYER)
     yield 0.2
     record('death stops run, weapon and pending shooter attack',prop(PLAYER,'CombatEnded') and not prop(DIRECTOR,'Running') and prop(e,'Stopped') and not prop(e,'WindingUp') and not prop(prop(PLAYER,'Current Weapon'),'Is Firing'))
@@ -176,12 +183,13 @@ def test_tick(dt):
         TEST_DUE=time.monotonic()+next(TEST_ITER)
     except StopIteration:
         unreal.unregister_slate_post_tick_callback(TEST_HANDLE)
-        (QUEUE/'combat-checks.json').write_text(json.dumps(dict(passed=all(r['passed'] for r in RESULTS),duration_seconds=time.monotonic()-STARTED,checks=RESULTS),indent=2,default=str))
+        (QUEUE/f'{SUITE}-checks.json').write_text(json.dumps(dict(passed=all(r['passed'] for r in RESULTS),duration_seconds=time.monotonic()-STARTED,checks=RESULTS),indent=2,default=str))
     except Exception:
         unreal.unregister_slate_post_tick_callback(TEST_HANDLE)
-        (QUEUE/'combat-checks-error.txt').write_text(traceback.format_exc())
+        (QUEUE/f'{SUITE}-checks-error.txt').write_text(traceback.format_exc())
 
-if unreal.EditorLevelLibrary.get_game_world() is None:
-    unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level(MAP)
-    unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).editor_request_begin_play()
-TEST_HANDLE=unreal.register_slate_post_tick_callback(test_tick)
+if globals().get('COMBAT_CHECKS_AUTORUN',True):
+    if unreal.EditorLevelLibrary.get_game_world() is None:
+        unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level(MAP)
+        unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).editor_request_begin_play()
+    TEST_HANDLE=unreal.register_slate_post_tick_callback(test_tick)

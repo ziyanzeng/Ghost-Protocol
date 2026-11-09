@@ -6,12 +6,13 @@
 |---|---|
 | WASD / 鼠标 / Space | 移动、转向、跳跃 |
 | LMB | Shooter 模板真实弹丸开火 |
-| Q | 在手枪、步枪之间切换 |
+| Q | 在已拥有的手枪、步枪之间切换 |
+| E | 距终端 3 米内、无遮挡时花费 150 tokens 购买步枪 |
 | Left Shift | 水平冲刺，1800 cm/s；两次使用后 2 秒恢复 |
 | I | 测试无敌，默认关闭 |
 | Enter | 清场并重新加载当前演示地图，死亡后也可使用 |
 
-开局直接提供手枪和步枪，默认手枪。沿用 Michael 的 500 HP、枪械参数和弹匣耗尽自动补满行为；不是正式购买或换弹系统。环形地图不提供旧实验场的调试射线枪和 gate 操作。
+当前 main 开局只提供手枪和 0 tokens；击杀赚币后在终端购买步枪。详见 [经济联调](ECONOMY_INTEGRATION.md)。沿用 Michael 的 500 HP、枪械参数和弹匣耗尽自动补满行为；未增加手动换弹系统。环形地图不提供旧实验场的调试射线枪和 gate 操作。
 
 ## 地图与波次
 
@@ -33,6 +34,8 @@
 重开先 ResetRun，再重新加载本地图；销毁旧世界中的玩家、敌人、武器、弹丸和 UI。RunId 是世界内运行编号，地图重载后从 1 开始；此演示没有跨世界持久经济状态。
 
 ## 验证入口
+
+以下 `Validation/CombatRing/` 是 A+B 双枪版本的历史证据；当前 A+B+C 单手枪和购买版本的结果见 `Validation/Economy/`。
 
 `Tools/GroupB/run_combat_checks.py` 在真实 PIE 中验证枪械弹丸、输入、敌人攻击、绕行、波次和重开。需要启用 Python、EditorScriptingUtilities 和可选 GroupBEditor 测试工具；游戏运行不依赖这些工具。检查不会改动内容资产，不运行 gate 检查。
 

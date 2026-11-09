@@ -1,8 +1,8 @@
 # Group B：Enemy / Wave Lab
 
-分支：`featur/enemies`。UE 5.8，已在 macOS UE 5.8.2 验证。
+已通过 PR #1/#2 合入 `main`；来源分支 `featur/enemies` 保留。UE 5.8，已在 macOS UE 5.8.2 验证。
 
-当前演示入口是 **`GroupB/Testing/L_GroupB_CombatRing`**：外径 100 米、中央障碍直径 20 米，使用合入 main 的 Shooter 玩家、手枪和步枪。双击 `Play-Enemy-Lab.command` 进入该地图。**Shift 冲刺、Q 切枪、I 测试无敌、Enter 重开**。详见 [环形战斗联调](COMBAT_RING.md)。下文保留旧实验场说明；旧地图及 gate 检查不属于本轮验收。
+当前演示入口是 **`GroupB/Testing/L_GroupB_CombatRing`**：外径 100 米、中央障碍直径 20 米，使用合入 main 的 Shooter 玩家、手枪和步枪。双击 `Play-Enemy-Lab.command` 进入该地图。**Shift 冲刺、Q 切枪、I 测试无敌、Enter 重开**。现为单手枪开局、击杀赚币、E 购买步枪；详见 [经济联调](ECONOMY_INTEGRATION.md) 和 [环形战斗联调](COMBAT_RING.md)。下文保留旧实验场说明；旧地图及 gate 检查不属于本轮验收。
 
 这是可直接运行的 Blueprint 灰模实验场：基础、快速、坦克、射手敌人，Behavior Tree 追击/攻击，波次生成、休息、增长和唯一死亡通知。所有游戏逻辑在 `Content/GroupB` 的 Blueprint 中。原 First Person 地图、玩家资产和默认启动地图保留。
 

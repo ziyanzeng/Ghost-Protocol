@@ -1,0 +1,392 @@
+[
+  {
+    "asset": "/Game/GroupB/AI/BP_EnemyController.BP_EnemyController",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/AI/BTS_UpdateIntent.BTS_UpdateIntent",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/AI/BTT_Attack.BTT_Attack",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/Enemies/BP_EnemyBase.BP_EnemyBase",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/Enemies/BP_EnemyBasic.BP_EnemyBasic",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/Enemies/BP_EnemyFast.BP_EnemyFast",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/Enemies/BP_EnemyShooter.BP_EnemyShooter",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/Enemies/BP_EnemyTank.BP_EnemyTank",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/Testing/BP_CombatController.BP_CombatController",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'ReturnValue' is already a 'BP Shop Terminal', you don't need  Cast To BP_ShopTerminal .",
+      "'ReturnValue' is already a 'BP Wave Director', you don't need  Cast To BP_WaveDirector .",
+      "'ReturnValue' is already a 'BP Wave Director', you don't need  Cast To BP_WaveDirector ."
+    ]
+  },
+  {
+    "asset": "/Game/GroupB/Testing/BP_CombatGameMode.BP_CombatGameMode",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/Testing/BP_CombatHUD.BP_CombatHUD",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'ReturnValue' is already a 'BP Wave Director', you don't need  Cast To BP_WaveDirector ."
+    ]
+  },
+  {
+    "asset": "/Game/GroupB/Testing/BP_CombatPlayer.BP_CombatPlayer",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/Testing/BP_DebugHUD.BP_DebugHUD",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'ReturnValue' is already a 'BP Wave Director', you don't need  Cast To BP_WaveDirector ."
+    ]
+  },
+  {
+    "asset": "/Game/GroupB/Testing/BP_ShopTerminal.BP_ShopTerminal",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/Testing/BP_TestGameMode.BP_TestGameMode",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/Testing/BP_TestGate.BP_TestGate",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/Testing/BP_TestPlayer.BP_TestPlayer",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'Item' is already a 'BP Test Gate', you don't need  Cast To BP_TestGate ."
+    ]
+  },
+  {
+    "asset": "/Game/GroupB/Testing/FT_DeathAndReset.FT_DeathAndReset",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'ReturnValue' is already a 'BP Wave Director', you don't need  Cast To BP_WaveDirector ."
+    ]
+  },
+  {
+    "asset": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupB/Waves/BP_WaveDirector.BP_WaveDirector",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/GroupC/Core/BP_PlayerState.BP_PlayerState",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Anims/ABP_FP_Pistol.ABP_FP_Pistol",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Anims/ABP_FP_Weapon.ABP_FP_Weapon",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Anims/Ctrl_HandAdjusment.Ctrl_HandAdjusment",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Anims/Ctrl_HandAdjusment_Pistol.Ctrl_HandAdjusment_Pistol",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterAIController.BP_ShooterAIController",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPC.BP_ShooterNPC",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPCSpawner.BP_ShooterNPCSpawner",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/AI/EQS/EnvQueryContext_Target.EnvQueryContext_Target",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeCondition_HasLineOfSightToTarget.StateTreeCondition_HasLineOfSightToTarget",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_FaceActor.StateTreeTask_FaceActor",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_FaceLocation.StateTreeTask_FaceLocation",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_SenseEnemies.StateTreeTask_SenseEnemies",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_SetRandomFloat.StateTreeTask_SetRandomFloat",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_ShootAtTarget.StateTreeTask_ShootAtTarget",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter.BP_ShooterCharacter",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterGameMode.BP_ShooterGameMode",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterPlayerController.BP_ShooterPlayerController",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/BPI_Shooter.BPI_Shooter",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/BPI_Teammate.BPI_Teammate",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterPickup.BP_ShooterPickup",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase.BP_ShooterWeaponBase",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/Pickups/BPI_Pickups.BPI_Pickups",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/Pickups/BPI_WeaponHolder.BPI_WeaponHolder",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_Shooter_GrenadeExplosion.BP_Shooter_GrenadeExplosion",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Bullet.BP_ShooterProjectile_Bullet",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Grenade.BP_ShooterProjectile_Grenade",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectileBase.BP_ShooterProjectileBase",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher.BP_ShooterWeapon_GrenadeLauncher",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Input/BPI_Touch_Shooter.BPI_Touch_Shooter",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/Input/UI_TouchInterface_Shooter.UI_TouchInterface_Shooter",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/UI/UI_Shooter.UI_Shooter",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/Variant_Shooter/UI/UI_ShooterBulletCounter.UI_ShooterBulletCounter",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/FirstPerson/Anims/ABP_FP_Copy.ABP_FP_Copy",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/FirstPerson/Anims/CtrlRig_FPWarp.CtrlRig_FPWarp",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCameraManager.BP_FirstPersonCameraManager",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonGameMode.BP_FirstPersonGameMode",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  {
+    "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonPlayerController.BP_FirstPersonPlayerController",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  }
+]

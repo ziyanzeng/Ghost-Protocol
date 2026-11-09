@@ -1,0 +1,86 @@
+{
+  "method": "CUA native keyboard and screenshot observations",
+  "human_playtest": false,
+  "fixture": "first UI run only: 150 tokens and paused spawn timer; lethal ApplyDamage used only to reach the death UI",
+  "stages": [
+    {
+      "stage": "fixture ready",
+      "balance": 150,
+      "owned_items": [],
+      "running": true,
+      "wave": 1,
+      "pawn_present": true,
+      "health": 500.0,
+      "weapons": [
+        "BP_ShooterWeapon_Pistol_C"
+      ],
+      "equipped": "BP_ShooterWeapon_Pistol_C"
+    },
+    {
+      "stage": "E purchased rifle: owned HUD visually verified",
+      "balance": 0,
+      "owned_items": [
+        "Rifle"
+      ],
+      "running": true,
+      "wave": 1,
+      "pawn_present": true,
+      "health": 500.0,
+      "weapons": [
+        "BP_ShooterWeapon_Pistol_C",
+        "BP_ShooterWeapon_Rifle_C"
+      ],
+      "equipped": "BP_ShooterWeapon_Rifle_C"
+    },
+    {
+      "stage": "Q switched to pistol",
+      "balance": 0,
+      "owned_items": [
+        "Rifle"
+      ],
+      "running": true,
+      "wave": 1,
+      "pawn_present": true,
+      "health": 500.0,
+      "weapons": [
+        "BP_ShooterWeapon_Pistol_C",
+        "BP_ShooterWeapon_Rifle_C"
+      ],
+      "equipped": "BP_ShooterWeapon_Pistol_C"
+    },
+    {
+      "stage": "lethal-damage fixture stopped run",
+      "balance": 0,
+      "owned_items": [
+        "Rifle"
+      ],
+      "running": false,
+      "wave": 1,
+      "pawn_present": true,
+      "health": -9500.0,
+      "weapons": [
+        "BP_ShooterWeapon_Pistol_C",
+        "BP_ShooterWeapon_Rifle_C"
+      ],
+      "equipped": "BP_ShooterWeapon_Pistol_C"
+    },
+    {
+      "stage": "native Enter restored initial run",
+      "balance": 0,
+      "owned_items": [],
+      "running": true,
+      "wave": 1,
+      "pawn_present": true,
+      "health": 480.0,
+      "weapons": [
+        "BP_ShooterWeapon_Pistol_C"
+      ],
+      "equipped": "BP_ShooterWeapon_Pistol_C"
+    }
+  ],
+  "notes": [
+    "Native E purchased and equipped the rifle; owned HUD label visually verified.",
+    "Native Q switched to pistol. Death view and native Enter restart were visually inspected.",
+    "The immediate restart screenshot showed full health. The later JSON snapshot records 480 HP after live enemies resumed damaging the player; automated restart tests verify full health before damage."
+  ]
+}

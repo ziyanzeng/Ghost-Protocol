@@ -1,6 +1,18 @@
 # 验收与平衡记录
 
-## 本轮：Shooter + 100 米环形场地
+## 当前 main：战斗 + 经济闭环
+
+操作和接口见 [ECONOMY_INTEGRATION.md](ECONOMY_INTEGRATION.md)，当前证据见 `Validation/Economy/`。原有波次、枪械、Dash 与环形导航保留；经济新增击杀奖励、150-token 步枪终端、余额/购买提示和重开清零。
+
+- 经济专项：27/27，包括 149/150 边界、重复购买、实际装备、退款、距离/遮挡、四类奖励、重复/旧局/无效击杀者，以及死亡和重开。
+- 战斗回归：40/40，新增初始单手枪、经 E 购买后的双枪回归，以及十波奖励总账。
+- 十波：185 次死亡，奖励合计 2735，余额与去重记录一致；该测试加速波次并直接施加测试伤害。
+- 冷启动编译：63 个 Blueprint，0 错误、0 警告。
+- 默认三波、界面操作和独立启动结果见本轮验证目录；自动结果不替代人工平衡验收。
+
+首轮战斗回归发现终端外观阻挡弹丸；修正 BodyInstance 碰撞、运行时禁用终端碰撞，并把终端放到出生点侧边后，战斗回归通过。
+
+## 历史基线：Shooter + 100 米环形场地
 
 入口与控制见 [COMBAT_RING.md](COMBAT_RING.md)。本轮独立检查使用真实 Shooter 玩家、手枪／步枪弹丸和静态环形地图，不运行 gate 用例。结果见 `Validation/CombatRing/`；旧实验场的报告保留为历史基线。
 
@@ -41,7 +53,7 @@ ENGINE_ROOT="${UE_ENGINE:-/Applications/UE_5.8}"
 
 正常 PIE 内按 **F5** 可独立执行地图中 `FT_DeathAndReset`，通过后停止本局，按 **R** 恢复。该 Blueprint 真正绑定 `OnEnemyDied`，检查接收次数和 Run/Enemy/Kind 载荷，不只检查 Director 内部计数。
 
-## 人工游玩清单
+## 人工游玩清单（旧 AI 实验场）
 
 以下项目需要人实际操作确认；自动检查结果不能替代这些勾选。
 
@@ -55,10 +67,10 @@ ENGINE_ROOT="${UE_ENGINE:-/Applications/UE_5.8}"
 
 ## 正式跨组集成清单
 
-- [ ] A：正式枪械能用 Apply Damage 伤害四类敌人；正式玩家能接受近战/hitscan，Visibility 碰撞正确。
+- [x] A：Shooter 枪械能用 Apply Damage 伤害四类敌人；玩家能接受近战/hitscan，Visibility 碰撞正确（自动回归）。
 - [ ] A：攻击、受伤、死亡反馈各触发正确动画/声音；不重复结算伤害。
-- [ ] C：一次致命伤害只奖励一次；同帧多次伤害、尸体销毁和 ResetRun 不重复奖励。
-- [ ] C：HUD 正确显示 Pending、Alive、BreakRemaining；停止/重开没有遗留事件订阅。
+- [x] C：一次致命伤害只奖励一次；重复致命伤害、尸体销毁和 ResetRun 不重复奖励（自动回归）。
+- [x] C：HUD 提供 Pending、Alive、BreakRemaining 和余额；停止/重开清理事件和经济状态（自动回归）。
 - [ ] D：正式场地所有生成点通过距离、净空和完整路径检查。
 - [ ] D：lockdown 关门后仍有通路；恢复后能重新寻路；完全封路明确报告失败。
 - [ ] D：正式玩家死亡/结束关卡调用 StopRun，重试调用 StartRun 或 ResetRun 后 StartRun。
