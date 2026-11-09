@@ -44,6 +44,7 @@ def setup_combat():
     signature(CPC,'RestartCombat')
     signature(CPC,'ConfigureCombatInput')
     defaults(CGM,DefaultPawnClass=cls(CP),PlayerControllerClass=cls(CPC),HUDClass=cls(CHUD))
+    setup_economy()
 
 def player():
     g=Graph(CP);g.event('ReceiveBeginPlay');parent(g,SHOOTER,'ReceiveBeginPlay')
@@ -61,11 +62,14 @@ def player():
     def ready():
         clear_timer(g,'InitializeCombat');g.set('CombatStarted',True)
         g.set('Director',getactor(g,D))
-        # Add Weapon Class activates the newest weapon. Give pistol last.
-        for kind in ['Rifle','Pistol']:
+        # Rifle is acquired through Group C's purchase transaction.
+        for kind in ['Pistol']:
             g.do(cls(HOLDER),'Add Weapon Class',self=g.self,**{'Weapon Class':cls(WEAPONS+'/BP_ShooterWeapon_'+kind)})
         g.if_(g.valid(g.get('Director')),lambda:g.call('StartRun',g.cast(g.get('Director'),cls(D)),cls(D),TargetPlayer=g.self))
-    g.if_(and_(g,not_(g,g.get('CombatStarted')),g.valid(g.pure(PAWN,'GetController'))),ready);g.build()
+    def controlled():
+        pc=g.cast(g.pure(PAWN,'GetController'),cls(CPC))
+        g.if_(g.get('EconomyReady',pc,cls(CPC)),ready)
+    g.if_(and_(g,not_(g,g.get('CombatStarted')),g.valid(g.pure(PAWN,'GetController'))),controlled);g.build()
 
     g=Graph(CP,'ToggleGodMode')
     g.if_(not_(g,g.get('CombatEnded')),lambda:g.set('GodMode',not_(g,g.get('GodMode'))));g.build()
@@ -83,6 +87,7 @@ def controller():
     # Parent BeginPlay contains DelayUntilNextTick before adding its context.
     # Replace it after that latent initialization, not immediately after parent call.
     timer(g,'ConfigureCombatInput',0.2)
+    timer(g,'InitializeEconomy',0.1,True)
     # Deliberately replace only OnPossess; parent BeginPlay retains mappings/UI.
     ev=g.event('ReceivePossess',CTRL)
     possessed=g.cast(ev.out('PossessedPawn'),cls(CP))
@@ -91,6 +96,7 @@ def controller():
     g.key('I')
     pawn=g.pure(CTRL,'K2_GetPawn')
     g.if_(g.valid(pawn),lambda:g.call('ToggleGodMode',g.cast(pawn,cls(CP)),cls(CP)))
+    economy_events(g)
     g.build()
     g=Graph(CPC,'ConfigureCombatInput')
     sub=g.pure('/Script/Engine.SubsystemBlueprintLibrary','GetLocalPlayerSubSystemFromPlayerController',PlayerController=g.self,Class='/Script/EnhancedInput.EnhancedInputLocalPlayerSubsystem')
@@ -98,10 +104,14 @@ def controller():
     api='/Script/EnhancedInput.EnhancedInputSubsystemInterface'
     g.do(api,'RemoveMappingContext',self=sub,MappingContext='/Game/Variant_Shooter/Input/IMC_Weapons')
     g.do(api,'AddMappingContext',self=sub,MappingContext=COMBAT_INPUT,Priority=0)
+    g.do(api,'AddMappingContext',self=sub,MappingContext='/Game/GroupC/Input/IMC_ShopTerminal',Priority=0)
     g.build()
     g=Graph(CPC,'RestartCombat');director=getactor(g,D)
+    g.if_(g.valid(g.get('Wallet')),lambda:g.call('ResetWallet',g.get('Wallet'),cls(WALLET)))
+    g.set('EconomyReady',False)
     g.if_(g.valid(director),lambda:g.call('ResetRun',g.cast(director,cls(D)),cls(D)))
     g.do(GAME,'OpenLevel',LevelName='L_GroupB_CombatRing',bAbsolute=True);g.build()
+    economy_functions()
 
 def hud():
     g=Graph(CHUD);ev=g.event('ReceiveDrawHUD','/Script/Engine.HUD')
@@ -127,6 +137,7 @@ def hud():
         p=g.cast(pawn,cls(CP))
         g.if_(g.get('GodMode',p,cls(CP)),lambda:draw('TEST INVINCIBILITY ON',210,'(R=0.2,G=1,B=0.3,A=1)'))
     g.if_(g.valid(pawn),flags)
+    economy_hud(g,draw,val)
     g.build()
 
 def make_ring():
@@ -175,6 +186,7 @@ def make_ring():
         a.set_actor_label(f'Combat_Spawn_{i+1:02d}')
     d=actors.spawn_actor_from_class(unreal.load_class(None,cls(D)),unreal.Vector(3000,400,100))
     d.set_actor_label('Combat_WaveDirector');d.set_editor_property('AutoStart',False)
+    place_terminal()
     light=actors.spawn_actor_from_class(unreal.DirectionalLight,unreal.Vector(0,0,1500),unreal.Rotator(pitch=-55,yaw=-30,roll=0))
     light.light_component.set_editor_property('intensity',4);light.light_component.set_mobility(unreal.ComponentMobility.MOVABLE)
     sky=actors.spawn_actor_from_class(unreal.SkyLight,unreal.Vector(0,0,1000))
@@ -211,7 +223,9 @@ def make_ring():
     global NAV_SAVE_HANDLE
     NAV_SAVE_HANDLE=unreal.register_slate_post_tick_callback(save_baked_navigation)
 
-setup_combat();player();controller();hud()
-for asset in [CP,CPC,CGM,CHUD]:assert unreal.EditorAssetLibrary.save_asset(asset,only_if_is_dirty=False)
-make_ring()
-unreal.log('GROUPB_COMBAT_RING_BUILT')
+exec((ROOT/'Tools/GroupB/economy_graphs.py').read_text())
+if not globals().get('COMBAT_DEFINITIONS_ONLY',False):
+    setup_combat();player();controller();hud();harden_wallet()
+    for asset in [CP,CPC,CGM,CHUD,WALLET,TERMINAL]:assert unreal.EditorAssetLibrary.save_asset(asset,only_if_is_dirty=False)
+    make_ring()
+    unreal.log('GROUPB_COMBAT_RING_BUILT')

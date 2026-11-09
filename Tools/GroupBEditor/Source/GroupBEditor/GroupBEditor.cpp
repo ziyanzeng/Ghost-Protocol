@@ -62,6 +62,8 @@
 #include "K2Node_ComponentBoundEvent.h"
 #include "K2Node_AIMoveTo.h"
 #include "K2Node_InputKey.h"
+#include "K2Node_EnhancedInputAction.h"
+#include "InputAction.h"
 #include "K2Node_FunctionEntry.h"
 #include "K2Node_MacroInstance.h"
 #include "K2Node_SpawnActorFromClass.h"
@@ -176,6 +178,7 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
    else if(K==TEXT("move"))X=NewObject<UK2Node_AIMoveTo>(G);
    else if(K==TEXT("switch")){auto C=NewObject<UK2Node_SwitchEnum>(G);C->SetEnum(LoadObject<UEnum>(nullptr,*S(Q,TEXT("enum"))));X=C;
    }else if(K==TEXT("key")){auto C=NewObject<UK2Node_InputKey>(G);C->InputKey=FKey(FName(S(Q,TEXT("key"))));X=C;
+   }else if(K==TEXT("input_action")){auto C=NewObject<UK2Node_EnhancedInputAction>(G);C->InputAction=LoadObject<UInputAction>(nullptr,*S(Q,TEXT("asset")));if(!C->InputAction)return Fail(TEXT("Input action missing"));X=C;
    }else if(K==TEXT("bound")){auto C=NewObject<UK2Node_ComponentBoundEvent>(G);auto CP=FindFProperty<FObjectProperty>(B->SkeletonGeneratedClass,FName(S(Q,TEXT("component"))));if(!CP)return Fail(TEXT("Component property missing"));auto DP=FindFProperty<FMulticastDelegateProperty>(CP->PropertyClass,FName(S(Q,TEXT("delegate"))));if(!DP)return Fail(TEXT("Delegate missing"));C->InitializeComponentBoundEventParams(CP,DP);X=C;
    }else if(K==TEXT("comment")){auto C=NewObject<UEdGraphNode_Comment>(G);C->NodeWidth=N(Q,TEXT("w"),1200);C->NodeHeight=N(Q,TEXT("h"),400);C->NodeComment=S(Q,TEXT("text"));X=C;
    }else return Fail(TEXT("Unknown node kind: ")+K);
