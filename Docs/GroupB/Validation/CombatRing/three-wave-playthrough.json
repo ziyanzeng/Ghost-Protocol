@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "reason": "Three default waves completed through rifle projectiles",
+  "automated_aim": true,
+  "human_playtest": false,
+  "invulnerability": false,
+  "direct_damage_calls": false,
+  "default_timings": true,
+  "elapsed_seconds": 74.8998528746888,
+  "min_player_hp": 500.0,
+  "spawned_projectiles": 315,
+  "wave_entry_seconds": {
+    "1": 0.39,
+    "2": 16.98,
+    "3": 43.3,
+    "4": 74.9
+  },
+  "deaths": 24,
+  "navigation_failure": false
+}
