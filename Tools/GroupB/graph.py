@@ -131,6 +131,17 @@ class Graph:
     def now(self):return self.pure(GAME,'GetTimeSeconds')
     def loc(self,p=None):return self.pure(ACT,'K2_GetActorLocation',**({'self':p} if p else {}))
     def build(self, clear=True, remove_guids=()):
+        # Interface implementation graphs are created by Unreal without our
+        # entry/result comments. Resolve their stable GUIDs before editing.
+        if self.name != 'EventGraph':
+            current = next(g for g in run('inspect', self.bp)['graphs'] if g['name'] == self.name)
+            aliases = {}
+            for node in current['nodes']:
+                if node['node_class'] == 'K2Node_FunctionEntry': aliases['entry'] = node['id']
+                if node['node_class'] == 'K2Node_FunctionResult': aliases['result'] = node['id']
+            for link in self.links:
+                link[0] = aliases.get(link[0], link[0])
+                link[2] = aliases.get(link[2], link[2])
         self.node('comment',text=f'Group B — {self.name}. Runtime logic is implemented in this Blueprint graph.',x=-400,y=-240,w=2500,h=130)
         result=run('graph',self.bp,graph=self.name,clear=clear,remove_guids=list(remove_guids),nodes=self.nodes,links=self.links)
         (OUT/(self.bp.rsplit('/',1)[-1]+'-'+self.name+'.json')).write_text(json.dumps(result,indent=2))

@@ -131,5 +131,4 @@ def enemy_revision():
     defaults(E,WindupSeconds=0.5,MeleeRecovery=1,TrackSeconds=0.5,LockSeconds=1,CombatActive=False)
     for kind in ['Basic','Fast','Tank','Shooter']:
         defaults(BASE+'/Enemies/BP_Enemy'+kind,MeleeReach=100 if kind=='Tank' else 75,WindupSeconds=0.5)
-    for asset in [E,C,SERVICE,ATTACK]+[BASE+'/Enemies/BP_Enemy'+x for x in ['Basic','Fast','Tank','Shooter']]:assert unreal.EditorAssetLibrary.save_asset(asset,only_if_is_dirty=False)
-    assert unreal.EditorAssetLibrary.save_asset(BASE+'/AI/BB_Enemy',only_if_is_dirty=False);assert unreal.EditorAssetLibrary.save_asset(BASE+'/AI/BT_Enemy',only_if_is_dirty=False)
+    for asset in [E]+[BASE+'/Enemies/BP_Enemy'+x for x in ['Basic','Fast','Tank','Shooter']]:assert unreal.EditorAssetLibrary.save_asset(asset,only_if_is_dirty=False)

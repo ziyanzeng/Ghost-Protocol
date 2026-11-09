@@ -7,7 +7,12 @@ ROOT=pathlib.Path(unreal.Paths.project_dir()).resolve()
 __name__='groupb_revision'
 exec((ROOT/'Tools/GroupB/build_assets.py').read_text())
 stage=globals().get('REVISION_STAGE','enemies')
+# Git LFS lockable files become read-only after commits. Only known revision targets.
+for folder in ['Content/GroupB/Enemies','Content/GroupB/Waves','Content/GroupB/Testing','Content/Variant_Shooter/Blueprints/Pickups']:
+    for path in (ROOT/folder).rglob('*.uasset'):path.chmod(path.stat().st_mode|0o200)
 if stage in ['enemies','all']:
     exec((ROOT/'Tools/GroupB/revise_enemies.py').read_text());enemy_revision()
     exec((ROOT/'Tools/GroupB/revise_waves.py').read_text());wave_revision()
+if stage in ['hitzones','all']:
+    exec((ROOT/'Tools/GroupB/revise_hitzones.py').read_text());hitzone_revision()
 unreal.log('GROUPB_REVISION_'+stage.upper()+'_BUILT')
