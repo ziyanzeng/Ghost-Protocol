@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "duration_seconds": 7.395250666886568,
+  "checks": [
+    {
+      "test": "melee windup does not damage on contact",
+      "passed": true,
+      "state": 1
+    },
+    {
+      "test": "melee misses a player who dodges and enters stationary recovery",
+      "passed": true,
+      "state": 4
+    },
+    {
+      "test": "melee resumes pursuit after recovery",
+      "passed": true
+    },
+    {
+      "test": "standing in melee range receives one ten-damage strike",
+      "passed": true,
+      "hp": 470.0,
+      "before": 480.0
+    },
+    {
+      "test": "recovery prevents immediate second strike",
+      "passed": true
+    },
+    {
+      "test": "shooter tracking direction updates with player motion",
+      "passed": true,
+      "state": 2,
+      "before": "<Struct 'Vector' (0x4138632b0) {x: 0.000000, y: -0.999960, z: 0.008889}>",
+      "after": "<Struct 'Vector' (0xae2fa2877c8) {x: 0.110427, y: -0.993845, z: 0.008834}>"
+    },
+    {
+      "test": "shooter lock keeps its direction and origin",
+      "passed": true
+    },
+    {
+      "test": "locked shooter can be dodged",
+      "passed": true,
+      "hp": 470.0,
+      "before": 470.0,
+      "state": 4
+    },
+    {
+      "test": "death stops movement, removes collision and topples corpse once",
+      "passed": true
+    },
+    {
+      "test": "atomic wave 18",
+      "passed": true,
+      "alive": 18,
+      "pending": 0,
+      "spawn_seconds": 0.005855417810380459
+    },
+    {
+      "test": "atomic wave 20",
+      "passed": true,
+      "alive": 20,
+      "pending": 0,
+      "spawn_seconds": 0.005658791400492191
+    },
+    {
+      "test": "atomic wave 21",
+      "passed": true,
+      "alive": 21,
+      "pending": 0,
+      "spawn_seconds": 0.005850666202604771
+    },
+    {
+      "test": "atomic wave 40",
+      "passed": true,
+      "alive": 40,
+      "pending": 0,
+      "spawn_seconds": 0.013793124817311764
+    },
+    {
+      "test": "invalid complete batch keeps budget and cannot clear",
+      "passed": true
+    },
+    {
+      "test": "batch recovers without losing enemies",
+      "passed": true
+    },
+    {
+      "test": "unexpected removal fails run without kill or false clear",
+      "passed": true
+    },
+    {
+      "test": "stop cancels locked attack and movement",
+      "passed": true
+    }
+  ]
+}
