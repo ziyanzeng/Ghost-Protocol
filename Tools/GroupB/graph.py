@@ -89,7 +89,7 @@ class Graph:
         if target or owner:self.bind(p,{'self':target or self.self})
         return p.out(name)
     def set(self,name,value,target=None,owner=''):
-        p=self.node('set',name=name,**{'class':owner});self.bind(p,{name:value,**({'self':target} if target else {})});return self.exec(p).out('Output_Get')
+        p=self.node('set',name=name,**{'class':owner});self.bind(p,{name:value,**({'self':target or self.self} if target or owner else {})});return self.exec(p).out('Output_Get')
     def pure(graph,owner,fn,**values):
         if owner==BB and 'KeyName' in values and not isinstance(values['KeyName'],Pin):
             values['KeyName']=graph.pure(SYS,'MakeLiteralName',Value=values['KeyName'])

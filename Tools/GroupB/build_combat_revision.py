@@ -15,4 +15,11 @@ if stage in ['enemies','all']:
     exec((ROOT/'Tools/GroupB/revise_waves.py').read_text());wave_revision()
 if stage in ['hitzones','all']:
     exec((ROOT/'Tools/GroupB/revise_hitzones.py').read_text());hitzone_revision()
+if stage in ['weapons','all']:
+    exec((ROOT/'Tools/GroupB/revise_weapons.py').read_text());weapon_revision()
+    exec((ROOT/'Tools/GroupB/revise_settings.py').read_text());settings_revision()
+    exec((ROOT/'Tools/GroupB/revise_hud.py').read_text());revision_hud()
+if stage in ['recoil','all']:
+    exec((ROOT/'Tools/GroupB/revise_weapons.py').read_text())
+    exec((ROOT/'Tools/GroupB/revise_recoil.py').read_text());recoil_revision()
 unreal.log('GROUPB_REVISION_'+stage.upper()+'_BUILT')
