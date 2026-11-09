@@ -1,17 +1,17 @@
-# 实测记录 — 2026-11-05
+# Validation Record - 2026-11-05
 
-环境：macOS / Apple Silicon，Unreal Engine 5.8.2，团队 5.8 工程。
+Environment: macOS / Apple Silicon, Unreal Engine 5.8.2, team UE 5.8 project.
 
-- [真实 PIE 回归](runtime-checks.json)：**30/30 通过**。包含绕墙、门切换、完全封路、近战与射手遮挡、伤害冷却、死亡去重、生成失败、上限饱和、权重和种子、重开、玩家死亡停止攻击。
-- 固定种子十波：**5、8、11、14、17、20、23、26、29、32** 个，共 **185** 个敌人；死亡通知总数 **185**。测试自动杀敌并缩短间隔，用于计数回归。
-- [Blueprint Functional Test](functional-test.json)：**Succeeded**，实际订阅收到 **1** 次死亡事件，Run/Enemy/Kind 载荷校验通过。重复致命伤害、重复报告和旧局通知没有额外事件。
-- 测试从全新编辑器会话加载保存的资产；没有加载 `GroupBEditor`。独立 `-game` 模式也已启动验证。
-- Python 工具语法、启动脚本语法和 `git diff --check` 通过。编辑器生成插件编译成功；最终游戏资产没有自定义运行时模块依赖。
+- [Real PIE regression](runtime-checks.json): **30/30 passed**. Covers wall navigation, gate switching, complete blockage, melee/Shooter occlusion, damage cooldown, death deduplication, failed spawning, cap saturation, weights/seeds, reset and attacks stopping on player death.
+- Fixed-seed ten waves: **5, 8, 11, 14, 17, 20, 23, 26, 29, 32** enemies, **185** total and **185** death notifications. Automated kills and shortened intervals support count regression.
+- [Blueprint Functional Test](functional-test.json): **Succeeded**, with **1** event received through an actual subscription and valid Run/Enemy/Kind payload. Repeated lethal damage, duplicate reports and stale-run notifications caused no extra events.
+- Tests loaded saved assets in a fresh editor session without `GroupBEditor`. Standalone `-game` startup was also verified.
+- Python tool syntax, launcher syntax and `git diff --check` passed. The editor generation plugin compiled successfully; final gameplay assets have no custom runtime module dependency.
 
-最后一次逻辑回归后，修正截图相机/出生点的旋转参数，以及地图的动态灯光；没有修改敌人/波次逻辑。独立窗口和最终截图用于检查画面。
+After the last logic regression, screenshot camera/spawn rotations and dynamic map lighting were corrected. Enemy/wave logic did not change. Standalone display and final screenshots were used for visual inspection.
 
-自动化没有完成正常难度的人工三波游玩、Windows 验证或 A/C/D 正式系统联调。参见 [尚待执行的人工/跨组清单](../TESTING.md)。
+Automation did not complete normal-difficulty human three-wave play, Windows validation or production A/C/D system integration. See the [pending human/cross-group checklist](../TESTING.md).
 
-下图为实际 PIE 画面。为便于看清外观，截图时暂停了这四个敌人的移动；正常开局会按行为树追击和攻击。由左至右为 Shooter、Tank、Fast、Basic。
+The image below is actual PIE. These four enemies were temporarily stopped for visual inspection; normal startup uses their behavior tree to pursue and attack. Left to right: Shooter, Tank, Fast, Basic.
 
-![灰模敌人和测试 HUD](lab-preview.png)
+![Graybox enemies and test HUD](lab-preview.png)
