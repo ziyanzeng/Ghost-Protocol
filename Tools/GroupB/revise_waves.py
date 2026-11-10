@@ -4,6 +4,7 @@ def wave_revision():
     for n,v in [('RetrySeconds',0.5),('PrepareStartedAt',0),('SpawnRadius',34),('SpawnHalfHeight',88)]:var(D,n,default=v)
     for n in ['BatchInProgress','CandidateFound','BatchFailed','SpaceFree']:var(D,n,'bool','false')
     var(D,'FailureReason','string','')
+    var(D,'LastBatchIssue','string','');var(SP,'InvalidReason','string','')
     var(D,'WaveKinds','int','','','array');var(D,'ReservedPositions','struct','',VECTOR,'array');var(D,'ReservedRadii','float','','','array')
     var(D,'CandidatePosition','struct','(X=0,Y=0,Z=0)',VECTOR)
     for n in ['PrepareWave','SelectEnemyKind','FindBatchPosition','FailRun']:signature(D,n)
@@ -19,14 +20,18 @@ def wave_revision():
     def loop(g,last,fn):
         p=g.bind(g.node('macro',name='ForLoop'),{'FirstIndex':0,'LastIndex':last});g.exec(p,inp='execute',out='LoopBody');fn(p.out('Index'));g.tail=[p.out('Completed')]
     # One source of spawn validity, including an explicit navigation dataset.
-    g=Graph(SP,'ValidateCandidate');g.set('ValidResult',False)
+    g=Graph(SP,'ValidateCandidate');g.set('ValidResult',False);g.set('InvalidReason','anchor disabled or player unavailable')
     def evaluate():
+        g.set('InvalidReason','no matching navigation at candidate')
         projected=g.pure(NAV,'K2_ProjectPointToNavigation',Point=g.inp('Candidate'),NavData=g.inp('NavData'),QueryExtent='(X=100,Y=100,Z=400)')
         def on_nav():
+            g.set('InvalidReason','candidate is within ten metres of player')
             pos=projected.out('ProjectedLocation');g.set('SpawnLocation',g.op('Add_VectorVector',pos,g.pure(MATH,'MakeVector',Z=add(g,g.inp('HalfHeight'),8))))
             def space():
+                g.set('InvalidReason','candidate capsule is obstructed')
                 trace=g.do(SYS,'CapsuleTraceSingleByProfile',Start=g.get('SpawnLocation'),End=g.get('SpawnLocation'),Radius=g.inp('Radius'),HalfHeight=g.inp('HalfHeight'),ProfileName='Pawn',bTraceComplex=False,DrawDebugType='None',bIgnoreSelf=True)
                 def path():
+                    g.set('InvalidReason','no complete path on the selected navigation agent')
                     result=g.do(NAV,'FindPathToLocationSynchronously',PathStart=pos,PathEnd=g.loc(g.inp('Player')),PathfindingContext=g.inp('NavData'))
                     g.if_(g.valid(result),lambda:g.set('ValidResult',and_(g,g.pure(HPATH,'IsValid',self=result),not_(g,g.pure(HPATH,'IsPartial',self=result)))))
                 g.if_(not_(g,trace),path)
@@ -54,9 +59,12 @@ def wave_revision():
         g.set('PendingSpawns',g.op('Max',count,1));g.set('PrepareStartedAt',g.now());g.set('NextSpawnAt',g.now())
         g.do(ARRAY,'Array_Clear',TargetArray=g.get('WaveKinds'))
         loop(g,g.op('Subtract_IntInt',g.get('PendingSpawns'),1),lambda i:(g.call('SelectEnemyKind'),g.do(ARRAY,'Array_Add',TargetArray=g.get('WaveKinds'),NewItem=g.get('SelectedKind'))))
+        # Preserve the public start event's original lifecycle semantics: the
+        # wallet/run ledger resets before any spawn or reward can occur.
+        g.notify('OnWaveStarted',WaveNumber=g.get('WaveIndex'))
     g.if_(and_(g,g.get('Running'),eq(g,length(g,g.get('ActiveEnemies')),0)),start);g.build()
 
-    g=Graph(D,'FindBatchPosition');g.set('CandidateFound',False);g.set('SpawnRadius',34);g.set('SpawnHalfHeight',88)
+    g=Graph(D,'FindBatchPosition');g.set('CandidateFound',False);g.set('SpawnRadius',34);g.set('SpawnHalfHeight',88);g.set('LastBatchIssue','no spawn anchors found')
     def size():
         for kind,r,h in [(1,22.7,58.7),(2,68,176),(3,27.2,88)]:g.if_(eq(g,g.get('BatchKind'),kind),lambda r=r,h=h:(g.set('SpawnRadius',r),g.set('SpawnHalfHeight',h)))
     g.if_(g.get('UseVariantSizes'),size)
@@ -76,12 +84,12 @@ def wave_revision():
                     def reserved(loc,i):
                         dist=g.pure(MATH,'VSizeXY',A=g.op('Subtract_VectorVector',g.get('CandidatePosition'),loc))
                         gap=add(g,add(g,g.get('SpawnRadius'),idx(g,g.get('ReservedRadii'),i)),20)
-                        g.if_(g.op('Less_DoubleDouble',dist,gap),lambda:g.set('SpaceFree',False))
+                        g.if_(g.op('Less_DoubleDouble',dist,gap),lambda:(g.set('SpaceFree',False),g.set('LastBatchIssue','candidate overlaps this batch reservation')))
                     g.each(g.get('ReservedPositions'),reserved)
                     def reserve():
                         g.do(ARRAY,'Array_Add',TargetArray=g.get('ReservedPositions'),NewItem=g.get('CandidatePosition'));g.do(ARRAY,'Array_Add',TargetArray=g.get('ReservedRadii'),NewItem=g.get('SpawnRadius'));g.set('CandidateFound',True)
                     g.if_(g.get('SpaceFree'),reserve)
-                g.if_(valid.out('Valid'),available)
+                g.if_(valid.out('Valid'),available,lambda:g.set('LastBatchIssue',g.get('InvalidReason',sp,cls(SP))))
             g.if_(not_(g,g.get('CandidateFound')),candidate)
     g.each(g.get('SpawnPoints'),point);g.build()
 
@@ -99,20 +107,21 @@ def wave_revision():
             def spawn(kind,i):
                 def one():
                     actor=g.call('SpawnKind',KindToSpawn=kind,Location=idx(g,g.get('ReservedPositions'),i)).out('Spawned')
-                    g.if_(not_(g,g.valid(actor)),lambda:g.set('BatchFailed',True))
+                    g.if_(not_(g,g.valid(actor)),lambda:(g.set('BatchFailed',True),g.set('LastBatchIssue','SpawnActor failed or live capacity changed during commit')))
                 g.if_(not_(g,g.get('BatchFailed')),one)
             g.each(g.get('WaveKinds'),spawn)
             def rollback():
                 g.each(g.get('ActiveEnemies'),lambda a,i:g.if_(g.valid(a),lambda:g.do(ACT,'K2_DestroyActor',self=a)))
                 g.do(ARRAY,'Array_Clear',TargetArray=g.get('ActiveEnemies'))
             def success():
-                g.set('PendingSpawns',0);g.set('Phase',1);g.set('FailureReason','');g.notify('OnWaveStarted',WaveNumber=g.get('WaveIndex'))
+                g.set('PendingSpawns',0);g.set('Phase',1);g.set('FailureReason','')
                 g.each(g.get('ActiveEnemies'),lambda a,i:g.call('ActivateEnemy',g.cast(a,cls(E)),cls(E)))
             g.if_(g.get('BatchFailed'),rollback,success);g.set('BatchInProgress',False)
         g.if_(not_(g,g.get('BatchFailed')),commit)
         def failure():
             g.set('SpawnFailures',g.op('Add_IntInt',g.get('SpawnFailures'),1))
-            g.if_(g.op('GreaterEqual_DoubleDouble',g.op('Subtract_DoubleDouble',g.now(),g.get('PrepareStartedAt')),5),lambda:g.set('FailureReason','SPAWN BLOCKED: waiting for a complete valid batch'))
+            detail=g.pure(STR,'Concat_StrStr',A='SPAWN BLOCKED: ',B=g.get('LastBatchIssue'))
+            g.if_(g.op('GreaterEqual_DoubleDouble',g.op('Subtract_DoubleDouble',g.now(),g.get('PrepareStartedAt')),5),lambda:g.set('FailureReason',detail))
         g.if_(g.get('BatchFailed'),failure)
     g.if_(and_(g,g.get('Running'),eq(g,g.get('Phase'),3)),attempt);g.build()
     g=Graph(D,'FailRun');g.set('FailureReason','RUN FAILED: enemy disappeared without a death event');g.call('StopRun');g.build()

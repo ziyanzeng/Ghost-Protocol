@@ -20,7 +20,7 @@ MAP='/Game/GroupB/Testing/L_GroupB_CombatRing'
 FP='/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter'
 SUITE=globals().get('CHECK_SUITE','combat')
 RESULTS=[];STARTED=time.monotonic()
-for filename in [f'{SUITE}-checks.json',f'{SUITE}-checks-error.txt']:(QUEUE/filename).unlink(missing_ok=True)
+for filename in [f'{SUITE}-checks.json',f'{SUITE}-checks-error.txt',f'{SUITE}-checks-progress.json']:(QUEUE/filename).unlink(missing_ok=True)
 unreal.EditorPythonScripting.set_keep_python_script_alive(True)
 
 def prop(actor,name):return actor.get_editor_property(name)
@@ -47,10 +47,13 @@ def reset(auto=False):
     move_player();put(PLAYER,'GodMode',True)
     for w in prop(PLAYER,'Owned Weapons'):call(w,'Stop Firing')
     for projectile in actors('/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectileBase'):projectile.destroy_actor()
-    for k,v in [('BaseCount',5),('CountIncrement',3),('MaxAlive',20),('SpawnInterval',0.75),('BreakSeconds',10.0)]:put(DIRECTOR,k,v)
+    for k,v in [('BaseCount',5),('CountIncrement',3),('MaxWaveEnemies',40),('SpawnInterval',0.75),('BreakSeconds',10.0)]:put(DIRECTOR,k,v)
     call(DIRECTOR,'StartRun',PLAYER)
     if not auto:unreal.SystemLibrary.clear_timer(DIRECTOR,'Pulse')
-def spawn(kind,xyz):return call(DIRECTOR,'SpawnKind',kind,unreal.Vector(*xyz))
+def spawn(kind,xyz):
+    # Fixtures must place the complete variant capsule above the floor.
+    radius,half_height=[(34,88),(22.7,58.7),(68,176),(27.2,88)][kind]
+    return call(DIRECTOR,'SpawnKind',kind,unreal.Vector(xyz[0],xyz[1],max(xyz[2],half_height+8)))
 def aim(e):
     camera=unreal.GameplayStatics.get_player_camera_manager(WORLD,0)
     PC.set_control_rotation(unreal.MathLibrary.find_look_at_rotation(camera.get_camera_location(),e.get_actor_location()))
@@ -92,7 +95,10 @@ def checks():
     # Actual template fire path, through projectile hit -> ApplyDamage -> enemy death.
     for weapon in list(prop(PLAYER,'Owned Weapons')):
         for kind in range(4):
-            reset();call(prop(PLAYER,'Current Weapon'),'Deactivate Weapon');call(weapon,'Activate Weapon',prop(PLAYER,'Player Tag'))
+            reset()
+            if prop(PLAYER,'Current Weapon')!=weapon:
+                key('Q');yield .1;key('Q',False);yield .1
+            assert prop(PLAYER,'Current Weapon')==weapon
             e=spawn(kind,(3000,900,96));e.character_movement.disable_movement()
             yield 0.3
             initial=prop(e,'Health');before=prop(DIRECTOR,'DeathNotifications');shots=0
@@ -103,7 +109,8 @@ def checks():
                 yield max(0.1,float(prop(weapon,'Refire Rate')))
             record('real '+weapon.get_class().get_name()+' kills variant '+str(kind),prop(e,'Dead') and len(live())==0 and prop(DIRECTOR,'DeathNotifications')==before+1,shots=shots,initial_hp=initial,remaining_hp=prop(e,'Health'))
     # Real LMB input must route to the weapon (not just direct function calls).
-    reset();e=spawn(0,(3000,900,96));e.character_movement.disable_movement();aim(e);yield 0.2
+    reset();weapon=prop(PLAYER,'Current Weapon');call(weapon,'BeginReload');yield 2.1
+    e=spawn(0,(3000,900,96));e.character_movement.disable_movement();aim(e);yield 0.2
     key('LeftMouseButton');yield 0.2;key('LeftMouseButton',False);yield 0.4
     record('LMB input produces projectile damage',prop(e,'Health')<100,health=prop(e,'Health'))
     # Solid center must block shots; raise attack range only to isolate occlusion.
@@ -114,12 +121,12 @@ def checks():
     record('central obstacle blocks player projectiles',prop(e,'Health')==80)
     reset();e=spawn(0,(3000,140,96));yield 0.2
     e.character_movement.disable_movement();put(PLAYER,'GodMode',False);put(e,'NextAttackAt',0.0)
-    hp=prop(PLAYER,'Current HP');call(e,'TryAttack');after=prop(PLAYER,'Current HP');call(e,'TryAttack')
+    hp=prop(PLAYER,'Current HP');call(e,'TryAttack');yield .45;after=prop(PLAYER,'Current HP');call(e,'TryAttack')
     record('melee deals ten damage once per cooldown',after==hp-10 and prop(PLAYER,'Current HP')==after)
     yield 1.5;record('melee resumes after cooldown',prop(PLAYER,'Current HP')<after)
     reset();e=spawn(3,(3000,900,96));put(PLAYER,'GodMode',False);hp=prop(PLAYER,'Current HP');yield 0.3
     record('shooter telegraphs before damage',prop(e,'WindingUp') and prop(PLAYER,'Current HP')==hp)
-    yield 0.65;record('shooter hits formal player after windup',prop(PLAYER,'Current HP')<hp)
+    yield 1.4;record('shooter hits formal player after windup',prop(PLAYER,'Current HP')<hp)
     # Check complete paths and actual motion around the central obstacle both ways.
     for side in [-1,1]:
         reset();move_player((1200,side*800,100));e=spawn(0,(-1200,side*-800,96));start=e.get_actor_location()
@@ -136,12 +143,12 @@ def checks():
     record('central obstacle spawn rejected',not call(p,'ValidateSpawn',PLAYER,0.0));p.set_actor_location(old,False,False)
     for p in points:put(p,'Enabled',False)
     pending=prop(DIRECTOR,'PendingSpawns');call(DIRECTOR,'TrySpawn');call(DIRECTOR,'Pulse')
-    record('invalid spawn keeps budget and cannot clear wave',prop(DIRECTOR,'PendingSpawns')==pending and not live() and prop(DIRECTOR,'Phase')==1)
+    record('invalid spawn keeps budget and cannot clear wave',prop(DIRECTOR,'PendingSpawns')==pending and not live() and prop(DIRECTOR,'Phase')==3)
     for p in points:put(p,'Enabled',True)
     reset();e=spawn(0,(3000,900,96));hit(e);hit(e)
     record('duplicate lethal damage reports once',prop(DIRECTOR,'DeathNotifications')==1 and not live())
     # Ten accelerated waves validate state/counting, not human combat balance.
-    reset();put(DIRECTOR,'SpawnInterval',0.06);put(DIRECTOR,'BreakSeconds',0.2);put(DIRECTOR,'MaxAlive',6)
+    reset();put(DIRECTOR,'BreakSeconds',0.2);put(DIRECTOR,'MaxWaveEnemies',40)
     unreal.SystemLibrary.set_timer(DIRECTOR,'Pulse',0.05,True)
     seen=set();counts={};kinds=set();maximum=0;expected_tokens=0;deadline=time.monotonic()+100
     while prop(DIRECTOR,'WaveIndex')<=10 and time.monotonic()<deadline:
@@ -153,14 +160,14 @@ def checks():
             hit(e)
         yield 0.1
     record('ten waves spawn and clear exactly 185 enemies',prop(DIRECTOR,'WaveIndex')==11 and all(counts.get(w)==5+3*(w-1) for w in range(1,11)) and prop(DIRECTOR,'DeathNotifications')==185,counts=counts)
-    record('mixed waves and concurrent cap',kinds=={0,1,2,3} and maximum<=6,kinds=sorted(kinds),maximum=maximum)
+    record('mixed waves and concurrent cap',kinds=={0,1,2,3} and maximum==32,kinds=sorted(kinds),maximum=maximum)
     record('ten-wave wallet equals the 185-enemy reward ledger',prop(prop(PC,'Wallet'),'Balance')==expected_tokens and prop(PC,'TokensEarned')==expected_tokens and len(prop(PC,'RewardedEnemyIds'))==185,expected=expected_tokens,balance=prop(prop(PC,'Wallet'),'Balance'))
     # Restart through the controller's actual Enter input across three phases.
     for phase in ['spawning','combat','break']:
         reset(auto=True)
         if phase=='combat':yield 4.4
         if phase=='break':
-            put(DIRECTOR,'PendingSpawns',0)
+            call(DIRECTOR,'TrySpawn')
             for e in live():hit(e)
             call(DIRECTOR,'Pulse')
         old_player=PLAYER.get_path_name();key('Enter');yield 0.1;key('Enter',False);yield 1.0

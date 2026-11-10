@@ -49,11 +49,14 @@ def hitzone_revision():
     # Point-hit path retains the projectile's original DoOnce, impulse, owner and explosion guards.
     signature(PROJECTILE,'ApplyLocalizedHit',[param('Victim','object',ACT),param('HitComponent','object',PRIM),param('Impact','struct',VECTOR),param('Direction','struct',VECTOR)])
     var(PROJECTILE,'ResolvedMultiplier',default=1)
-    g=Graph(PROJECTILE,'ApplyLocalizedHit');g.set('ResolvedMultiplier',1)
+    var(PROJECTILE,'DebugCombatTrace','bool','false');var(PROJECTILE,'LastImpactPoint','struct','(X=0,Y=0,Z=0)',VECTOR)
+    g=Graph(PROJECTILE,'ApplyLocalizedHit');g.set('ResolvedMultiplier',1);g.set('LastImpactPoint',g.inp('Impact'))
+    text=g.pure(STR,'BuildString_Vector',AppendTo='',Prefix='Projectile actual impact=',InVector=g.get('LastImpactPoint'),Suffix='')
+    g.if_(g.get('DebugCombatTrace'),lambda:g.do(SYS,'PrintString',InString=text,bPrintToScreen=False,bPrintToLog=True))
     implements=g.pure(SYS,'DoesImplementInterface',TestObject=g.inp('Victim'),Interface=cls(HIT_INTERFACE))
     def multiplier():
         value=g.do(cls(HIT_INTERFACE),'GetHitMultiplier',self=g.cast(g.inp('Victim'),cls(HIT_INTERFACE)),HitComponent=g.inp('HitComponent')).out('Multiplier');g.set('ResolvedMultiplier',value)
-    g.if_(implements,multiplier)
+    g.if_(and_(g,implements,not_(g,g.get('Explode on Hit'))),multiplier)
     hit=g.pure(GAME,'MakeHitResult',bBlockingHit=True,HitActor=g.inp('Victim'),HitComponent=g.inp('HitComponent'),Location=g.inp('Impact'),ImpactPoint=g.inp('Impact'))
     g.do(GAME,'ApplyPointDamage',DamagedActor=g.inp('Victim'),BaseDamage=mul(g,g.get('Damage'),g.get('ResolvedMultiplier')),HitFromDirection=g.inp('Direction'),HitInfo=hit,EventInstigator=g.pure(ACT,'GetInstigatorController'),DamageCauser=g.self,DamageTypeClass=g.get('Damage Type'));g.build()
     data=run('inspect',PROJECTILE);graph=next(x for x in data['graphs'] if x['name']=='EventGraph')

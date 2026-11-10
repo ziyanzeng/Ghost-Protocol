@@ -15,6 +15,7 @@ for filename in ['combat-three-wave-playthrough.json','combat-playthrough-error.
     (QUEUE/filename).unlink(missing_ok=True)
 START=time.monotonic();INITIALIZED=False
 MIN_HP=100000;PROJECTILES=set();WAVES={};NAV_FAILURE=False
+RELOAD_SECONDS=0
 NEXT_SHOT=0;STOP_SHOT=0;FIRING=None;PURCHASE=None;PISTOL_SHOTS=0;RIFLE_SHOTS=0
 
 def get(obj,name):return obj.get_editor_property(name)
@@ -31,6 +32,8 @@ def finish(passed,reason):
                 elapsed_seconds=time.monotonic()-START,min_player_hp=MIN_HP,
                 spawned_projectiles=len(PROJECTILES),pistol_trigger_presses=PISTOL_SHOTS,
                 rifle_trigger_presses=RIFLE_SHOTS,wave_entry_seconds=WAVES,
+                reload_exposure_seconds=RELOAD_SECONDS,
+                successful_shots={w.get_class().get_name():get(w,'FiredShotCount') for w in get(PLAYER,'Owned Weapons')} if INITIALIZED else {},
                 deaths=get(DIRECTOR,'DeathNotifications') if INITIALIZED else 0,
                 tokens_earned=get(PC,'TokensEarned') if INITIALIZED else 0,
                 final_balance=get(WALLET,'Balance') if INITIALIZED else 0,
@@ -41,7 +44,7 @@ def finish(passed,reason):
 
 def tick(dt):
     global INITIALIZED,WORLD,PLAYER,PC,DIRECTOR,WALLET,MIN_HP,NAV_FAILURE
-    global NEXT_SHOT,STOP_SHOT,FIRING,PURCHASE,PISTOL_SHOTS,RIFLE_SHOTS
+    global NEXT_SHOT,STOP_SHOT,FIRING,PURCHASE,PISTOL_SHOTS,RIFLE_SHOTS,RELOAD_SECONDS
     try:
         now=time.monotonic()
         if now-START>300:finish(False,'Three-wave playthrough exceeded five minutes');return
@@ -53,10 +56,11 @@ def tick(dt):
             if not PLAYER or not DIRECTOR or not get(PLAYER,'CombatStarted'):return
             PC=unreal.GameplayStatics.get_player_controller(WORLD,0);WALLET=get(PC,'Wallet')
             assert not get(PLAYER,'GodMode') and get(WALLET,'Balance')==0
-            assert get(DIRECTOR,'SpawnInterval')==0.75 and get(DIRECTOR,'BreakSeconds')==10
+            assert get(DIRECTOR,'MaxWaveEnemies')==40 and get(DIRECTOR,'BreakSeconds')==10
             assert len(get(PLAYER,'Owned Weapons'))==1 and 'Pistol' in get(PLAYER,'Current Weapon').get_class().get_name()
             INITIALIZED=True
         hp=get(PLAYER,'Current HP');MIN_HP=min(MIN_HP,hp)
+        if get(get(PLAYER,'Current Weapon'),'Reloading'):RELOAD_SECONDS+=dt
         if hp<=0:finish(False,'Player died');return
         wave=get(DIRECTOR,'WaveIndex');WAVES.setdefault(wave,round(now-START,2))
         for p in unreal.GameplayStatics.get_all_actors_of_class(WORLD,BULLET_CLASS):PROJECTILES.add(p.get_name())
@@ -78,7 +82,7 @@ def tick(dt):
         PC.set_control_rotation(unreal.MathLibrary.find_look_at_rotation(camera.get_camera_location(),target.get_actor_location()))
         if FIRING is None and now>=NEXT_SHOT:
             weapon=get(PLAYER,'Current Weapon');invoke(weapon,'Start Firing');FIRING=weapon
-            NEXT_SHOT=now+float(get(weapon,'Refire Rate'))+0.02;STOP_SHOT=now+0.04
+            NEXT_SHOT=now+float(get(weapon,'SemiInterval') if get(weapon,'FireMode')==0 else get(weapon,'AutoInterval'))+0.02;STOP_SHOT=now+0.04
             if 'Pistol' in weapon.get_class().get_name():PISTOL_SHOTS+=1
             else:RIFLE_SHOTS+=1
     except Exception:

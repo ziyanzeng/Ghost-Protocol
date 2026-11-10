@@ -27,8 +27,9 @@ def hitzone_checks():
     for n in ['Basic','Fast','Shooter']:put(DIRECTOR,n+'Weight',0)
     put(DIRECTOR,'TankWeight',1);call(DIRECTOR,'StartNextWave');t=time.monotonic();call(DIRECTOR,'TrySpawn');elapsed=time.monotonic()-t
     record('forty Tanks spawn atomically with the large navigation mesh',len(live())==40 and all(prop(e,'Kind')==2 for e in live()) and prop(DIRECTOR,'PendingSpawns')==0,alive=len(live()),seconds=elapsed,standard=str(prop(DIRECTOR,'StandardNav')),tank=str(prop(DIRECTOR,'TankNav')))
-    yield 2
+    yield 6
     record('Tank batch remains above floor and collision-free at spawn',all(e.get_actor_location().z>160 for e in live()))
+    record('forty Tank pursuit has no persistent navigation failure',all(not prop(e,'NavigationFailure') for e in live()))
     call(DIRECTOR,'ResetRun')
 TEST_ITER=hitzone_checks();TEST_DUE=0
 if unreal.EditorLevelLibrary.get_game_world() is None:

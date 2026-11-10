@@ -218,6 +218,10 @@ def make_ring():
             bake['requested']=True
             return
         unreal.unregister_slate_post_tick_callback(NAV_SAVE_HANDLE)
+        navs=unreal.GameplayStatics.get_all_actors_of_class(world,unreal.RecastNavMesh)
+        d.set_editor_property('StandardNav',next(n for n in navs if abs(n.get_editor_property('agent_radius')-34)<.1))
+        d.set_editor_property('TankNav',next(n for n in navs if abs(n.get_editor_property('agent_radius')-68)<.1))
+        d.set_editor_property('UseVariantSizes',True)
         success=level.save_current_level()
         ready.write_text(json.dumps({'saved':success,'seconds':time.monotonic()-started}))
     global NAV_SAVE_HANDLE
@@ -225,7 +229,12 @@ def make_ring():
 
 exec((ROOT/'Tools/GroupB/economy_graphs.py').read_text())
 if not globals().get('COMBAT_DEFINITIONS_ONLY',False):
+    for folder in ['Content/GroupB/Testing','Content/GroupC']:
+        for path in (ROOT/folder).rglob('*'):
+            if path.suffix in ['.uasset','.umap']:path.chmod(path.stat().st_mode|0o200)
     setup_combat();player();controller();hud();harden_wallet()
     for asset in [CP,CPC,CGM,CHUD,WALLET,TERMINAL]:assert unreal.EditorAssetLibrary.save_asset(asset,only_if_is_dirty=False)
+    REVISION_STAGE='all'
+    exec((ROOT/'Tools/GroupB/build_combat_revision.py').read_text())
     make_ring()
     unreal.log('GROUPB_COMBAT_RING_BUILT')

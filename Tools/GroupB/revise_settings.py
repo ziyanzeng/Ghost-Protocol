@@ -7,6 +7,8 @@ def settings_revision():
     run('create',PREFS,parent='/Script/Engine.SaveGame');run('create',SETTINGS,parent=WIDGET)
     for bp in [CPC,PREFS]:
         for n in ['SensitivityX','SensitivityY']:var(bp,n,default=.5)
+    for n in ['LastMouseYaw','LastMousePitch']:var(CP,n,default=0)
+    var(CP,'DebugCombatTrace','bool','false')
     var(CPC,'SettingsOpen','bool','false');var(CPC,'SettingsSaved','bool','true');var(CPC,'SettingsWidget','object','None',WIDGET)
     for fn in ['LoadPreferences','SavePreferences','ToggleSettings','ResetPreferences']:signature(CPC,fn)
     signature(CPC,'ApplySensitivity',[param('Horizontal'),param('Vertical')])
@@ -47,13 +49,18 @@ def settings_revision():
     g.if_(g.valid(pawn),reload);g.build(clear=False,remove_guids=[n['id'] for n in event_nodes(CPC) if n['node_class']=='K2Node_InputKey' and n['title'] in ['R','Escape','Esc']])
     prefix_event(CPC,'Event BeginPlay','LoadPreferences')
     g=Graph(CP,'MouseLookScaled');pc=g.cast(g.pure(PAWN,'GetController'),cls(CPC))
-    g.if_(not_(g,g.get('SettingsOpen',pc,cls(CPC))),lambda:g.call('Aim',owner=cls(FP),Yaw=mul(g,g.inp('Yaw'),g.get('SensitivityX',pc,cls(CPC))),Pitch=mul(g,g.inp('Pitch'),g.get('SensitivityY',pc,cls(CPC)))))
+    def mouse():
+        g.set('LastMouseYaw',mul(g,g.inp('Yaw'),g.get('SensitivityX',pc,cls(CPC))));g.set('LastMousePitch',mul(g,g.inp('Pitch'),g.get('SensitivityY',pc,cls(CPC))))
+        text=g.pure(STR,'BuildString_Double',AppendTo=g.pure(STR,'BuildString_Double',AppendTo='',Prefix='Mouse input X=',InDouble=g.get('LastMouseYaw'),Suffix=' Y='),Prefix='',InDouble=g.get('LastMousePitch'),Suffix='')
+        g.if_(g.get('DebugCombatTrace'),lambda:g.do(SYS,'PrintString',InString=text,bPrintToScreen=False,bPrintToLog=True))
+        g.call('Aim',owner=cls(FP),Yaw=g.get('LastMouseYaw'),Pitch=g.get('LastMousePitch'))
+    g.if_(not_(g,g.get('SettingsOpen',pc,cls(CPC))),mouse)
     g.build()
     g=Graph(CP);ev=g.node('input_action',asset='/Game/Input/Actions/IA_MouseLook');g.tail=[ev.out('Triggered')];value=g.pure(MATH,'BreakVector2D',InVec=ev.out('ActionValue'));g.call('MouseLookScaled',Yaw=value.out('X'),Pitch=value.out('Y'));g.build(clear=False,remove_guids=[n['id'] for n in event_nodes(CP) if n['title']=='EnhancedInputAction IA_MouseLook'])
     g=Graph(CP,'StopCombatWeapons');g.each(g.get('Owned Weapons',owner=cls(SHOOTER)),lambda w,i:g.if_(g.valid(w),lambda:g.call('SuspendWeapon',w,cls(WEAPON))));g.build()
     prefix_event(CP,'Event Die','StopCombatWeapons')
     # Native UMG controls: translucent panel, two independent sliders, reset/close.
-    widgets=[dict(name='Backdrop',**{'class':'/Script/UMG.Border'},x=0,y=0,w=2400,h=1600,props={'BrushColor':'(R=0.01,G=0.015,B=0.025,A=0.93)'}),dict(name='Title',**{'class':TEXT},x=300,y=130,w=700,h=60,text='SETTINGS — Mouse sensitivity',font=30)]
+    widgets=[dict(name='Backdrop',**{'class':'/Script/UMG.Border'},x=0,y=0,w=2400,h=1600,props={'BrushColor':'(R=0.01,G=0.015,B=0.025,A=0.93)','Visibility':'HitTestInvisible'}),dict(name='Title',**{'class':TEXT},x=300,y=130,w=700,h=60,text='SETTINGS — Mouse sensitivity',font=30)]
     for i,(axis,label) in enumerate([('X','Horizontal'),('Y','Vertical')]):
         y=235+i*105
         widgets += [dict(name=axis+'Label',**{'class':TEXT},x=300,y=y,w=620,h=40,text=label,font=23),dict(name=axis+'Slider',**{'class':SLIDER},x=300,y=y+45,w=600,h=35,props={'MinValue':'0.1','MaxValue':'2.0','StepSize':'0.01','Value':'0.5'})]
@@ -68,7 +75,12 @@ def settings_revision():
         text=g.pure(STR,'BuildString_Double',AppendTo='',Prefix=label+'  ',InDouble=value,Suffix='x original')
         g.do(TEXT,'SetText',self=g.get(axis+'Label'),InText=text)
     g.build()
-    g=Graph(SETTINGS);g.event('Construct',WIDGET);g.call('RefreshValues')
+    g=Graph(SETTINGS);g.event('Construct',WIDGET)
+    # Fill ultrawide and resized viewports; fixed pixel bounds left an uncovered strip.
+    backdrop_slot=g.pure('/Script/UMG.WidgetLayoutLibrary','SlotAsCanvasSlot',Widget=g.get('Backdrop'))
+    g.do('/Script/UMG.CanvasPanelSlot','SetAnchors',self=backdrop_slot,InAnchors='(Minimum=(X=0,Y=0),Maximum=(X=1,Y=1))')
+    g.do('/Script/UMG.CanvasPanelSlot','SetOffsets',self=backdrop_slot,InOffset='(Left=0,Top=0,Right=0,Bottom=0)')
+    g.call('RefreshValues')
     for axis in ['X','Y']:
         ev=g.node('bound',component=axis+'Slider',delegate='OnValueChanged');g.tail=[ev.out('then')];pc=controller(g)
         g.call('ApplySensitivity',pc,cls(CPC),Horizontal=ev.out('Value') if axis=='X' else g.get('SensitivityX',pc,cls(CPC)),Vertical=ev.out('Value') if axis=='Y' else g.get('SensitivityY',pc,cls(CPC)))

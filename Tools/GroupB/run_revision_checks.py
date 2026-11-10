@@ -45,10 +45,39 @@ def revision_checks():
     record('invalid complete batch keeps budget and cannot clear',len(live())==0 and prop(DIRECTOR,'PendingSpawns')==21 and prop(DIRECTOR,'Phase')==3)
     for p in points:put(p,'Enabled',True)
     call(DIRECTOR,'TrySpawn');record('batch recovers without losing enemies',len(live())==21 and prop(DIRECTOR,'PendingSpawns')==0)
+    fixture(18);put(DIRECTOR,'MaxWaveEnemies',8)
+    before=prop(prop(PC,'Wallet'),'Balance');call(DIRECTOR,'TrySpawn')
+    record('partial commit rolls back all eight inactive spawns without rewards',prop(DIRECTOR,'NextEnemyId')==8 and len(live())==0 and prop(DIRECTOR,'PendingSpawns')==18 and prop(DIRECTOR,'DeathNotifications')==0 and prop(prop(PC,'Wallet'),'Balance')==before,issue=prop(DIRECTOR,'LastBatchIssue'))
+    put(DIRECTOR,'MaxWaveEnemies',40);call(DIRECTOR,'TrySpawn')
+    record('retry after partial commit restores the complete eighteen-enemy batch',len(live())==18 and prop(DIRECTOR,'PendingSpawns')==0)
+    fixture();put(DIRECTOR,'CountIncrement',3)
+    earned=0;deaths=0;balance=prop(prop(PC,'Wallet'),'Balance');ledger=[]
+    for wave in range(1,16):
+        if wave>1:call(DIRECTOR,'StartNextWave')
+        call(DIRECTOR,'TrySpawn');enemies=live();budget=min(5+3*(wave-1),40)
+        value=sum([10,15,30,20][prop(e,'Kind')] for e in enemies);earned+=value;deaths+=budget
+        ledger.append(dict(wave=wave,budget=budget,spawned=len(enemies),reward=value))
+        for e in enemies:hit(e);hit(e)
+        call(DIRECTOR,'Pulse')
+        record('wave '+str(wave)+' budget death dedup and rewards',len(enemies)==budget and not live() and prop(DIRECTOR,'PendingSpawns')==0 and prop(DIRECTOR,'Phase')==2 and prop(DIRECTOR,'DeathNotifications')==deaths and prop(prop(PC,'Wallet'),'Balance')==balance+earned)
+        if wave==10:record('fixed-seed first ten waves account for 185 deaths',deaths==185,ledger=ledger.copy())
+        yield .04
+    record('waves thirteen to fifteen retain forty-enemy cap',all(row['budget']==40 and row['spawned']==40 for row in ledger[12:]),ledger=ledger[12:])
     fixture(1);call(DIRECTOR,'TrySpawn');live()[0].destroy_actor();yield .1;call(DIRECTOR,'Pulse')
     record('unexpected removal fails run without kill or false clear',not prop(DIRECTOR,'Running') and prop(DIRECTOR,'DeathNotifications')==0 and bool(prop(DIRECTOR,'FailureReason')))
     fixture();e=spawn(3,(3000,900,96));yield .6;call(DIRECTOR,'StopRun');yield 1.2
     record('stop cancels locked attack and movement',prop(e,'Stopped') and prop(e,'AttackState')==0 and e.get_velocity().length()<1)
+    for fps in [30,60,120]:
+        unreal.SystemLibrary.execute_console_command(WORLD,'t.MaxFPS '+str(fps));yield .2
+        fixture();put(PLAYER,'GodMode',False);hp=prop(PLAYER,'Current HP');e=spawn(0,(3000,140,96));yield .25
+        before=prop(PLAYER,'Current HP');yield .4
+        record('melee windup and single strike at '+str(fps)+' FPS',before==hp and prop(PLAYER,'Current HP')==hp-10 and prop(e,'AttackState')==4)
+        yield .5;record('melee recovery remains stationary at '+str(fps)+' FPS',prop(e,'AttackState')==4 and e.get_velocity().length()<1 and prop(PLAYER,'Current HP')==hp-10)
+        fixture();put(PLAYER,'GodMode',False);hp=prop(PLAYER,'Current HP');e=spawn(3,(3000,900,96));yield .65
+        remaining=prop(e,'StateEndsAt')-unreal.GameplayStatics.get_time_seconds(WORLD);move_player((3500,0,100));yield .4
+        record('shooter holds locked aim for a full second at '+str(fps)+' FPS',.75<remaining<=1.01 and prop(e,'AttackState')==3 and prop(PLAYER,'Current HP')==hp)
+        yield .65;record('locked shooter misses lateral dodge at '+str(fps)+' FPS',prop(e,'AttackState')==4 and prop(PLAYER,'Current HP')==hp)
+    unreal.SystemLibrary.execute_console_command(WORLD,'t.MaxFPS 60')
     call(DIRECTOR,'ResetRun')
 
 TEST_ITER=revision_checks();TEST_DUE=0

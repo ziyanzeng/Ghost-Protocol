@@ -19,13 +19,23 @@ def weapon_checks():
     key('R');yield .1;key('R',False);yield .2
     remaining=prop(pistol,'ReloadEndsAt')-unreal.GameplayStatics.get_time_seconds(WORLD)
     record('R starts two-second reload without filling early',prop(pistol,'Reloading') and prop(pistol,'Current Bullets')==17 and 1.5<remaining<2)
+    call(pistol,'CompleteReload');record('early or stale completion cannot fill before deadline',prop(pistol,'Reloading') and prop(pistol,'Current Bullets')==17)
     shot=prop(pistol,'FiredShotCount');key('LeftMouseButton');yield .1;key('LeftMouseButton',False)
     record('reload blocks firing',prop(pistol,'FiredShotCount')==shot)
     key('Escape');yield .1;key('Escape',False);yield .2
     t=unreal.GameplayStatics.get_time_seconds(WORLD);yield 2.1
     record('Escape opens actual UMG menu and freezes reload/world clock',prop(PC,'SettingsOpen') and unreal.GameplayStatics.is_game_paused(WORLD) and prop(PC,'SettingsWidget').is_in_viewport() and prop(pistol,'Reloading') and abs(unreal.GameplayStatics.get_time_seconds(WORLD)-t)<.05)
-    call(PC,'ApplySensitivity',.35,.8);call(PC,'SavePreferences')
-    key('Escape');yield .1;key('Escape',False);yield 2.1
+    # Exercise the actual widget's bound Blueprint delegates, independently of OS mouse delivery.
+    menu=prop(PC,'SettingsWidget')
+    slider_x=prop(menu,'XSlider');slider_y=prop(menu,'YSlider')
+    prop(slider_x,'on_value_changed').broadcast(.35);prop(slider_y,'on_value_changed').broadcast(.8)
+    record('UMG slider delegates independently update live X/Y settings',abs(prop(PC,'SensitivityX')-.35)<.001 and abs(prop(PC,'SensitivityY')-.8)<.001)
+    prop(prop(menu,'ResetButton'),'on_clicked').broadcast()
+    record('UMG restore button resets both sliders and settings',prop(PC,'SensitivityX')==.5 and prop(PC,'SensitivityY')==.5 and slider_x.get_value()==.5 and slider_y.get_value()==.5)
+    prop(slider_x,'on_value_changed').broadcast(.35);prop(slider_y,'on_value_changed').broadcast(.8)
+    prop(prop(menu,'CloseButton'),'on_clicked').broadcast()
+    record('UMG save/resume button removes menu and unpauses',not prop(PC,'SettingsOpen') and not menu.is_in_viewport() and not unreal.GameplayStatics.is_game_paused(WORLD) and prop(PC,'SettingsSaved'))
+    yield 2.1
     record('resume completes reload and leaves weapon idle',not prop(PC,'SettingsOpen') and not prop(pistol,'Reloading') and prop(pistol,'Current Bullets')==18 and not prop(pistol,'Is Firing'))
     # Empty magazine starts reload, held trigger cannot resume after it completes.
     set_ammo(pistol,1);shot=prop(pistol,'FiredShotCount');key('LeftMouseButton');yield .2
@@ -43,6 +53,10 @@ def weapon_checks():
     record('swap near reload completion cancels it without granting ammo',not prop(pistol,'Reloading') and prop(pistol,'Current Bullets')==11 and prop(PLAYER,'Current Weapon')==rifle)
     key('Q');yield .1;key('Q',False);yield .1
     record('equipping partial magazine preserves its rounds',prop(PLAYER,'Current Weapon')==pistol and prop(pistol,'Current Bullets')==11)
+    key('Q');yield .1;key('Q',False);set_ammo(pistol,0);yield .1
+    key('Q');yield .1;key('Q',False)
+    record('equipping empty weapon starts a full reload',prop(PLAYER,'Current Weapon')==pistol and prop(pistol,'Reloading') and prop(pistol,'Current Bullets')==0 and prop(pistol,'ReloadEndsAt')-unreal.GameplayStatics.get_time_seconds(WORLD)>1.7,ammo=prop(pistol,'Current Bullets'),reloading=prop(pistol,'Reloading'))
+    yield 2.1
     # Actual mouse input must be independently scaled once, not inherited twice.
     deltas=[]
     for x,y in [(1,1),(.5,1),(1,.5)]:

@@ -3,9 +3,10 @@ ROT='/Script/CoreUObject.Rotator'
 def recoil_revision():
     profiles={'RecoilPitch':(.65,.85,1.0),'RecoilYaw':(.10,.16,.20),'RecoveryDelay':(.12,.20,.35),'RecoveryRate':(8,6,3),'SpreadDegrees':(.10,.15,.20)}
     for n,values in profiles.items():var(WEAPON,n+'ByMode','float',str(values),'','array')
-    for n in ['LastAimDirection','LastSpreadDirection']:var(WEAPON,n,'struct','(X=1,Y=0,Z=0)',VECTOR)
+    for n in ['LastAimDirection','LastSpreadDirection','LastShotAimPoint']:var(WEAPON,n,'struct','(X=1,Y=0,Z=0)',VECTOR)
+    var(WEAPON,'DebugCombatTrace','bool','false')
     var(WEAPON,'SpreadStream','struct','(InitialSeed=703,Seed=703)','/Script/CoreUObject.RandomStream')
-    for n,v in [('RecoilDebtPitch',0),('RecoilDebtYaw',0),('LastRecoilTime',-100),('RecoilDelay',.2),('RecoilRecoveryRate',6),('PendingYawKick',0)]:var(CP,n,default=v)
+    for n,v in [('RecoilDebtPitch',0),('RecoilDebtYaw',0),('LastAppliedRecoilPitch',0),('LastAppliedRecoilYaw',0),('LastRecoilTime',-100),('RecoilDelay',.2),('RecoilRecoveryRate',6),('PendingYawKick',0)]:var(CP,n,default=v)
     var(CP,'ShotStreak','int','0');var(CP,'ManagedView','struct','(Pitch=0,Yaw=0,Roll=0)',ROT)
     var(CP,'RecoilStream','struct','(InitialSeed=9851,Seed=9851)','/Script/CoreUObject.RandomStream')
     signature(CP,'ApplyShotRecoil');signature(CP,'UpdateRecoil',[param('DeltaSeconds')]);signature(WEAPON,'CalculateShotTransform',[param('TargetPosition','struct',VECTOR)],[param('Transform','struct','/Script/CoreUObject.Transform')])
@@ -26,6 +27,9 @@ def recoil_revision():
         g.set('PendingYawKick',g.pure(MATH,'RandomFloatInRangeFromStream',Stream=g.get('RecoilStream'),Min=mul(g,spread,-1),Max=spread))
         current=g.pure(MATH,'BreakRotator',InRot=rotation(g,pc))
         pitch=g.pure(MATH,'FClamp',Value=add(g,current.out('Pitch'),amount),Min=-89,Max=89)
+        g.set('LastAppliedRecoilPitch',g.op('Subtract_DoubleDouble',pitch,current.out('Pitch')));g.set('LastAppliedRecoilYaw',g.get('PendingYawKick'))
+        text=g.pure(STR,'BuildString_Double',AppendTo=g.pure(STR,'BuildString_Double',AppendTo='',Prefix='Recoil degrees pitch=',InDouble=g.get('LastAppliedRecoilPitch'),Suffix=' yaw='),Prefix='',InDouble=g.get('LastAppliedRecoilYaw'),Suffix='')
+        g.if_(g.get('DebugCombatTrace'),lambda:g.do(SYS,'PrintString',InString=text,bPrintToScreen=False,bPrintToLog=True))
         g.set('RecoilDebtPitch',add(g,g.get('RecoilDebtPitch'),g.op('Subtract_DoubleDouble',pitch,current.out('Pitch'))))
         g.set('RecoilDebtYaw',add(g,g.get('RecoilDebtYaw'),g.get('PendingYawKick')))
         g.set('ManagedView',g.pure(MATH,'MakeRotator',Pitch=pitch,Yaw=add(g,current.out('Yaw'),g.get('PendingYawKick'))))
@@ -59,6 +63,8 @@ def recoil_revision():
     # Replace distance-dependent target jitter with one cached angular cone draw per shot.
     g=Graph(WEAPON,'CalculateShotTransform')
     owner=g.pure(ACT,'GetOwner');pawn=g.cast(owner,CHAR);pc=g.pure(PAWN,'GetController',self=pawn)
+    # Preserve template AI owners' supplied target; only player weapons use camera aim.
+    g.if_(not_(g,g.pure(PAWN,'IsPlayerControlled',self=pawn)),lambda:g.ret(Transform=g.pure(cls(WEAPON),'Calculate Bullet Spawn Transform',**{'Target Position':g.inp('TargetPosition')}).out('NewParam')))
     cam=g.pure(GAME,'GetPlayerCameraManager',PlayerIndex=0);start=g.pure('/Script/Engine.PlayerCameraManager','GetCameraLocation',self=cam)
     direction=g.pure(MATH,'GetForwardVector',InRot=g.pure(CTRL,'GetControlRotation',self=pc));g.set('LastAimDirection',direction)
     g.set('LastSpreadDirection',g.pure(MATH,'RandomUnitVectorInConeInDegreesFromStream',Stream=g.get('SpreadStream'),ConeDir=g.get('LastAimDirection'),ConeHalfAngleInDegrees=element(g,g.self,'SpreadDegrees')))
@@ -66,6 +72,9 @@ def recoil_revision():
     trace=g.do(SYS,'LineTraceSingle',Start=start,End=end,TraceChannel='TraceTypeQuery1',bTraceComplex=False,bIgnoreSelf=True,DrawDebugType='None',ActorsToIgnore=g.get('IgnoredShotActors'))
     hit=g.pure(GAME,'BreakHitResult',Hit=trace.out('OutHit'))
     target=g.pure(MATH,'SelectVector',A=hit.out('ImpactPoint'),B=end,bPickA=trace)
+    g.set('LastShotAimPoint',target)
+    text=g.pure(STR,'BuildString_Vector',AppendTo=g.pure(STR,'BuildString_Vector',AppendTo='',Prefix='Shot aim=',InVector=g.get('LastAimDirection'),Suffix=' spread='),Prefix='',InVector=g.get('LastSpreadDirection'),Suffix='')
+    g.if_(g.get('DebugCombatTrace'),lambda:g.do(SYS,'PrintString',InString=text,bPrintToScreen=False,bPrintToLog=True))
     muzzle=g.pure(SCENE,'GetSocketLocation',self=g.get('FP_Weapon'),InSocketName='Muzzle')
     transform=g.pure(MATH,'MakeTransform',Location=muzzle,Rotation=g.pure(MATH,'FindLookAtRotation',Start=muzzle,Target=target),Scale='(X=1,Y=1,Z=1)')
     var(WEAPON,'IgnoredShotActors','object','',ACT,'array')

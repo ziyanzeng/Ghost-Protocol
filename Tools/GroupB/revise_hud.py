@@ -11,10 +11,14 @@ def revision_hud():
         def status():
             mode=g.pure(MATH,'SelectString',A='SEMI',B=g.pure(MATH,'SelectString',A='BURST 2',B='AUTO',bPickA=eq(g,g.get('FireMode',w,cls(WEAPON)),1)),bPickA=eq(g,g.get('FireMode',w,cls(WEAPON)),0))
             label=g.pure(MATH,'SelectString',A='RIFLE | ',B='PISTOL | ',bPickA=g.get('SupportsFireModes',w,cls(WEAPON)))
-            draw(g.pure(STR,'Concat_StrStr',A=label,B=mode),510)
+            ammo=g.pure(STR,'BuildString_Int',AppendTo=g.pure(STR,'BuildString_Int',AppendTo='',Prefix='  |  ',InInt=g.get('Current Bullets',w,cls(WEAPON)),Suffix=' / '),Prefix='',InInt=g.get('Mag Size',w,cls(WEAPON)),Suffix='')
+            draw(g.pure(STR,'Concat_StrStr',A=g.pure(STR,'Concat_StrStr',A=label,B=mode),B=ammo),510)
             def reloading():
                 remaining=g.pure(MATH,'FMax',A=g.op('Subtract_DoubleDouble',g.get('ReloadEndsAt',w,cls(WEAPON)),g.now()),B=0)
-                draw(g.pure(STR,'BuildString_Double',AppendTo='',Prefix='RELOADING  ',InDouble=remaining,Suffix=' s'),540,'(R=1,G=0.8,B=0.1,A=1)')
+                tenths=g.pure(MATH,'Divide_DoubleDouble',A=g.pure(MATH,'FCeil',A=mul(g,remaining,10)),B=10)
+                percent=mul(g,100,g.op('Subtract_DoubleDouble',1,g.op('Divide_DoubleDouble',remaining,g.pure(MATH,'FMax',A=g.get('ReloadSeconds',w,cls(WEAPON)),B=.01))))
+                progress=g.pure(STR,'BuildString_Int',AppendTo=g.pure(STR,'BuildString_Double',AppendTo='',Prefix='RELOADING  ',InDouble=tenths,Suffix=' s  |  '),Prefix='',InInt=g.pure(MATH,'FTrunc',A=percent),Suffix='%')
+                draw(progress,540,'(R=1,G=0.8,B=0.1,A=1)')
             g.if_(g.get('Reloading',w,cls(WEAPON)),reloading)
         g.if_(g.valid(w),status)
     g.if_(g.valid(pawn),weapon)

@@ -25,6 +25,9 @@ def recoil_checks():
     record('burst held fires only one two-round group',prop(w,'FireMode')==1 and prop(w,'FiredShotCount')==before+2)
     key('LeftMouseButton',False);yield .1;before=prop(w,'FiredShotCount');key('LeftMouseButton');yield .03;key('LeftMouseButton',False);yield .3
     record('burst completes second shot after release',prop(w,'FiredShotCount')==before+2)
+    yield .35;before=prop(w,'FiredShotCount');key('LeftMouseButton');yield .03;key('LeftMouseButton',False)
+    yield .02;put(w,'NextAllowedShot',0);key('LeftMouseButton');yield .3;key('LeftMouseButton',False)
+    record('new press cannot restart an in-progress burst even at expired cooldown',prop(w,'FiredShotCount')==before+2)
     yield .35;before=prop(w,'FiredShotCount');key('LeftMouseButton');yield .03;key('LeftMouseButton',False);key('B');yield .03;key('B',False);yield .25
     record('mode change cancels pending burst without erasing cooldown',prop(w,'FireMode')==2 and prop(w,'FiredShotCount')==before+1 and not prop(w,'Is Firing'))
     yield .4;before=prop(w,'FiredShotCount');key('LeftMouseButton');yield 1.05;key('LeftMouseButton',False);yield .05

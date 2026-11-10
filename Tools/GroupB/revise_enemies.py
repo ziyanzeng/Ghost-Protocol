@@ -3,7 +3,7 @@ Loaded by build_combat_revision.py after build_assets.py definitions.
 """
 def enemy_revision():
     for name,value in [('AttackState',0),('AttackSerial',0)]:var(E,name,'int',value)
-    for name,value in [('StateEndsAt',0),('TrackSeconds',0.5),('LockSeconds',1),('MeleeRecovery',1),('MeleeReach',75),('DeathStartedAt',0)]:var(E,name,default=value)
+    for name,value in [('StateEndsAt',0),('StrikeFeedbackEndsAt',0),('TrackSeconds',0.5),('LockSeconds',1),('MeleeRecovery',1),('MeleeReach',75),('DeathStartedAt',0)]:var(E,name,default=value)
     for name in ['CombatActive','ShotResolved']:var(E,name,'bool','false')
     for name in ['ShotOrigin','ShotDirection']:var(E,name,'struct','(X=0,Y=0,Z=0)',VECTOR)
     for fn in ['ConfigureHitZones','ActivateEnemy','UpdateAttack','LockShot','FinishAttack','EnterRecovery','FinishRecovery','CancelAttack','UpdateTelegraph','UpdateCorpse']:signature(E,fn)
@@ -84,9 +84,11 @@ def enemy_revision():
         def melee():
             g.call('RefreshIntent')
             g.if_(g.get('CanAttackNow'),lambda:g.if_(target_hit(g,line(g,g.loc(),g.loc(g.get('Target')))),apply))
+            g.set('StrikeFeedbackEndsAt',add(g,g.now(),.15))
             g.do(SCENE,'K2_SetRelativeRotation',self=g.get('Proxy'),NewRotation='(Pitch=18,Yaw=0,Roll=0)',bSweep=False,bTeleport=True)
         g.if_(eq(g,g.get('Kind'),3),shot,melee);g.call('EnterRecovery')
-    g.if_(and_(g,not_(g,or_(g,halted(g),g.get('ShotResolved'))),g.valid(g.get('Target'))),finish);g.build()
+    ready=and_(g,g.op('GreaterEqual_DoubleDouble',g.now(),g.get('StateEndsAt')),or_(g,eq(g,g.get('AttackState'),1),eq(g,g.get('AttackState'),3)))
+    g.if_(and_(g,ready,and_(g,not_(g,or_(g,halted(g),g.get('ShotResolved'))),g.valid(g.get('Target')))),finish);g.build()
     g=Graph(E,'FinishShot');g.call('FinishAttack');g.build() # compatibility entry, guarded above
     g=Graph(E,'UpdateTelegraph')
     g.if_(eq(g,g.get('AttackState'),2),lambda:update_ray(g))
@@ -102,7 +104,7 @@ def enemy_revision():
         g.if_(or_(g,eq(g,g.get('AttackState'),2),eq(g,g.get('AttackState'),3)),lambda:g.call('UpdateTelegraph'))
         g.if_(and_(g,due,or_(g,eq(g,g.get('AttackState'),1),eq(g,g.get('AttackState'),3))),lambda:g.call('FinishAttack'))
         def recovering():
-            g.do(SCENE,'K2_SetRelativeRotation',self=g.get('Proxy'),NewRotation='(Pitch=0,Yaw=0,Roll=0)',bSweep=False,bTeleport=True)
+            g.if_(g.op('GreaterEqual_DoubleDouble',g.now(),g.get('StrikeFeedbackEndsAt')),lambda:g.do(SCENE,'K2_SetRelativeRotation',self=g.get('Proxy'),NewRotation='(Pitch=0,Yaw=0,Roll=0)',bSweep=False,bTeleport=True))
             g.if_(due,lambda:g.call('FinishRecovery'))
         g.if_(eq(g,g.get('AttackState'),4),recovering)
     g.if_(and_(g,not_(g,halted(g)),g.valid(g.get('Target'))),tick);g.build()
