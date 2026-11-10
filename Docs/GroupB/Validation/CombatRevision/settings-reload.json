@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "duration_seconds": 16.462226083502173,
+  "duration_seconds": 18.828163749538362,
   "checks": [
     {
       "test": "fresh pistol has eighteen rounds and default half sensitivity",
@@ -20,11 +20,27 @@
       "passed": true
     },
     {
+      "test": "early or stale completion cannot fill before deadline",
+      "passed": true
+    },
+    {
       "test": "reload blocks firing",
       "passed": true
     },
     {
       "test": "Escape opens actual UMG menu and freezes reload/world clock",
+      "passed": true
+    },
+    {
+      "test": "UMG slider delegates independently update live X/Y settings",
+      "passed": true
+    },
+    {
+      "test": "UMG restore button resets both sliders and settings",
+      "passed": true
+    },
+    {
+      "test": "UMG save/resume button removes menu and unpauses",
       "passed": true
     },
     {
@@ -54,6 +70,12 @@
     {
       "test": "equipping partial magazine preserves its rounds",
       "passed": true
+    },
+    {
+      "test": "equipping empty weapon starts a full reload",
+      "passed": true,
+      "ammo": 0,
+      "reloading": true
     },
     {
       "test": "actual mouse X/Y sensitivity applies once and independently",

@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "reason": "Three default waves: pistol kills, earned currency and purchased rifle",
+  "automated_aim": true,
+  "human_playtest": false,
+  "invulnerability": false,
+  "direct_damage_calls": false,
+  "fixture_currency": false,
+  "teleports": false,
+  "default_timings": true,
+  "initial_weapon": "Pistol",
+  "purchase": {
+    "seconds": 48.73,
+    "wave": 3,
+    "balance_before": 155,
+    "cost": 150,
+    "via": "validated controller terminal interaction"
+  },
+  "elapsed_seconds": 73.04985054209828,
+  "min_player_hp": 500.0,
+  "spawned_projectiles": 141,
+  "pistol_trigger_presses": 101,
+  "rifle_trigger_presses": 77,
+  "wave_entry_seconds": {
+    "1": 0.23,
+    "2": 19.35,
+    "3": 45.55,
+    "4": 73.05
+  },
+  "reload_exposure_seconds": 9.930835414677858,
+  "successful_shots": {
+    "BP_ShooterWeapon_Pistol_C": 74,
+    "BP_ShooterWeapon_Rifle_C": 67
+  },
+  "deaths": 24,
+  "tokens_earned": 260,
+  "final_balance": 110,
+  "navigation_failure": false
+}

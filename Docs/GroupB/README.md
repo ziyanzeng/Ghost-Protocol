@@ -2,9 +2,9 @@
 
 Integrated into `main` through PR #1/#2; the source branch `featur/enemies` is retained. UE 5.8 project, validated on macOS UE 5.8.2.
 
-The current demo is **`GroupB/Testing/L_GroupB_CombatRing`**: 100 m outer diameter and a 20 m central obstacle, using the Shooter player, pistol and rifle integrated from main. Double-click `Play-Enemy-Lab.command` to open it. **Shift** dashes, **Q** switches weapons, **I** toggles test invulnerability, and **Enter** restarts. Start with a pistol, earn tokens from kills and press **E** to buy a rifle. See [economy integration](ECONOMY_INTEGRATION.md) and [combat ring integration](COMBAT_RING.md). The instructions below retain the old lab workflow; that map and its gate checks are outside this integration's acceptance scope.
+The current demo is **`GroupB/Testing/L_GroupB_CombatRing`**: 100 m outer diameter and a 20 m central obstacle, using the Shooter player, pistol and rifle integrated from main. Double-click `Play-Enemy-Lab.command` to open it. **Shift** dashes, **Q** switches weapons, **I** toggles test invulnerability, and **Enter** restarts. **R** reloads, **B** cycles rifle modes, and **Esc** opens paused mouse settings; see [current combat changes](COMBAT_REVISION.md). Start with a pistol, earn tokens from kills and press **E** to buy a rifle. See [economy integration](ECONOMY_INTEGRATION.md) and [combat ring integration](COMBAT_RING.md). The instructions below retain the old lab workflow; that map and its gate checks are outside this integration's acceptance scope.
 
-This runnable Blueprint graybox lab includes Basic, Fast, Tank and Shooter enemies, Behavior Tree pursuit/attacks, wave spawning, breaks, scaling and a unique death notification. All gameplay logic is in the Blueprints under `Content/GroupB`. The original First Person map, player assets and default startup map are retained.
+This runnable Blueprint graybox lab includes Basic, Fast, Tank and Shooter enemies, Behavior Tree pursuit/attacks, wave spawning, breaks, scaling and a unique death notification. Enemy/wave and integration logic lives in `Content/GroupB`; shared weapon changes live in `Content/Variant_Shooter`. All gameplay remains Blueprint-based. The original First Person map, player assets and default startup map are retained.
 
 ## Open the Lab
 
@@ -41,21 +41,21 @@ For a first inspection, press I and watch enemies navigate around the wall, then
 
 Adjust enemy attributes in subclass Class Defaults. Select `GroupB_WaveDirector` in the map to adjust wave attributes. Both use the **Group B** category.
 
-| Type / Kind | HP | Damage | Speed cm/s | Attack range cm | Cooldown s |
+| Type / Kind | HP | Damage | Speed cm/s | Reach / range cm | Recovery s |
 |---|---:|---:|---:|---:|---:|
-| Basic / 0 | 100 | 10 | 300 | 160 | 1.0 |
-| Fast / 1 | 70 | 7 | 450 | 160 | 0.8 |
-| Tank / 2 | 300 | 20 | 180 | 180 | 1.4 |
-| Shooter / 3 | 80 | 8 | 280 | 1400 | 1.5, plus a 0.5-second aiming windup |
+| Basic / 0 | 100 | 10 | 300 | 75 capsule-surface gap | 1.0 after 0.5 windup |
+| Fast / 1 | 70 | 7 | 450 | 75 capsule-surface gap | 1.0 after 0.5 windup |
+| Tank / 2 | 300 | 20 | 180 | 100 capsule-surface gap | 1.0 after 0.5 windup |
+| Shooter / 3 | 80 | 8 | 280 | 1400 | 1.5 recovery, plus 0.5-second tracking and 1-second locked aim |
 
-- Wave 1 has 5 enemies, then +3 per wave; simultaneous alive cap 20; spawn interval 0.75 seconds; break 10 seconds.
+- Wave 1 has 5 enemies, then +3 per wave; whole wave commits simultaneously, capped at 40 from wave 13 onward; break 10 seconds.
 - Spawn points must be at least 1000 cm from the player, on the NavMesh, with capsule clearance and a complete path to the player.
 - Each wave adds 10% HP, 8% damage and 2% speed, linearly relative to wave 1. The speed multiplier is capped at 1.25.
 - Wave 1 is Basic only. Waves 2-3 use `EarlyFastPercent`, default 25%. From wave 4, `BasicWeight/FastWeight/TankWeight/ShooterWeight` default to 55/25/12/8. Negative weights count as 0; all-zero weights fall back to Basic.
 - `MixedWaves=false` spawns Basic only; `RandomSeed=415` supports reproducibility. Debug spawns enter the current registry without consuming the normal wave budget.
-- `Phase`: 0 stopped, 1 combat/spawning, 2 break. A wave clears only when `PendingSpawns==0` and the registry is empty.
+- `Phase`: 0 stopped, 1 combat, 2 break, 3 preparing/retrying a complete batch. A wave clears only when `PendingSpawns==0` and the registry is empty.
 
-`ActiveEnemies` is an Actor array maintained with AddUnique / RemoveItem and used as a set. Failed spawns preserve the budget. Unexpected destruction restores the budget and prints diagnostics without rewarding a kill. Death removes the enemy from the registry immediately; the corpse is cleaned up after 1.5 seconds. An enemy stuck for about 5 seconds retries pathfinding and displays diagnostics; it is not automatically killed.
+`ActiveEnemies` is an Actor array maintained with AddUnique / RemoveItem and used as a set. Failed spawns preserve the budget. Unexpected destruction stops the run with a failure diagnostic, without rewarding a kill or clearing the wave. Death removes the enemy from the registry immediately; the corpse is cleaned up after 1.5 seconds. An enemy stuck for about 5 seconds retries pathfinding and displays diagnostics; it is not automatically killed.
 
 ## Cross-Group Interfaces
 

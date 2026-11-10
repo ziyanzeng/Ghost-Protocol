@@ -1,0 +1,52 @@
+{
+  "engine": "5.8.2",
+  "platform": "macOS",
+  "map": "/Game/GroupB/Testing/L_GroupB_CombatRing",
+  "runtime_editor_plugin": false,
+  "method": "Native window keyboard/mouse actions and screenshots, separate from PIE fixture tests",
+  "checks": [
+    {
+      "test": "Cold standalone launch renders ring, pistol, wave/economy/ammo HUD",
+      "passed": true
+    },
+    {
+      "test": "LMB consumes a pistol round; R starts timed reload; Esc pauses it",
+      "passed": true
+    },
+    {
+      "test": "W movement and Enter reload return to wave 1, zero tokens and pistol 18/18",
+      "passed": true
+    },
+    {
+      "test": "UMG X slider responds via Tab, Space, Right: 0.65 to 0.67 without changing Y",
+      "passed": true
+    },
+    {
+      "test": "UMG Y slider responds via Tab, Space, Left: 0.85 to 0.83 without changing X",
+      "passed": true
+    },
+    {
+      "test": "Save and resume button activated with keyboard closes menu",
+      "passed": true
+    },
+    {
+      "test": "Quit and launch a new game process restores X=0.67, Y=0.83",
+      "passed": true,
+      "evidence": "settings-persisted.png"
+    },
+    {
+      "test": "Restore defaults button resets both to 0.5 and saves",
+      "passed": true,
+      "evidence": "settings-defaults.png"
+    }
+  ],
+  "mouse_drag_check": "Not verified: native automation clicks did not update Unreal mouse coordinates; keyboard operation and UMG delegate tests passed. Requested physical-mouse confirmation from user; no reply recorded at delivery.",
+  "human_three_wave_playthrough": false,
+  "balance_acceptance": "Pending human playtesting; no subjective recoil/dodge tuning claimed.",
+  "local_engine_warning": "Installed Engine/BasicShapes/Cube refers to a missing pre-existing InfiniteMatrix material. Component material overrides render; project Blueprints compile. Engine installation was not modified.",
+  "runtime_blueprint_accessed_none": false,
+  "settings_after_test": {
+    "x": 0.5,
+    "y": 0.5
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "passed": true,
+  "duration_seconds": 76.7930167503655,
+  "checks": [
+    {
+      "test": "fresh run uses Shooter child, one pistol and zero wallet",
+      "passed": true
+    },
+    {
+      "test": "E purchases the rifle before two-weapon regression",
+      "passed": true
+    },
+    {
+      "test": "map has one director, sixteen spawn points and no gates/template spawners",
+      "passed": true,
+      "counts": {
+        "/Game/GroupB/Waves/BP_WaveDirector": 1,
+        "/Game/GroupB/Waves/BP_EnemySpawnPoint": 16,
+        "/Game/GroupB/Testing/BP_TestGate": 0,
+        "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPCSpawner": 0
+      }
+    },
+    {
+      "test": "Q input switches equipped weapon",
+      "passed": true
+    },
+    {
+      "test": "Shift dashes without switching weapons",
+      "passed": true,
+      "dashes": 1,
+      "velocity": "<Struct 'Vector' (0x433567cb0) {x: 0.000000, y: 1106.413970, z: 0.000000}>",
+      "same_weapon": true
+    },
+    {
+      "test": "I toggles test invulnerability",
+      "passed": true
+    },
+    {
+      "test": "airborne dash is bounded, preserves vertical motion and blocks third charge",
+      "passed": true,
+      "velocities": [
+        "<Struct 'Vector' (0x433567df0) {x: 0.000000, y: 1700.536370, z: 85.017095}>",
+        "<Struct 'Vector' (0x4335647e0) {x: 0.000000, y: 1710.081938, z: 26.270628}>",
+        "<Struct 'Vector' (0x433567490) {x: 0.000000, y: 1613.517942, z: -36.817849}>"
+      ]
+    },
+    {
+      "test": "dash charges refill after two seconds",
+      "passed": true
+    },
+    {
+      "test": "dash respects perimeter collision",
+      "passed": true
+    },
+    {
+      "test": "real BP_ShooterWeapon_Pistol_C kills variant 0",
+      "passed": true,
+      "shots": 4,
+      "initial_hp": 100.0,
+      "remaining_hp": 0.0
+    },
+    {
+      "test": "real BP_ShooterWeapon_Pistol_C kills variant 1",
+      "passed": true,
+      "shots": 3,
+      "initial_hp": 70.0,
+      "remaining_hp": 0.0
+    },
+    {
+      "test": "real BP_ShooterWeapon_Pistol_C kills variant 2",
+      "passed": true,
+      "shots": 16,
+      "initial_hp": 300.0,
+      "remaining_hp": 0.0
+    },
+    {
+      "test": "real BP_ShooterWeapon_Pistol_C kills variant 3",
+      "passed": true,
+      "shots": 4,
+      "initial_hp": 80.0,
+      "remaining_hp": 0.0
+    },
+    {
+      "test": "real BP_ShooterWeapon_Rifle_C kills variant 0",
+      "passed": true,
+      "shots": 2,
+      "initial_hp": 100.0,
+      "remaining_hp": 0.0
+    },
+    {
+      "test": "real BP_ShooterWeapon_Rifle_C kills variant 1",
+      "passed": true,
+      "shots": 2,
+      "initial_hp": 70.0,
+      "remaining_hp": 0.0
+    },
+    {
+      "test": "real BP_ShooterWeapon_Rifle_C kills variant 2",
+      "passed": true,
+      "shots": 9,
+      "initial_hp": 300.0,
+      "remaining_hp": 0.0
+    },
+    {
+      "test": "real BP_ShooterWeapon_Rifle_C kills variant 3",
+      "passed": true,
+      "shots": 2,
+      "initial_hp": 80.0,
+      "remaining_hp": 0.0
+    },
+    {
+      "test": "LMB input produces projectile damage",
+      "passed": true,
+      "health": 50.0
+    },
+    {
+      "test": "central obstacle blocks enemy ranged damage",
+      "passed": true
+    },
+    {
+      "test": "central obstacle blocks player projectiles",
+      "passed": true
+    },
+    {
+      "test": "melee deals ten damage once per cooldown",
+      "passed": true
+    },
+    {
+      "test": "melee resumes after cooldown",
+      "passed": true
+    },
+    {
+      "test": "shooter telegraphs before damage",
+      "passed": true
+    },
+    {
+      "test": "shooter hits formal player after windup",
+      "passed": true
+    },
+    {
+      "test": "enemy routes around center direction -1",
+      "passed": true,
+      "enemy": {
+        "location": "<Struct 'Vector' (0x433d315f0) {x: 1067.556909, y: -830.369736, z: 90.149998}>",
+        "health": 100.0,
+        "state": "CHASE",
+        "nav_failure": false
+      },
+      "minimum_radius": 1033.866947449814
+    },
+    {
+      "test": "enemy routes around center direction 1",
+      "passed": true,
+      "enemy": {
+        "location": "<Struct 'Vector' (0x433564060) {x: 1080.431723, y: 827.398056, z: 90.149998}>",
+        "health": 100.0,
+        "state": "CHASE",
+        "nav_failure": false
+      },
+      "minimum_radius": 1034.430460907084
+    },
+    {
+      "test": "all sixteen ring spawn points have complete paths",
+      "passed": true
+    },
+    {
+      "test": "spawn too close to player rejected",
+      "passed": true
+    },
+    {
+      "test": "central obstacle spawn rejected",
+      "passed": true
+    },
+    {
+      "test": "invalid spawn keeps budget and cannot clear wave",
+      "passed": true
+    },
+    {
+      "test": "duplicate lethal damage reports once",
+      "passed": true
+    },
+    {
+      "test": "ten waves spawn and clear exactly 185 enemies",
+      "passed": true,
+      "counts": {
+        "1": 5,
+        "2": 8,
+        "3": 11,
+        "4": 14,
+        "5": 17,
+        "6": 20,
+        "7": 23,
+        "8": 26,
+        "9": 29,
+        "10": 32
+      }
+    },
+    {
+      "test": "mixed waves and concurrent cap",
+      "passed": true,
+      "kinds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maximum": 32
+    },
+    {
+      "test": "ten-wave wallet equals the 185-enemy reward ledger",
+      "passed": true,
+      "expected": 2675,
+      "balance": 2675
+    },
+    {
+      "test": "Enter reloads clean run during spawning",
+      "passed": true
+    },
+    {
+      "test": "Enter reloads clean run during combat",
+      "passed": true
+    },
+    {
+      "test": "Enter reloads clean run during break",
+      "passed": true
+    },
+    {
+      "test": "death stops run, weapon and pending shooter attack",
+      "passed": true
+    },
+    {
+      "test": "dead player is not automatically respawned",
+      "passed": true
+    },
+    {
+      "test": "Enter still restarts after pawn destruction",
+      "passed": true
+    }
+  ]
+}

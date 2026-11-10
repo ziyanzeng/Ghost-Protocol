@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "duration_seconds": 18.52087516710162,
+  "duration_seconds": 22.834916790947318,
   "checks": [
     {
       "test": "variant 0 actual capsule and query channels",
@@ -105,18 +105,22 @@
     {
       "test": "double-size Tank pursues around center on Tank navigation",
       "passed": true,
-      "location": "<Struct 'Vector' (0x433d32310) {x: -1102.725721, y: 131.612528, z: 178.150000}>"
+      "location": "<Struct 'Vector' (0x433d146f0) {x: -1103.485922, y: 128.974449, z: 178.150000}>"
     },
     {
       "test": "forty Tanks spawn atomically with the large navigation mesh",
       "passed": true,
       "alive": 40,
-      "seconds": 0.01915745809674263,
-      "standard": "<Object '/Game/GroupB/Testing/UEDPIE_0_L_GroupB_CombatRing.L_GroupB_CombatRing:PersistentLevel.RecastNavMesh-Standard' (0x8a00bb03c00) Class 'RecastNavMesh'>",
-      "tank": "<Object '/Game/GroupB/Testing/UEDPIE_0_L_GroupB_CombatRing.L_GroupB_CombatRing:PersistentLevel.RecastNavMesh-Tank' (0x8a00bb04600) Class 'RecastNavMesh'>"
+      "seconds": 0.01872654166072607,
+      "standard": "<Object '/Game/GroupB/Testing/UEDPIE_0_L_GroupB_CombatRing.L_GroupB_CombatRing:PersistentLevel.RecastNavMesh-Standard' (0x8a003f1aa00) Class 'RecastNavMesh'>",
+      "tank": "<Object '/Game/GroupB/Testing/UEDPIE_0_L_GroupB_CombatRing.L_GroupB_CombatRing:PersistentLevel.RecastNavMesh-Tank' (0x8a003f15a00) Class 'RecastNavMesh'>"
     },
     {
       "test": "Tank batch remains above floor and collision-free at spawn",
+      "passed": true
+    },
+    {
+      "test": "forty Tank pursuit has no persistent navigation failure",
       "passed": true
     }
   ]

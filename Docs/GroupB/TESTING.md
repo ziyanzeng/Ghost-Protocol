@@ -1,8 +1,12 @@
 # Acceptance and Balance Records
 
-## Current main: Combat and Economy Loop
+## Current main: Enemy Behavior and Gun Feel
 
-Controls and interfaces are in [ECONOMY_INTEGRATION.md](ECONOMY_INTEGRATION.md); current evidence is in `Validation/Economy/`. Existing waves, weapons, Dash and ring navigation are retained. Economy adds kill rewards, the 150-token rifle terminal, balance/purchase feedback and reset to zero.
+Current controls, tunables and reproducible checks: [COMBAT_REVISION.md](COMBAT_REVISION.md). Latest evidence: [Validation/CombatRevision](Validation/CombatRevision/README.md). Automated logic/trajectory checks and default-paced automated aim are separate from human feel/balance acceptance.
+
+## Previous Baseline: Combat and Economy Loop
+
+Controls and interfaces are in [ECONOMY_INTEGRATION.md](ECONOMY_INTEGRATION.md); historical evidence is in `Validation/Economy/`. Existing waves, weapons, Dash and ring navigation are retained. Economy adds kill rewards, the 150-token rifle terminal, balance/purchase feedback and reset to zero.
 
 - Economy: 27/27, covering 149/150 boundaries, duplicate purchases, actual equipment, refunds, distance/occlusion, four rewards, duplicate/stale/invalid killers, death and restart.
 - Combat: 40/40, adding pistol-only startup, two-weapon regression after an E purchase, and ten-wave reward reconciliation.
