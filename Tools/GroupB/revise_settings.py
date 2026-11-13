@@ -16,6 +16,7 @@ def settings_revision():
     signature(CPC,'ApplySensitivity',[param('Horizontal'),param('Vertical')])
     signature(CP,'MouseLookScaled',[param('Yaw'),param('Pitch')]);signature(CP,'StopCombatWeapons')
     signature(SETTINGS,'RefreshValues')
+    signature(CPC,'OnSettingsOpening',delegate=True)
     g=Graph(CPC,'LoadPreferences')
     def load():
         saved=g.do(GAME,'LoadGameFromSlot',SlotName='GhostProtocolPlayerPreferences',UserIndex=0)
@@ -38,6 +39,7 @@ def settings_revision():
             p=g.cast(pawn,cls(CP));w=g.get('Current Weapon',p,cls(SHOOTER))
             g.if_(g.valid(w),lambda:(g.call('AbortFiring',w,cls(WEAPON)),g.call('ReleaseTrigger',w,cls(WEAPON))))
         g.if_(g.valid(pawn),abort)
+        g.notify('OnSettingsOpening')
         widget=g.do(WLIB,'Create',WidgetType=cls(SETTINGS),OwningPlayer=g.self);g.set('SettingsWidget',widget)
         g.do(WIDGET,'AddToViewport',self=widget,ZOrder=100);g.set('SettingsOpen',True);g.do(GAME,'SetGamePaused',bPaused=True);g.set('bShowMouseCursor',True,owner=PCAPI)
         g.do(WLIB,'SetInputMode_GameAndUIEx',PlayerController=g.self,InWidgetToFocus=widget,bHideCursorDuringCapture=False,bFlushInput=True)
