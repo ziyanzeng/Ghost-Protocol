@@ -23,4 +23,6 @@ if stage in ['weapons','all']:
 if stage in ['weapons','recoil','all']:
     exec((ROOT/'Tools/GroupB/revise_weapons.py').read_text())
     exec((ROOT/'Tools/GroupB/revise_recoil.py').read_text());recoil_revision()
+if stage in ['weapons','all'] and unreal.EditorAssetLibrary.does_asset_exist('/Game/GroupC/Testing/BP_ShopTest_PlayerController'):
+    exec((ROOT/'Tools/GroupB/fix_shop_input.py').read_text())
 unreal.log('GROUPB_REVISION_'+stage.upper()+'_BUILT')

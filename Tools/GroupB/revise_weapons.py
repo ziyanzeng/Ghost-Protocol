@@ -19,7 +19,7 @@ def alias_event(bp,name,fn):
     g=Graph(bp);event=g.node('custom',name=name);g.tail=[event.out('then')];g.call(fn);g.build(clear=False,remove_guids=[old['id']])
 
 def weapon_revision():
-    for n,v in [('WeaponActive',False),('Reloading',False),('TriggerHeld',False),('RequireRelease',False),('SupportsFireModes',False)]:var(WEAPON,n,'bool',str(v).lower())
+    for n,v in [('WeaponActive',False),('Reloading',False),('TriggerHeld',False),('RequireRelease',False),('SupportsFireModes',False),('InputBlockedByMenu',False)]:var(WEAPON,n,'bool',str(v).lower())
     for n,v in [('FireMode',0),('BurstRemaining',0),('FiredShotCount',0),('ReloadGeneration',0),('ScheduledReloadGeneration',0)]:var(WEAPON,n,'int',v)
     for n,v in [('ReloadSeconds',2),('ReloadEndsAt',0),('NextAllowedShot',0),('SemiInterval',.25),('BurstInterval',.12),('BurstCooldown',.30),('AutoInterval',.15)]:var(WEAPON,n,default=v)
     for fn in ['PressTrigger','ReleaseTrigger','AbortFiring','BeginReload','CompleteReload','FireScheduled','FireOne','PrepareEquip','SuspendWeapon','CycleFireMode','RefreshWeaponHUD']:signature(WEAPON,fn)
@@ -32,16 +32,7 @@ def weapon_revision():
     g=Graph(WEAPON,'AbortFiring');g.set('Is Firing',False);g.set('BurstRemaining',0);clear_timer(g,'FireScheduled');g.do(SYS,'K2_ClearAndInvalidateTimerHandle',Handle=g.get('Refire Timer'));g.set('RequireRelease',g.get('TriggerHeld'));g.build()
     g=Graph(WEAPON,'ReleaseTrigger');g.set('TriggerHeld',False);g.set('RequireRelease',False)
     g.if_(not_(g,eq(g,g.get('FireMode'),1)),lambda:g.call('AbortFiring'));g.build()
-    g=Graph(WEAPON,'PressTrigger')
-    def press():
-        g.set('TriggerHeld',True)
-        def fire():
-            g.set('Is Firing',True)
-            g.if_(eq(g,g.get('FireMode'),1),lambda:g.set('BurstRemaining',2))
-            g.call('FireScheduled')
-        can=and_(g,and_(g,equipped(g),not_(g,or_(g,g.get('Is Firing'),or_(g,g.get('Reloading'),g.get('RequireRelease'))))),g.op('GreaterEqual_DoubleDouble',g.now(),g.get('NextAllowedShot')))
-        g.if_(can,lambda:g.if_(g.op('Greater_IntInt',g.get('Current Bullets'),0),fire,lambda:g.call('BeginReload')))
-    g.if_(not_(g,g.get('TriggerHeld')),press);g.build()
+    press_trigger_revision()
     g=Graph(WEAPON,'PrepareEquip');g.set('WeaponActive',True);g.set('TriggerHeld',False);g.set('RequireRelease',False)
     g.if_(g.op('LessEqual_IntInt',g.get('Current Bullets'),0),lambda:g.call('BeginReload'));g.build()
     g=Graph(WEAPON,'SuspendWeapon');g.set('WeaponActive',False);g.call('AbortFiring');clear_timer(g,'CompleteReload');g.set('Reloading',False);g.set('ReloadGeneration',g.op('Add_IntInt',g.get('ReloadGeneration'),1));g.build()
@@ -91,3 +82,17 @@ def weapon_revision():
     prefix_event(WEAPON,'Activate Weapon\nCustom Event','PrepareEquip');prefix_event(WEAPON,'Deactivate Weapon\nCustom Event','SuspendWeapon')
     g=Graph(WEAPON);g.event('ReceiveEndPlay');g.call('SuspendWeapon');g.build(clear=False,remove_guids=[n['id'] for n in event_nodes(WEAPON) if n['title'].startswith('Event End Play') or n['title'].startswith('Event EndPlay')])
     for asset in [WEAPON,WEAPONS+'/BP_ShooterWeapon_Pistol',WEAPONS+'/BP_ShooterWeapon_Rifle']:assert unreal.EditorAssetLibrary.save_asset(asset,only_if_is_dirty=False)
+
+def press_trigger_revision():
+    def owner(g):return g.pure(ACT,'GetOwner')
+    def equipped(g):return and_(g,g.get('WeaponActive'),g.valid(owner(g)))
+    g=Graph(WEAPON,'PressTrigger')
+    def press():
+        g.set('TriggerHeld',True)
+        def fire():
+            g.set('Is Firing',True)
+            g.if_(eq(g,g.get('FireMode'),1),lambda:g.set('BurstRemaining',2))
+            g.call('FireScheduled')
+        can=and_(g,not_(g,g.get('InputBlockedByMenu')),and_(g,and_(g,equipped(g),not_(g,or_(g,g.get('Is Firing'),or_(g,g.get('Reloading'),g.get('RequireRelease'))))),g.op('GreaterEqual_DoubleDouble',g.now(),g.get('NextAllowedShot'))))
+        g.if_(can,lambda:g.if_(g.op('Greater_IntInt',g.get('Current Bullets'),0),fire,lambda:g.call('BeginReload')))
+    g.if_(not_(g,g.get('TriggerHeld')),press);g.build()
