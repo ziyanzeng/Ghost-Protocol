@@ -2,11 +2,13 @@
 SETTINGS=BASE+'/UI/WBP_CombatSettings';PREFS=BASE+'/UI/BP_PlayerPreferences'
 WIDGET='/Script/UMG.UserWidget';WLIB='/Script/UMG.WidgetBlueprintLibrary';SLIDER='/Script/UMG.Slider';TEXT='/Script/UMG.TextBlock'
 FP='/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter'
+DEFAULT_MOUSE_SENSITIVITY=0.1
 
 def settings_revision():
     run('create',PREFS,parent='/Script/Engine.SaveGame');run('create',SETTINGS,parent=WIDGET)
     for bp in [CPC,PREFS]:
-        for n in ['SensitivityX','SensitivityY']:var(bp,n,default=.5)
+        for n in ['SensitivityX','SensitivityY']:var(bp,n,default=DEFAULT_MOUSE_SENSITIVITY)
+        defaults(bp,SensitivityX=DEFAULT_MOUSE_SENSITIVITY,SensitivityY=DEFAULT_MOUSE_SENSITIVITY)
     for n in ['LastMouseYaw','LastMousePitch']:var(CP,n,default=0)
     var(CP,'DebugCombatTrace','bool','false')
     var(CPC,'SettingsOpen','bool','false');var(CPC,'SettingsSaved','bool','true');var(CPC,'SettingsWidget','object','None',WIDGET)
@@ -25,7 +27,7 @@ def settings_revision():
     g=Graph(CPC,'SavePreferences');saved=g.cast(g.do(GAME,'CreateSaveGameObject',SaveGameClass=cls(PREFS)),cls(PREFS))
     for n in ['SensitivityX','SensitivityY']:g.set(n,g.get(n),saved,cls(PREFS))
     result=g.do(GAME,'SaveGameToSlot',SaveGameObject=saved,SlotName='GhostProtocolPlayerPreferences',UserIndex=0);g.set('SettingsSaved',result);g.build()
-    g=Graph(CPC,'ResetPreferences');g.call('ApplySensitivity',Horizontal=.5,Vertical=.5);g.call('SavePreferences');g.build()
+    g=Graph(CPC,'ResetPreferences');g.call('ApplySensitivity',Horizontal=DEFAULT_MOUSE_SENSITIVITY,Vertical=DEFAULT_MOUSE_SENSITIVITY);g.call('SavePreferences');g.build()
     g=Graph(CPC,'ToggleSettings')
     def close():
         g.call('SavePreferences');g.if_(g.valid(g.get('SettingsWidget')),lambda:g.do('/Script/UMG.Widget','RemoveFromParent',self=g.get('SettingsWidget')))
@@ -63,7 +65,7 @@ def settings_revision():
     widgets=[dict(name='Backdrop',**{'class':'/Script/UMG.Border'},x=0,y=0,w=2400,h=1600,props={'BrushColor':'(R=0.01,G=0.015,B=0.025,A=0.93)','Visibility':'HitTestInvisible'}),dict(name='Title',**{'class':TEXT},x=300,y=130,w=700,h=60,text='SETTINGS — Mouse sensitivity',font=30)]
     for i,(axis,label) in enumerate([('X','Horizontal'),('Y','Vertical')]):
         y=235+i*105
-        widgets += [dict(name=axis+'Label',**{'class':TEXT},x=300,y=y,w=620,h=40,text=label,font=23),dict(name=axis+'Slider',**{'class':SLIDER},x=300,y=y+45,w=600,h=35,props={'MinValue':'0.1','MaxValue':'2.0','StepSize':'0.01','Value':'0.5'})]
+        widgets += [dict(name=axis+'Label',**{'class':TEXT},x=300,y=y,w=620,h=40,text=label,font=23),dict(name=axis+'Slider',**{'class':SLIDER},x=300,y=y+45,w=600,h=35,props={'MinValue':'0.1','MaxValue':'2.0','StepSize':'0.01','Value':str(DEFAULT_MOUSE_SENSITIVITY)})]
     for n,x,label in [('Reset',300,'Restore defaults'),('Close',640,'Save and resume')]:
         widgets += [dict(name=n+'Button',**{'class':'/Script/UMG.Button'},x=x,y=490,w=270,h=55),dict(name=n+'Text',**{'class':TEXT},x=x+12,y=502,w=250,h=40,text=label,font=21,props={'Visibility':'HitTestInvisible'})]
     widgets.append(dict(name='Hint',**{'class':TEXT},x=300,y=575,w=800,h=75,text='Game paused. Settings survive restart.\nEsc resumes; R reloads during combat.',font=18))

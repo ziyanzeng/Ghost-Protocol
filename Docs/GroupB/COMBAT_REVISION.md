@@ -18,7 +18,7 @@ Current demo: `/Game/GroupB/Testing/L_GroupB_CombatRing`, UE 5.8.2. Run `Play-En
 
 Pistol: 18 rounds; rifle: 40. Both reload in 2 seconds, with unlimited reserve ammunition. Reload completion never resumes held fire. Swapping preserves remaining ammunition and cancels partial reload progress; equipping an empty weapon starts a fresh reload. Each weapon owns `ReloadSeconds`, so a future machine gun can take longer without changing the shared system.
 
-Settings are UMG sliders for horizontal/vertical mouse input, from 0.1× to 2× the former effect, default 0.5× each. `BP_PlayerPreferences` saves to `GhostProtocolPlayerPreferences`. Closing saves; mouse capture end and restoring defaults also save. Settings survive map restart and game relaunch. Recoil is applied through ControlRotation, independent of mouse scaling. Pausing freezes world time and reload/attack timers; opening settings cancels firing/bursts.
+Settings are UMG sliders for horizontal/vertical mouse input, from 0.1× to 2× the former effect, default 0.1× each (updated after the November 13 playtest). `BP_PlayerPreferences` saves to `GhostProtocolPlayerPreferences`. Closing saves; mouse capture end and restoring defaults also save. Settings survive map restart and game relaunch. Existing saved preferences are preserved; Restore defaults sets both axes to 0.1×. The [default-change regression](Validation/SensitivityDefaults/README.md) records the focused 21-check rerun. Recoil is applied through ControlRotation, independent of mouse scaling. Pausing freezes world time and reload/attack timers; opening settings cancels firing/bursts.
 
 ## Enemies and atomic waves
 
