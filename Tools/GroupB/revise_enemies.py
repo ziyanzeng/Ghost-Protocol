@@ -2,6 +2,8 @@
 Loaded by build_combat_revision.py after build_assets.py definitions.
 """
 def enemy_revision():
+    var(E,'TacticalMode','bool','false')
+    for fn in ['TacticalRefreshIntent','TacticalTryAttack','TacticalUpdateAttack','TacticalHurt','TacticalStop','LegacyRefreshIntent','LegacyTryAttack','LegacyUpdateAttack']:signature(E,fn)
     for name,value in [('AttackState',0),('AttackSerial',0)]:var(E,name,'int',value)
     for name,value in [('StateEndsAt',0),('StrikeFeedbackEndsAt',0),('TrackSeconds',0.5),('LockSeconds',1),('MeleeRecovery',1),('MeleeReach',75),('DeathStartedAt',0)]:var(E,name,default=value)
     for name in ['CombatActive','ShotResolved']:var(E,name,'bool','false')
@@ -24,9 +26,9 @@ def enemy_revision():
 
     g=Graph(E,'ActivateEnemy');g.if_(not_(g,g.get('Dead')),lambda:g.set('CombatActive',True));g.call('RefreshIntent');g.build()
     g=Graph(E,'CancelAttack');g.set('AttackState',0);g.set('WindingUp',False);g.set('CanAttackNow',False);clear_timer(g,'FinishShot');g.build()
-    g=Graph(E,'StopEnemy');g.set('Stopped',True);g.set('CombatActive',False);g.call('CancelAttack');stop_motion(g);g.call('RefreshIntent');g.build()
+    g=Graph(E,'StopEnemy');g.set('Stopped',True);g.set('CombatActive',False);g.call('CancelAttack');stop_motion(g);g.call('TacticalStop');g.call('RefreshIntent');g.build()
 
-    g=Graph(E,'RefreshIntent')
+    g=Graph(E,'LegacyRefreshIntent')
     ctrl=g.pure(PAWN,'GetController')
     def refresh():
         ai=g.cast(ctrl,AI);board=g.pure('/Script/AIModule.AIBlueprintHelperLibrary','GetBlackboard',Target=g.self)
@@ -64,7 +66,7 @@ def enemy_revision():
         g.do(BB,'SetValueAsBool',self=board,KeyName='CanAttack',BoolValue=and_(g,g.get('CanAttackNow'),not_(g,busy)))
     g.if_(g.valid(ctrl),refresh);g.build()
 
-    g=Graph(E,'TryAttack');g.call('RefreshIntent')
+    g=Graph(E,'LegacyTryAttack');g.call('RefreshIntent')
     def begin():
         stop_motion(g);g.set('ShotResolved',False);g.set('WindingUp',True);g.set('AttackSerial',g.op('Add_IntInt',g.get('AttackSerial'),1))
         def shooter():g.set('AttackState',2);g.set('StateEndsAt',add(g,g.now(),g.get('TrackSeconds')));g.set('DebugState','TRACKING')
@@ -94,7 +96,7 @@ def enemy_revision():
     g.if_(eq(g,g.get('AttackState'),2),lambda:update_ray(g))
     color=g.pure(MATH,'SelectColor',A='(R=1,G=0.1,B=0.05,A=1)',B='(R=1,G=0.8,B=0.1,A=1)',bPickA=eq(g,g.get('AttackState'),3))
     g.do(SYS,'DrawDebugLine',LineStart=g.get('ShotOrigin'),LineEnd=ray_end(g),LineColor=color,Duration=0,Thickness=4);g.build()
-    g=Graph(E,'UpdateAttack')
+    g=Graph(E,'LegacyUpdateAttack')
     def tick():
         due=g.op('GreaterEqual_DoubleDouble',g.now(),g.get('StateEndsAt'))
         def tracking():
@@ -123,13 +125,16 @@ def enemy_revision():
     def hurt():
         g.set('Health',g.pure(MATH,'FMax',A=g.op('Subtract_DoubleDouble',g.get('Health'),ev.out('Damage')),B=0));g.notify('OnHurtFeedback')
         def die():
-            g.set('Dead',True);g.set('CombatActive',False);g.call('CancelAttack');stop_motion(g)
+            g.set('Dead',True);g.set('CombatActive',False);g.call('CancelAttack');stop_motion(g);g.call('TacticalStop')
             g.do(ACT,'SetActorEnableCollision',bNewActorEnableCollision=False);g.set('DeathStartedAt',g.now());g.set('DebugState','DEAD')
             g.if_(g.valid(g.get('Director')),lambda:g.call('ReportEnemyDeath',g.cast(g.get('Director'),cls(D)),cls(D),Enemy=g.self,Killer=ev.out('InstigatedBy'),EnemyRun=g.get('RunId'),Number=g.get('EnemyId'),EnemyKind=g.get('Kind')))
             g.notify('OnDeathFeedback');g.do(ACT,'SetLifeSpan',InLifespan=g.get('CorpseSeconds'))
-        g.if_(g.op('LessEqual_DoubleDouble',g.get('Health'),0),die)
+        g.if_(g.op('LessEqual_DoubleDouble',g.get('Health'),0),die,lambda:g.if_(g.get('TacticalMode'),lambda:g.call('TacticalHurt')))
     g.if_(and_(g,not_(g,halted(g)),g.op('Greater_DoubleDouble',ev.out('Damage'),0)),hurt)
+    g.event('ReceiveEndPlay');g.call('TacticalStop')
     g.event('ReceiveTick');g.if_(g.get('Dead'),lambda:g.call('UpdateCorpse'),lambda:g.call('UpdateAttack'));g.build()
+    for fn in ['RefreshIntent','TryAttack','UpdateAttack']:
+        g=Graph(E,fn);g.if_(g.get('TacticalMode'),lambda fn=fn:g.call('Tactical'+fn),lambda fn=fn:g.call('Legacy'+fn));g.build()
     defaults(E,WindupSeconds=0.5,MeleeRecovery=1,TrackSeconds=0.5,LockSeconds=1,CombatActive=False)
     for kind in ['Basic','Fast','Tank','Shooter']:
         defaults(BASE+'/Enemies/BP_Enemy'+kind,MeleeReach=100 if kind=='Tank' else 75,WindupSeconds=0.5)

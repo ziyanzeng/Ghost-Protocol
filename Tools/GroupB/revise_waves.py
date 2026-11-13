@@ -1,5 +1,8 @@
 """Atomic full-wave preparation/commit, bounded at forty enemies."""
 def wave_revision():
+    var(D,'ObservationMode','bool','false')
+    for fn in ['LegacyPulse','ObservationPulse']:signature(D,fn)
+    for fn in ['LegacyStartRun','ObservationStartRun']:signature(D,fn,[param('TargetPlayer','object',ACT)])
     for n,v in [('MaxWaveEnemies',40),('BatchKind',0),('CandidateOffset',0)]:var(D,n,'int',v)
     for n,v in [('RetrySeconds',0.5),('PrepareStartedAt',0),('SpawnRadius',34),('SpawnHalfHeight',88)]:var(D,n,default=v)
     for n in ['BatchInProgress','CandidateFound','BatchFailed','SpaceFree']:var(D,n,'bool','false')
@@ -15,6 +18,7 @@ def wave_revision():
     source=(ROOT/'Tools/GroupB/build_waves.py').read_text().split('\nspawn_graph();director_graphs();save_all()')[0]
     source=source.replace("g.get('MaxAlive')","g.get('MaxWaveEnemies')")
     source=source.replace("g.do(ARRAY,'Array_AddUnique',TargetArray=g.get('ActiveEnemies'),NewItem=g.get('LastSpawned'))", "g.do(ARRAY,'Array_AddUnique',TargetArray=g.get('ActiveEnemies'),NewItem=g.get('LastSpawned'))\n        g.if_(not_(g,g.get('BatchInProgress')),lambda:g.call('ActivateEnemy',enemy,cls(E)))")
+    source=source.replace("g=Graph(D,'StartRun')","g=Graph(D,'LegacyStartRun')")
     scope=dict(globals());exec(source,scope);scope['director_graphs']()
     def idx(g,a,i):return g.pure(ARRAY,'Array_Get',TargetArray=a,Index=i).out('Item')
     def loop(g,last,fn):
@@ -129,7 +133,7 @@ def wave_revision():
     def check(a,i):
         g.if_(not_(g,g.valid(a)),lambda:g.call('FailRun'),lambda:g.if_(g.get('NavigationFailure',g.cast(a,cls(E)),cls(E)),lambda:g.set('AnyNavigationFailure',True)))
     g.each(g.get('ActiveEnemies'),check);g.build()
-    g=Graph(D,'Pulse')
+    g=Graph(D,'LegacyPulse')
     def tick():
         def prepare():g.if_(g.op('GreaterEqual_DoubleDouble',g.now(),g.get('NextSpawnAt')),lambda:g.call('TrySpawn'))
         def combat():
@@ -141,5 +145,7 @@ def wave_revision():
             g.if_(g.op('LessEqual_DoubleDouble',g.get('BreakRemaining'),0),lambda:g.call('StartNextWave'))
         g.if_(eq(g,g.get('Phase'),3),prepare,lambda:g.if_(eq(g,g.get('Phase'),1),combat,lambda:g.if_(eq(g,g.get('Phase'),2),rest)))
     g.if_(g.get('Running'),tick);g.build()
+    g=Graph(D,'Pulse');g.if_(g.get('ObservationMode'),lambda:g.call('ObservationPulse'),lambda:g.call('LegacyPulse'));g.build()
+    g=Graph(D,'StartRun');g.if_(g.get('ObservationMode'),lambda:g.call('ObservationStartRun',TargetPlayer=g.inp('TargetPlayer')),lambda:g.call('LegacyStartRun',TargetPlayer=g.inp('TargetPlayer')));g.build()
     defaults(D,MaxWaveEnemies=40,MaxAlive=40,RetrySeconds=0.5)
     for asset in [D,SP]:assert unreal.EditorAssetLibrary.save_asset(asset,only_if_is_dirty=False)

@@ -9,13 +9,18 @@ __name__='groupb_revision'
 exec((ROOT/'Tools/GroupB/build_assets.py').read_text())
 stage=globals().get('REVISION_STAGE','all')
 # Git LFS lockable files become read-only after commits. Only known revision targets.
-for folder in ['Content/GroupB/Enemies','Content/GroupB/Waves','Content/GroupB/Testing','Content/GroupB/UI','Content/Variant_Shooter/Blueprints/Pickups']:
+for folder in ['Content/GroupB/AI','Content/GroupC/UI','Content/GroupB/Enemies','Content/GroupB/Waves','Content/GroupB/Testing','Content/GroupB/UI','Content/Variant_Shooter/Blueprints/Pickups']:
     for path in (ROOT/folder).rglob('*.uasset'):path.chmod(path.stat().st_mode|0o200)
 if stage in ['enemies','all']:
     exec((ROOT/'Tools/GroupB/revise_enemies.py').read_text());enemy_revision()
     exec((ROOT/'Tools/GroupB/revise_waves.py').read_text());wave_revision()
 if stage in ['enemies','hitzones','all']:
     exec((ROOT/'Tools/GroupB/revise_hitzones.py').read_text());hitzone_revision()
+if stage in ['enemies','hitzones','all']:
+    exec((ROOT/'Tools/GroupB/revise_tactics.py').read_text());tactical_revision()
+    TACTICAL_DEFINITIONS_ONLY=True
+    exec((ROOT/'Tools/GroupB/build_tactical_demo.py').read_text());observation_graphs()
+    TACTICAL_DEFINITIONS_ONLY=False
 if stage in ['weapons','all']:
     exec((ROOT/'Tools/GroupB/revise_weapons.py').read_text());weapon_revision()
     exec((ROOT/'Tools/GroupB/revise_settings.py').read_text());settings_revision()
