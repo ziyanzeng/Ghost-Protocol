@@ -13,7 +13,7 @@ def weapon_checks():
         yield .2
     call(DIRECTOR,'ResetRun');put(PLAYER,'GodMode',True);call(PC,'ResetPreferences')
     pistol=prop(PLAYER,'Current Weapon');prefs=(prop(PC,'SensitivityX'),prop(PC,'SensitivityY'))
-    record('fresh pistol has eighteen rounds and default half sensitivity',prop(pistol,'Current Bullets')==18 and prop(pistol,'Mag Size')==18 and prefs==(.5,.5),ammo=prop(pistol,'Current Bullets'),sensitivity=prefs)
+    record('fresh pistol has eighteen rounds and default 0.1 sensitivity',prop(pistol,'Current Bullets')==18 and prop(pistol,'Mag Size')==18 and all(abs(v-.1)<.000001 for v in prefs),ammo=prop(pistol,'Current Bullets'),sensitivity=prefs)
     shot=prop(pistol,'FiredShotCount');key('LeftMouseButton');yield .15;key('LeftMouseButton',False);yield .2
     record('real trigger shoots once and consumes one round',prop(pistol,'FiredShotCount')==shot+1 and prop(pistol,'Current Bullets')==17)
     key('R');yield .1;key('R',False);yield .2
@@ -31,7 +31,7 @@ def weapon_checks():
     prop(slider_x,'on_value_changed').broadcast(.35);prop(slider_y,'on_value_changed').broadcast(.8)
     record('UMG slider delegates independently update live X/Y settings',abs(prop(PC,'SensitivityX')-.35)<.001 and abs(prop(PC,'SensitivityY')-.8)<.001)
     prop(prop(menu,'ResetButton'),'on_clicked').broadcast()
-    record('UMG restore button resets both sliders and settings',prop(PC,'SensitivityX')==.5 and prop(PC,'SensitivityY')==.5 and slider_x.get_value()==.5 and slider_y.get_value()==.5)
+    record('UMG restore button resets both sliders and settings',all(abs(v-.1)<.000001 for v in [prop(PC,'SensitivityX'),prop(PC,'SensitivityY'),slider_x.get_value(),slider_y.get_value()]))
     prop(slider_x,'on_value_changed').broadcast(.35);prop(slider_y,'on_value_changed').broadcast(.8)
     prop(prop(menu,'CloseButton'),'on_clicked').broadcast()
     record('UMG save/resume button removes menu and unpauses',not prop(PC,'SettingsOpen') and not menu.is_in_viewport() and not unreal.GameplayStatics.is_game_paused(WORLD) and prop(PC,'SettingsSaved'))

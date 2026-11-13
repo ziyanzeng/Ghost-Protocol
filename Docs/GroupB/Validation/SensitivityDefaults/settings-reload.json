@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "duration_seconds": 19.13744195830077,
+  "checks": [
+    {
+      "test": "fresh pistol has eighteen rounds and default 0.1 sensitivity",
+      "passed": true,
+      "ammo": 18,
+      "sensitivity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "test": "real trigger shoots once and consumes one round",
+      "passed": true
+    },
+    {
+      "test": "R starts two-second reload without filling early",
+      "passed": true
+    },
+    {
+      "test": "early or stale completion cannot fill before deadline",
+      "passed": true
+    },
+    {
+      "test": "reload blocks firing",
+      "passed": true
+    },
+    {
+      "test": "Escape opens actual UMG menu and freezes reload/world clock",
+      "passed": true
+    },
+    {
+      "test": "UMG slider delegates independently update live X/Y settings",
+      "passed": true
+    },
+    {
+      "test": "UMG restore button resets both sliders and settings",
+      "passed": true
+    },
+    {
+      "test": "UMG save/resume button removes menu and unpauses",
+      "passed": true
+    },
+    {
+      "test": "resume completes reload and leaves weapon idle",
+      "passed": true
+    },
+    {
+      "test": "empty magazine begins reload at zero rounds",
+      "passed": true
+    },
+    {
+      "test": "held trigger does not fire after automatic reload",
+      "passed": true
+    },
+    {
+      "test": "fresh press fires after reload",
+      "passed": true
+    },
+    {
+      "test": "purchase grants forty-round rifle",
+      "passed": true
+    },
+    {
+      "test": "swap near reload completion cancels it without granting ammo",
+      "passed": true
+    },
+    {
+      "test": "equipping partial magazine preserves its rounds",
+      "passed": true
+    },
+    {
+      "test": "equipping empty weapon starts a full reload",
+      "passed": true,
+      "ammo": 0,
+      "reloading": true
+    },
+    {
+      "test": "actual mouse X/Y sensitivity applies once and independently",
+      "passed": true,
+      "deltas": [
+        [
+          1.399999976158142,
+          1.399999976158142
+        ],
+        [
+          0.699999988079071,
+          1.399999976158142
+        ],
+        [
+          1.399999976158142,
+          0.699999988079071
+        ]
+      ]
+    },
+    {
+      "test": "restart clears reload/weapons/economy while retaining saved preferences",
+      "passed": true
+    },
+    {
+      "test": "death cancels active reload and all firing",
+      "passed": true
+    },
+    {
+      "test": "dead weapon does not receive a late refill",
+      "passed": true
+    }
+  ]
+}
