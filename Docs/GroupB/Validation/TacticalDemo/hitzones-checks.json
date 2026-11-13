@@ -1,0 +1,127 @@
+{
+  "passed": true,
+  "duration_seconds": 22.711044250056148,
+  "checks": [
+    {
+      "test": "variant 0 actual capsule and query channels",
+      "passed": true
+    },
+    {
+      "test": "projectile hits 0 Head once",
+      "passed": true,
+      "before": 100.0,
+      "after": 50.0,
+      "expected": 50.0
+    },
+    {
+      "test": "projectile hits 0 Torso once",
+      "passed": true,
+      "before": 100.0,
+      "after": 75.0,
+      "expected": 75.0
+    },
+    {
+      "test": "projectile hits 0 Legs once",
+      "passed": true,
+      "before": 100.0,
+      "after": 85.0,
+      "expected": 85.0
+    },
+    {
+      "test": "variant 1 actual capsule and query channels",
+      "passed": true
+    },
+    {
+      "test": "projectile hits 1 Head once",
+      "passed": true,
+      "before": 70.0,
+      "after": 20.0,
+      "expected": 20.0
+    },
+    {
+      "test": "projectile hits 1 Torso once",
+      "passed": true,
+      "before": 70.0,
+      "after": 45.0,
+      "expected": 45.0
+    },
+    {
+      "test": "projectile hits 1 Legs once",
+      "passed": true,
+      "before": 70.0,
+      "after": 55.0,
+      "expected": 55.0
+    },
+    {
+      "test": "variant 2 actual capsule and query channels",
+      "passed": true
+    },
+    {
+      "test": "projectile hits 2 Head once",
+      "passed": true,
+      "before": 300.0,
+      "after": 250.0,
+      "expected": 250.0
+    },
+    {
+      "test": "projectile hits 2 Torso once",
+      "passed": true,
+      "before": 300.0,
+      "after": 275.0,
+      "expected": 275.0
+    },
+    {
+      "test": "projectile hits 2 Legs once",
+      "passed": true,
+      "before": 300.0,
+      "after": 285.0,
+      "expected": 285.0
+    },
+    {
+      "test": "variant 3 actual capsule and query channels",
+      "passed": true
+    },
+    {
+      "test": "projectile hits 3 Head once",
+      "passed": true,
+      "before": 80.0,
+      "after": 30.0,
+      "expected": 30.0
+    },
+    {
+      "test": "projectile hits 3 Torso once",
+      "passed": true,
+      "before": 80.0,
+      "after": 55.0,
+      "expected": 55.0
+    },
+    {
+      "test": "projectile hits 3 Legs once",
+      "passed": true,
+      "before": 80.0,
+      "after": 65.0,
+      "expected": 65.0
+    },
+    {
+      "test": "double-size Tank pursues around center on Tank navigation",
+      "passed": true,
+      "location": "<Struct 'Vector' (0x3b6a79aa0) {x: -1103.388304, y: 129.313208, z: 178.150000}>"
+    },
+    {
+      "test": "forty Tanks spawn atomically with the large navigation mesh",
+      "passed": true,
+      "alive": 40,
+      "seconds": 0.03056887537240982,
+      "standard": "<Object '/Game/GroupB/Testing/UEDPIE_0_L_GroupB_CombatRing.L_GroupB_CombatRing:PersistentLevel.RecastNavMesh-Standard' (0xb49e1a43c00) Class 'RecastNavMesh'>",
+      "tank": "<Object '/Game/GroupB/Testing/UEDPIE_0_L_GroupB_CombatRing.L_GroupB_CombatRing:PersistentLevel.RecastNavMesh-Tank' (0xb49e1a4aa00) Class 'RecastNavMesh'>"
+    },
+    {
+      "test": "Tank batch remains above floor and collision-free at spawn",
+      "passed": true
+    },
+    {
+      "test": "forty Tank pursuit has no persistent navigation failure",
+      "passed": true
+    }
+  ]
+}

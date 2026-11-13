@@ -1,0 +1,303 @@
+{
+  "passed": true,
+  "duration_seconds": 17.60856695752591,
+  "checks": [
+    {
+      "test": "melee windup does not damage on contact",
+      "passed": true,
+      "state": 1
+    },
+    {
+      "test": "melee misses a player who dodges and enters stationary recovery",
+      "passed": true,
+      "state": 4
+    },
+    {
+      "test": "melee resumes pursuit after recovery",
+      "passed": true
+    },
+    {
+      "test": "standing in melee range receives one ten-damage strike",
+      "passed": true,
+      "hp": 490.0,
+      "before": 500.0
+    },
+    {
+      "test": "recovery prevents immediate second strike",
+      "passed": true
+    },
+    {
+      "test": "shooter tracking direction updates with player motion",
+      "passed": true,
+      "state": 2,
+      "before": "<Struct 'Vector' (0x3b6827fd0) {x: 0.000000, y: -0.999960, z: 0.008889}>",
+      "after": "<Struct 'Vector' (0xb49f8db6a08) {x: 0.110427, y: -0.993845, z: 0.008834}>"
+    },
+    {
+      "test": "shooter lock keeps its direction and origin",
+      "passed": true
+    },
+    {
+      "test": "locked shooter can be dodged",
+      "passed": true,
+      "hp": 490.0,
+      "before": 490.0,
+      "state": 4
+    },
+    {
+      "test": "death stops movement, removes collision and topples corpse once",
+      "passed": true
+    },
+    {
+      "test": "atomic wave 18",
+      "passed": true,
+      "alive": 18,
+      "pending": 0,
+      "spawn_seconds": 0.014351874589920044
+    },
+    {
+      "test": "atomic wave 20",
+      "passed": true,
+      "alive": 20,
+      "pending": 0,
+      "spawn_seconds": 0.01095537468791008
+    },
+    {
+      "test": "atomic wave 21",
+      "passed": true,
+      "alive": 21,
+      "pending": 0,
+      "spawn_seconds": 0.009161790832877159
+    },
+    {
+      "test": "atomic wave 40",
+      "passed": true,
+      "alive": 40,
+      "pending": 0,
+      "spawn_seconds": 0.017755833454430103
+    },
+    {
+      "test": "invalid complete batch keeps budget and cannot clear",
+      "passed": true
+    },
+    {
+      "test": "batch recovers without losing enemies",
+      "passed": true
+    },
+    {
+      "test": "partial commit rolls back all eight inactive spawns without rewards",
+      "passed": true,
+      "issue": "SpawnActor failed or live capacity changed during commit"
+    },
+    {
+      "test": "retry after partial commit restores the complete eighteen-enemy batch",
+      "passed": true
+    },
+    {
+      "test": "wave 1 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 2 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 3 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 4 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 5 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 6 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 7 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 8 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 9 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 10 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "fixed-seed first ten waves account for 185 deaths",
+      "passed": true,
+      "ledger": [
+        {
+          "wave": 1,
+          "budget": 5,
+          "spawned": 5,
+          "reward": 50
+        },
+        {
+          "wave": 2,
+          "budget": 8,
+          "spawned": 8,
+          "reward": 90
+        },
+        {
+          "wave": 3,
+          "budget": 11,
+          "spawned": 11,
+          "reward": 120
+        },
+        {
+          "wave": 4,
+          "budget": 14,
+          "spawned": 14,
+          "reward": 200
+        },
+        {
+          "wave": 5,
+          "budget": 17,
+          "spawned": 17,
+          "reward": 255
+        },
+        {
+          "wave": 6,
+          "budget": 20,
+          "spawned": 20,
+          "reward": 325
+        },
+        {
+          "wave": 7,
+          "budget": 23,
+          "spawned": 23,
+          "reward": 380
+        },
+        {
+          "wave": 8,
+          "budget": 26,
+          "spawned": 26,
+          "reward": 345
+        },
+        {
+          "wave": 9,
+          "budget": 29,
+          "spawned": 29,
+          "reward": 420
+        },
+        {
+          "wave": 10,
+          "budget": 32,
+          "spawned": 32,
+          "reward": 490
+        }
+      ]
+    },
+    {
+      "test": "wave 11 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 12 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 13 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 14 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "wave 15 budget death dedup and rewards",
+      "passed": true
+    },
+    {
+      "test": "waves thirteen to fifteen retain forty-enemy cap",
+      "passed": true,
+      "ledger": [
+        {
+          "wave": 13,
+          "budget": 40,
+          "spawned": 40,
+          "reward": 515
+        },
+        {
+          "wave": 14,
+          "budget": 40,
+          "spawned": 40,
+          "reward": 575
+        },
+        {
+          "wave": 15,
+          "budget": 40,
+          "spawned": 40,
+          "reward": 510
+        }
+      ]
+    },
+    {
+      "test": "unexpected removal fails run without kill or false clear",
+      "passed": true
+    },
+    {
+      "test": "stop cancels locked attack and movement",
+      "passed": true
+    },
+    {
+      "test": "melee windup and single strike at 30 FPS",
+      "passed": true
+    },
+    {
+      "test": "melee recovery remains stationary at 30 FPS",
+      "passed": true
+    },
+    {
+      "test": "shooter holds locked aim for a full second at 30 FPS",
+      "passed": true
+    },
+    {
+      "test": "locked shooter misses lateral dodge at 30 FPS",
+      "passed": true
+    },
+    {
+      "test": "melee windup and single strike at 60 FPS",
+      "passed": true
+    },
+    {
+      "test": "melee recovery remains stationary at 60 FPS",
+      "passed": true
+    },
+    {
+      "test": "shooter holds locked aim for a full second at 60 FPS",
+      "passed": true
+    },
+    {
+      "test": "locked shooter misses lateral dodge at 60 FPS",
+      "passed": true
+    },
+    {
+      "test": "melee windup and single strike at 120 FPS",
+      "passed": true
+    },
+    {
+      "test": "melee recovery remains stationary at 120 FPS",
+      "passed": true
+    },
+    {
+      "test": "shooter holds locked aim for a full second at 120 FPS",
+      "passed": true
+    },
+    {
+      "test": "locked shooter misses lateral dodge at 120 FPS",
+      "passed": true
+    }
+  ]
+}

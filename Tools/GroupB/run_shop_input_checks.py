@@ -9,8 +9,8 @@ def review_checks():
         if PLAYER and DIRECTOR and prop(PLAYER,'CombatStarted'):break
         yield .2
     yield .6
-    record('shop test starts the shared enemy wave loop',prop(DIRECTOR,'WaveIndex')==1 and len(live())==5,alive=len(live()),failure=prop(DIRECTOR,'FailureReason'))
-    reset();yield .1
+    record('shop test starts its configured combat mode',prop(DIRECTOR,'WaveIndex')==1 and len(live())==(4 if prop(DIRECTOR,'ObservationMode') else 5),alive=len(live()),failure=prop(DIRECTOR,'FailureReason'))
+    put(DIRECTOR,'ObservationMode',False);reset();yield .1
     hud=prop(PC,'GameplayHUD');record('new HUD created with current weapon and currency',hud.is_in_viewport(),weapon=str(prop(hud,'WeaponText').get_text()),tokens=str(prop(hud,'TokensText').get_text()))
     key('E');yield .1;key('E',False);yield .1
     menu=prop(PC,'ActiveShopMenu');record('E opens actual shop widget',bool(menu) and menu.is_in_viewport() and prop(PC,'bShowMouseCursor'))
@@ -38,7 +38,7 @@ def review_checks():
     call(PC,'CloseShop');call(PC,'OpenShop');put(PLAYER,'GodMode',False);hit(PLAYER);yield .4
     menu=prop(PC,'ActiveShopMenu');record('death closes shop and stops run',not prop(DIRECTOR,'Running') and (not menu or not menu.is_in_viewport()))
     key('Enter');yield .1;key('Enter',False);yield 1;refresh()
-    record('Enter restarts into the shop test controller with clean wallet',PC.get_class().get_name()=='BP_ShopTest_PlayerController_C' and prop(prop(PC,'Wallet'),'Balance')==0 and len(prop(PLAYER,'Owned Weapons'))==1 and prop(DIRECTOR,'WaveIndex')==1)
+    record('Enter restarts into the shop test controller with its configured initial wallet',PC.get_class().get_name()=='BP_ShopTest_PlayerController_C' and prop(prop(PC,'Wallet'),'Balance')==(150 if prop(DIRECTOR,'ObservationMode') else 0) and len(prop(PLAYER,'Owned Weapons'))==1 and prop(DIRECTOR,'WaveIndex')==1)
 TEST_ITER=review_checks();TEST_DUE=0
 unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level(MAP)
 unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).editor_request_begin_play()

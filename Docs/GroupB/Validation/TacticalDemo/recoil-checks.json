@@ -1,0 +1,130 @@
+{
+  "passed": true,
+  "duration_seconds": 24.455497208051383,
+  "checks": [
+    {
+      "test": "purchased rifle defaults to automatic",
+      "passed": true
+    },
+    {
+      "test": "semi mode fires once while held",
+      "passed": true
+    },
+    {
+      "test": "semi new press fires next shot",
+      "passed": true
+    },
+    {
+      "test": "burst held fires only one two-round group",
+      "passed": true
+    },
+    {
+      "test": "burst completes second shot after release",
+      "passed": true
+    },
+    {
+      "test": "new press cannot restart an in-progress burst even at expired cooldown",
+      "passed": true
+    },
+    {
+      "test": "mode change cancels pending burst without erasing cooldown",
+      "passed": true
+    },
+    {
+      "test": "automatic runs near 400 RPM and stops on release",
+      "passed": true,
+      "shots": 8
+    },
+    {
+      "test": "automatic recoil raises real view and accumulates",
+      "passed": true,
+      "pitch": 9.699699401855469,
+      "debt": 9.69969775006175
+    },
+    {
+      "test": "swap cancels second burst round",
+      "passed": true
+    },
+    {
+      "test": "reequipped rifle retains selected mode",
+      "passed": true
+    },
+    {
+      "test": "one-round burst fires once and starts reload",
+      "passed": true
+    },
+    {
+      "test": "mode change during reload preserves its deadline",
+      "passed": true
+    },
+    {
+      "test": "actual recoil is independent of mouse sensitivity",
+      "passed": true,
+      "pitch_kicks": [
+        0.6499999761581421,
+        0.6499999761581421
+      ]
+    },
+    {
+      "test": "player pull-down cancels recoil debt without later overshoot",
+      "passed": true,
+      "pitch_after": -2.3841858265427618e-08,
+      "compensated": 0.0
+    },
+    {
+      "test": "next projectile aim follows actual recoil and spread stays in cone",
+      "passed": true,
+      "first": "<Struct 'Vector' (0x3b6a79a50) {x: 1.000000, y: 0.000000, z: -0.000000}>",
+      "second": "<Struct 'Vector' (0xb49e4944bb8) {x: 0.999847, y: 0.000630, z: 0.017452}>",
+      "spread": "<Struct 'Vector' (0xb49e4944bd0) {x: 0.999868, y: 0.000928, z: 0.016212}>"
+    },
+    {
+      "test": "automatic timing at 30 FPS",
+      "passed": true,
+      "shots": 7,
+      "seconds": 1.1003770418465137
+    },
+    {
+      "test": "recovery rate at 30 FPS",
+      "passed": true,
+      "recovered": 1.5004456155002117,
+      "seconds": 0.5001485385000706
+    },
+    {
+      "test": "automatic timing at 60 FPS",
+      "passed": true,
+      "shots": 8,
+      "seconds": 1.0842637494206429
+    },
+    {
+      "test": "recovery rate at 60 FPS",
+      "passed": true,
+      "recovered": 1.5012649968266487,
+      "seconds": 0.5004216656088829
+    },
+    {
+      "test": "automatic timing at 120 FPS",
+      "passed": true,
+      "shots": 8,
+      "seconds": 1.0833713747560978
+    },
+    {
+      "test": "recovery rate at 120 FPS",
+      "passed": true,
+      "recovered": 1.5000355057418346,
+      "seconds": 0.5000118352472782
+    },
+    {
+      "test": "settings menu cancels unfinished burst and does not resume firing",
+      "passed": true
+    },
+    {
+      "test": "holding mouse through menu close cannot resume shooting",
+      "passed": true
+    },
+    {
+      "test": "restart removes old rifle and all recoil state",
+      "passed": true
+    }
+  ]
+}

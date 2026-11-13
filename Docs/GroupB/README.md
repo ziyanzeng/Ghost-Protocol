@@ -2,7 +2,7 @@
 
 Integrated into `main` through PR #1/#2; the source branch `featur/enemies` is retained. UE 5.8 project, validated on macOS UE 5.8.2.
 
-The current demo is **`GroupB/Testing/L_GroupB_CombatRing`**: 100 m outer diameter and a 20 m central obstacle, using the Shooter player, pistol and rifle integrated from main. Double-click `Play-Enemy-Lab.command` to open it. **Shift** dashes, **Q** switches weapons, **I** toggles test invulnerability, and **Enter** restarts. **R** reloads, **B** cycles rifle modes, and **Esc** opens paused mouse settings; see [current combat changes](COMBAT_REVISION.md). Start with a pistol, earn tokens from kills and press **E** to buy a rifle. See [economy integration](ECONOMY_INTEGRATION.md) and [combat ring integration](COMBAT_RING.md). The instructions below retain the old lab workflow; that map and its gate checks are outside this integration's acceptance scope.
+The current demo is **`GroupC/Testing/L_ShopTest`**, using Matthew's HUD and shop with one enemy per role and no wave respawns. Double-click `Play-Enemy-Lab.command`. **I** toggles invulnerability (ON in this observation mode), **Enter** restores the four enemies, **E** opens the terminal shop (150 demo tokens), **Q** swaps, **R** reloads, **B** cycles rifle modes, and **Esc** opens Settings. See [the tactical prototype and current tuning](TacticalDemo.md). The old ring and original lab below remain as regression fixtures; they are no longer the demo launcher entry.
 
 This runnable Blueprint graybox lab includes Basic, Fast, Tank and Shooter enemies, Behavior Tree pursuit/attacks, wave spawning, breaks, scaling and a unique death notification. Enemy/wave and integration logic lives in `Content/GroupB`; shared weapon changes live in `Content/Variant_Shooter`. All gameplay remains Blueprint-based. The original First Person map, player assets and default startup map are retained.
 
@@ -10,7 +10,7 @@ This runnable Blueprint graybox lab includes Basic, Fast, Tank and Shooter enemi
 
 1. After first pulling the branch, run `git lfs pull` and confirm that `.uasset` and `.umap` files have downloaded.
 2. Open `Ghost_Protocol_Game.uproject`, then open `GroupB/Testing/L_GroupB_AITest` in the Content Browser.
-3. Press Play and click the game viewport to capture input. The root `Play-Enemy-Lab.command` now launches the new ring map. Set `UE_ENGINE` if the engine is not installed at `/Applications/UE_5.8`.
+3. Press Play and click the game viewport to capture input. The root `Play-Enemy-Lab.command` now launches the teammate ShopTest observation map. Set `UE_ENGINE` if the engine is not installed at `/Applications/UE_5.8`.
 
 | Input | Action |
 |---|---|

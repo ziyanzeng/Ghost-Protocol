@@ -56,7 +56,7 @@ def recoil_checks():
     key('LeftMouseButton');yield .04;key('LeftMouseButton',False)
     debt=prop(PLAYER,'RecoilDebtPitch');before=pitch()
     # Actual control-input compensation consumes debt; recovery never restores a world heading.
-    run('test_input',key='MouseY',value=-debt/.35/.5);yield .06
+    run('test_input',key='MouseY',value=-debt/.35/prop(PC,'SensitivityY'));yield .06
     compensated=pitch();yield .7
     record('player pull-down cancels recoil debt without later overshoot',abs(prop(PLAYER,'RecoilDebtPitch'))<.02 and abs(pitch()-compensated)<.08,pitch_after=pitch(),compensated=compensated)
     # Trajectory uses pre-kick view, while the next shot follows the changed view.
