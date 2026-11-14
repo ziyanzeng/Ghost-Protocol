@@ -39,11 +39,11 @@ def hitzone_revision():
     a=g.pure(MATH,'FClamp',Value=g.op('Divide_DoubleDouble',g.op('Subtract_DoubleDouble',g.now(),g.get('DeathStartedAt')),0.15),Min=0,Max=1)
     g.do(SCENE,'K2_SetRelativeRotation',self=g.get('Proxy'),NewRotation=g.pure(MATH,'MakeRotator',Roll=mul(g,a,90)),bSweep=False,bTeleport=True)
     g.do(SCENE,'K2_SetRelativeLocation',self=g.get('Proxy'),NewLocation=g.pure(MATH,'MakeVector',Z=mul(g,a,g.op('Subtract_DoubleDouble',0,g.get('CorpseDrop')))),bSweep=False,bTeleport=True);g.build()
-    for name,r,h,sx,sz in [('Basic',34,88,1,1),('Fast',22.7,58.7,2/3,2/3),('Tank',68,176,2,2),('Shooter',27.2,88,.8,1)]:
+    for name,r,h,sx,sz in [('Basic',34,90,1,1),('Fast',30,90,.88,1),('Tank',44,90,1.3,1),('Shooter',32,90,.94,1)]:
         bp=BASE+'/Enemies/BP_Enemy'+name
         defaults(bp,VisualWidthScale=sx,VisualHeightScale=sz,CorpseDrop=h-22*sx-4)
         defaults(bp,'CapsuleComponent',CapsuleRadius=r,CapsuleHalfHeight=h)
-        defaults(bp,'CharacterMovement',NavAgentProps=f'(AgentRadius={68 if name=="Tank" else 34},AgentHeight={352 if name=="Tank" else 176})',NavMovementProperties='(bUpdateNavAgentWithOwnersCollision=false)',AvoidanceConsiderationRadius=500 if name=='Tank' else 350)
+        defaults(bp,'CharacterMovement',NavAgentProps=f'(AgentRadius={44 if name=="Tank" else 34},AgentHeight={180})',NavMovementProperties='(bUpdateNavAgentWithOwnersCollision=false)',AvoidanceConsiderationRadius=500 if name=='Tank' else 350)
         assert unreal.EditorAssetLibrary.save_asset(bp,only_if_is_dirty=False)
     defaults(D,UseVariantSizes=True)
     # Point-hit path retains the projectile's original DoOnce, impulse, owner and explosion guards.

@@ -1,0 +1,23 @@
+{
+  "source_url": "https://sotudios.com/Assets/Humanoid-RobotPack/",
+  "download_url": "https://sotudios.com/Assets/Humanoid-RobotPack/downloads/humanoid-robot-pack-v1.0.0.zip",
+  "archive_sha256": "4808a040170c25c2bc01e6dc3b3235f6de89571e21776f7d260687b198013911",
+  "credit": "Humanoid Robot Pack by Sotudios",
+  "license": "CC BY 4.0",
+  "changes": [
+    "180 cm normalization",
+    "Local Blender fitted Manny-compatible skeletons",
+    "Geodesic-constrained surface weight transfer and plate sharpening; at most four influences",
+    "Per-model IK retargeting and generated LODs"
+  ],
+  "files": {
+    "Poses/CoverRifle.fbx": "7be62982df7e0576986d385bc486f5ba655c0f939308b0ca9da39735a942c45e",
+    "Poses/CrouchRifle.fbx": "b7f9c94a900a185036d586681a6c79495edcd5c4832c7f1363a22300c2b2004c",
+    "Poses/KnifeStrike.fbx": "67284eb22873764e9e0dc04f84342966ae349a3aebe83c2dfc805fc4212bf442",
+    "Poses/ShieldUpper.fbx": "7aac89cef9455e43f04f685f549214874b673ba52b2f726a3bd1bd372620ee5b",
+    "cap/SK_Cap.fbx": "9301f620fe3253d2ea90f8418d234152eb597ced32773fec495d4bb06fcd1b9d",
+    "crimson/SK_Crimson.fbx": "660e0e2991432d4cd8c5015fe13399df57b5f7a4208881851c6757848e084e8d",
+    "titan/SK_Titan.fbx": "344c84f9da3bc8ade630c1b3b1cad90212f9e040e81fc44fe9662e27ba5849bf",
+    "vision/SK_Vision.fbx": "80e3ec00a9861e995274bdfd9c659c37b7a5993750afa3183c2df7610e930791"
+  }
+}

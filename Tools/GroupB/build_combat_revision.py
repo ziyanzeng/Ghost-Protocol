@@ -30,4 +30,6 @@ if stage in ['weapons','recoil','all']:
     exec((ROOT/'Tools/GroupB/revise_recoil.py').read_text());recoil_revision()
 if stage in ['weapons','all'] and unreal.EditorAssetLibrary.does_asset_exist('/Game/GroupC/Testing/BP_ShopTest_PlayerController'):
     exec((ROOT/'Tools/GroupB/fix_shop_input.py').read_text())
+if stage in ['enemies','hitzones','all'] and unreal.load_asset('/Game/GroupB/Robots/Vision/SK_Vision'):
+    exec((ROOT/'Tools/GroupB/robot_runtime.py').read_text())
 unreal.log('GROUPB_REVISION_'+stage.upper()+'_BUILT')

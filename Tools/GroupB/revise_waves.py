@@ -4,7 +4,7 @@ def wave_revision():
     for fn in ['LegacyPulse','ObservationPulse']:signature(D,fn)
     for fn in ['LegacyStartRun','ObservationStartRun']:signature(D,fn,[param('TargetPlayer','object',ACT)])
     for n,v in [('MaxWaveEnemies',40),('BatchKind',0),('CandidateOffset',0)]:var(D,n,'int',v)
-    for n,v in [('RetrySeconds',0.5),('PrepareStartedAt',0),('SpawnRadius',34),('SpawnHalfHeight',88)]:var(D,n,default=v)
+    for n,v in [('RetrySeconds',0.5),('PrepareStartedAt',0),('SpawnRadius',34),('SpawnHalfHeight',90)]:var(D,n,default=v)
     for n in ['BatchInProgress','CandidateFound','BatchFailed','SpaceFree']:var(D,n,'bool','false')
     var(D,'FailureReason','string','')
     var(D,'LastBatchIssue','string','');var(SP,'InvalidReason','string','')
@@ -68,9 +68,9 @@ def wave_revision():
         g.notify('OnWaveStarted',WaveNumber=g.get('WaveIndex'))
     g.if_(and_(g,g.get('Running'),eq(g,length(g,g.get('ActiveEnemies')),0)),start);g.build()
 
-    g=Graph(D,'FindBatchPosition');g.set('CandidateFound',False);g.set('SpawnRadius',34);g.set('SpawnHalfHeight',88);g.set('LastBatchIssue','no spawn anchors found')
+    g=Graph(D,'FindBatchPosition');g.set('CandidateFound',False);g.set('SpawnRadius',34);g.set('SpawnHalfHeight',90);g.set('LastBatchIssue','no spawn anchors found')
     def size():
-        for kind,r,h in [(1,22.7,58.7),(2,68,176),(3,27.2,88)]:g.if_(eq(g,g.get('BatchKind'),kind),lambda r=r,h=h:(g.set('SpawnRadius',r),g.set('SpawnHalfHeight',h)))
+        for kind,r,h in [(1,30,90),(2,44,90),(3,32,90)]:g.if_(eq(g,g.get('BatchKind'),kind),lambda r=r,h=h:(g.set('SpawnRadius',r),g.set('SpawnHalfHeight',h)))
     g.if_(g.get('UseVariantSizes'),size)
     g.set('CandidateOffset',g.pure(MATH,'RandomIntegerFromStream',Max=g.op('Max',length(g,g.get('SpawnPoints')),1),Stream=g.get('RandomStream')))
     def point(actor,index):

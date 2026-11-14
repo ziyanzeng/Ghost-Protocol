@@ -1,4 +1,10 @@
 #include "GroupBEditor.h"
+#include "AnimGraphNode_Base.h"
+#include "AnimGraphNode_AssetPlayerBase.h"
+#include "Animation/BlendSpace1D.h"
+#include "Animation/AnimSequence.h"
+#include "Engine/SkeletalMesh.h"
+#include "Engine/SkeletalMeshSocket.h"
 #include "K2Node_AddDelegate.h"
 #include "ContentBrowserModule.h"
 #include "IContentBrowserSingleton.h"
@@ -126,6 +132,21 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
  for(auto Node:G->Nodes)if(auto BN=Cast<UBehaviorTreeGraphNode>(Node)){if(auto XY=Pos.Find(BN->NodeInstance)){BN->NodePosX=XY->X;BN->NodePosY=XY->Y;}}
  TArray<UObject*> GraphObjects;GetObjectsWithOuter(G,GraphObjects,EGetObjectsFlags::IncludeNestedObjects);for(auto Obj:GraphObjects){if(auto Node=Cast<UAIGraphNode>(Obj)){if(Node->NodeInstance){Node->NodeInstance->ClearFlags(RF_Transient);Node->NodeInstance->SetFlags(RF_Transactional);if(Node->NodeInstance->GetOuter()!=Tree)Node->NodeInstance->Rename(nullptr,Tree,REN_DontCreateRedirectors|REN_NonTransactional);}Node->UpdateNodeClassData();}}
  G->UpdateAsset();Tree->MarkPackageDirty();return TEXT("{}");
+ }else if(A==TEXT("robot_sockets")){
+ auto Mesh=LoadObject<USkeletalMesh>(nullptr,*Path);if(!Mesh)return Fail(TEXT("Mesh missing"));
+ Mesh->GetMeshOnlySocketList().RemoveAll([](const USkeletalMeshSocket* Socket){return !Socket||Socket->SocketName.IsNone();});
+ for(auto Value:O->GetArrayField(TEXT("sockets"))){auto Spec=Value->AsObject();auto Name=FName(S(Spec,TEXT("name")));auto Socket=Mesh->FindSocket(Name);
+ if(!Socket){Socket=NewObject<USkeletalMeshSocket>(Mesh);Socket->SocketName=Name;Mesh->AddSocket(Socket);}Socket->BoneName=FName(S(Spec,TEXT("bone")));if(Spec->HasField(TEXT("props")))Props(Socket,Spec->GetObjectField(TEXT("props")));}
+ Mesh->RebuildSocketMap();Mesh->MarkPackageDirty();return TEXT("{}");
+ }else if(A==TEXT("blendspace")){
+ auto Pkg=CreatePackage(*Path);auto Blend=LoadObject<UBlendSpace1D>(nullptr,*Path);
+ if(!Blend){Blend=NewObject<UBlendSpace1D>(Pkg,FName(FPackageName::GetLongPackageAssetName(Path)),RF_Public|RF_Standalone);FAssetRegistryModule::AssetCreated(Blend);}
+ Blend->SetSkeleton(LoadObject<USkeleton>(nullptr,*S(O,TEXT("skeleton"))));
+ // Use reflected properties for the editor-only axis settings, then public sample APIs.
+ if(!Prop(Blend,TEXT("BlendParameters"),TEXT("(DisplayName=Speed,Min=0.0,Max=450.0,GridNum=6)")))return Fail(TEXT("Cannot configure blend axis"));
+ for(int32 I=Blend->GetNumberOfBlendSamples()-1;I>=0;--I)Blend->DeleteSample(I);
+ for(auto V:O->GetArrayField(TEXT("samples"))){auto Q=V->AsObject();auto Anim=LoadObject<UAnimSequence>(nullptr,*S(Q,TEXT("animation")));if(!Anim)return Fail(TEXT("Blend sample missing"));Blend->AddSample(Anim,FVector(N(Q,TEXT("speed")),0,0));}
+ Blend->ValidateSampleData();Blend->ResampleData();Blend->PostEditChange();Blend->MarkPackageDirty();return TEXT("{}");
  }else if(A==TEXT("view")){
  for(auto C:GEditor->GetLevelViewportClients())if(C&&C->IsPerspective()){C->SetViewLocation(FVector(N(O,TEXT("x"),-2500),N(O,TEXT("y"),-5400),N(O,TEXT("z"),3900)));C->SetViewRotation(FRotator(N(O,TEXT("pitch"),-34),N(O,TEXT("yaw"),48),0));C->SetRealtime(true);C->EngineShowFlags.SetNavigation(O->HasField(TEXT("nav"))&&O->GetBoolField(TEXT("nav")));C->Invalidate(true,true);}GEditor->RedrawLevelEditingViewports(true);if(auto W=FGlobalTabmanager::Get()->GetRootWindow())W->BringToFront(true);return TEXT("{}");
  }else if(A==TEXT("nav")){
@@ -166,6 +187,10 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
   TArray<TSharedPtr<FJsonValue>> Descs;
   for(auto V:O->GetArrayField(TEXT("nodes"))){auto Q=V->AsObject();auto K=S(Q,TEXT("kind"));UEdGraphNode* X=nullptr;
    if(K==TEXT("call")||K==TEXT("parent")){auto FClass=Cl(S(Q,TEXT("class")));if(!FClass)FClass=B->SkeletonGeneratedClass;auto Fn=FClass?FClass->FindFunctionByName(FName(S(Q,TEXT("function")))):nullptr;if(!Fn)return Fail(TEXT("Function missing: ")+S(Q,TEXT("function")));UK2Node_CallFunction* C=K==TEXT("parent")?static_cast<UK2Node_CallFunction*>(NewObject<UK2Node_CallParentFunction>(G)):(Fn->HasMetaData(TEXT("ArrayParm"))?static_cast<UK2Node_CallFunction*>(NewObject<UK2Node_CallArrayFunction>(G)):NewObject<UK2Node_CallFunction>(G));C->SetFromFunction(Fn);X=C;
+   }else if(K==TEXT("anim")){
+    auto Type=Cl(S(Q,TEXT("class")));if(!Type||!Type->IsChildOf(UAnimGraphNode_Base::StaticClass()))return Fail(TEXT("Invalid animation node class"));
+    auto C=NewObject<UAnimGraphNode_Base>(G,Type);if(Q->HasField(TEXT("props")))Props(C,Q->GetObjectField(TEXT("props")));
+    if(auto Player=Cast<UAnimGraphNode_AssetPlayerBase>(C))if(Q->HasField(TEXT("asset")))Player->SetAnimationAsset(LoadObject<UAnimationAsset>(nullptr,*S(Q,TEXT("asset"))));X=C;
    }else if(K==TEXT("macro")){auto C=NewObject<UK2Node_MacroInstance>(G);auto MB=LoadObject<UBlueprint>(nullptr,*S(Q,TEXT("asset"),TEXT("/Engine/EditorBlueprintResources/StandardMacros.StandardMacros")));UEdGraph* MG=nullptr;if(MB)for(auto M:MB->MacroGraphs)if(M->GetName()==S(Q,TEXT("name")))MG=M;if(!MG)return Fail(TEXT("Macro missing: ")+S(Q,TEXT("name")));C->SetMacroGraph(MG);X=C;
    }else if(K==TEXT("spawn")){X=NewObject<UK2Node_SpawnActorFromClass>(G);
    }else if(K==TEXT("add_delegate")){auto C=NewObject<UK2Node_AddDelegate>(G);auto Owner=Cl(S(Q,TEXT("class")));if(!Owner)Owner=B->SkeletonGeneratedClass;auto P=FindFProperty<FMulticastDelegateProperty>(Owner,FName(S(Q,TEXT("name"))));if(!P)return Fail(TEXT("Dispatcher missing"));C->SetFromProperty(P,Owner==B->SkeletonGeneratedClass,Owner);X=C;
@@ -185,10 +210,11 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
    }else if(K==TEXT("comment")){auto C=NewObject<UEdGraphNode_Comment>(G);C->NodeWidth=N(Q,TEXT("w"),1200);C->NodeHeight=N(Q,TEXT("h"),400);C->NodeComment=S(Q,TEXT("text"));X=C;
    }else return Fail(TEXT("Unknown node kind: ")+K);
    X->CreateNewGuid();X->NodePosX=N(Q,TEXT("x"));X->NodePosY=N(Q,TEXT("y"));G->AddNode(X,false,false);X->AllocateDefaultPins();X->PostPlacedNewNode();X->NodeComment=K==TEXT("comment")?S(Q,TEXT("text")):S(Q,TEXT("id"));
+   if(K==TEXT("anim")&&Q->HasField(TEXT("expose"))){auto C=CastChecked<UAnimGraphNode_Base>(X);for(auto PinValue:Q->GetArrayField(TEXT("expose")))for(int32 I=0;I<C->ShowPinForProperties.Num();I++)if(C->ShowPinForProperties[I].PropertyName.ToString()==PinValue->AsString())C->SetPinVisibility(true,I);C->ReconstructNode();}
    if(K==TEXT("custom")&&Q->HasField(TEXT("inputs"))){for(auto I:Q->GetArrayField(TEXT("inputs"))){auto Ii=I->AsObject();CastChecked<UK2Node_CustomEvent>(X)->CreateUserDefinedPin(FName(S(Ii,TEXT("name"))),PT(Ii),EGPD_Output);}}
    Nodes.Add(S(Q,TEXT("id")),X);auto D=Describe(X);D->SetStringField(TEXT("id"),S(Q,TEXT("id")));Descs.Add(MakeShared<FJsonValueObject>(D));
   }
-  auto Schema=GetDefault<UEdGraphSchema_K2>();TArray<TSharedPtr<FJsonValue>> Errors;
+  auto Schema=G->GetSchema();TArray<TSharedPtr<FJsonValue>> Errors;
   // Class/object defaults first so dependent node pins reconstruct before connections.
   for(auto V:O->GetArrayField(TEXT("nodes"))){auto Q=V->AsObject();auto X=Nodes[S(Q,TEXT("id"))];if(Q->HasField(TEXT("defaults")))for(auto& KV:Q->GetObjectField(TEXT("defaults"))->Values){auto P=X->FindPin(FName(KV.Key));if(!P){Errors.Add(MakeShared<FJsonValueString>(S(Q,TEXT("id"))+TEXT(" missing pin ")+KV.Key));continue;}auto Val=KV.Value->AsString();if(P->PinType.PinCategory==UEdGraphSchema_K2::PC_Object||P->PinType.PinCategory==UEdGraphSchema_K2::PC_Class)Schema->TrySetDefaultObject(*P,LoadObject<UObject>(nullptr,*Val));else Schema->TrySetDefaultValue(*P,Val);}}
   if(O->HasField(TEXT("links")))for(auto V:O->GetArrayField(TEXT("links"))){auto L=V->AsArray();auto From=Nodes.Find(L[0]->AsString());auto To=Nodes.Find(L[2]->AsString());auto P=From?(*From)->FindPin(FName(L[1]->AsString()),EGPD_Output):nullptr;if(!P&&From&&L[1]->AsString()==TEXT("$cast"))if(auto DC=Cast<UK2Node_DynamicCast>(*From))P=DC->GetCastResultPin();auto Q=To?(*To)->FindPin(FName(L[3]->AsString()),EGPD_Input):nullptr;if(!P||!Q||!Schema->TryCreateConnection(P,Q))Errors.Add(MakeShared<FJsonValueString>(FString::Join(TArray<FString>{L[0]->AsString(),L[1]->AsString(),L[2]->AsString(),L[3]->AsString()},TEXT(" -> "))));}

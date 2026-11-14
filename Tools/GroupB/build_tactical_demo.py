@@ -33,8 +33,8 @@ def observation_graphs():
     g.set('ObservationPoints',g.do(GAME,'GetAllActorsOfClass',ActorClass=cls(OBS)).out('OutActors'))
     g.do(ARRAY,'Array_Clear',TargetArray=g.get('ReservedPositions'));g.do(ARRAY,'Array_Clear',TargetArray=g.get('WaveKinds'))
     def prepare(a,i):
-        sp=g.cast(a,cls(OBS));kind=g.get('EnemyKind',sp,cls(OBS));g.set('SpawnRadius',34);g.set('SpawnHalfHeight',88);g.set('SelectedNav',g.get('StandardNav'))
-        for k,r,h in [(1,22.7,58.7),(2,68,176),(3,27.2,88)]:g.if_(eq(g,kind,k),lambda r=r,h=h:(g.set('SpawnRadius',r),g.set('SpawnHalfHeight',h)))
+        sp=g.cast(a,cls(OBS));kind=g.get('EnemyKind',sp,cls(OBS));g.set('SpawnRadius',34);g.set('SpawnHalfHeight',90);g.set('SelectedNav',g.get('StandardNav'))
+        for k,r,h in [(1,30,90),(2,44,90),(3,32,90)]:g.if_(eq(g,kind,k),lambda r=r,h=h:(g.set('SpawnRadius',r),g.set('SpawnHalfHeight',h)))
         g.if_(eq(g,kind,2),lambda:g.set('SelectedNav',g.get('TankNav')))
         v=g.call('ValidateCandidate',sp,cls(SP),Player=g.get('Player'),MinDistance=1000,Candidate=g.loc(sp),Radius=g.get('SpawnRadius'),HalfHeight=g.get('SpawnHalfHeight'),NavData=g.get('SelectedNav'))
         def valid():
@@ -121,7 +121,7 @@ def observation_map():
         if not state['requested']:unreal.SystemLibrary.execute_console_command(world,'RebuildNavigation');state['requested']=True;return
         if unreal.NavigationSystemV1.is_navigation_being_built_or_locked(world):return
         navs=unreal.GameplayStatics.get_all_actors_of_class(world,unreal.RecastNavMesh)
-        d.set_editor_property('StandardNav',next(n for n in navs if abs(n.get_editor_property('agent_radius')-34)<.1));d.set_editor_property('TankNav',next(n for n in navs if abs(n.get_editor_property('agent_radius')-68)<.1));d.set_editor_property('UseVariantSizes',True)
+        d.set_editor_property('StandardNav',next(n for n in navs if abs(n.get_editor_property('agent_radius')-34)<.1));d.set_editor_property('TankNav',next(n for n in navs if abs(n.get_editor_property('agent_radius')-44)<.1));d.set_editor_property('UseVariantSizes',True)
         ready.write_text(json.dumps({'saved':level.save_current_level(),'seconds':time.monotonic()-started}));unreal.unregister_slate_post_tick_callback(TACTICAL_NAV_HANDLE)
     global TACTICAL_NAV_HANDLE
     TACTICAL_NAV_HANDLE=unreal.register_slate_post_tick_callback(bake)
