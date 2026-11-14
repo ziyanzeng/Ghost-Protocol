@@ -1,0 +1,14 @@
+{
+  "launch": "-game /Game/GroupC/Testing/L_ShopTest; no GroupBEditor plugin enabled",
+  "visible_checks": {
+    "four_enemies_and_teammate_hud": true,
+    "enter_restarts_four_enemies_full_health_pistol_18_and_150_demo_tokens": true,
+    "i_disables_invulnerability_and_damage_is_visible": true,
+    "restart_restores_invulnerability": true,
+    "settings_x_y_both_0_1": true
+  },
+  "delivery_state": "Standalone game is left paused in Settings; Esc resumes.",
+  "runtime_errors": [],
+  "existing_environment_warning": "Engine BasicShapes/Cube references an absent InfiniteMatrix/M_EnemyRed material; this predates robot work.",
+  "scope": "Native app screenshot and keyboard checks by automation; not human balance approval."
+}

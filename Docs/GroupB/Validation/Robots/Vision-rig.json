@@ -1,0 +1,41 @@
+{
+  "model": "vision",
+  "height_m": 1.7999999523162842,
+  "bone_count": 89,
+  "vertices": 36213,
+  "unweighted": 0,
+  "max_influences": 4,
+  "cross_region_corrections": 5560,
+  "profile": {
+    "shoulder": [
+      0.205,
+      0.015,
+      1.47
+    ],
+    "elbow": [
+      0.335,
+      0.005,
+      1.2
+    ],
+    "wrist": [
+      0.45,
+      -0.012,
+      0.982
+    ],
+    "hip": [
+      0.105,
+      -0.018,
+      0.94
+    ],
+    "knee": [
+      0.17,
+      -0.018,
+      0.515
+    ],
+    "ankle": [
+      0.225,
+      0.015,
+      0.105
+    ]
+  }
+}

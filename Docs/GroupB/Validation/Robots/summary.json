@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "checks": 158,
+  "suites": [
+    {
+      "report": "robots-checks.json",
+      "passed": true,
+      "checks": 55
+    },
+    {
+      "report": "tactical-checks.json",
+      "passed": true,
+      "checks": 30
+    },
+    {
+      "report": "shop-input-checks.json",
+      "passed": true,
+      "checks": 13
+    },
+    {
+      "report": "weapons-checks.json",
+      "passed": true,
+      "checks": 21
+    },
+    {
+      "report": "recoil-checks.json",
+      "passed": true,
+      "checks": 25
+    },
+    {
+      "report": "robot-stress-checks.json",
+      "passed": true,
+      "checks": 6
+    },
+    {
+      "report": "robot-clearance-checks.json",
+      "passed": true,
+      "checks": 8
+    }
+  ],
+  "engine": "UE 5.8.2 / macOS",
+  "basis": "Full six-suite regression plus separately executed native clearance suite; final asset compilation audited separately."
+}

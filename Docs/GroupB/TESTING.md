@@ -1,6 +1,10 @@
 # Acceptance and Balance Records
 
-## Current main: Enemy Behavior and Gun Feel
+## Current feature branch: Robot Enemies
+
+`featur/enemies` uses four independently bound robots at a common 180 cm reference height. Current tests and explicit visual/performance limits are in [Validation/Robots](Validation/Robots/README.md); rebuild instructions are in [RobotEnemies.md](RobotEnemies.md). `run_robot_regression.py` runs fresh PIE worlds for robot, tactical, shop, weapon, recoil and Tank stress checks. Legacy cube dimensions in earlier reports are historical.
+
+## Previous main: Enemy Behavior and Gun Feel
 
 Current controls, tunables and reproducible checks: [COMBAT_REVISION.md](COMBAT_REVISION.md). Latest evidence: [Validation/CombatRevision](Validation/CombatRevision/README.md). Automated logic/trajectory checks and default-paced automated aim are separate from human feel/balance acceptance.
 

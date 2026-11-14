@@ -31,3 +31,5 @@ The template projectile Character-only damage path now also accepts a riot shiel
 - `run_tactical_checks.py`: real PIE checks, including physical player projectiles against the shield/body, dodges, reaction decisions and movement, rewards, shop and restart.
 
 The optional GroupBEditor plugin is an editor authoring/test aid only; saved gameplay does not depend on it. Visual behavior and combat balance still require the user's playtest feedback.
+
+Robot model/animation integration and rebuilding: [RobotEnemies.md](RobotEnemies.md).

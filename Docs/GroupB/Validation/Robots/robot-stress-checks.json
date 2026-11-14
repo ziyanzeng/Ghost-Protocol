@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "duration_seconds": 9.20219795871526,
+  "checks": [
+    {
+      "test": "forty Titan robots commit together with matching navigation data",
+      "passed": true,
+      "spawn_ms": 36.296624690294266
+    },
+    {
+      "test": "all Tank spawn capsules have pairwise clearance",
+      "passed": true
+    },
+    {
+      "test": "forty Tanks preserve animation and live registry",
+      "passed": true,
+      "mean_frame_ms": 16.791714347556045,
+      "max_frame_ms": 44.44504156708717,
+      "samples": 478,
+      "renderer": "Mac Unreal Editor offscreen, not packaged benchmark"
+    },
+    {
+      "test": "Tank navigation has no persistent failure or floor penetration",
+      "passed": true
+    },
+    {
+      "test": "Tank movement uses navigation and actually advances",
+      "passed": true
+    },
+    {
+      "test": "stress reset removes every Tank and helper actor",
+      "passed": true
+    }
+  ]
+}

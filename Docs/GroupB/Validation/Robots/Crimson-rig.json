@@ -1,0 +1,41 @@
+{
+  "model": "crimson",
+  "height_m": 1.8000000715255737,
+  "bone_count": 89,
+  "vertices": 29922,
+  "unweighted": 0,
+  "max_influences": 4,
+  "cross_region_corrections": 6848,
+  "profile": {
+    "shoulder": [
+      0.212,
+      0.015,
+      1.47
+    ],
+    "elbow": [
+      0.34,
+      0.005,
+      1.2
+    ],
+    "wrist": [
+      0.453,
+      -0.012,
+      0.982
+    ],
+    "hip": [
+      0.105,
+      -0.018,
+      0.94
+    ],
+    "knee": [
+      0.17,
+      -0.018,
+      0.515
+    ],
+    "ankle": [
+      0.225,
+      0.015,
+      0.105
+    ]
+  }
+}

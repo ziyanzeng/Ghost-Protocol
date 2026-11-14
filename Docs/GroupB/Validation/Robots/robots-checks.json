@@ -1,0 +1,320 @@
+{
+  "passed": true,
+  "duration_seconds": 44.93709799926728,
+  "checks": [
+    {
+      "test": "teammate map starts one of each robot without waves",
+      "passed": true
+    },
+    {
+      "test": "Cap has a distinct 180cm mesh and correct capsule",
+      "passed": true
+    },
+    {
+      "test": "Cap gun barrel matches saved aim or movement direction",
+      "passed": true
+    },
+    {
+      "test": "Cap uses animation Blueprint and all attachment sockets",
+      "passed": true
+    },
+    {
+      "test": "Cap RobotAttackFeedback preserves head height",
+      "passed": true,
+      "height_range": [
+        163.17997788312886,
+        163.20590602760225
+      ]
+    },
+    {
+      "test": "Cap RobotHurtFeedback preserves head height",
+      "passed": true,
+      "height_range": [
+        160.00530404398734,
+        163.14969463818534
+      ]
+    },
+    {
+      "test": "Cap actual projectile HeadHit",
+      "passed": true,
+      "health": 250.0,
+      "target": "<Struct 'Vector' (0x4150446a0) {x: 4506.688062, y: 804.034186, z: 175.287909}>"
+    },
+    {
+      "test": "Cap actual projectile TorsoHit",
+      "passed": true,
+      "health": 275.0,
+      "target": "<Struct 'Vector' (0x4150451e0) {x: 4500.414504, y: 804.737709, z: 125.898299}>"
+    },
+    {
+      "test": "Cap actual projectile CalfLHit",
+      "passed": true,
+      "health": 285.0,
+      "target": "<Struct 'Vector' (0x415047670) {x: 4484.373489, y: 787.244489, z: 31.125044}>"
+    },
+    {
+      "test": "Cap crouch lowers bone-driven head query",
+      "passed": true,
+      "before": 163.66726676646306,
+      "after": 128.51065071649018
+    },
+    {
+      "test": "Cap death removes collision and pays once",
+      "passed": true,
+      "balance_before": 150,
+      "balance_after": 160,
+      "deaths_before": 0,
+      "deaths_after": 1,
+      "dead": true,
+      "collision": false
+    },
+    {
+      "test": "Cap death plays authored sequence",
+      "passed": true
+    },
+    {
+      "test": "Cap corpse is cleaned up",
+      "passed": true
+    },
+    {
+      "test": "Crimson has a distinct 180cm mesh and correct capsule",
+      "passed": true
+    },
+    {
+      "test": "Crimson gun barrel matches saved aim or movement direction",
+      "passed": true
+    },
+    {
+      "test": "Crimson uses animation Blueprint and all attachment sockets",
+      "passed": true
+    },
+    {
+      "test": "Crimson RobotAttackFeedback preserves head height",
+      "passed": true,
+      "height_range": [
+        163.22993310426614,
+        163.2807108958094
+      ]
+    },
+    {
+      "test": "Crimson RobotHurtFeedback preserves head height",
+      "passed": true,
+      "height_range": [
+        160.826895954959,
+        163.2951998607049
+      ]
+    },
+    {
+      "test": "Crimson actual projectile HeadHit",
+      "passed": true,
+      "health": 250.0,
+      "target": "<Struct 'Vector' (0x4150466d0) {x: 4441.128365, y: 866.193790, z: 175.473592}>"
+    },
+    {
+      "test": "Crimson actual projectile TorsoHit",
+      "passed": true,
+      "health": 275.0,
+      "target": "<Struct 'Vector' (0x415047c10) {x: 4446.826167, y: 866.711120, z: 125.792395}>"
+    },
+    {
+      "test": "Crimson actual projectile CalfLHit",
+      "passed": true,
+      "health": 285.0,
+      "target": "<Struct 'Vector' (0x415046590) {x: 4447.896086, y: 890.778522, z: 31.251596}>"
+    },
+    {
+      "test": "Crimson crouch lowers bone-driven head query",
+      "passed": true,
+      "before": 164.73592817579788,
+      "after": 128.5089339856041
+    },
+    {
+      "test": "Crimson death removes collision and pays once",
+      "passed": true,
+      "balance_before": 150,
+      "balance_after": 165,
+      "deaths_before": 0,
+      "deaths_after": 1,
+      "dead": true,
+      "collision": false
+    },
+    {
+      "test": "Crimson death plays authored sequence",
+      "passed": true
+    },
+    {
+      "test": "Crimson corpse is cleaned up",
+      "passed": true
+    },
+    {
+      "test": "Titan has a distinct 180cm mesh and correct capsule",
+      "passed": true
+    },
+    {
+      "test": "Titan gun barrel matches saved aim or movement direction",
+      "passed": true
+    },
+    {
+      "test": "Titan uses animation Blueprint and all attachment sockets",
+      "passed": true
+    },
+    {
+      "test": "Titan RobotAttackFeedback preserves head height",
+      "passed": true,
+      "height_range": [
+        163.16117902160568,
+        163.20511268755473
+      ]
+    },
+    {
+      "test": "Titan RobotHurtFeedback preserves head height",
+      "passed": true,
+      "height_range": [
+        160.90301572700457,
+        163.37154105140652
+      ]
+    },
+    {
+      "test": "Titan actual projectile HeadHit",
+      "passed": true,
+      "health": 250.0,
+      "target": "<Struct 'Vector' (0x415045190) {x: 4502.934088, y: 768.165770, z: 175.357434}>"
+    },
+    {
+      "test": "Titan actual projectile TorsoHit",
+      "passed": true,
+      "health": 275.0,
+      "target": "<Struct 'Vector' (0x415044b50) {x: 4497.386208, y: 765.548913, z: 125.783543}>"
+    },
+    {
+      "test": "Titan actual projectile CalfLHit",
+      "passed": true,
+      "health": 285.0,
+      "target": "<Struct 'Vector' (0x415044a60) {x: 4506.458964, y: 741.339336, z: 31.379052}>"
+    },
+    {
+      "test": "Titan crouch lowers bone-driven head query",
+      "passed": true,
+      "before": 164.55939691173052,
+      "after": 128.53155234301107
+    },
+    {
+      "test": "Titan death removes collision and pays once",
+      "passed": true,
+      "balance_before": 150,
+      "balance_after": 180,
+      "deaths_before": 0,
+      "deaths_after": 1,
+      "dead": true,
+      "collision": false
+    },
+    {
+      "test": "Titan death plays authored sequence",
+      "passed": true
+    },
+    {
+      "test": "Titan corpse is cleaned up",
+      "passed": true
+    },
+    {
+      "test": "Vision has a distinct 180cm mesh and correct capsule",
+      "passed": true
+    },
+    {
+      "test": "Vision gun barrel matches saved aim or movement direction",
+      "passed": true
+    },
+    {
+      "test": "Vision uses animation Blueprint and all attachment sockets",
+      "passed": true
+    },
+    {
+      "test": "Vision RobotAttackFeedback preserves head height",
+      "passed": true,
+      "height_range": [
+        163.27496421807456,
+        163.30613869429595
+      ]
+    },
+    {
+      "test": "Vision RobotHurtFeedback preserves head height",
+      "passed": true,
+      "height_range": [
+        160.05959524009634,
+        163.25676114857112
+      ]
+    },
+    {
+      "test": "Vision actual projectile HeadHit",
+      "passed": true,
+      "health": 250.0,
+      "target": "<Struct 'Vector' (0x4150450f0) {x: 4506.727049, y: 804.028084, z: 175.391908}>"
+    },
+    {
+      "test": "Vision actual projectile TorsoHit",
+      "passed": true,
+      "health": 275.0,
+      "target": "<Struct 'Vector' (0x415045be0) {x: 4500.535954, y: 804.510789, z: 126.051740}>"
+    },
+    {
+      "test": "Vision actual projectile CalfLHit",
+      "passed": true,
+      "health": 285.0,
+      "target": "<Struct 'Vector' (0x415046b30) {x: 4484.917440, y: 788.161316, z: 31.246864}>"
+    },
+    {
+      "test": "Vision crouch lowers bone-driven head query",
+      "passed": true,
+      "before": 163.74722974326937,
+      "after": 128.50769259412124
+    },
+    {
+      "test": "Vision death removes collision and pays once",
+      "passed": true,
+      "balance_before": 150,
+      "balance_after": 170,
+      "deaths_before": 0,
+      "deaths_after": 1,
+      "dead": true,
+      "collision": false
+    },
+    {
+      "test": "Vision death plays authored sequence",
+      "passed": true
+    },
+    {
+      "test": "Vision corpse is cleaned up",
+      "passed": true
+    },
+    {
+      "test": "native crouch reduces movement capsule",
+      "passed": true
+    },
+    {
+      "test": "native uncrouch restores common 180cm capsule",
+      "passed": true
+    },
+    {
+      "test": "40-robot wave commits the entire budget in one game frame",
+      "passed": true,
+      "count": 40,
+      "age_spread": 0.0
+    },
+    {
+      "test": "40 animated robots retain valid animation instances and counts",
+      "passed": true,
+      "mean_frame_ms": 17.768485310534945,
+      "max_frame_ms": 31.10162541270256,
+      "samples": 451,
+      "renderer": "Unreal Editor offscreen, Mac; not packaged benchmark"
+    },
+    {
+      "test": "reset cleans 40 robots without awarding currency",
+      "passed": true
+    },
+    {
+      "test": "observation restart restores four robots and god mode",
+      "passed": true
+    }
+  ]
+}
