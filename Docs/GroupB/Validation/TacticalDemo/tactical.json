@@ -1,0 +1,138 @@
+{
+  "passed": true,
+  "duration_seconds": 20.734829374589026,
+  "checks": [
+    {
+      "test": "exactly one of each role; no pending wave budget",
+      "passed": true
+    },
+    {
+      "test": "teammate HUD and observation title active",
+      "passed": true
+    },
+    {
+      "test": "demo starts invulnerable with one pistol and 150 test tokens",
+      "passed": true
+    },
+    {
+      "test": "I can disable observation invulnerability",
+      "passed": true
+    },
+    {
+      "test": "Basic fires rifle bursts",
+      "passed": true,
+      "shots": 18
+    },
+    {
+      "test": "Fast moves behind the original player heading",
+      "passed": true,
+      "location": "<Struct 'Vector' (0x3b6a789c0) {x: 4130.691170, y: -485.180851, z: 60.849998}>",
+      "state": "AIM TRACKING"
+    },
+    {
+      "test": "Sniper remains elevated and fires from the high point",
+      "passed": true,
+      "shots": 3,
+      "state": "HOLD HIGH POINT"
+    },
+    {
+      "test": "four-role demo does not advance waves or add enemies",
+      "passed": true
+    },
+    {
+      "test": "Tank normal speed matches Basic",
+      "passed": true
+    },
+    {
+      "test": "visible player deploys separate 150 HP shield and slows Tank",
+      "passed": true
+    },
+    {
+      "test": "real front projectile damages shield only",
+      "passed": true,
+      "shield": 125.0,
+      "body": 300.0
+    },
+    {
+      "test": "real rear projectile bypasses shield and damages Tank body",
+      "passed": true,
+      "shield": 125.0,
+      "body": 275.0
+    },
+    {
+      "test": "shield breaks without killing Tank",
+      "passed": true
+    },
+    {
+      "test": "Tank death removes shield and goal collision immediately",
+      "passed": true
+    },
+    {
+      "test": "Fast chooses knife without contact damage",
+      "passed": true
+    },
+    {
+      "test": "knife misses dodge and remains in recovery",
+      "passed": true
+    },
+    {
+      "test": "Fast switches to pistol outside point blank",
+      "passed": true,
+      "state": 3
+    },
+    {
+      "test": "sniper lock vector remains unchanged while player dodges",
+      "passed": true
+    },
+    {
+      "test": "locked sniper shot misses lateral dodge",
+      "passed": true
+    },
+    {
+      "test": "hurt cover policy finds reachable occluded waypoint",
+      "passed": true,
+      "reaction": "SEEK COVER",
+      "goal": "<Struct 'Vector' (0xb49f9687690) {x: 1850.000000, y: 910.000000, z: 10.000000}>"
+    },
+    {
+      "test": "cover decision results in actual movement",
+      "passed": true
+    },
+    {
+      "test": "hurt return-fire policy interrupts cover move",
+      "passed": true
+    },
+    {
+      "test": "four deaths pay each reward once and do not respawn",
+      "passed": true
+    },
+    {
+      "test": "all helper actors cleaned after four deaths",
+      "passed": true
+    },
+    {
+      "test": "Enter restores exactly four roles, fresh wallet, one pistol and invulnerability",
+      "passed": true
+    },
+    {
+      "test": "E opens teammate shop in observation mode",
+      "passed": true
+    },
+    {
+      "test": "demo tokens buy and equip rifle through shop transaction",
+      "passed": true
+    },
+    {
+      "test": "shop blocks firing newly purchased rifle",
+      "passed": true
+    },
+    {
+      "test": "shop to Settings resumes correct cursor/look ownership",
+      "passed": true
+    },
+    {
+      "test": "player death stops every tactical attacker and clears shields/goals",
+      "passed": true
+    }
+  ]
+}

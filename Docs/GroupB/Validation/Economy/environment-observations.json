@@ -1,0 +1,13 @@
+{
+  "blueprint_runtime_errors": {
+    "authoring": 0,
+    "cold_editor": 0,
+    "ui_editor": 0
+  },
+  "editor_shutdown_issue": "Editor closes after completed tests reached native Slate/ICU teardown crashes. No gameplay assertion or Blueprint runtime error observed; root cause not established.",
+  "standalone_window_close_issue": "Native window close reached FSceneViewport::Destroy assertion in SlateRHIRenderer. Engine console quit is being checked.",
+  "preexisting_engine_asset_reference": "Local /Engine/BasicShapes/Cube references missing /Game/InfiniteMatrix/Materials/M_EnemyRed; game uses fallback/component materials. Engine installation was not edited.",
+  "standalone_console_quit": "Native console quit completed LogExit: Exiting and Log file closed without crash. Prefer this over the window close button on this Mac.",
+  "standalone_blueprint_runtime_errors": 0,
+  "standalone_final_exit": true
+}

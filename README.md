@@ -4,11 +4,12 @@ Unreal Engine 5.8 project. Download binary assets with `git lfs pull` before ope
 
 The original First Person template remains the default map.
 
-## Group B enemy / wave lab
+## Integrated combat and economy demo
 
-Open `/Game/GroupB/Testing/L_GroupB_AITest` and press Play. On macOS, `Play-Enemy-Lab.command` opens the lab directly.
+Open `/Game/GroupB/Testing/L_GroupB_CombatRing` and press Play. On macOS, `Play-Enemy-Lab.command` opens this map directly. Start with a pistol, earn tokens from kills, and press **E** within 3 m of the terminal to buy a rifle for **150**. **Q** switches weapons, **Shift** dashes, **Enter** restarts with zero tokens and a pistol.
 
 - [Controls, Blueprint assets and cross-group interfaces](Docs/GroupB/README.md)
+- [Combat, economy and restart integration](Docs/GroupB/ECONOMY_INTEGRATION.md)
 - [TDD coverage, regression tests and human acceptance checklist](Docs/GroupB/TESTING.md)
 
-Branch: `featur/enemies`.
+Integrated on `main` through PR #1 (enemies) and PR #2 (economy). The old `/Game/GroupB/Testing/L_GroupB_AITest` remains available for isolated AI debugging.

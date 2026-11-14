@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "duration_seconds": 4.326504709199071,
+  "checks": [
+    {
+      "test": "shop test starts its configured combat mode",
+      "passed": true,
+      "alive": 4,
+      "failure": ""
+    },
+    {
+      "test": "new HUD created with current weapon and currency",
+      "passed": true,
+      "weapon": "PISTOL  |  18 / 18",
+      "tokens": "0 tokens"
+    },
+    {
+      "test": "E opens actual shop widget",
+      "passed": true
+    },
+    {
+      "test": "rifle button disabled at 149",
+      "passed": true,
+      "balance": 149
+    },
+    {
+      "test": "UI purchase grants/equips rifle and spends 150",
+      "passed": true,
+      "balance": 0
+    },
+    {
+      "test": "owned item button disabled",
+      "passed": true,
+      "label": "OWNED"
+    },
+    {
+      "test": "newly purchased weapon cannot shoot through shop UI",
+      "passed": true
+    },
+    {
+      "test": "opening shop stops an already held automatic trigger",
+      "passed": true,
+      "shots_during_menu": 0
+    },
+    {
+      "test": "closing settings restores usable open shop input",
+      "passed": true,
+      "shop_visible": false,
+      "cursor": false,
+      "look_ignored": false
+    },
+    {
+      "test": "settings and shop are mutually exclusive and restore look input",
+      "passed": true
+    },
+    {
+      "test": "fresh trigger works after returning to gameplay",
+      "passed": true
+    },
+    {
+      "test": "death closes shop and stops run",
+      "passed": true
+    },
+    {
+      "test": "Enter restarts into the shop test controller with its configured initial wallet",
+      "passed": true
+    }
+  ]
+}

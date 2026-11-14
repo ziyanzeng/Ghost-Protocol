@@ -6,6 +6,9 @@
   "Description": "Editor-only graph authoring; generated gameplay assets have no dependency on this module.",
   "CanContainContent": false,
   "EnabledByDefault": false,
+  "Plugins": [
+    { "Name": "EnhancedInput", "Enabled": true }
+  ],
   "Modules": [
     {
       "Name": "GroupBEditor",

@@ -1,0 +1,119 @@
+{
+  "passed": true,
+  "duration_seconds": 4.992752958089113,
+  "checks": [
+    {
+      "test": "fresh run has zero tokens and pistol only",
+      "passed": true
+    },
+    {
+      "test": "E terminal uses Group C PlayerState",
+      "passed": true
+    },
+    {
+      "test": "debug F7 currency input is disabled",
+      "passed": true
+    },
+    {
+      "test": "149 tokens cannot buy a 150-token rifle",
+      "passed": true
+    },
+    {
+      "test": "150 tokens buys and equips one real rifle",
+      "passed": true
+    },
+    {
+      "test": "repeat purchase neither charges nor duplicates",
+      "passed": true
+    },
+    {
+      "test": "purchased rifle switches back to pistol",
+      "passed": true
+    },
+    {
+      "test": "restart after purchase clears wallet inventory and ownership",
+      "passed": true
+    },
+    {
+      "test": "remote purchase denied",
+      "passed": true
+    },
+    {
+      "test": "wall blocks nearby terminal interaction",
+      "passed": true
+    },
+    {
+      "test": "weapon grant failure refunds without ownership",
+      "passed": true,
+      "result": "<E_PurchaseResult.COULD_NOT_GIVE_ITEM: 3>"
+    },
+    {
+      "test": "unknown catalogue row cannot charge",
+      "passed": true
+    },
+    {
+      "test": "negative cost rejected",
+      "passed": true
+    },
+    {
+      "test": "variant 0 awards once",
+      "passed": true,
+      "balance": 10
+    },
+    {
+      "test": "variant 1 awards once",
+      "passed": true,
+      "balance": 25
+    },
+    {
+      "test": "variant 2 awards once",
+      "passed": true,
+      "balance": 55
+    },
+    {
+      "test": "variant 3 awards once",
+      "passed": true,
+      "balance": 75
+    },
+    {
+      "test": "stale run reward ignored",
+      "passed": true
+    },
+    {
+      "test": "null killer earns no currency",
+      "passed": true
+    },
+    {
+      "test": "non-player killer earns no currency",
+      "passed": true
+    },
+    {
+      "test": "unexpected actor destruction earns no currency",
+      "passed": true
+    },
+    {
+      "test": "reset cleanup never emits rewards",
+      "passed": true
+    },
+    {
+      "test": "new run resets wallet and deduplication ledger",
+      "passed": true
+    },
+    {
+      "test": "new run accepts reused enemy ID",
+      "passed": true
+    },
+    {
+      "test": "death stops purchases and reward settlement",
+      "passed": true
+    },
+    {
+      "test": "late reward after death ignored",
+      "passed": true
+    },
+    {
+      "test": "death then Enter restores fresh full-health run",
+      "passed": true
+    }
+  ]
+}

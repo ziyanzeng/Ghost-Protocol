@@ -6,12 +6,14 @@ Demo map: `/Game/GroupB/Testing/L_GroupB_CombatRing`. Open the project in UE 5.8
 |---|---|
 | WASD / Mouse / Space | Move, look, jump |
 | LMB | Fire real projectiles using the Shooter template |
-| Q | Switch between pistol and rifle |
+| Q | Switch between owned pistol and rifle |
+| R / B / Esc | Timed reload / rifle fire mode / paused mouse settings |
+| E | Buy the rifle for 150 tokens within 3 m of the terminal with clear line of sight |
 | Left Shift | Horizontal dash at 1800 cm/s; recharge after 2 seconds once both uses are spent |
 | I | Test invulnerability, off by default |
 | Enter | Clear and reload the current demo map; available after death |
 
-The player receives a pistol and rifle at startup, with the pistol equipped. Michael's 500 HP, weapon parameters and automatic empty-magazine refill are retained; this is not a production purchase or reload system. The ring does not expose the old lab's debug hitscan gun or gate controls.
+Current main starts with a pistol and 0 tokens. Earn tokens from kills and buy the rifle at the terminal; see [economy integration](ECONOMY_INTEGRATION.md). Player health remains 500 HP. Pistol/rifle magazines are 18/40; both reload in 2 seconds. See [combat revision](COMBAT_REVISION.md) for body damage, modes, recoil and sensitivity settings. The ring does not expose the old lab's debug hitscan gun or gate controls.
 
 ## Map and Waves
 
@@ -19,7 +21,7 @@ The playable area has an outer diameter of approximately 100 m and a central obs
 
 Sixteen spawn points are distributed evenly at a radius of 44 m and use the existing distance, collision and complete NavMesh path checks. The map has one Director with AutoStart disabled; the initialized, possessed player starts it once.
 
-Settings remain 5 enemies in wave 1, +3 per wave, 20 simultaneous enemies, a 0.75-second spawn interval, 10-second breaks and the existing composition rules. Enemy attributes have not been rebalanced for the integrated weapons. The UI retains Shooter health/ammo and adds wave, alive, pending, break and test status.
+Each wave now commits simultaneously: 5 enemies in wave 1, +3 per wave, capped at 40 from wave 13 onward. Breaks remain 10 seconds; existing weighted composition and attribute scaling remain. The UI retains Shooter health/ammo and adds wave, alive, pending, break and test status.
 
 ## Integration Boundaries
 
@@ -33,6 +35,8 @@ Settings remain 5 enemies in wave 1, +3 per wave, 20 simultaneous enemies, a 0.7
 Restart calls ResetRun and reloads this map, destroying the previous world's player, enemies, weapons, projectiles and UI. RunId identifies runs within a world and starts at 1 after a map reload. The demo does not persist economy state across worlds.
 
 ## Validation Entry Points
+
+The `Validation/CombatRing/` results below are historical evidence for the A+B two-weapon version. Current enemy/gun revision results are in `Validation/CombatRevision/`; `Validation/Economy/` records the previous economy baseline.
 
 `Tools/GroupB/run_combat_checks.py` validates weapon projectiles, input, enemy attacks, navigation, waves and restart in real PIE. Enable Python, EditorScriptingUtilities and the optional GroupBEditor test tools; gameplay does not depend on them. Checks do not modify content assets or run gate cases.
 

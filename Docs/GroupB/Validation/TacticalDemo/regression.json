@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "suites": [
+    {
+      "suite": "revision",
+      "passed": true,
+      "checks": 48,
+      "report": "revision-checks.json"
+    },
+    {
+      "suite": "hitzones",
+      "passed": true,
+      "checks": 20,
+      "report": "hitzones-checks.json"
+    },
+    {
+      "suite": "combat",
+      "passed": true,
+      "checks": 40,
+      "report": "combat-checks.json"
+    },
+    {
+      "suite": "economy",
+      "passed": true,
+      "checks": 27,
+      "report": "economy-checks.json"
+    },
+    {
+      "suite": "weapons",
+      "passed": true,
+      "checks": 21,
+      "report": "weapons-checks.json"
+    },
+    {
+      "suite": "recoil",
+      "passed": true,
+      "checks": 25,
+      "report": "recoil-checks.json"
+    },
+    {
+      "suite": "shop-input",
+      "passed": true,
+      "checks": 13,
+      "report": "shop-input-checks.json"
+    }
+  ],
+  "seconds": 172.90459241624922,
+  "targeted_rerun": "Recoil fixture now reads current SensitivityY instead of the obsolete 0.5 default; affected 25-check suite rerun passed."
+}

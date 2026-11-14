@@ -1,6 +1,22 @@
 # Acceptance and Balance Records
 
-## Current Integration: Shooter and the 100 m Ring
+## Current main: Enemy Behavior and Gun Feel
+
+Current controls, tunables and reproducible checks: [COMBAT_REVISION.md](COMBAT_REVISION.md). Latest evidence: [Validation/CombatRevision](Validation/CombatRevision/README.md). Automated logic/trajectory checks and default-paced automated aim are separate from human feel/balance acceptance.
+
+## Previous Baseline: Combat and Economy Loop
+
+Controls and interfaces are in [ECONOMY_INTEGRATION.md](ECONOMY_INTEGRATION.md); historical evidence is in `Validation/Economy/`. Existing waves, weapons, Dash and ring navigation are retained. Economy adds kill rewards, the 150-token rifle terminal, balance/purchase feedback and reset to zero.
+
+- Economy: 27/27, covering 149/150 boundaries, duplicate purchases, actual equipment, refunds, distance/occlusion, four rewards, duplicate/stale/invalid killers, death and restart.
+- Combat: 40/40, adding pistol-only startup, two-weapon regression after an E purchase, and ten-wave reward reconciliation.
+- Ten waves: 185 deaths and 2735 total rewards, matching balance and deduplication records. This test accelerates waves and directly applies test damage.
+- Fresh-start compilation: 63 Blueprints, 0 errors and 0 warnings.
+- Default-paced three-wave, UI interaction and standalone launch results are in this validation archive. Automated results do not replace human balance acceptance.
+
+The first combat regression found that the terminal visual blocked projectiles. Correcting BodyInstance collision, disabling terminal collision at runtime and moving the terminal beside spawn resolved the failure; combat regression then passed.
+
+## Historical Baseline: Shooter and the 100 m Ring
 
 See [COMBAT_RING.md](COMBAT_RING.md) for entry points and controls. These independent checks use the real Shooter player, pistol/rifle projectiles and static ring map, with no gate cases. Results are in `Validation/CombatRing/`; old lab reports remain as historical baselines.
 
@@ -41,7 +57,7 @@ This entry point enables only built-in engine tools, without GroupBEditor. Resul
 
 In normal PIE, press **F5** to run the map's `FT_DeathAndReset` independently. Success stops the run; press **R** to restart. This Blueprint binds the actual `OnEnemyDied` dispatcher and checks received counts and Run/Enemy/Kind payloads, not just the Director's internal count.
 
-## Human Play Checklist
+## Human Play Checklist (Old AI Lab)
 
 These items require a person to play and verify them. Automated results do not check these boxes.
 
@@ -55,10 +71,10 @@ These items require a person to play and verify them. Automated results do not c
 
 ## Production Cross-Group Integration Checklist
 
-- [ ] A: Production weapons damage all four enemy types through Apply Damage; the production player receives melee/hitscan damage with correct Visibility collision.
+- [x] A: Shooter weapons damage all four enemy types through Apply Damage; the player receives melee/hitscan damage with correct Visibility collision (automated regression).
 - [ ] A: Attack, hurt and death feedback trigger the correct animation/audio without duplicate damage.
-- [ ] C: One lethal hit awards once; repeated same-frame damage, corpse destruction and ResetRun do not duplicate rewards.
-- [ ] C: HUD correctly displays Pending, Alive and BreakRemaining; stop/restart leaves no stale subscriptions.
+- [x] C: One lethal hit awards once; repeated lethal damage, corpse destruction and ResetRun do not duplicate rewards (automated regression).
+- [x] C: HUD provides Pending, Alive, BreakRemaining and balance; stop/restart clears events and economy state (automated regression).
 - [ ] D: All production arena spawn points pass distance, clearance and complete-path checks.
 - [ ] D: Lockdown leaves a route open; navigation recovers afterward; complete blockage reports failure explicitly.
 - [ ] D: Production player death/level exit calls StopRun; retry calls StartRun or ResetRun followed by StartRun.

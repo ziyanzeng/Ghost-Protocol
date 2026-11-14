@@ -1,0 +1,10 @@
+[2026.11.09-21.39.10:089][395]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.11.09-21.39.10:095][395]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.11.09-21.39.10:095][395]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.11.09-21.39.10:119][395]LogExit: Object subsystem successfully closed.
+[2026.11.09-21.39.10:229][395]LogShaderCompilers: Display: Exiting ShaderCompilingThread
+[2026.11.09-21.39.10:416][395]LogChaosDD: Chaos Debug Draw Shutdown
+[2026.11.09-21.39.10:417][395]LogEOSShared: Shutdown EOS_Shutdown Result=[EOS_Success]
+[2026.11.09-21.39.10:419][395]LogPakFile: Destroying PakPlatformFile
+[2026.11.09-21.39.10:437][395]LogExit: Exiting.
+[2026.11.09-21.39.10:438][395]Log file closed, 11/09/26 15:39:10
