@@ -52,7 +52,7 @@ def reset(auto=False):
     if not auto:unreal.SystemLibrary.clear_timer(DIRECTOR,'Pulse')
 def spawn(kind,xyz):
     # Fixtures must place the complete variant capsule above the floor.
-    radius,half_height=[(34,88),(22.7,58.7),(68,176),(27.2,88)][kind]
+    radius,half_height=[(34,90),(30,90),(44,90),(32,90)][kind]
     return call(DIRECTOR,'SpawnKind',kind,unreal.Vector(xyz[0],xyz[1],max(xyz[2],half_height+8)))
 def aim(e):
     camera=unreal.GameplayStatics.get_player_camera_manager(WORLD,0)

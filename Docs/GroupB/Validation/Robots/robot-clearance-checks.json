@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "duration_seconds": 4.594570250250399,
+  "checks": [
+    {
+      "test": "Cap cannot stand through a low ceiling",
+      "passed": true
+    },
+    {
+      "test": "Cap stands when headroom becomes clear",
+      "passed": true
+    },
+    {
+      "test": "Crimson cannot stand through a low ceiling",
+      "passed": true
+    },
+    {
+      "test": "Crimson stands when headroom becomes clear",
+      "passed": true
+    },
+    {
+      "test": "Titan cannot stand through a low ceiling",
+      "passed": true
+    },
+    {
+      "test": "Titan stands when headroom becomes clear",
+      "passed": true
+    },
+    {
+      "test": "Vision cannot stand through a low ceiling",
+      "passed": true
+    },
+    {
+      "test": "Vision stands when headroom becomes clear",
+      "passed": true
+    }
+  ]
+}

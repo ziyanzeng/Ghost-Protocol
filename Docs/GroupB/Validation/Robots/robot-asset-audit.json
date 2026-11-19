@@ -1,0 +1,466 @@
+{
+  "passed": true,
+  "blueprints": [
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCameraManager",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Input/Touch/BPI_TouchInterface",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/FirstPerson/Anims/ABP_FP_Copy",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Input/Touch/UI_Thumbstick",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Input/Touch/UI_TouchSimple",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonPlayerController",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonGameMode",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupC/Testing/BP_ShopTest_GameMode",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_CombatGameMode",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Waves/BP_EnemySpawnPoint",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_ObservationSpawn",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/AI/BP_TacticalCoverPoint",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/AI/BP_TacticalGoal",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BPI_HitZones",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_ShopTerminal",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/UI/BP_PlayerPreferences",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BPI_Teammate",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BPI_Shooter",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Input/BPI_Touch_Shooter",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Input/UI_TouchInterface_Shooter",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/UI/UI_ShooterBulletCounter",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/UI/WBP_CombatSettings",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterPlayerController",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/BPI_WeaponHolder",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectileBase",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BP_RiotShield",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BP_EnemyBase",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Waves/BP_WaveDirector",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BP_EnemyBasic",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/AI/BP_EnemyController",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BP_EnemyFast",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BP_EnemyShooter",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BP_EnemyTank",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_CombatController",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_CombatPlayer",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/BPI_Pickups",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupC/Core/BP_PlayerState",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Anims/ABP_FP_Weapon",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Bullet",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Anims/ABP_FP_Pistol",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Robots/Cap/ABP_Cap",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Robots/Vision/ABP_Vision",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Robots/Titan/ABP_Titan",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Robots/Crimson/ABP_Crimson",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/AI/BTT_Attack",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/AI/BTS_UpdateIntent",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupC/UI/WBP_ShopMenu",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupC/UI/WBP_GameplayHUD",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupC/Testing/BP_ShopTest_PlayerController",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_CombatHUD",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupC/UI/WBP_ShopItemRow",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/UI/UI_Shooter",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterGameMode",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPC",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterAIController",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPCSpawner",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/EQS/EnvQueryContext_Target",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_FaceActor",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_SetRandomFloat",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_ShootAtTarget",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_FaceLocation",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeCondition_HasLineOfSightToTarget",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_SenseEnemies",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterPickup",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_Shooter_GrenadeExplosion",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Grenade",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_DebugHUD",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Testing/FT_DeathAndReset",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_TestGameMode",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_TestGate",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_TestPlayer",
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "robots": {
+    "Cap": {
+      "height_cm": 179.99999562375888,
+      "lods": 3,
+      "animations": 14,
+      "skeletal_material": true,
+      "sockets": [
+        "WeaponSocket",
+        "KnifeSocket",
+        "ShieldSocket"
+      ]
+    },
+    "Crimson": {
+      "height_cm": 179.9999889956689,
+      "lods": 3,
+      "animations": 14,
+      "skeletal_material": true,
+      "sockets": [
+        "WeaponSocket",
+        "KnifeSocket",
+        "ShieldSocket"
+      ]
+    },
+    "Titan": {
+      "height_cm": 179.9999898479964,
+      "lods": 3,
+      "animations": 14,
+      "skeletal_material": true,
+      "sockets": [
+        "WeaponSocket",
+        "KnifeSocket",
+        "ShieldSocket"
+      ]
+    },
+    "Vision": {
+      "height_cm": 179.99999489258516,
+      "lods": 3,
+      "animations": 14,
+      "skeletal_material": true,
+      "sockets": [
+        "WeaponSocket",
+        "KnifeSocket",
+        "ShieldSocket"
+      ]
+    }
+  }
+}

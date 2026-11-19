@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "suites": [
+    {
+      "suite": "robots",
+      "passed": true,
+      "checks": 55,
+      "report": "robots-checks.json"
+    },
+    {
+      "suite": "tactical",
+      "passed": true,
+      "checks": 30,
+      "report": "tactical-checks.json"
+    },
+    {
+      "suite": "shop-input",
+      "passed": true,
+      "checks": 13,
+      "report": "shop-input-checks.json"
+    },
+    {
+      "suite": "weapons",
+      "passed": true,
+      "checks": 21,
+      "report": "weapons-checks.json"
+    },
+    {
+      "suite": "recoil",
+      "passed": true,
+      "checks": 25,
+      "report": "recoil-checks.json"
+    },
+    {
+      "suite": "robot-stress",
+      "passed": true,
+      "checks": 6,
+      "report": "robot-stress-checks.json"
+    }
+  ],
+  "seconds": 127.96293499972671
+}

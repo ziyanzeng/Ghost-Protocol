@@ -32,7 +32,7 @@ def tactical_checks():
     record('Sniper remains elevated and fires from the high point',enemies[3].get_actor_location().z>600 and prop(enemies[3],'ShotCount')>0,shots=prop(enemies[3],'ShotCount'),state=prop(enemies[3],'DebugState'))
     record('four-role demo does not advance waves or add enemies',len(live())==4 and prop(DIRECTOR,'WaveIndex')==1)
     # Tank: independently test normal speed, detection deployment and bounded shield mode.
-    tactical_fixture();move_player((4500,0,100));e=tactical_spawn(2,(4500,800,184));record('Tank normal speed matches Basic',prop(e,'MoveSpeed')==300 and prop(e,'Health')==300)
+    tactical_fixture();move_player((4500,0,100));e=tactical_spawn(2,(4500,800,98));record('Tank normal speed matches Basic',prop(e,'MoveSpeed')==300 and prop(e,'Health')==300)
     yield .3;shield=prop(e,'ShieldActor');record('visible player deploys separate 150 HP shield and slows Tank',bool(shield) and prop(shield,'ShieldHealth')==150 and e.character_movement.max_walk_speed==140)
     freeze(e);e.set_actor_rotation(unreal.Rotator(pitch=0,yaw=-90,roll=0),False);yield .1
     body=prop(e,'Health');shealth=prop(shield,'ShieldHealth');w=fire_at(shield.get_actor_location());yield .4;call(w,'ReleaseTrigger')
@@ -42,7 +42,7 @@ def tactical_checks():
     hit(shield,200);yield .05;record('shield breaks without killing Tank',prop(shield,'Broken') and prop(e,'ShieldBroken') and prop(e,'Health')>0 and not shield.get_actor_enable_collision())
     hit(e);yield .05;record('Tank death removes shield and goal collision immediately',prop(e,'Dead') and not e.get_actor_enable_collision() and len(actors(SHIELD))==0 and len(actors(GOAL))==0)
     # Knife windup permits a dodge; pistol used outside knife range.
-    tactical_fixture();e=tactical_spawn(1,(3000,140,68));put(e,'NextPlanAt',100000);put(e,'TacticalMoving',False);put(PLAYER,'GodMode',False);hp=prop(PLAYER,'Current HP');yield .2
+    tactical_fixture();e=tactical_spawn(1,(3000,140,98));put(e,'NextPlanAt',100000);put(e,'TacticalMoving',False);put(PLAYER,'GodMode',False);hp=prop(PLAYER,'Current HP');yield .2
     record('Fast chooses knife without contact damage',prop(e,'TacticalMelee') and prop(e,'AttackState')==1 and prop(PLAYER,'Current HP')==hp)
     move_player((3500,0,100));yield .45;record('knife misses dodge and remains in recovery',prop(PLAYER,'Current HP')==hp and prop(e,'AttackState')==4 and e.get_velocity().length()<1)
     yield 1.25;record('Fast switches to pistol outside point blank',not prop(e,'TacticalMelee') and prop(e,'AttackState') in [2,3,4],state=prop(e,'AttackState'));put(PLAYER,'GodMode',True)

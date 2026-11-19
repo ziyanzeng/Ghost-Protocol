@@ -13,7 +13,7 @@ def tactical_revision():
     component(GOAL,'Root','/Script/Engine.SceneComponent')
     component(COVER,'Marker','/Script/Engine.ArrowComponent')
     var(COVER,'HighPoint','bool','false')
-    component(SHIELD,'Panel','/Script/Engine.StaticMeshComponent',StaticMesh='/Engine/BasicShapes/Cube.Cube',RelativeScale3D='(X=.16,Y=1.72,Z=3.2)',BodyInstance='(CollisionProfileName=NoCollision,CollisionEnabled=QueryOnly)',bCanEverAffectNavigation='false')
+    component(SHIELD,'Panel','/Script/Engine.StaticMeshComponent',StaticMesh='/Engine/BasicShapes/Cube.Cube',RelativeScale3D='(X=.10,Y=.88,Z=1.3)',BodyInstance='(CollisionProfileName=NoCollision,CollisionEnabled=QueryOnly)',bCanEverAffectNavigation='false')
     var(SHIELD,'Tank','object','None',cls(E));var(SHIELD,'ShieldHealth',default=150);var(SHIELD,'Broken','bool','false')
     signature(SHIELD,'BreakShield')
     for n in ['GoalActor','ShieldActor','ChosenCover']:var(E,n,'object','None',ACT)
@@ -61,7 +61,6 @@ def tactical_revision():
     transform=g.pure(MATH,'MakeTransform',Location=g.loc(),Scale='(X=1,Y=1,Z=1)');g.set('GoalActor',g.spawn(cls(GOAL),transform))
     g.set('LastReaction','NONE');g.set('NextPlanAt',g.now());g.set('ShieldBroken',False);g.set('ShieldDeployed',False)
     hidden(g,'TacticalGun',eq(g,g.get('Kind'),2));hidden(g,'TacticalKnife',True)
-    g.do(PRIM,'SetMaterial',self=g.get('TacticalGun'),ElementIndex=0,Material=BASE+'/Testing/Materials/M_HitLegs')
     for kind,role,rng,damage,track,lock,recovery,spread in [(0,'RIFLE',3000,6,.35,.18,.8,.8),(1,'FLANKER / PISTOL',1800,8,.3,.2,.7,1),(2,'RIOT TANK',180,20,.5,0,1,0),(3,'SNIPER',10000,18,.5,1,1.5,0)]:
         def configure(role=role,rng=rng,kind=kind):
             g.set('RoleName',role)
@@ -69,8 +68,6 @@ def tactical_revision():
         g.if_(eq(g,g.get('Kind'),kind),configure)
         defaults(BASE+'/Enemies/BP_Enemy'+['Basic','Fast','Tank','Shooter'][kind],RangedDamage=damage,TacticalTrack=track,TacticalLock=lock,TacticalRecovery=recovery,SpreadDegrees=spread)
     g.if_(eq(g,g.get('Kind'),2),lambda:(g.set('MoveSpeed',300),g.set('MaxWalkSpeed',300,g.get('CharacterMovement',owner=CHAR),MOVE)))
-    # Scale a short pistol and a long sniper barrel; visuals never participate in hits.
-    for kind,x in [(1,.28),(3,.95)]:g.if_(eq(g,g.get('Kind'),kind),lambda x=x:g.do(SCENE,'SetRelativeScale3D',self=g.get('TacticalGun'),NewScale3D=f'(X={x},Y=.09,Z=.12)'))
     g.build()
     g=Graph(E,'TacticalStop')
     for n in ['GoalActor','ShieldActor']:g.if_(g.valid(g.get(n)),lambda n=n:g.do(ACT,'K2_DestroyActor',self=g.get(n)))
@@ -133,8 +130,8 @@ def tactical_revision():
         actor=g.spawn(cls(SHIELD),g.pure(MATH,'MakeTransform',Location=g.loc(),Scale='(X=1,Y=1,Z=1)'));g.set('ShieldActor',actor)
         def attach():
             shield=g.cast(g.get('ShieldActor'),cls(SHIELD));g.set('Tank',g.self,shield,cls(SHIELD))
-            g.do(ACT,'K2_AttachToActor',self=shield,ParentActor=g.self,LocationRule='SnapToTarget',RotationRule='SnapToTarget',ScaleRule='KeepWorld',bWeldSimulatedBodies=False)
-            g.do(ACT,'K2_SetActorRelativeLocation',self=shield,NewRelativeLocation='(X=95,Y=0,Z=-10)',bSweep=False,bTeleport=True)
+            g.do(ACT,'K2_AttachToComponent',self=shield,Parent=g.get('Mesh',owner=CHAR),SocketName='ShieldSocket',LocationRule='SnapToTarget',RotationRule='SnapToTarget',ScaleRule='KeepWorld',bWeldSimulatedBodies=False)
+            g.do(ACT,'K2_SetActorRelativeLocation',self=shield,NewRelativeLocation='(X=0,Y=0,Z=0)',bSweep=False,bTeleport=True)
         g.if_(g.valid(g.get('ShieldActor')),attach,lambda:(g.set('ShieldDeployed',False),g.set('ShieldBroken',True)))
     g.if_(and_(g,not_(g,g.get('ShieldDeployed')),not_(g,g.get('ShieldBroken'))),deploy);g.build()
     g=Graph(E,'TacticalCheckRange');g.set('HasSight',sight(g))
@@ -190,7 +187,7 @@ def tactical_revision():
         g.if_(not_(g,inactive),active,lambda:g.do(BB,'SetValueAsBool',self=board,KeyName='CanAttack',BoolValue=False))
     g.if_(g.valid(ctrl),refresh_intent);g.build()
 
-    g=Graph(E,'TacticalAim');g.set('ShotOrigin',g.op('Add_VectorVector',g.loc(),'(X=0,Y=0,Z=25)'));g.set('ShotDirection',g.pure(MATH,'GetDirectionUnitVector',From=g.get('ShotOrigin'),To=g.loc(g.get('Target'))))
+    g=Graph(E,'TacticalAim');g.set('ShotOrigin',g.op('Add_VectorVector',g.pure(SCENE,'GetSocketLocation',self=g.get('Mesh',owner=CHAR),InSocketName='hand_r'),g.pure(MATH,'Multiply_VectorFloat',A=g.pure(ACT,'GetActorForwardVector'),B=35)));g.set('ShotDirection',g.pure(MATH,'GetDirectionUnitVector',From=g.get('ShotOrigin'),To=g.loc(g.get('Target'))))
     yaw=g.pure(MATH,'BreakRotator',InRot=g.pure(MATH,'FindLookAtRotation',Start=g.loc(),Target=g.loc(g.get('Target')))).out('Yaw')
     g.do(ACT,'K2_SetActorRotation',NewRotation=g.pure(MATH,'MakeRotator',Yaw=yaw),bTeleportPhysics=True);g.build()
     g=Graph(E,'TacticalTryAttack');g.call('TacticalRefreshIntent')

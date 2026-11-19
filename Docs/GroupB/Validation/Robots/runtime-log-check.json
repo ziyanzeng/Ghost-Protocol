@@ -1,0 +1,5 @@
+{
+  "marker": "ROBOT_DELIVERY_REGRESSION_BEGIN",
+  "asset_runtime_issues": [],
+  "note": "Diagnostic Python API errors are not gameplay errors; the clearance suite passed after using reflected native spawn functions."
+}
