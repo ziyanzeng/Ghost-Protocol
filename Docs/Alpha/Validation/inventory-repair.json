@@ -1,0 +1,20 @@
+{
+  "repair": "INT-002",
+  "source": "92accac0a98ecf968f8a1f381982ffd92c223776",
+  "source_event_nodes": 232,
+  "preserved_event_nodes": 225,
+  "removed_invalid_nodes": [
+    "69AB60F9456A5EE7ECECEAB5A7834597",
+    "43D6A0524E6CFA17FFCC81B153249E6F",
+    "BBA9D8394344972E65611C8186DBE3D2",
+    "FD5289F94BBE158ED4DF49B1480D6D59",
+    "CA0FAE4A411CB8558AB680B193D32F47",
+    "CD6B899A4D349D7527BF489394347BDA",
+    "D4318834419A10FFBB00298EEF86CA0B"
+  ],
+  "other_graphs_unchanged": true,
+  "compile_errors": 0,
+  "compile_warnings": 0,
+  "messages": [],
+  "visual_and_runtime_acceptance": "pending"
+}

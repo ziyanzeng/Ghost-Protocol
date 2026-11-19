@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/ziyanzeng/Ghost-Protocol",
+  "selected_main": "56d2b60811adf6e32c3b37dc7401621e5450072a",
+  "merged_baseline": "535e04f777d71e9b5966b0b3183fc4a328b48863",
+  "sources": [
+    {
+      "branch": "origin/main",
+      "commit": "56d2b60811adf6e32c3b37dc7401621e5450072a",
+      "parents": [
+        "4eaa95d97e821fd1d9ba2bf388289e681eca4b5a"
+      ],
+      "author": "Yousif Alkhayyat",
+      "authored_at": "2026-11-17T10:54:07-06:00",
+      "subject": "chore: enable unreal mcp and add claude project notes",
+      "already_in_main": true,
+      "commits_not_in_selected_main": []
+    },
+    {
+      "branch": "origin/featur/enemies",
+      "commit": "221a6ac07af9f2c38e46e3ab4e9612634ffae1af",
+      "parents": [
+        "423678e498965de5b49990283dbce122d3fd187e"
+      ],
+      "author": "ziyanzeng",
+      "authored_at": "2026-11-13T20:24:11-06:00",
+      "subject": "Record robot validation, provenance, and rebuild instructions",
+      "already_in_main": false,
+      "commits_not_in_selected_main": [
+        {
+          "commit": "2d6693a4a3bb664ea490e43c2644ddbae502c33a",
+          "parents": [
+            "ade2a7b3171ba75f466dc7ebad7bb37c04e88501"
+          ],
+          "author": "ziyanzeng",
+          "authored_at": "2026-11-09T16:45:08-06:00",
+          "subject": "docs: clean up and update project documentation"
+        },
+        {
+          "commit": "a3778d9c2015e95f9e427f76098c0a7f8519eac7",
+          "parents": [
+            "2d6693a4a3bb664ea490e43c2644ddbae502c33a",
+            "4eaa95d97e821fd1d9ba2bf388289e681eca4b5a"
+          ],
+          "author": "ziyanzeng",
+          "authored_at": "2026-11-13T18:58:24-06:00",
+          "subject": "Merge latest main into featur/enemies before robot integration"
+        },
+        {
+          "commit": "423678e498965de5b49990283dbce122d3fd187e",
+          "parents": [
+            "a3778d9c2015e95f9e427f76098c0a7f8519eac7"
+          ],
+          "author": "ziyanzeng",
+          "authored_at": "2026-11-13T20:24:11-06:00",
+          "subject": "Add four locally rigged robot enemies and animation integration"
+        },
+        {
+          "commit": "221a6ac07af9f2c38e46e3ab4e9612634ffae1af",
+          "parents": [
+            "423678e498965de5b49990283dbce122d3fd187e"
+          ],
+          "author": "ziyanzeng",
+          "authored_at": "2026-11-13T20:24:11-06:00",
+          "subject": "Record robot validation, provenance, and rebuild instructions"
+        }
+      ]
+    },
+    {
+      "branch": "origin/Weapons_System",
+      "commit": "92accac0a98ecf968f8a1f381982ffd92c223776",
+      "parents": [
+        "f1fd00fb407f08db7f1240aecdf55461286d904f"
+      ],
+      "author": "MichaelCyrwus",
+      "authored_at": "2026-11-13T16:42:21-06:00",
+      "subject": "Adding Assault Rifle. Errors with the mapping system",
+      "already_in_main": false,
+      "commits_not_in_selected_main": [
+        {
+          "commit": "92accac0a98ecf968f8a1f381982ffd92c223776",
+          "parents": [
+            "f1fd00fb407f08db7f1240aecdf55461286d904f"
+          ],
+          "author": "MichaelCyrwus",
+          "authored_at": "2026-11-13T16:42:21-06:00",
+          "subject": "Adding Assault Rifle. Errors with the mapping system"
+        }
+      ]
+    },
+    {
+      "branch": "origin/feature/economy",
+      "commit": "f074a5a0c7d9e1fcc64dd2bbb8d20db0e6697f8e",
+      "parents": [
+        "2baca8f41d5e212058bdd91248f15913e4fc9df5"
+      ],
+      "author": "ziyanzeng",
+      "authored_at": "2026-11-13T13:44:49-06:00",
+      "subject": "Fix shop firing and Settings input ownership",
+      "already_in_main": true,
+      "commits_not_in_selected_main": []
+    }
+  ],
+  "merges": [
+    {
+      "commit": "38e02aeadc323bd995eb280f2ab203a790c029fb",
+      "parents": [
+        "56d2b60811adf6e32c3b37dc7401621e5450072a",
+        "221a6ac07af9f2c38e46e3ab4e9612634ffae1af"
+      ],
+      "author": "ziyanzeng",
+      "authored_at": "2026-11-19T16:39:05-06:00",
+      "subject": "Merge remote enemy integration into alpha-version"
+    },
+    {
+      "commit": "535e04f777d71e9b5966b0b3183fc4a328b48863",
+      "parents": [
+        "38e02aeadc323bd995eb280f2ab203a790c029fb",
+        "92accac0a98ecf968f8a1f381982ffd92c223776"
+      ],
+      "author": "ziyanzeng",
+      "authored_at": "2026-11-19T16:39:06-06:00",
+      "subject": "Merge remote weapons system into alpha-version"
+    }
+  ],
+  "protected_assets": [
+    {
+      "path": "Content/FirstPerson/Lvl_FirstPerson.umap",
+      "merged_baseline_git_blob": "b6754192c7e501d041f29a80de2b61f3e86fefdc"
+    },
+    {
+      "path": "Content/Variant_Shooter/Blueprints/BP_ShooterCharacter.uasset",
+      "merged_baseline_git_blob": "271f7238fd7f0819f0996c7a3c2b3a2a69364328"
+    },
+    {
+      "path": "Content/_Project/Props/Weapons/BP_WeaponMaster.uasset",
+      "merged_baseline_git_blob": "582bbb8e51212974bce913b2c0babfb54d1684f4"
+    },
+    {
+      "path": "Content/_Project/Props/Weapons/BP_SKM_Pistol.uasset",
+      "merged_baseline_git_blob": "ec6b07c0907908f8610d8a616b98fd96ff01cca9"
+    },
+    {
+      "path": "Content/_Project/Props/Weapons/BP_KA47_X.uasset",
+      "merged_baseline_git_blob": "10cd34d31df85f5afcb13fcfd1fe932dda139355"
+    },
+    {
+      "path": "Content/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.uasset",
+      "merged_baseline_git_blob": "d1e6c4959fb65e3a3f77fee1449d230acf2226bb"
+    },
+    {
+      "path": "Content/GroupC/Core/BP_PlayerState.uasset",
+      "merged_baseline_git_blob": "808b5c25488a6c7a6d20fb3181c4e7d4498a45b6"
+    },
+    {
+      "path": "Content/GroupC/UI/WBP_GameplayHUD.uasset",
+      "merged_baseline_git_blob": "1fda480a108632e1512a9e2f7285201a43194d77"
+    },
+    {
+      "path": "Content/GroupC/UI/WBP_ShopMenu.uasset",
+      "merged_baseline_git_blob": "6830cfbdbf4a2757e28c9b9a56621770805017ce"
+    },
+    {
+      "path": "Content/GroupC/UI/WBP_ShopItemRow.uasset",
+      "merged_baseline_git_blob": "3915bca7c6df37f8eda7120754411ce15015eade"
+    }
+  ],
+  "notes": [
+    "Blob IDs identify Git objects (LFS pointers where applicable), not runtime asset hashes.",
+    "The selected merge inputs are immutable; this file does not claim to describe future branch tips.",
+    "Source inclusion is not a gameplay acceptance result."
+  ]
+}

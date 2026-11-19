@@ -1,0 +1,127 @@
+# Alpha branch integration and change record
+
+## Scope and evidence standard
+
+This document records the provenance of the team's work and the maintenance
+performed on `alpha-version`. It distinguishes source features, integration
+repairs and new Alpha behavior. A merge proves that source history is included;
+it does not prove that every source feature compiles or plays correctly.
+
+The agreed ownership boundary is: Tom's primary implementation area is enemies.
+Michael's player and weapon Blueprints, Matthew's economy and UI Blueprints, and
+the team's existing level content remain the implementation baseline. Alpha
+integration may repair their interfaces and add the agreed functional upgrades;
+it must not silently replace those modules with Group B test implementations.
+
+## Exact integration baseline
+
+All identifiers below are full Git commit IDs from the local repository after
+fetching `origin`. Branch names are recorded as they actually exist remotely.
+The immutable commit, rather than the branch's future tip, defines each input.
+
+| Source | Source commit | How included | Features retained |
+| --- | --- | --- | --- |
+| `origin/main` | `56d2b60811adf6e32c3b37dc7401621e5450072a` | Base of `alpha-version` | Shared project, player/template content, team levels, economy/UI already merged into main, enemy integration and editor tooling |
+| `origin/featur/enemies` | `221a6ac07af9f2c38e46e3ab4e9612634ffae1af` | Merge `38e02aeadc323bd995eb280f2ab203a790c029fb` | Enemy roles, AI/navigation, combat interfaces, waves, hit regions, enemy presentation and regression fixtures |
+| `origin/Weapons_System` | `92accac0a98ecf968f8a1f381982ffd92c223776` | Merge `535e04f777d71e9b5966b0b3183fc4a328b48863` | Component-based weapon module, pistol and KA47 assets/pickups, weapon enums, sockets, character animation changes and FirstPerson level updates |
+| `origin/feature/economy` | `f074a5a0c7d9e1fcc64dd2bbb8d20db0e6697f8e` | Already an ancestor of main, through merge `6d60ceed5c4b400f25d4af0f85decb8f913d2335`; not merged a second time | Wallet, purchase/delivery checks, shop data, HUD/shop UI and input ownership fixes |
+
+The merged baseline is `535e04f777d71e9b5966b0b3183fc4a328b48863`.
+[Repository history](https://github.com/ziyanzeng/Ghost-Protocol/commits/alpha-version)
+will be accessible at that branch after publication. Publication has not yet
+been recorded in this document.
+
+The accompanying [source manifest](source_manifest.json) lists every commit
+reachable from each incoming branch but not from the selected main baseline,
+including author identity, subject and parents. It also records the merge
+parents and Git blob IDs of the protected team assets at the merged baseline.
+Use this list for precise attribution; an author field is not proof of exclusive
+authorship of an entire inherited asset or Unreal template.
+
+## Source feature attribution
+
+| Original work | Source evidence | Assets / responsibility |
+| --- | --- | --- |
+| Initial Unreal project | MichaelCyrwus, `13dd743c119368fd4333c3ada3640022de84e74d` | Shared template, level and character foundation |
+| Weapon system update | MichaelCyrwus, `92accac0a98ecf968f8a1f381982ffd92c223776` | `_Project/Props/Weapons`, `_Project/Props/Pickups`, `BP_ShooterCharacter`, weapon enums, animation/socket configuration and `FirstPerson/Lvl_FirstPerson` |
+| Economy foundation | matthewchung06, `5fd3b0fd2d0381fa3f9821b6ec969ec5aeeca886` | `GroupC` balance, transaction and shop data |
+| HUD and shop UI | matthewchung06, `2975925e7be3ac776b0afc8235d5b666cb94f69b` | `WBP_GameplayHUD`, `WBP_ShopMenu`, `WBP_ShopItemRow` |
+| Delivery / input integration fixes | ziyanzeng, `f6f8c8621df87a7254b473bbaa8f9dad9f69b750`, `f074a5a0c7d9e1fcc64dd2bbb8d20db0e6697f8e` | Purchase completion checks; shop firing and settings input ownership |
+| Enemy-role assets and integration | ziyanzeng, `423678e498965de5b49990283dbce122d3fd187e`, `221a6ac07af9f2c38e46e3ab4e9612634ffae1af` | Four robot roles, animation integration and validation documentation; earlier enemy functionality is also inherited from main |
+| Editor integration notes/tools | Yousif Alkhayyat, `56d2b60811adf6e32c3b37dc7401621e5450072a` | Unreal MCP enablement and project instructions; this commit is not evidence of a new Alpha level |
+
+No separate, newer level branch was found among the fetched remote branches.
+The formal level baseline is the team's existing `/Game/FirstPerson/Lvl_FirstPerson`.
+Any navigation bounds, spawn locations, cover or shop placement changes must be
+recorded as Alpha maintenance of that level, not attributed as a new teammate
+submission without commit evidence.
+
+## Upgrade and maintenance ledger
+
+Status definitions: **Merged** = history/content included; **Diagnosed** = issue
+observed; **Implemented** = asset/code changed; **Verified** = a named check passed;
+**Planned** = not yet delivered. These labels are intentionally independent.
+
+| ID | Area and retained implementation | Alpha change and reason | Current evidence / status |
+| --- | --- | --- | --- |
+| INT-001 | Team source branches | Merge pushed enemy and weapon branches on top of main; retain economy ancestry | Merged; exact parents and ancestry in source manifest |
+| INT-002 | Michael's `BP_ShooterCharacter`, `_Weapons`, `Get Weapon of Type`, `Set Weapon of Type`, `BP_WeaponMaster` component hierarchy | Repair the incomplete Map-to-component wiring without converting inventory into the legacy `BP_ShooterWeaponBase` actor system | Implemented: seven invalid Map-as-object nodes/reroutes replaced; 225 original Event Graph nodes and all other graphs retained. Compile verified: 0 errors, 0 warnings. Runtime/visual acceptance pending; see [repair record](Validation/inventory-repair.json). |
+| INT-003 | Michael's meshes, socket names, character/weapon animation setup | Preserve presentation configuration; verify both guns by visible pickup/equip/fire/reload/switch | Planned; a visible mesh alone is not a successful alignment check |
+| INT-004 | Team FirstPerson map | Add only required run integration, navigation/spawn and readability improvements while preserving the level's authored geometry | Planned; original level actor inventory inspected |
+| INT-005 | Matthew's HUD, shop menu, item rows, wallet and transaction path | Extend display and purchase interfaces for stages/batches, eight upgrade categories, previews and per-run growth | Planned; do not replace the widget trees with a separately generated Alpha UI |
+| ALPHA-001 | Enemy Blueprints and their damage/death interface | Use stock Lyra Manny, role colors, three visible hit regions and a thin sniper aim line | Planned for the team-module integration; local experimental evidence is excluded |
+| ALPHA-002 | Existing wave lifecycle | Add stages, up to three 40-enemy batches, roster themes, fixed-point health scaling, warnings and limited sniper locks | Planned for this integration |
+| ALPHA-003 | Component weapons and confirmed enemy death event | Add 10 reserve rounds to every carried weapon per valid kill; shared run upgrades, reload accounting, healing, shield penetration and finite ricochets | Planned for this integration |
+| ALPHA-004 | Existing controller/UI flow | Complete start/instructions/pause/death/retry, preserving mouse settings and clearing run-scoped state | Planned for this integration |
+| QA-001 | Team-module playable build | Normal-input, normal-economy first-three-stage playthrough; continuous ten-stage test; boundary and late-stage fixtures | Pending; earlier experimental reports are not formal Alpha acceptance |
+
+For each completed repair, add: the implementing commit, exact asset/function
+names, preserved behavior, changed behavior, rationale, test/report location,
+limitations and follow-up owner. Do not mark a planned item as completed merely
+because related code exists in a discarded experiment.
+
+## INT-002: component inventory repair
+
+The repair keeps the `_Weapons` Map and both original lookup/store functions.
+`Active Weapon Component` is a reference to the equipped entry, not another
+inventory. `SpawnWeaponPickup` now looks up the correct slot, branches on the
+lookup result, supplies the newly added component to the equip path and records
+it through `Set Weapon of Type`. The previous equipped component is hidden.
+KA47 uses the existing PRIMARY enum entry; both source guns originally occupied
+SECONDARY, which prevented carrying them together.
+
+The source add-component, pickup/drop, attachment, socket and weapon-name/pose
+nodes remain. Character inheritance, skeletal meshes, sockets, animation assets,
+input assets, level geometry and UI have not been replaced by this repair.
+The separate firing path in the source remains incomplete and is not certified
+as working. The first repair only establishes a compilable inventory interface.
+
+The one-time, structure-checked migration is
+[`repair_weapon_inventory.py`](../../Tools/Alpha/repair_weapon_inventory.py).
+It refuses to run twice and verifies that unrelated function graphs and source
+node identities are preserved. Gameplay uses the resulting editable Blueprint,
+not this Python script.
+
+## Excluded work and attribution boundaries
+
+The original local `Ghost-Protocol` checkout and its unpushed experiments are
+preserved. The superseded integration experiment is retained only on the local
+`wip/alpha-experiment-before-team-integration` branch at
+`9dd8eeaaa2975f7149a7e0ea196f9aa4e7ddeffe`. It is not an ancestor of the current
+Alpha baseline. Its replacement map/UI and legacy actor-weapon adaptation are
+not the formal Alpha implementation. Its automated and gameplay reports must
+not be cited as acceptance of the new team-module integration.
+
+Stock Lyra character assets are third-party Epic content, not newly authored
+team character models. Role configuration, integration and testing may be
+credited separately. Similarly, existing Unreal template assets must not be
+represented as entirely new team-authored work.
+
+## Release record (to complete after acceptance)
+
+- Fixed playable Alpha commit: pending.
+- Remote branch/SHA equality: pending push and verification.
+- Default map and exact launch steps: pending integrated runtime verification.
+- Normal gameplay demonstration and known issues: pending.
+- Course documents and contributions reconciled with this ledger: pending.
+- Canvas submission: not performed.
