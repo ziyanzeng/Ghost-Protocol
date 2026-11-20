@@ -1,0 +1,602 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "UserConstructionScript",
+      "source": "alpha",
+      "nodes": 2,
+      "retained": 2,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "Is Weapon Already Owned",
+      "source": "alpha",
+      "nodes": 16,
+      "retained": 16,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "Is Dead",
+      "source": "alpha",
+      "nodes": 5,
+      "retained": 5,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "Get Weapon of Type",
+      "source": "alpha",
+      "nodes": 4,
+      "retained": 4,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "Set Weapon of Type",
+      "source": "alpha",
+      "nodes": 3,
+      "retained": 3,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "SwapComponentWeapon",
+      "source": "alpha",
+      "nodes": 23,
+      "retained": 23,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "ReloadComponentWeapon",
+      "source": "alpha",
+      "nodes": 8,
+      "retained": 8,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "CycleComponentFireMode",
+      "source": "alpha",
+      "nodes": 8,
+      "retained": 8,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "GrantComponentWeapon",
+      "source": "alpha",
+      "nodes": 13,
+      "retained": 13,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "InitializeAlphaRun",
+      "source": "alpha",
+      "nodes": 35,
+      "retained": 35,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "RecalculateAlphaAttributes",
+      "source": "alpha",
+      "nodes": 21,
+      "retained": 21,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "ApplyAlphaWeaponStats",
+      "source": "alpha",
+      "nodes": 25,
+      "retained": 25,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "SupplyCarriedWeapons",
+      "source": "alpha",
+      "nodes": 9,
+      "retained": 9,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "HealFromConfirmedKill",
+      "source": "alpha",
+      "nodes": 16,
+      "retained": 16,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "UpdateAlphaMovement",
+      "source": "alpha",
+      "nodes": 17,
+      "retained": 17,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "SetAlphaSprinting",
+      "source": "alpha",
+      "nodes": 5,
+      "retained": 5,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "GetAlphaUpgradeLevel",
+      "source": "alpha",
+      "nodes": 34,
+      "retained": 34,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "ApplyAlphaUpgrade",
+      "source": "alpha",
+      "nodes": 126,
+      "retained": 126,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "ConfigureAlphaTargetCollision",
+      "source": "alpha",
+      "nodes": 6,
+      "retained": 6,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "SyncAlphaWeaponPresentation",
+      "source": "alpha",
+      "nodes": 25,
+      "retained": 25,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "ResetAlphaRecoil",
+      "source": "alpha",
+      "nodes": 16,
+      "retained": 16,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "ApplyAlphaShotRecoil",
+      "source": "alpha",
+      "nodes": 87,
+      "retained": 87,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "UpdateAlphaRecoil",
+      "source": "alpha",
+      "nodes": 80,
+      "retained": 80,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "ResetAlphaVitality",
+      "source": "alpha",
+      "nodes": 6,
+      "retained": 6,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "RecalculateAlphaVitality",
+      "source": "alpha",
+      "nodes": 12,
+      "retained": 12,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "UpdateAlphaVitality",
+      "source": "alpha",
+      "nodes": 25,
+      "retained": 25,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "EventGraph",
+      "source": "alpha",
+      "nodes": 264,
+      "retained": 264,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "Get Weapon Target Location",
+      "source": "alpha",
+      "nodes": 13,
+      "retained": 13,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "Get Team",
+      "source": "alpha",
+      "nodes": 2,
+      "retained": 2,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "StartFiring",
+      "source": "alpha",
+      "nodes": 16,
+      "retained": 16,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "StopFiring",
+      "source": "alpha",
+      "nodes": 6,
+      "retained": 6,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "TryFire",
+      "source": "alpha",
+      "nodes": 53,
+      "retained": 53,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "UpdateFiring",
+      "source": "alpha",
+      "nodes": 17,
+      "retained": 17,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "FireFromCamera",
+      "source": "alpha",
+      "nodes": 25,
+      "retained": 25,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "BeginReload",
+      "source": "alpha",
+      "nodes": 27,
+      "retained": 27,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "CompleteReload",
+      "source": "alpha",
+      "nodes": 29,
+      "retained": 29,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "AddReserveAmmo",
+      "source": "alpha",
+      "nodes": 8,
+      "retained": 8,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "CycleFireMode",
+      "source": "alpha",
+      "nodes": 9,
+      "retained": 9,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "ApplyAlphaHit",
+      "source": "alpha",
+      "nodes": 76,
+      "retained": 76,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "RememberChainEnemy",
+      "source": "alpha",
+      "nodes": 15,
+      "retained": 15,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "FindNextRicochetTarget",
+      "source": "alpha",
+      "nodes": 53,
+      "retained": 53,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "ResolveProjectileHit",
+      "source": "alpha",
+      "nodes": 104,
+      "retained": 104,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "ConfigureAlphaPresentation",
+      "source": "alpha",
+      "nodes": 76,
+      "retained": 76,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "StopAlphaPresentation",
+      "source": "alpha",
+      "nodes": 36,
+      "retained": 36,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "StartAlphaReloadPresentation",
+      "source": "alpha",
+      "nodes": 27,
+      "retained": 27,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "PlayAlphaReloadPresentation",
+      "source": "alpha",
+      "nodes": 48,
+      "retained": 48,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "FinishAlphaReloadPresentation",
+      "source": "alpha",
+      "nodes": 28,
+      "retained": 28,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "TickAlphaReloadPresentation",
+      "source": "alpha",
+      "nodes": 37,
+      "retained": 37,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "PlayAlphaFirePresentation",
+      "source": "alpha",
+      "nodes": 16,
+      "retained": 16,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "UpdateAlphaPresentation",
+      "source": "alpha",
+      "nodes": 12,
+      "retained": 12,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "PlayAlphaShotFeedback",
+      "source": "alpha",
+      "nodes": 65,
+      "retained": 65,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "StartAlphaReloadAudio",
+      "source": "alpha",
+      "nodes": 41,
+      "retained": 41,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "StopAlphaReloadAudio",
+      "source": "alpha",
+      "nodes": 9,
+      "retained": 9,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "PulseAlphaReloadAudio",
+      "source": "alpha",
+      "nodes": 221,
+      "retained": 221,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "InterruptAlphaPartialReload",
+      "source": "alpha",
+      "nodes": 24,
+      "retained": 24,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "EnsureAlphaAutomaticReload",
+      "source": "alpha",
+      "nodes": 40,
+      "retained": 40,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "CancelAlphaReloadAfterRun",
+      "source": "alpha",
+      "nodes": 20,
+      "retained": 20,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "PrepareAlphaShotAim",
+      "source": "alpha",
+      "nodes": 18,
+      "retained": 18,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "NotifyAlphaShotRecoil",
+      "source": "alpha",
+      "nodes": 6,
+      "retained": 6,
+      "passed": true
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "graph": "EventGraph",
+      "source": "alpha",
+      "nodes": 11,
+      "retained": 11,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "Get Current Weapon",
+      "source": "team33fd007",
+      "nodes": 4,
+      "retained": 4,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "Set Weapon Visibility",
+      "source": "team33fd007",
+      "nodes": 12,
+      "retained": 12,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "Ammo Manager",
+      "source": "team33fd007",
+      "nodes": 18,
+      "retained": 18,
+      "passed": true
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "graph": "Ammo Reload",
+      "source": "team33fd007",
+      "nodes": 4,
+      "retained": 4,
+      "passed": true
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+      "graph": "UserConstructionScript",
+      "source": "team33fd007",
+      "nodes": 1,
+      "retained": 1,
+      "documented_removals": {},
+      "passed": true
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+      "graph": "Move",
+      "source": "team33fd007",
+      "nodes": 11,
+      "retained": 11,
+      "documented_removals": {},
+      "passed": true
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+      "graph": "Aim",
+      "source": "team33fd007",
+      "nodes": 7,
+      "retained": 7,
+      "documented_removals": {},
+      "passed": true
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+      "graph": "AttemptDash",
+      "source": "team33fd007",
+      "nodes": 31,
+      "retained": 31,
+      "documented_removals": {},
+      "passed": true
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+      "graph": "ResetDashCharges",
+      "source": "team33fd007",
+      "nodes": 3,
+      "retained": 3,
+      "documented_removals": {},
+      "passed": true
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+      "graph": "Temp Gravity to Zero",
+      "source": "team33fd007",
+      "nodes": 7,
+      "retained": 7,
+      "documented_removals": {},
+      "passed": true
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+      "graph": "Attempt DoubleJump",
+      "source": "team33fd007",
+      "nodes": 10,
+      "retained": 10,
+      "documented_removals": {},
+      "passed": true
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+      "graph": "ResetDoubleJump",
+      "source": "team33fd007",
+      "nodes": 5,
+      "retained": 5,
+      "documented_removals": {},
+      "passed": true
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+      "graph": "EventGraph",
+      "source": "team33fd007",
+      "nodes": 33,
+      "retained": 31,
+      "documented_removals": {
+        "B31105B44251FE7B5438DE84E213AE82": "duplicate IA_Jump binding",
+        "6DF610F44A45CE372362AF8D9A155602": "legacy Shift Dash replaced with Alt"
+      },
+      "passed": true
+    }
+  ],
+  "limitation": "Node preservation audit; documented execution edges and defaults differ. Not byte-identical graph behavior."
+}

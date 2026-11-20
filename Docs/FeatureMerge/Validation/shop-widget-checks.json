@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "fixture": "Fixture currency; original shop UMG construction, row refresh and wallet delegates. Purchases call the wallet directly. Mouse click, coordinator close and final visual layout acceptance remain pending.",
+  "results": [
+    {
+      "check": "original menu displays rifle plus nine upgrade categories",
+      "passed": true,
+      "actual": [
+        "Rifle",
+        "Damage_L01",
+        "Health_L01",
+        "Speed_L01",
+        "FireRate_L01",
+        "Reload_L01",
+        "Heal_L01",
+        "Bounce_L01",
+        "Pierce_L01",
+        "Vitality_L01"
+      ]
+    },
+    {
+      "check": "Vitality row shows both before-after effects and its price",
+      "passed": true,
+      "actual": [
+        "VITALITY | Level 1/5",
+        "Recoil: 100% -> 92% of base. Regeneration: 0 -> 1 HP/s.",
+        "200 tokens"
+      ]
+    },
+    {
+      "check": "first level displays before and after values with exact price",
+      "passed": true,
+      "actual": [
+        "DAMAGE | Level 1/10",
+        "Damage: 100% -> 112% of weapon base.",
+        "100 tokens"
+      ]
+    },
+    {
+      "check": "purchase notification advances the same widget to the next level",
+      "passed": true,
+      "actual": [
+        "DAMAGE | Level 2/10",
+        "Damage: 112% -> 124% of weapon base.",
+        "150 tokens"
+      ]
+    },
+    {
+      "check": "source balance and feedback update from wallet delegates",
+      "passed": true,
+      "actual": [
+        "Tokens: 9900",
+        "Purchased Damage_L01 (-100)"
+      ]
+    },
+    {
+      "check": "maximum level keeps the category visible and disables buying",
+      "passed": true,
+      "actual": [
+        "SHIELD PIERCE | Level 3/3",
+        "MAX LEVEL",
+        "OWNED"
+      ]
+    },
+    {
+      "check": "reopening rebuilds ten categories at current levels",
+      "passed": true,
+      "actual": [
+        "Rifle",
+        "Damage_L02",
+        "Health_L01",
+        "Speed_L01",
+        "FireRate_L01",
+        "Reload_L01",
+        "Heal_L01",
+        "Bounce_L01",
+        "Pierce_L03",
+        "Vitality_L01"
+      ]
+    },
+    {
+      "check": "reopened shop buys once and refreshes the current row",
+      "passed": true,
+      "actual": null
+    }
+  ]
+}

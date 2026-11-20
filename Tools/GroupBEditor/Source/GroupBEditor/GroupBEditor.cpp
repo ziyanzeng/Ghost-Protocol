@@ -28,6 +28,7 @@
 #include "EdGraphSchema_BehaviorTree.h"
 
 #include "BlueprintEditor.h"
+#include "EdGraphUtilities.h"
 #include "LevelEditorViewport.h"
 #include "Framework/Docking/TabManager.h"
 #include "Framework/Application/SlateApplication.h"
@@ -232,6 +233,18 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
   for(auto V:O->GetArrayField(TEXT("nodes"))){auto Q=V->AsObject();auto X=Nodes[S(Q,TEXT("id"))];if(Q->HasField(TEXT("defaults")))for(auto& KV:Q->GetObjectField(TEXT("defaults"))->Values){auto P=X->FindPin(FName(KV.Key));if(!P){Errors.Add(MakeShared<FJsonValueString>(S(Q,TEXT("id"))+TEXT(" missing pin ")+KV.Key));continue;}auto Val=KV.Value->AsString();if(P->PinType.PinCategory==UEdGraphSchema_K2::PC_Object||P->PinType.PinCategory==UEdGraphSchema_K2::PC_Class)Schema->TrySetDefaultObject(*P,LoadObject<UObject>(nullptr,*Val));else Schema->TrySetDefaultValue(*P,Val);}}
   if(O->HasField(TEXT("links")))for(auto V:O->GetArrayField(TEXT("links"))){auto L=V->AsArray();auto From=Nodes.Find(L[0]->AsString());auto To=Nodes.Find(L[2]->AsString());auto P=From?(*From)->FindPin(FName(L[1]->AsString()),EGPD_Output):nullptr;if(!P&&From&&L[1]->AsString()==TEXT("$cast"))if(auto DC=Cast<UK2Node_DynamicCast>(*From))P=DC->GetCastResultPin();auto Q=To?(*To)->FindPin(FName(L[3]->AsString()),EGPD_Input):nullptr;if(!P||!Q||!Schema->TryCreateConnection(P,Q))Errors.Add(MakeShared<FJsonValueString>(FString::Join(TArray<FString>{L[0]->AsString(),L[1]->AsString(),L[2]->AsString(),L[3]->AsString()},TEXT(" -> "))));}
   Descs.Empty();for(auto& Pair:Nodes){auto D=Describe(Pair.Value);D->SetStringField(TEXT("id"),Pair.Key);Descs.Add(MakeShared<FJsonValueObject>(D));}R->SetArrayField(TEXT("nodes"),Descs);R->SetArrayField(TEXT("errors"),Errors);
+ }else if(A==TEXT("export_graph")){
+  auto G=Graph(B,S(O,TEXT("graph")));if(!G)return Fail(TEXT("Graph missing"));
+  TSet<UObject*> Nodes;for(auto X:G->Nodes)Nodes.Add(X);
+  FString Text;FEdGraphUtilities::ExportNodesToText(Nodes,Text);
+  R->SetStringField(TEXT("text"),Text);return Out(R);
+ }else if(A==TEXT("import_function")){
+  const FString Name=S(O,TEXT("graph"));if(Graph(B,Name))return Fail(TEXT("Refusing to replace existing graph: ")+Name);
+  auto G=FBlueprintEditorUtils::CreateNewGraph(B,FName(Name),UEdGraph::StaticClass(),UEdGraphSchema_K2::StaticClass());
+  FBlueprintEditorUtils::AddFunctionGraph(B,G,true,static_cast<UFunction*>(nullptr));
+  auto Old=G->Nodes;for(auto X:Old)G->RemoveNode(X);
+  TSet<UEdGraphNode*> Imported;FEdGraphUtilities::ImportNodesFromText(G,S(O,TEXT("text")),Imported);
+  R->SetNumberField(TEXT("imported_nodes"),Imported.Num());
  }else if(A==TEXT("layout")){
   // Editor presentation only: retain graph structure, pin links and node GUIDs.
   auto G=Graph(B,S(O,TEXT("graph"),TEXT("EventGraph")));

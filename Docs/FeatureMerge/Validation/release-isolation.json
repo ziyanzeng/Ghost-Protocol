@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "release_commit": "c2fc79f0e59570a235e51059f5c6b84527c7b0a1",
+  "release_tree": "8e988233f1aeaa798572d4e5e2ec0703ac202fe5",
+  "release_checkout": "/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Alpha",
+  "release_status_clean": true,
+  "test_checkout": "/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge",
+  "unchanged_in_test": [
+    "Content/FirstPerson/Lvl_AlphaPrototype.umap",
+    "Content/GroupB/Enemies",
+    "Content/GroupB/Waves",
+    "Content/GroupB/AI",
+    "Content/GroupC",
+    "Content/RelayNine",
+    "Config/DefaultEngine.ini"
+  ]
+}

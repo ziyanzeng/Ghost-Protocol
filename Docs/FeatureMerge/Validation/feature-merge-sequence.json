@@ -1,0 +1,102 @@
+{
+  "passed": true,
+  "error": "",
+  "results": [
+    {
+      "script": "feature:check_team_merge.py",
+      "report": "team-merge-checks.json",
+      "passed": true,
+      "assertions": 32
+    },
+    {
+      "script": "check_kill_settlement.py",
+      "report": "kill-settlement-checks.json",
+      "passed": true,
+      "assertions": 24
+    },
+    {
+      "script": "check_reload_presentation.py",
+      "report": "reload-presentation-checks.json",
+      "passed": true,
+      "assertions": 26
+    },
+    {
+      "script": "check_pursuit_stagger.py",
+      "report": "pursuit-stagger-checks.json",
+      "passed": true,
+      "assertions": 63
+    },
+    {
+      "script": "check_recoil_and_vitality.py",
+      "report": "recoil-vitality-checks.json",
+      "passed": true,
+      "assertions": 33
+    },
+    {
+      "script": "check_stages.py",
+      "report": "stage-checks.json",
+      "passed": true,
+      "assertions": 275
+    },
+    {
+      "script": "check_automatic_reload.py",
+      "report": "automatic-reload-checks.json",
+      "passed": true,
+      "assertions": 27
+    },
+    {
+      "script": "check_combat_input_feedback.py",
+      "report": "combat-input-feedback-checks.json",
+      "passed": true,
+      "assertions": 50
+    },
+    {
+      "script": "check_shop_transactions.py",
+      "report": "shop-transaction-checks.json",
+      "passed": true,
+      "assertions": 84
+    },
+    {
+      "script": "check_shop_widgets.py",
+      "report": "shop-widget-checks.json",
+      "passed": true,
+      "assertions": 8
+    },
+    {
+      "script": "check_sniper_locks.py",
+      "report": "sniper-lock-checks.json",
+      "passed": true,
+      "assertions": 10
+    },
+    {
+      "script": "check_damage_chain.py",
+      "report": "damage-chain-checks.json",
+      "passed": true,
+      "assertions": 25
+    },
+    {
+      "script": "check_alpha_flow.py",
+      "report": "alpha-flow-checks.json",
+      "passed": true,
+      "assertions": 35
+    },
+    {
+      "script": "check_team_navigation.py",
+      "report": "team-navigation-checks.json",
+      "passed": true,
+      "assertions": 45
+    },
+    {
+      "script": "check_blueprint_compilation.py",
+      "report": "blueprint-compilation.json",
+      "passed": true,
+      "assertions": 105
+    },
+    {
+      "script": "check_english_assets.py",
+      "report": "english-asset-check.json",
+      "passed": true,
+      "assertions": 0
+    }
+  ]
+}

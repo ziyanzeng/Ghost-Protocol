@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "target": "Mac",
+  "exit_code": 0,
+  "source_sha256": "05e6130a8dd134a56be3d2f42d2ea4522dd157584d25868c3541cebf26b62053",
+  "result": "BUILD SUCCESSFUL",
+  "runtime_dependency": false
+}

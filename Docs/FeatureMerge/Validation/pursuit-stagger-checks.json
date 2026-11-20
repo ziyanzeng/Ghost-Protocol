@@ -1,0 +1,6276 @@
+{
+  "passed": true,
+  "fixture": "Formal map, explicit positions/health upgrades and test damage; actual pursuit, stagger, sniper attack graph and forty-enemy navigation. Not normal economy or human play-feel acceptance.",
+  "results": [
+    {
+      "check": "role 0 pursues without selecting cover",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "role 0 applies exactly a quarter-second stun immediately",
+      "passed": true,
+      "actual": {
+        "stagger": true,
+        "mode": "<MovementMode.MOVE_NONE: 0>",
+        "remaining": 0.25
+      }
+    },
+    {
+      "check": "role 0 hit cancels attack and freezes movement",
+      "passed": true,
+      "actual": {
+        "stagger": true,
+        "state": 0,
+        "mode": "<MovementMode.MOVE_NONE: 0>",
+        "moved": 0.0,
+        "remaining": 0.12532602064311504
+      }
+    },
+    {
+      "check": "role 0 repeated hits refresh stun from latest hit",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "role 0 resumes real pursuit after hits stop",
+      "passed": true,
+      "actual": {
+        "distance": 135.22412054047828,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "role 0 dead enemy never resumes after stagger deadline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "role 1 pursues without selecting cover",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "role 1 applies exactly a quarter-second stun immediately",
+      "passed": true,
+      "actual": {
+        "stagger": true,
+        "mode": "<MovementMode.MOVE_NONE: 0>",
+        "remaining": 0.25
+      }
+    },
+    {
+      "check": "role 1 hit cancels attack and freezes movement",
+      "passed": true,
+      "actual": {
+        "stagger": true,
+        "state": 0,
+        "mode": "<MovementMode.MOVE_NONE: 0>",
+        "moved": 0.0,
+        "remaining": 0.12699318770319223
+      }
+    },
+    {
+      "check": "role 1 repeated hits refresh stun from latest hit",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "role 1 resumes real pursuit after hits stop",
+      "passed": true,
+      "actual": {
+        "distance": 185.18156845398104,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "role 1 dead enemy never resumes after stagger deadline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Tank has ten-percent slower base and shield speed",
+      "passed": true,
+      "actual": [
+        162.0,
+        126.0
+      ]
+    },
+    {
+      "check": "Tank damage never triggers hit stagger or stops pursuit",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Tank speed reduction is idempotent on recalculation",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Sniper selects a reachable high point on spawn",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x6339c680db0) {x: -1350.000000, y: -1500.000000, z: 210.000000}>"
+    },
+    {
+      "check": "Sniper high point uses a complete navigation path",
+      "passed": true,
+      "actual": "(True, <Struct 'Vector' (0x443c1e4f0) {x: -1350.000000, y: -1500.000000, z: 210.000000}>)"
+    },
+    {
+      "check": "Sniper begins ascent unless a valid attack interrupts",
+      "passed": true,
+      "actual": {
+        "moved": 164.50367305678913,
+        "state": "ASCEND HIGH POINT"
+      }
+    },
+    {
+      "check": "visible target permits a shot while high-point travel is pending",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "valid sniper attack stops movement during ascent",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "sniper retains the warned locked phase",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "sniper hit does not add melee stagger or cancel its locked ray",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "new policy runs in a real mixed forty-enemy batch",
+      "passed": true,
+      "actual": 40
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_6 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2137.3,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_7 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2146.5,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_8 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2109.8,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_9 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 1962.8,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_10 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2549.6,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_11 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2404.2,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_12 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2664.3,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_13 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2318.5,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_14 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2063.9,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_15 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2485.7,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_16 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2532.2,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_17 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2400.5,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_18 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2675.9,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_19 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2625.1,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_1 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3477.4,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_2 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3902.5,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_3 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3275.2,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_4 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3534.5,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_5 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2815.1,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_6 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3751.4,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_7 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3069.4,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_8 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3299.7,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_9 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3517.1,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_10 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2740.7,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_11 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2271.8,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_12 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3143.7,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_13 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3601.1,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_14 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3540.7,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_15 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3618.3,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_16 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2606.9,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_17 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3362.5,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_18 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2940.8,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_19 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3635.0,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_20 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3132.3,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyTank_C_1 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 1022.6,
+        "kind": 2,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyTank_C_2 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 952.2,
+        "kind": 2,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyTank_C_3 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 1048.0,
+        "kind": 2,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyTank_C_4 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 1062.4,
+        "kind": 2,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemySniper_C_1 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 1271.7,
+        "kind": 3,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemySniper_C_2 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 1381.0,
+        "kind": 3,
+        "state": "CHASE"
+      }
+    }
+  ],
+  "samples": [
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 10.15,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 10.67,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "MELEE WINDUP",
+      "attack": 1,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 11.2,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "RECOVERY",
+      "attack": 4,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 11.72,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "RECOVERY",
+      "attack": 4,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "AIM TRACKING",
+      "attack": 2,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 12.22,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "DIRECTION LOCKED",
+      "attack": 3,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 12.75,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "DIRECTION LOCKED",
+      "attack": 3,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 13.25,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "RECOVERY",
+      "attack": 4,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 13.77,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "RECOVERY",
+      "attack": 4,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 14.29,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "AIM TRACKING",
+      "attack": 2,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "RECOVERY",
+      "attack": 4,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 14.8,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "DIRECTION LOCKED",
+      "attack": 3,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 15.32,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "DIRECTION LOCKED",
+      "attack": 3,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 15.84,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "RECOVERY",
+      "attack": 4,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "ASCEND HIGH POINT",
+      "attack": 0,
+      "seeking_high": true,
+      "stagger": false
+    },
+    {
+      "time": 16.36,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "RECOVERY",
+      "attack": 4,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 16.88,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "RECOVERY",
+      "attack": 4,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.4,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_6",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_7",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_8",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_9",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_10",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_11",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_12",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_13",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_14",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_15",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_16",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_17",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_18",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyBasic_C_19",
+      "kind": 0,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_1",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_2",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_3",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_4",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_5",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_6",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_7",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_8",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_9",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_10",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_11",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_12",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_13",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_14",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_15",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_16",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_17",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_18",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_19",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyFast_C_20",
+      "kind": 1,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyTank_C_1",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyTank_C_2",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyTank_C_3",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemyTank_C_4",
+      "kind": 2,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemySniper_C_1",
+      "kind": 3,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    },
+    {
+      "time": 17.92,
+      "enemy": "BP_AlphaEnemySniper_C_2",
+      "kind": 3,
+      "state": "CHASE",
+      "attack": 0,
+      "seeking_high": false,
+      "stagger": false
+    }
+  ],
+  "error": null
+}

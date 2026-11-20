@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "compilation": {
+    "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    "/Game/_Project/Props/Weapons/BP_WeaponMaster": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase ."
+      ]
+    },
+    "/Game/_Project/Props/Weapons/BP_SKM_Pistol": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    "/Game/_Project/Props/Weapons/BP_KA47_X": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    }
+  },
+  "upstream": "33fd007",
+  "release_base": "c2fc79f",
+  "runtime_checks": "pending"
+}

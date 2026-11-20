@@ -1,0 +1,161 @@
+{
+  "passed": false,
+  "results": [
+    {
+      "check": "alpha mouse sensitivity remains 0.1",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "starts grounded for jump fixture",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x443c1e360) {x: -90.000000, y: -10.000000, z: 308.149998}>"
+    },
+    {
+      "check": "Space starts ground jump",
+      "passed": true,
+      "actual": 280.5821368843317
+    },
+    {
+      "check": "second Space consumes teammate double jump",
+      "passed": true,
+      "actual": [
+        true,
+        529.4611118733883
+      ]
+    },
+    {
+      "check": "third airborne press cannot add another impulse",
+      "passed": true,
+      "actual": [
+        393.27194049954414,
+        310.0685941427946
+      ]
+    },
+    {
+      "check": "lands after double jump",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x443c1d820) {x: -90.000000, y: -10.000000, z: 308.149999}>"
+    },
+    {
+      "check": "holding Space does not consume second jump",
+      "passed": true,
+      "actual": false
+    },
+    {
+      "check": "double jump resets for the next grounded cycle",
+      "passed": true,
+      "actual": 529.9867992848158
+    },
+    {
+      "check": "Alt consumes one dash charge",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "check": "second Alt consumes second dash charge",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "check": "third dash is bounded",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "check": "dash charges recover",
+      "passed": true,
+      "actual": 0
+    },
+    {
+      "check": "source pistol enum and alpha initial ammo agree",
+      "passed": true,
+      "actual": [
+        "<Enum_WeaponClass.PISTOL: 1>",
+        [
+          18,
+          180
+        ]
+      ]
+    },
+    {
+      "check": "2 cannot grant an unowned rifle",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "held pistol remains semi automatic",
+      "passed": true,
+      "actual": [
+        17,
+        180
+      ]
+    },
+    {
+      "check": "CurrPistolAmmo mirrors the component",
+      "passed": true,
+      "actual": 17
+    },
+    {
+      "check": "ammo query cannot double debit",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "source current weapon helper resolves equipped component",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "source reload adapter starts a timer without instant refill",
+      "passed": true,
+      "actual": [
+        3,
+        5
+      ]
+    },
+    {
+      "check": "source reload respects finite reserve",
+      "passed": true,
+      "actual": [
+        [
+          8,
+          0
+        ],
+        8
+      ]
+    },
+    {
+      "check": "source rifle enum maps to a distinct inventory slot",
+      "passed": true,
+      "actual": "<Enum_WeaponClass.ASSAULT_RIFLE: 2>"
+    },
+    {
+      "check": "rifle starts full automatic",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "check": "held rifle produces multiple real shots",
+      "passed": true,
+      "actual": [
+        4,
+        36
+      ]
+    },
+    {
+      "check": "CurrArAmmo matches actual rifle ammo",
+      "passed": true,
+      "actual": [
+        36,
+        36
+      ]
+    },
+    {
+      "check": "releasing LMB stops full automatic fire",
+      "passed": false,
+      "actual": null
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/Alpha/pie_fixture.py\", line 42, in tick\n    self.step()\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/FeatureMerge/check_team_merge.py\", line 16, in step\n    try:self.due=u.GameplayStatics.get_time_seconds(self.world)+next(self.actions)\n                                                                ^^^^^^^^^^^^^^^^^^\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/FeatureMerge/check_team_merge.py\", line 77, in cases\n    yield .25;self.check('releasing LMB stops full automatic fire',get(rifle,'Shots Fired')==shots)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/Alpha/pie_fixture.py\", line 19, in check\n    if not ok:raise AssertionError(f'{label}: {actual}')\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: releasing LMB stops full automatic fire: None\n"
+}

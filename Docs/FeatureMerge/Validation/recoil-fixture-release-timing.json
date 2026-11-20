@@ -1,0 +1,107 @@
+{
+  "passed": false,
+  "results": [
+    {
+      "check": "Vitality starts at zero with neutral recoil multiplier",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol accepted shot moves actual view by tested single-shot pitch",
+      "passed": true,
+      "actual": [
+        1.2000000476837158,
+        1.2
+      ]
+    },
+    {
+      "check": "BP_SKM_Pistol first trace uses pre-kick aim",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x633d49a7550) {x: 1.000000, y: 0.000000, z: 0.000000}>"
+    },
+    {
+      "check": "BP_SKM_Pistol spread remains within source angular cone",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol cooldown rejection cannot add recoil",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol released shot returns to original aim without overshoot",
+      "passed": true,
+      "actual": -1.1920917586394353e-08
+    },
+    {
+      "check": "BP_SKM_Pistol dry trigger cannot kick view",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol recoil is independent of mouse scale",
+      "passed": true,
+      "actual": [
+        1.2000000476837158,
+        1.2000001668930054
+      ]
+    },
+    {
+      "check": "BP_KA47_X accepted shot moves actual view by tested single-shot pitch",
+      "passed": true,
+      "actual": [
+        0.6500000953674316,
+        0.65
+      ]
+    },
+    {
+      "check": "BP_KA47_X first trace uses pre-kick aim",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x633ada01550) {x: 1.000000, y: 0.000000, z: 0.000000}>"
+    },
+    {
+      "check": "BP_KA47_X spread remains within source angular cone",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X cooldown rejection cannot add recoil",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X released shot returns to original aim without overshoot",
+      "passed": true,
+      "actual": 9.536742595628311e-08
+    },
+    {
+      "check": "BP_KA47_X dry trigger cannot kick view",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X recoil is independent of mouse scale",
+      "passed": true,
+      "actual": [
+        0.6500000953674316,
+        0.6500000953674316
+      ]
+    },
+    {
+      "check": "automatic fire accumulates source streak recoil",
+      "passed": true,
+      "actual": {
+        "streak": 4,
+        "pitch": 4.450000286102295,
+        "aim": "<Struct 'Vector' (0x633ada01550) {x: 0.998416, y: 0.000465, z: 0.056257}>"
+      }
+    },
+    {
+      "check": "manual counter-steering removes debt without recovery overshoot",
+      "passed": false,
+      "actual": 0.008128147572278976
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/Alpha/pie_fixture.py\", line 42, in tick\n    self.step()\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/Alpha/check_recoil_and_vitality.py\", line 13, in step\n    try:self.due=u.GameplayStatics.get_time_seconds(self.world)+next(self.actions)\n                                                                ^^^^^^^^^^^^^^^^^^\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/Alpha/check_recoil_and_vitality.py\", line 53, in cases\n    self.check('manual counter-steering removes debt without recovery overshoot',abs(self.pitch())<.02 and abs(get(self.player,'AlphaRecoilDebtPitch'))<.001,self.pitch())\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/Alpha/pie_fixture.py\", line 19, in check\n    if not ok:raise AssertionError(f'{label}: {actual}')\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: manual counter-steering removes debt without recovery overshoot: 0.008128147572278976\n"
+}

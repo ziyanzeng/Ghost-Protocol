@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "exit_code": 0,
+  "mode": "Standalone NullRHI bootstrap check with immediate quit; not visual/gameplay acceptance",
+  "default_map_loaded": true,
+  "errors": [],
+  "python_startup_errors": 0,
+  "authoring_plugin_loaded": false,
+  "editor_toolsets_disabled_only_for_launcher": true,
+  "remaining_engine_warning_categories": [
+    "EditorDataStorageUI factories under game mode",
+    "Existing ABP_Unarmed duplicate DefaultSlot",
+    "Crowd manager teardown after immediate quit"
+  ]
+}

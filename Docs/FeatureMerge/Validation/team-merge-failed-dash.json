@@ -1,0 +1,62 @@
+{
+  "passed": false,
+  "results": [
+    {
+      "check": "source movement parent retained",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "alpha mouse sensitivity remains 0.1",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "starts grounded for jump fixture",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x44035bee0) {x: -90.000000, y: -10.000000, z: 308.149998}>"
+    },
+    {
+      "check": "Space starts ground jump",
+      "passed": true,
+      "actual": 287.76733346283436
+    },
+    {
+      "check": "second Space consumes teammate double jump",
+      "passed": true,
+      "actual": [
+        true,
+        520.2838172763586
+      ]
+    },
+    {
+      "check": "third airborne press cannot add another impulse",
+      "passed": true,
+      "actual": [
+        389.1653300076723,
+        310.26348762214184
+      ]
+    },
+    {
+      "check": "lands after double jump",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x443c1c1f0) {x: -90.000000, y: -10.000000, z: 308.149999}>"
+    },
+    {
+      "check": "holding Space does not consume second jump",
+      "passed": true,
+      "actual": false
+    },
+    {
+      "check": "double jump resets for the next grounded cycle",
+      "passed": true,
+      "actual": 534.2943489551544
+    },
+    {
+      "check": "Alt consumes one dash charge",
+      "passed": false,
+      "actual": 0
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/Alpha/pie_fixture.py\", line 42, in tick\n    self.step()\n  File \"../../../../../Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/FeatureMerge/check_team_merge.py\", line 16, in step\n    try:self.due=u.GameplayStatics.get_time_seconds(self.world)+next(self.actions)\n                                                                ^^^^^^^^^^^^^^^^^^\n  File \"../../../../../Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/FeatureMerge/check_team_merge.py\", line 44, in cases\n    self.check('Alt consumes one dash charge',get(self.player,'DashesUsed')==1,get(self.player,'DashesUsed'))\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/Alpha/pie_fixture.py\", line 19, in check\n    if not ok:raise AssertionError(f'{label}: {actual}')\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Alt consumes one dash charge: 0\n"
+}

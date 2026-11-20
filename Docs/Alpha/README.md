@@ -1,5 +1,8 @@
 # Alpha integration documentation
 
+Current checkout: `test/feature-merge`. See [the isolated teammate merge](../FeatureMerge/README.md).
+The unchanged playable baseline is now named `release/alpha`; historical notes below retain their original branch names.
+
 **Status: integration in progress; not a release or a submission receipt.**
 
 The user-tested prototype `c2757fbdbc5b0b061d60e84d311f49920f77eefa` was

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "graph_topology_unchanged": true,
+  "compile": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  }
+}

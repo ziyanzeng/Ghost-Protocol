@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "exit_code": 0,
+  "authoring_plugin_loaded": false,
+  "errors": 0,
+  "raw_log_warning_count": 13,
+  "unique_blueprint_warnings": 6,
+  "warning_explanation": "The unchanged example character emits its six warnings during load and compile; the engine MCP startup notice contributes one more log warning. Detailed 105-blueprint audit reports six compiler warnings, zero errors."
+}

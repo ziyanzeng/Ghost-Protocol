@@ -48,6 +48,11 @@ class RecoilVitalityCheck(AlphaPIEFixture):
    if get(self.player,'AlphaShotStreak')>=4:break
   self.key('LeftMouseButton','release')
   self.check('automatic fire accumulates source streak recoil',get(self.player,'AlphaShotStreak')>=4 and self.pitch()>3 and get(w,'AlphaShotAimDirection').z>.01,dict(streak=get(self.player,'AlphaShotStreak'),pitch=self.pitch(),aim=str(get(w,'AlphaShotAimDirection'))))
+  # Input injection is queued until the next engine frame. Let release reach
+  # Enhanced Input before forcing the view, so a pending shot cannot contaminate
+  # the counter-steering test. Keep the original recovery tolerances.
+  yield .08
+  self.check('release reaches Enhanced Input before counter-steering',not get(w,'Trigger Held'))
   # Simulate deliberate counter-steering, then verify no double recovery.
   self.controller.set_control_rotation(u.Rotator(0,0,0));self.player.call_method('UpdateAlphaRecoil',(0.,));yield .8
   self.check('manual counter-steering removes debt without recovery overshoot',abs(self.pitch())<.02 and abs(get(self.player,'AlphaRecoilDebtPitch'))<.001,self.pitch())

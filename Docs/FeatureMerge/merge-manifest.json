@@ -1,0 +1,59 @@
+{
+  "release_branch": "release/alpha",
+  "release_commit": "c2fc79f0e59570a235e51059f5c6b84527c7b0a1",
+  "test_branch": "test/feature-merge",
+  "incoming_branch_at_fetch": "origin/Weapons_System",
+  "incoming_branch_now": "origin/feature/weapon_system",
+  "incoming_commit": "33fd007d0569ed9f9c16a1a87a345002dce0e2ed",
+  "merge_base": "92accac0a98ecf968f8a1f381982ffd92c223776",
+  "incoming_paths": [
+    {
+      "path": "Content/FPS_Weapon_Bundle/Weapons/Meshes/Ka47/SK_KA47_Skeleton.uasset",
+      "resolution": "Accept incoming package"
+    },
+    {
+      "path": "Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset",
+      "resolution": "Incoming movement plus mouse-scale restoration, single jump binding and Alt dash repair"
+    },
+    {
+      "path": "Content/GroupB/Testing/BP_TestPlayer.uasset",
+      "resolution": "Accept incoming package"
+    },
+    {
+      "path": "Content/Variant_Shooter/Anims/ABP_FP_Pistol.uasset",
+      "resolution": "Accept incoming package"
+    },
+    {
+      "path": "Content/Variant_Shooter/Anims/ABP_FP_Weapon.uasset",
+      "resolution": "Accept incoming package"
+    },
+    {
+      "path": "Content/Variant_Shooter/Blueprints/AI/BP_ShooterNPC.uasset",
+      "resolution": "Accept incoming package"
+    },
+    {
+      "path": "Content/Variant_Shooter/Blueprints/BP_ShooterCharacter.uasset",
+      "resolution": "Alpha baseline plus four source helper graphs, synchronized source fields and numeric selection"
+    },
+    {
+      "path": "Content/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase.uasset",
+      "resolution": "Keep Alpha legacy actor-weapon compatibility; formal demo uses components"
+    },
+    {
+      "path": "Content/_Project/Props/Weapons/BP_KA47_X.uasset",
+      "resolution": "Keep Alpha presentation/tuning and full-auto; migrate to source ASSAULT_RIFLE slot 2"
+    },
+    {
+      "path": "Content/_Project/Props/Weapons/BP_SKM_Pistol.uasset",
+      "resolution": "Keep Alpha presentation/tuning; migrate to source PISTOL slot 1"
+    },
+    {
+      "path": "Content/_Project/Props/Weapons/BP_WeaponMaster.uasset",
+      "resolution": "Keep Alpha combat and reserve authority; add source Semi/Full enum adapter"
+    },
+    {
+      "path": "Content/_Project/Props/Weapons/Enum_WeaponClass.uasset",
+      "resolution": "Accept incoming package"
+    }
+  ]
+}

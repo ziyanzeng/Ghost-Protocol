@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-20",
+  "timezone": "America/Chicago",
+  "project": "Ghost-Protocol-Feature-Merge/Ghost_Protocol_Game.uproject",
+  "map": "/Game/FirstPerson/Lvl_AlphaPrototype",
+  "mode": "Standalone -game, no GroupBEditor plugin or Python authoring queue",
+  "observed_with": "Native Computer Use keyboard/mouse and screenshots",
+  "observations": [
+    "Default standalone launch displayed the Alpha start screen and zero tokens.",
+    "Enter started Stage 1, Batch 1/1, five enemies, 500 HP, pistol 18/180.",
+    "W movement and two Space presses produced an airborne view with the retained pistol/hand presentation.",
+    "A held mouse click fired one pistol round; HUD showed 17/180.",
+    "R visibly played the paired first-person reload with RELOADING shown on HUD.",
+    "Approaching enemies reduced HP from 500 to 440, confirming visible incoming-damage feedback.",
+    "Alt+W and 1/2 were exercised; unowned rifle selection did not grant a rifle.",
+    "Esc displayed PAUSED / Press Esc to resume. Standalone game was left paused for the user."
+  ],
+  "limitations": [
+    "Short visual/input smoke test, not a stage-clear or balance acceptance run.",
+    "Exact double-jump, dash, rifle ownership and full-auto assertions are in the controlled PIE fixture.",
+    "Standalone visual captures were displayed inline in the chat; this JSON is an observation record, not a video recording.",
+    "No fixture currency, weapon grants, health changes, time dilation or damage injection were used in the standalone smoke test."
+  ],
+  "startup_log_note": "The first visible standalone run had engine editor-toolset Python startup errors, but no Accessed None or Blueprint Runtime Error. The launcher was then scoped to disable those editor automation plugins only during standalone play; see launcher-check.json."
+}
