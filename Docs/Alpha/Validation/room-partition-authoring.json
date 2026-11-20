@@ -1,0 +1,280 @@
+{
+  "original_level_actor_count": 120,
+  "added_walls": [
+    {
+      "name": "Alpha_Room_NE_InnerX_1",
+      "minimum": [
+        600,
+        580,
+        0
+      ],
+      "size": [
+        350,
+        40,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_NE_InnerY_1",
+      "minimum": [
+        580,
+        600,
+        0
+      ],
+      "size": [
+        40,
+        350,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_NE_InnerX_2",
+      "minimum": [
+        1250,
+        580,
+        0
+      ],
+      "size": [
+        550,
+        40,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_NE_InnerY_2",
+      "minimum": [
+        580,
+        1250,
+        0
+      ],
+      "size": [
+        40,
+        550,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_NW_InnerX_1",
+      "minimum": [
+        -950,
+        580,
+        0
+      ],
+      "size": [
+        350,
+        40,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_NW_InnerY_1",
+      "minimum": [
+        -620,
+        600,
+        0
+      ],
+      "size": [
+        40,
+        350,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_NW_InnerX_2",
+      "minimum": [
+        -1800,
+        580,
+        0
+      ],
+      "size": [
+        550,
+        40,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_NW_InnerY_2",
+      "minimum": [
+        -620,
+        1250,
+        0
+      ],
+      "size": [
+        40,
+        550,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_SW_InnerX_1",
+      "minimum": [
+        -950,
+        -620,
+        0
+      ],
+      "size": [
+        350,
+        40,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_SW_InnerY_1",
+      "minimum": [
+        -620,
+        -950,
+        0
+      ],
+      "size": [
+        40,
+        350,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_SW_InnerX_2",
+      "minimum": [
+        -1800,
+        -620,
+        0
+      ],
+      "size": [
+        550,
+        40,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_SW_InnerY_2",
+      "minimum": [
+        -620,
+        -1800,
+        0
+      ],
+      "size": [
+        40,
+        550,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_SE_InnerX_1",
+      "minimum": [
+        600,
+        -620,
+        0
+      ],
+      "size": [
+        350,
+        40,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_SE_InnerY_1",
+      "minimum": [
+        580,
+        -950,
+        0
+      ],
+      "size": [
+        40,
+        350,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_SE_InnerX_2",
+      "minimum": [
+        1250,
+        -620,
+        0
+      ],
+      "size": [
+        550,
+        40,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    },
+    {
+      "name": "Alpha_Room_SE_InnerY_2",
+      "minimum": [
+        580,
+        -1800,
+        0
+      ],
+      "size": [
+        40,
+        550,
+        300
+      ],
+      "mesh": "/Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube",
+      "materials": [
+        "/Game/FirstPerson/MI_FirstPersonColorway.MI_FirstPersonColorway"
+      ]
+    }
+  ],
+  "doorway_width_cm": 300,
+  "original_actor_changes": 0,
+  "navigation_acceptance": "pending"
+}

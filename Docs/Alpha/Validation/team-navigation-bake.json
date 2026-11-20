@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "map": "/Game/FirstPerson/Lvl_AlphaPrototype",
+  "navmeshes": [
+    {
+      "name": "RecastNavMesh_UAID_D011E52AB2EE761603-Standard",
+      "radius": 34.0,
+      "height": 180.0,
+      "package": "/Game/__ExternalActors__/FirstPerson/Lvl_AlphaPrototype/C/2T/78KHLGT2FMXZNC3E8MA9TZ"
+    },
+    {
+      "name": "RecastNavMesh_UAID_D011E52AB2EE761603-Tank",
+      "radius": 44.0,
+      "height": 180.0,
+      "package": "/Game/__ExternalActors__/FirstPerson/Lvl_AlphaPrototype/3/E5/IQABKLKVDDJQVXTQHSIH1M"
+    }
+  ],
+  "elapsed_seconds": 3.249956208281219,
+  "limitation": "Bake completion only; runtime path and full-batch checks are separate."
+}

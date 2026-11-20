@@ -260,6 +260,12 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
     if(auto TextProperty=FindFProperty<FTextProperty>(Widget->GetClass(),TEXT("Text")))
      Item->SetStringField(TEXT("text"),TextProperty->GetPropertyValue_InContainer(Widget).ToString());
     Item->SetStringField(TEXT("tooltip"),Widget->GetToolTipText().ToString());
+    if(auto Slot=Cast<UCanvasPanelSlot>(Widget->Slot)){
+     const FVector2D Position=Slot->GetPosition(),Size=Slot->GetSize(),Alignment=Slot->GetAlignment();
+     Item->SetNumberField(TEXT("x"),Position.X);Item->SetNumberField(TEXT("y"),Position.Y);
+     Item->SetNumberField(TEXT("width"),Size.X);Item->SetNumberField(TEXT("height"),Size.Y);
+     Item->SetNumberField(TEXT("alignment_x"),Alignment.X);Item->SetNumberField(TEXT("alignment_y"),Alignment.Y);
+    }
     Widgets.Add(MakeShared<FJsonValueObject>(Item));
    });
    R->SetArrayField(TEXT("widgets"),Widgets);

@@ -26,3 +26,5 @@ Run attributes and kill accounting: [Run attributes](RUN_ATTRIBUTES.md).
 Preserved economy and shop extensions: [Shop integration](SHOP.md).
 
 Combat traits and source AI compatibility: [Damage and targeting](DAMAGE_AND_TARGETING.md).
+
+Preserved level, rooms and navigation: [Team map integration](MAP.md).

@@ -1,0 +1,2218 @@
+{
+  "source_map": "/Game/FirstPerson/Lvl_FirstPerson",
+  "alpha_map": "/Game/FirstPerson/Lvl_AlphaPrototype",
+  "source_sha256_unchanged": "f8b70b20e6f5759799d6f4e1ea34d5a9006f2b4635b4e0efbebce2a9b27c5e85",
+  "source_actors_retained": [
+    {
+      "name": "WorldDataLayers",
+      "class_path": "/Script/Engine.WorldDataLayers",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Cube16",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -500.0,
+        -200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        3.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_QuarterCylinder2",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1500.00001,
+        -1500.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "scale": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube8",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1500.0,
+        -1200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        6.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube2",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1800.0,
+        -2000.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.0,
+        40.0,
+        2.0
+      ]
+    },
+    {
+      "name": "Floor",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        4.0,
+        4.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_QuarterCylinder6",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        200.0,
+        -200.00001,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube9",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1500.00001,
+        -1200.00001,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "scale": [
+        3.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SkyAtmosphere",
+      "class_path": "/Script/Engine.SkyAtmosphere",
+      "location": [
+        0.0,
+        0.0,
+        500.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Cylinder4",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        10.0,
+        1900.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        5.0,
+        5.0,
+        4.0
+      ]
+    },
+    {
+      "name": "SM_QuarterCylinder5",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        200.0,
+        200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "name": "PlayerStart",
+      "class_path": "/Script/Engine.PlayerStart",
+      "location": [
+        -90.0,
+        -10.0,
+        310.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Cylinder9",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1900.0,
+        -10.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "scale": [
+        5.0,
+        5.0,
+        4.0
+      ]
+    },
+    {
+      "name": "SM_Cylinder8",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1900.0,
+        -10.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "scale": [
+        5.0,
+        5.0,
+        4.0
+      ]
+    },
+    {
+      "name": "WorldPartitionMiniMap0",
+      "class_path": "/Script/Engine.WorldPartitionMiniMap",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Cube11",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1200.00002,
+        1500.00002,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "scale": [
+        3.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cylinder5",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        10.0,
+        1900.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "scale": [
+        5.0,
+        5.0,
+        4.0
+      ]
+    },
+    {
+      "name": "SM_Cube7",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1200.00001,
+        -1500.00001,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        3.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Ramp3",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1200.00001,
+        -1800.00001,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "scale": [
+        3.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cylinder7",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1900.0,
+        -9.99991,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        5.0,
+        5.0,
+        4.0
+      ]
+    },
+    {
+      "name": "SM_Ramp2",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1200.0,
+        1500.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "scale": [
+        3.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_QuarterCylinder9",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        200.0,
+        209.99999,
+        -100.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        6.5,
+        6.5,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Ramp6",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1200.0,
+        -1500.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        3.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube18",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1900.0,
+        -1900.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        38.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube19",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1900.0,
+        2000.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        38.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube17",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1900.0,
+        -2000.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        40.0,
+        2.0
+      ]
+    },
+    {
+      "name": "BP_SKM_Pistol_Pickup3",
+      "class_path": "/Game/_Project/Props/Pickups/BP_SKM_Pistol_Pickup.BP_SKM_Pistol_Pickup_C",
+      "location": [
+        780.0,
+        330.0,
+        350.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "BP_SKM_Pistol_Pickup2",
+      "class_path": "/Game/_Project/Props/Pickups/BP_SKM_Pistol_Pickup.BP_SKM_Pistol_Pickup_C",
+      "location": [
+        1110.0,
+        330.0,
+        350.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_QuarterCylinder12",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        200.0,
+        -200.00001,
+        -100.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        6.5,
+        6.5,
+        2.0
+      ]
+    },
+    {
+      "name": "BP_KA47_X_Pickup2",
+      "class_path": "/Game/_Project/Props/Pickups/BP_KA47_X_Pickup.BP_KA47_X_Pickup_C",
+      "location": [
+        404.84452,
+        11.42093,
+        290.88113
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_SkySphere",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        400.0,
+        400.0,
+        400.0
+      ]
+    },
+    {
+      "name": "SM_QuarterCylinder10",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -199.99997,
+        209.99999,
+        -100.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "scale": [
+        6.5,
+        6.5,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_QuarterCylinder4",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1500.00002,
+        1500.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SkyLight",
+      "class_path": "/Script/Engine.SkyLight",
+      "location": [
+        0.0,
+        0.0,
+        600.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Cylinder3",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        10.0,
+        -1900.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "scale": [
+        5.00001,
+        5.00001,
+        4.0
+      ]
+    },
+    {
+      "name": "SM_Cylinder2",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        10.0,
+        -1900.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        5.00001,
+        5.00001,
+        4.0
+      ]
+    },
+    {
+      "name": "SM_Ramp11",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        500.0,
+        200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        4.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "BP_KA47_X_Pickup",
+      "class_path": "/Game/_Project/Props/Pickups/BP_KA47_X_Pickup.BP_KA47_X_Pickup_C",
+      "location": [
+        404.84452,
+        -315.02238,
+        290.88113
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Ramp5",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1800.00001,
+        -1200.00003,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        3.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_QuarterCylinder11",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -200.0,
+        -200.00001,
+        -100.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "scale": [
+        6.5,
+        6.5,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube13",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -200.0,
+        -200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        7.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Ramp4",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1500.0,
+        -1200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        3.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "DirectionalLight",
+      "class_path": "/Script/Engine.DirectionalLight",
+      "location": [
+        0.0,
+        0.0,
+        400.0
+      ],
+      "rotation": [
+        -49.51711,
+        -10.3086,
+        112.36067
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Cube12",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1500.0,
+        1200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "scale": [
+        6.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Ramp9",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -500.0,
+        -200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "scale": [
+        4.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube3",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2000.0,
+        -2000.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.0,
+        40.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Ramp8",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1500.0,
+        1200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "scale": [
+        3.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1200.0,
+        1500.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        6.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube5",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1800.0,
+        2000.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        2.0,
+        36.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube10",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1200.0,
+        -1500.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "scale": [
+        6.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_QuarterCylinder7",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -200.0,
+        200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "scale": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube20",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2000.0,
+        -2000.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        40.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube4",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1800.0,
+        -1800.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        2.0,
+        36.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube15",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -200.0,
+        -200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        3.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "BP_SKM_Pistol_Pickup",
+      "class_path": "/Game/_Project/Props/Pickups/BP_SKM_Pistol_Pickup.BP_SKM_Pistol_Pickup_C",
+      "location": [
+        440.0,
+        330.0,
+        350.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Ramp12",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -200.0,
+        500.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        4.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Ramp10",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        200.0,
+        -500.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "scale": [
+        4.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cube6",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1500.0,
+        1200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        3.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_QuarterCylinder",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1500.0,
+        1500.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "scale": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "name": "ExponentialHeightFog",
+      "class_path": "/Script/Engine.ExponentialHeightFog",
+      "location": [
+        -5600.0,
+        -50.0,
+        -6850.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "VolumetricCloud",
+      "class_path": "/Script/Engine.VolumetricCloud",
+      "location": [
+        0.0,
+        0.0,
+        700.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Cube14",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        200.0,
+        200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "scale": [
+        3.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_QuarterCylinder3",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1500.0,
+        -1500.00001,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Ramp",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1800.0,
+        1200.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "scale": [
+        3.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_Cylinder6",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1900.0,
+        -9.99991,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        5.0,
+        5.0,
+        4.0
+      ]
+    },
+    {
+      "name": "SM_Cylinder",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        7.0,
+        7.0,
+        0.1
+      ]
+    },
+    {
+      "name": "SM_Ramp7",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1200.00004,
+        1800.00002,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "scale": [
+        3.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "name": "SM_QuarterCylinder8",
+      "class_path": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -200.0,
+        -200.00001,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "scale": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    }
+  ],
+  "added_spawn_anchors": [
+    {
+      "name": "Alpha_Spawn_01",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -1350.0,
+        -1350.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_02",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -1350.0,
+        -900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_03",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -1350.0,
+        -450.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_04",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -1350.0,
+        0.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_05",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -1350.0,
+        450.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_06",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -1350.0,
+        900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_07",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -1350.0,
+        1350.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_08",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -900.0,
+        -1350.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_09",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -900.0,
+        -900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_10",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -900.0,
+        -450.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_11",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -900.0,
+        0.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_12",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -900.0,
+        450.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_13",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -900.0,
+        900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_14",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -900.0,
+        1350.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_15",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -450.0,
+        -1350.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_16",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -450.0,
+        -900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_17",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -450.0,
+        900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_18",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        -450.0,
+        1350.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_19",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        0.0,
+        -1350.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_20",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        0.0,
+        -900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_21",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        0.0,
+        900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_22",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        0.0,
+        1350.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_23",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        450.0,
+        -1350.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_24",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        450.0,
+        -900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_25",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        450.0,
+        900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_26",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        450.0,
+        1350.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_27",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        900.0,
+        -1350.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_28",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        900.0,
+        -900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_29",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        900.0,
+        -450.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_30",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        900.0,
+        0.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_31",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        900.0,
+        450.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_32",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        900.0,
+        900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_33",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        900.0,
+        1350.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_34",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        1350.0,
+        -1350.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_35",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        1350.0,
+        -900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_36",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        1350.0,
+        -450.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_37",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        1350.0,
+        0.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_38",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        1350.0,
+        450.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_39",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        1350.0,
+        900.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Spawn_40",
+      "class_path": "/Game/GroupB/Waves/BP_EnemySpawnPoint.BP_EnemySpawnPoint_C",
+      "location": [
+        1350.0,
+        1350.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "added_cover_points": [
+    {
+      "name": "Alpha_Cover_01",
+      "class_path": "/Game/GroupB/AI/BP_TacticalCoverPoint.BP_TacticalCoverPoint_C",
+      "location": [
+        1350.0,
+        1500.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Cover_02",
+      "class_path": "/Game/GroupB/AI/BP_TacticalCoverPoint.BP_TacticalCoverPoint_C",
+      "location": [
+        1500.0,
+        -1350.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Cover_03",
+      "class_path": "/Game/GroupB/AI/BP_TacticalCoverPoint.BP_TacticalCoverPoint_C",
+      "location": [
+        -1350.0,
+        -1500.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Cover_04",
+      "class_path": "/Game/GroupB/AI/BP_TacticalCoverPoint.BP_TacticalCoverPoint_C",
+      "location": [
+        -1500.0,
+        1350.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Cover_05",
+      "class_path": "/Game/GroupB/AI/BP_TacticalCoverPoint.BP_TacticalCoverPoint_C",
+      "location": [
+        450.0,
+        600.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Cover_06",
+      "class_path": "/Game/GroupB/AI/BP_TacticalCoverPoint.BP_TacticalCoverPoint_C",
+      "location": [
+        -450.0,
+        -600.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Cover_07",
+      "class_path": "/Game/GroupB/AI/BP_TacticalCoverPoint.BP_TacticalCoverPoint_C",
+      "location": [
+        600.0,
+        -450.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Alpha_Cover_08",
+      "class_path": "/Game/GroupB/AI/BP_TacticalCoverPoint.BP_TacticalCoverPoint_C",
+      "location": [
+        -600.0,
+        450.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "source_geometry_replaced": false,
+  "navigation_acceptance": "pending bake and path checks",
+  "coordinator_acceptance": "pending"
+}
