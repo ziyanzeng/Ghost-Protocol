@@ -1,0 +1,122 @@
+{
+  "fixture": "Models only; explicit director/positions; stopped AI; player hands hidden",
+  "results": [
+    {
+      "role": 0,
+      "enemy_class": "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemyBasic.BP_AlphaEnemyBasic_C",
+      "mesh": "/Game/Characters/Heroes/Mannequin/Meshes/SKM_Manny.SKM_Manny",
+      "animation": "/Game/GroupB/Enemies/Alpha/ABP_LyraEnemy.ABP_LyraEnemy_C",
+      "material": "/Game/GroupB/Enemies/Alpha/M_LyraBasic.M_LyraBasic",
+      "boxes": [
+        {
+          "name": "HeadHit",
+          "visible": true,
+          "hidden": false,
+          "extent": "<Struct 'Vector' (0x433e0db40) {x: 11.987800, y: 11.875517, z: 12.077152}>"
+        },
+        {
+          "name": "TorsoHit",
+          "visible": true,
+          "hidden": false,
+          "extent": "<Struct 'Vector' (0x433e0db40) {x: 20.947229, y: 24.434926, z: 34.524554}>"
+        },
+        {
+          "name": "LegsHit",
+          "visible": true,
+          "hidden": false,
+          "extent": "<Struct 'Vector' (0x433e0db40) {x: 25.441669, y: 28.159286, z: 46.356376}>"
+        }
+      ],
+      "health": 100.0,
+      "passed": true
+    },
+    {
+      "role": 1,
+      "enemy_class": "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemyFast.BP_AlphaEnemyFast_C",
+      "mesh": "/Game/Characters/Heroes/Mannequin/Meshes/SKM_Manny.SKM_Manny",
+      "animation": "/Game/GroupB/Enemies/Alpha/ABP_LyraEnemy.ABP_LyraEnemy_C",
+      "material": "/Game/GroupB/Enemies/Alpha/M_LyraFast.M_LyraFast",
+      "boxes": [
+        {
+          "name": "HeadHit",
+          "visible": true,
+          "hidden": false,
+          "extent": "<Struct 'Vector' (0x433e0db40) {x: 11.987800, y: 11.875517, z: 12.077152}>"
+        },
+        {
+          "name": "TorsoHit",
+          "visible": true,
+          "hidden": false,
+          "extent": "<Struct 'Vector' (0x433e0db40) {x: 20.947229, y: 24.434926, z: 34.524554}>"
+        },
+        {
+          "name": "LegsHit",
+          "visible": true,
+          "hidden": false,
+          "extent": "<Struct 'Vector' (0x433e0db40) {x: 25.441669, y: 28.159286, z: 46.356376}>"
+        }
+      ],
+      "health": 70.0,
+      "passed": true
+    },
+    {
+      "role": 2,
+      "enemy_class": "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemyTank.BP_AlphaEnemyTank_C",
+      "mesh": "/Game/Characters/Heroes/Mannequin/Meshes/SKM_Manny.SKM_Manny",
+      "animation": "/Game/GroupB/Enemies/Alpha/ABP_LyraEnemy.ABP_LyraEnemy_C",
+      "material": "/Game/GroupB/Enemies/Alpha/M_LyraTank.M_LyraTank",
+      "boxes": [
+        {
+          "name": "HeadHit",
+          "visible": true,
+          "hidden": false,
+          "extent": "<Struct 'Vector' (0x433e0db40) {x: 11.987800, y: 11.875517, z: 12.077152}>"
+        },
+        {
+          "name": "TorsoHit",
+          "visible": true,
+          "hidden": false,
+          "extent": "<Struct 'Vector' (0x433e0db40) {x: 20.947229, y: 24.434926, z: 34.524554}>"
+        },
+        {
+          "name": "LegsHit",
+          "visible": true,
+          "hidden": false,
+          "extent": "<Struct 'Vector' (0x433e0db40) {x: 25.441669, y: 28.159286, z: 46.356376}>"
+        }
+      ],
+      "health": 300.0,
+      "passed": true
+    },
+    {
+      "role": 3,
+      "enemy_class": "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemySniper.BP_AlphaEnemySniper_C",
+      "mesh": "/Game/Characters/Heroes/Mannequin/Meshes/SKM_Manny.SKM_Manny",
+      "animation": "/Game/GroupB/Enemies/Alpha/ABP_LyraEnemy.ABP_LyraEnemy_C",
+      "material": "/Game/GroupB/Enemies/Alpha/M_LyraSniper.M_LyraSniper",
+      "boxes": [
+        {
+          "name": "HeadHit",
+          "visible": true,
+          "hidden": false,
+          "extent": "<Struct 'Vector' (0x433e0db40) {x: 11.987800, y: 11.875517, z: 12.077152}>"
+        },
+        {
+          "name": "TorsoHit",
+          "visible": true,
+          "hidden": false,
+          "extent": "<Struct 'Vector' (0x433e0db40) {x: 20.947229, y: 24.434926, z: 34.524554}>"
+        },
+        {
+          "name": "LegsHit",
+          "visible": true,
+          "hidden": false,
+          "extent": "<Struct 'Vector' (0x433e0db40) {x: 25.441669, y: 28.159286, z: 46.356376}>"
+        }
+      ],
+      "health": 80.0,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

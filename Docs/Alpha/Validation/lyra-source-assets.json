@@ -1,0 +1,18 @@
+{
+  "source": "Epic Lyra Starter Game",
+  "assets": [
+    {
+      "source_asset": "Content/Characters/Heroes/Mannequin/Meshes/SKM_Manny.uasset",
+      "sha256": "ffc87f61b3e35c5c110839d7fbbc08a85b1865a9a72cfb659cdb456fe83a52ee"
+    },
+    {
+      "source_asset": "Content/Characters/Heroes/Mannequin/Meshes/SK_Mannequin.uasset",
+      "sha256": "e5a5ed75dbe45225e9f8728bd289d00f1af5695b2603fa4e82600fa21f086fd0"
+    },
+    {
+      "source_asset": "Content/Characters/Heroes/Mannequin/Meshes/Mannequin_LODSettings.uasset",
+      "sha256": "ffd8e97ad2b29d96e8c748f3bd13ac6186f28af1ff3ff8ef11ad6a78d90b8a4c"
+    }
+  ],
+  "notes": "Stock geometry. Alpha role materials and compatible-skeleton metadata are integration changes, not original character authorship."
+}

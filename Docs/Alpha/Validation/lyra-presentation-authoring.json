@@ -1,0 +1,16 @@
+{
+  "original_enemy_and_director_nodes_retained": true,
+  "role_children": [
+    "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemyBasic",
+    "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemyFast",
+    "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemyTank",
+    "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemySniper"
+  ],
+  "stock_mesh": "/Game/Characters/Heroes/Mannequin/Meshes/SKM_Manny",
+  "visible_regions": [
+    "HeadHit",
+    "TorsoHit",
+    "LegsHit"
+  ],
+  "runtime_acceptance": "pending"
+}
