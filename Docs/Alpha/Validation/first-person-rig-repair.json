@@ -1,0 +1,19 @@
+{
+  "repair": "INT-003",
+  "source": "13dd743c119368fd4333c3ada3640022de84e74d",
+  "original_nodes_retained": 13,
+  "connections": [
+    [
+      "GetTransform.Transform",
+      "Set Transform_1.Value",
+      "upperarm_l"
+    ],
+    [
+      "GetTransform_1.Transform",
+      "Set Transform_2.Value",
+      "upperarm_r"
+    ]
+  ],
+  "reason": "Executed Set Transform nodes had unconnected identity Value inputs; preserve animated bone transforms.",
+  "visual_acceptance": "pending"
+}

@@ -66,7 +66,7 @@ observed; **Implemented** = asset/code changed; **Verified** = a named check pas
 | --- | --- | --- | --- |
 | INT-001 | Team source branches | Merge pushed enemy and weapon branches on top of main; retain economy ancestry | Merged; exact parents and ancestry in source manifest |
 | INT-002 | Michael's `BP_ShooterCharacter`, `_Weapons`, `Get Weapon of Type`, `Set Weapon of Type`, `BP_WeaponMaster` component hierarchy | Repair the incomplete Map-to-component wiring without converting inventory into the legacy `BP_ShooterWeaponBase` actor system | Implemented: seven invalid Map-as-object nodes/reroutes replaced; 225 original Event Graph nodes and all other graphs retained. Compile verified: 0 errors, 0 warnings. Runtime/visual acceptance pending; see [repair record](Validation/inventory-repair.json). |
-| INT-003 | Michael's meshes, socket names, character/weapon animation setup | Preserve presentation configuration; verify both guns by visible pickup/equip/fire/reload/switch | Planned; a visible mesh alone is not a successful alignment check |
+| INT-003 | Michael's meshes, socket names, character/weapon animation setup | Preserve presentation configuration; verify both guns by visible pickup/equip/fire/reload/switch | Implemented interface/pose repairs; visual acceptance still pending. One enum-pose connection, two existing rig inputs and the first-person attachment/projection are corrected; assets and sockets retained. See INT-003 below. |
 | INT-004 | Team FirstPerson map | Add only required run integration, navigation/spawn and readability improvements while preserving the level's authored geometry | Planned; original level actor inventory inspected |
 | INT-005 | Matthew's HUD, shop menu, item rows, wallet and transaction path | Extend display and purchase interfaces for stages/batches, eight upgrade categories, previews and per-run growth | Planned; do not replace the widget trees with a separately generated Alpha UI |
 | ALPHA-001 | Enemy Blueprints and their damage/death interface | Use stock Lyra Manny, role colors, three visible hit regions and a thin sniper aim line | Planned for the team-module integration; local experimental evidence is excluded |
@@ -101,6 +101,44 @@ The one-time, structure-checked migration is
 It refuses to run twice and verifies that unrelated function graphs and source
 node identities are preserved. Gameplay uses the resulting editable Blueprint,
 not this Python script.
+
+## INT-003: existing weapon presentation repairs
+
+Inspection of the actual source assets identified three independent defects:
+
+1. `ABP_Unarmed / AnimGraph` connected the pistol cached pose to both the Pistol
+   and Assault Rifle enum branches. The already-authored `SK_KA47_X_Anims`
+   cache was unused. Connect that cache to `BlendPose_3`; retain all 19 original
+   AnimGraph nodes, every state machine and the existing animation clips.
+2. `CtrlRig_FPWarp / RigVMModel` executed two upper-arm Set Transform nodes with
+   unconnected identity Value inputs. Connect the already-present matching
+   `upperarm_l` / `upperarm_r` transform getters to those inputs. Retain all 13
+   original rig nodes and the spine/head warp; update the shoulder comment to
+   explain the correction. This rig is inherited from initial commit
+   `13dd743c119368fd4333c3ada3640022de84e74d`.
+3. `SpawnWeaponPickup` attached the gun to the world-representation character
+   mesh while the visible hands use `FirstPersonMesh` and its first-person
+   projection. Attach to the visible mesh using the same authored socket and
+   snap rules, and set the component's first-person primitive type to match.
+   No replacement weapon actor, new gun mesh, socket transform, invented hand
+   offset, FOV change or new animation clip is introduced.
+
+These are repairs within the existing team module, not a claim that the source
+was already fully playable. Visual checks remain distinct from compilation.
+The gun's remaining firing/reload/switch integration is not completed by these
+presentation repairs. The recorded preview uses an explicit equip call and is
+not a normal-input gameplay acceptance run.
+
+Reproducible, structure-checked editor migrations:
+[`repair_weapon_pose.py`](../../Tools/Alpha/repair_weapon_pose.py),
+[`repair_first_person_rig.py`](../../Tools/Alpha/repair_first_person_rig.py), and
+[`repair_weapon_attachment.py`](../../Tools/Alpha/repair_weapon_attachment.py).
+Do not rerun them blindly after manual graph edits.
+
+The optional authoring helper now exposes node coordinates and a layout-only
+operation. [`layout_inventory_repair.py`](../../Tools/Alpha/layout_inventory_repair.py)
+positions only the affected pickup/equip nodes and checks that graph topology
+is unchanged. Unrelated teammate graph sections are not automatically laid out.
 
 ## Excluded work and attribution boundaries
 

@@ -1,0 +1,18 @@
+{
+  "repair": "INT-003",
+  "source": "92accac0a98ecf968f8a1f381982ffd92c223776",
+  "changed_connection": {
+    "from_node": "9D7E674549963563C9F151BD934EAD63",
+    "from_pin": "Pose",
+    "to_node": "7D618BE348714621F80FE58899723BB2",
+    "to_pin": "BlendPose_3"
+  },
+  "original_nodes_retained": 19,
+  "other_graphs_unchanged": true,
+  "compile_errors": 0,
+  "compile_warnings": 0,
+  "messages": [
+    "Default Pose  was visible but ignored"
+  ],
+  "visual_acceptance": "pending"
+}

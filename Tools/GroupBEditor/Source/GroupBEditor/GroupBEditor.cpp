@@ -103,7 +103,7 @@ static bool Prop(UObject* O,FString K,FString V){if(!O)return false;if(K==TEXT("
 static void Props(UObject* O,J Jj){for(auto& V:Jj->Values)Prop(O,FString(V.Key),V.Value->AsString());}
 static FString Out(J O){FString R;FJsonSerializer::Serialize(O.ToSharedRef(),TJsonWriterFactory<>::Create(&R));return R;}
 static UEdGraph* Graph(UBlueprint* B,FString Name){for(auto G:B->UbergraphPages)if(G->GetName()==Name)return G;for(auto G:B->FunctionGraphs)if(G->GetName()==Name)return G;for(auto G:B->DelegateSignatureGraphs)if(G->GetName()==Name)return G;TArray<UEdGraph*> All;B->GetAllGraphs(All);for(auto G:All)if(G->GetName()==Name)return G;return nullptr;}
-static J Describe(UEdGraphNode* Node){J R=MakeShared<FJsonObject>();R->SetStringField(TEXT("title"),Node->GetNodeTitle(ENodeTitleType::FullTitle).ToString());TArray<TSharedPtr<FJsonValue>> A;for(auto P:Node->Pins){J V=MakeShared<FJsonObject>();V->SetStringField(TEXT("name"),P->PinName.ToString());V->SetStringField(TEXT("type"),P->PinType.PinCategory.ToString());V->SetStringField(TEXT("direction"),P->Direction==EGPD_Input?TEXT("in"):TEXT("out"));V->SetStringField(TEXT("default"),P->DefaultValue);V->SetNumberField(TEXT("links"),P->LinkedTo.Num());A.Add(MakeShared<FJsonValueObject>(V));}R->SetArrayField(TEXT("pins"),A);return R;}
+static J Describe(UEdGraphNode* Node){J R=MakeShared<FJsonObject>();R->SetNumberField(TEXT("x"),Node->NodePosX);R->SetNumberField(TEXT("y"),Node->NodePosY);R->SetStringField(TEXT("title"),Node->GetNodeTitle(ENodeTitleType::FullTitle).ToString());TArray<TSharedPtr<FJsonValue>> A;for(auto P:Node->Pins){J V=MakeShared<FJsonObject>();V->SetStringField(TEXT("name"),P->PinName.ToString());V->SetStringField(TEXT("type"),P->PinType.PinCategory.ToString());V->SetStringField(TEXT("direction"),P->Direction==EGPD_Input?TEXT("in"):TEXT("out"));V->SetStringField(TEXT("default"),P->DefaultValue);V->SetNumberField(TEXT("links"),P->LinkedTo.Num());A.Add(MakeShared<FJsonValueObject>(V));}R->SetArrayField(TEXT("pins"),A);return R;}
 FString UGroupBEditorLibrary::Run(const FString& Json){
  J O; if(!FJsonSerializer::Deserialize(TJsonReaderFactory<>::Create(Json),O))return TEXT("Invalid JSON");
  J R=MakeShared<FJsonObject>(); FString A=S(O,TEXT("action")),Path=S(O,TEXT("asset"));UBlueprint* B=LoadObject<UBlueprint>(nullptr,*Path);
@@ -219,6 +219,23 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
   for(auto V:O->GetArrayField(TEXT("nodes"))){auto Q=V->AsObject();auto X=Nodes[S(Q,TEXT("id"))];if(Q->HasField(TEXT("defaults")))for(auto& KV:Q->GetObjectField(TEXT("defaults"))->Values){auto P=X->FindPin(FName(KV.Key));if(!P){Errors.Add(MakeShared<FJsonValueString>(S(Q,TEXT("id"))+TEXT(" missing pin ")+KV.Key));continue;}auto Val=KV.Value->AsString();if(P->PinType.PinCategory==UEdGraphSchema_K2::PC_Object||P->PinType.PinCategory==UEdGraphSchema_K2::PC_Class)Schema->TrySetDefaultObject(*P,LoadObject<UObject>(nullptr,*Val));else Schema->TrySetDefaultValue(*P,Val);}}
   if(O->HasField(TEXT("links")))for(auto V:O->GetArrayField(TEXT("links"))){auto L=V->AsArray();auto From=Nodes.Find(L[0]->AsString());auto To=Nodes.Find(L[2]->AsString());auto P=From?(*From)->FindPin(FName(L[1]->AsString()),EGPD_Output):nullptr;if(!P&&From&&L[1]->AsString()==TEXT("$cast"))if(auto DC=Cast<UK2Node_DynamicCast>(*From))P=DC->GetCastResultPin();auto Q=To?(*To)->FindPin(FName(L[3]->AsString()),EGPD_Input):nullptr;if(!P||!Q||!Schema->TryCreateConnection(P,Q))Errors.Add(MakeShared<FJsonValueString>(FString::Join(TArray<FString>{L[0]->AsString(),L[1]->AsString(),L[2]->AsString(),L[3]->AsString()},TEXT(" -> "))));}
   Descs.Empty();for(auto& Pair:Nodes){auto D=Describe(Pair.Value);D->SetStringField(TEXT("id"),Pair.Key);Descs.Add(MakeShared<FJsonValueObject>(D));}R->SetArrayField(TEXT("nodes"),Descs);R->SetArrayField(TEXT("errors"),Errors);
+ }else if(A==TEXT("layout")){
+  // Editor presentation only: retain graph structure, pin links and node GUIDs.
+  auto G=Graph(B,S(O,TEXT("graph"),TEXT("EventGraph")));
+  if(!G)return Fail(TEXT("Graph missing"));
+  for(auto V:O->GetArrayField(TEXT("nodes"))){
+   auto Q=V->AsObject();const FString Id=S(Q,TEXT("id"));
+   UEdGraphNode* Found=nullptr;
+   for(auto X:G->Nodes)if(X->NodeGuid.ToString()==Id){Found=X;break;}
+   if(!Found)return Fail(TEXT("Layout node missing: ")+Id);
+   if(Q->HasField(TEXT("x")))Found->NodePosX=N(Q,TEXT("x"));
+   if(Q->HasField(TEXT("y")))Found->NodePosY=N(Q,TEXT("y"));
+   if(Q->HasField(TEXT("comment")))Found->NodeComment=S(Q,TEXT("comment"));
+   if(auto Comment=Cast<UEdGraphNode_Comment>(Found)){
+    if(Q->HasField(TEXT("w")))Comment->NodeWidth=N(Q,TEXT("w"));
+    if(Q->HasField(TEXT("h")))Comment->NodeHeight=N(Q,TEXT("h"));
+   }
+  }
  }else if(A==TEXT("inspect")){
   R->SetStringField(TEXT("parent"),B->ParentClass?B->ParentClass->GetPathName():TEXT(""));
   TArray<TSharedPtr<FJsonValue>> Vars;for(const auto& V:B->NewVariables){J Q=MakeShared<FJsonObject>();Q->SetStringField(TEXT("name"),V.VarName.ToString());Q->SetStringField(TEXT("default"),V.DefaultValue);Vars.Add(MakeShared<FJsonValueObject>(Q));}R->SetArrayField(TEXT("variables"),Vars);

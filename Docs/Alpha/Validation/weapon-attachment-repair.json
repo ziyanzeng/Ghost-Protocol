@@ -1,0 +1,9 @@
+{
+  "repair": "INT-003",
+  "source": "92accac0a98ecf968f8a1f381982ffd92c223776",
+  "original_nodes_retained": 234,
+  "socket_and_snap_rules_unchanged": true,
+  "compile_errors": 0,
+  "compile_warnings": 0,
+  "visual_acceptance": "pending"
+}
