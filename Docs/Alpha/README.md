@@ -18,3 +18,5 @@ results for the formal Alpha. Final Alpha launch instructions, screenshots and
 acceptance results will be added after testing the integrated team modules.
 
 Enemy presentation and editable Blueprint reading order: [Lyra enemies](LYRA_ENEMIES.md).
+
+Stage lifecycle and configuration: [Stages and batches](STAGES.md).

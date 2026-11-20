@@ -1,0 +1,14 @@
+[
+  {
+    "asset": "/Game/GroupB/Waves/BP_WaveDirector",
+    "original_graphs": 24,
+    "original_nodes": 831,
+    "all_original_nodes_retained": true
+  },
+  {
+    "asset": "/Game/GroupB/Enemies/BP_EnemyBase",
+    "original_graphs": 46,
+    "original_nodes": 1812,
+    "all_original_nodes_retained": true
+  }
+]
