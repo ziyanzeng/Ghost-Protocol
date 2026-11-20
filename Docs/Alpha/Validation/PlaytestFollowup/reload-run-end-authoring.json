@@ -1,0 +1,7 @@
+{
+  "compile_errors": 0,
+  "compile_warnings": 0,
+  "messages": [
+    "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase ."
+  ]
+}

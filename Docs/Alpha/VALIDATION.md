@@ -4,8 +4,14 @@ This register describes what each retained report proves. It does not combine
 fixture checks into a claim of human playability. Counts refer to assertions,
 not independent play sessions. The report files retain their own fixture limits.
 
+The November 20 [playtest follow-up](PLAYTEST_FOLLOWUP.md) follows the user's
+approximately one-hour review of published `c2757fb`. That report is separate
+from the controlled evidence below and does not assert unspecified stage clears.
+
 | Area | Result | Evidence | Boundary |
 | --- | --- | --- | --- |
+| Automatic empty reload and run-end cancellation | 27 passed | [Automatic reload](Validation/PlaytestFollowup/automatic-reload-checks.json) | Explicit ammo/inventory setup; actual fire/reload timers, no physical-input claim |
+| Pursuit, cover and stall recovery | 65 passed | [Movement fixture](Validation/PlaytestFollowup/enemy-pursuit-checks.json) | Formal map, controlled positions/health/stall; 40 live enemies and 1,280 movement samples, not an hour-long soak |
 | Component weapons and LMB/R/Q/B routes | 18 passed | [Component checks](Validation/component-weapon-checks.json) | Explicit fixture grants; no final visual acceptance |
 | Stage rosters, curves and lifecycle | 275 passed after corrections | [Stage checks](Validation/stage-checks.json) | Includes melee role selection and no automatic stage start; not normal combat |
 | Actual map paths and large batches | 45 passed | [Navigation checks](Validation/team-navigation-checks.json) | Both agent sizes and 40+40 / 40+40+40; enemies frozen after spawning, explicit test damage |

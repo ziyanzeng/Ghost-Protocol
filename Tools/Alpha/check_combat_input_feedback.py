@@ -37,6 +37,7 @@ class CorrectionCheck(AlphaPIEFixture):
   for kind in [0,1]:
    self.place(self.player,(0,0,5000));hp=get(self.player,'Current HP')
    enemy=self.director.call_method('SpawnKind',(kind,u.Vector(1000,0,5000)));assert enemy
+   put(enemy,'AlphaContinuousMovement',False) # Isolate attacks; movement has its own formal-map fixture.
    ai=enemy.get_controller();ai.brain_component.stop_logic('Isolated Alpha melee regression');self.place(enemy,(1000,0,5000))
    self.check(f'role {kind} retains Lyra model and has no gun',enemy.mesh.get_skinned_asset().get_name()=='SKM_Manny' and not get(enemy,'TacticalGun').is_visible(),str(enemy.mesh.get_skinned_asset()))
    enemy.call_method('TryAttack');yield 1.6

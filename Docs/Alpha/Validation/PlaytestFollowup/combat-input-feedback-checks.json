@@ -1,0 +1,310 @@
+{
+  "passed": true,
+  "fixture": "Isolated airborne placements, direct attack/reload calls, injected analog input, grants and ammo setup. Not normal gameplay, visual or subjective audio acceptance.",
+  "results": [
+    {
+      "check": "both mouse axes default to tested 0.1 multiplier",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "single mouse multiplier on X",
+      "passed": true,
+      "actual": [
+        1.75,
+        0.17499999701976776
+      ]
+    },
+    {
+      "check": "single mouse multiplier on Y",
+      "passed": true,
+      "actual": [
+        1.75,
+        0.17499999701976776
+      ]
+    },
+    {
+      "check": "role 0 retains Lyra model and has no gun",
+      "passed": true,
+      "actual": "<Object '/Game/Characters/Heroes/Mannequin/Meshes/SKM_Manny.SKM_Manny' (0x40ea357b400) Class 'SkeletalMesh'>"
+    },
+    {
+      "check": "role 0 cannot fire at range",
+      "passed": true,
+      "actual": [
+        500.0,
+        0
+      ]
+    },
+    {
+      "check": "role 0 telegraphs melee without contact damage",
+      "passed": true,
+      "actual": [
+        500.0,
+        1
+      ]
+    },
+    {
+      "check": "role 0 misses a dodge and enters recovery",
+      "passed": true,
+      "actual": [
+        500.0,
+        4
+      ]
+    },
+    {
+      "check": "role 0 applies one close-range hit",
+      "passed": true,
+      "actual": [
+        500.0,
+        490.0,
+        10.0
+      ]
+    },
+    {
+      "check": "role 0 rejects repeated strike completion",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "role 1 retains Lyra model and has no gun",
+      "passed": true,
+      "actual": "<Object '/Game/Characters/Heroes/Mannequin/Meshes/SKM_Manny.SKM_Manny' (0x40ea357b400) Class 'SkeletalMesh'>"
+    },
+    {
+      "check": "role 1 cannot fire at range",
+      "passed": true,
+      "actual": [
+        490.0,
+        0
+      ]
+    },
+    {
+      "check": "role 1 telegraphs melee without contact damage",
+      "passed": true,
+      "actual": [
+        490.0,
+        1
+      ]
+    },
+    {
+      "check": "role 1 misses a dodge and enters recovery",
+      "passed": true,
+      "actual": [
+        490.0,
+        4
+      ]
+    },
+    {
+      "check": "role 1 applies one close-range hit",
+      "passed": true,
+      "actual": [
+        490.0,
+        483.0,
+        7.0
+      ]
+    },
+    {
+      "check": "role 1 rejects repeated strike completion",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol has a muzzle socket",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol accepted shot plays feedback once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol muzzle actor attaches at actual socket",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "check": "BP_SKM_Pistol cooldown rejects duplicate feedback",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol dry shot produces no cosmetic event",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol reload cues follow normalized game time",
+      "passed": true,
+      "actual": [
+        1,
+        0.2208418056368836,
+        "/Game/FreeWeaponSFX/Cue/Handgun/Reload/sfx_wpn_hgn_reload_02_magOut_Cue.sfx_wpn_hgn_reload_02_magOut_Cue"
+      ]
+    },
+    {
+      "check": "BP_SKM_Pistol sampled reload audio is a game sound",
+      "passed": true,
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0.AudioComponent_1' (0x40ed6870e00) Class 'AudioComponent'>"
+    },
+    {
+      "check": "BP_SKM_Pistol empty reload plays exact source phases",
+      "passed": true,
+      "actual": [
+        5,
+        4
+      ]
+    },
+    {
+      "check": "BP_SKM_Pistol completion clears reload voice",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol partial reload omits empty charge",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "check": "BP_SKM_Pistol fire press interrupts loaded reload and fires immediately",
+      "passed": true,
+      "actual": [
+        false,
+        14,
+        181
+      ]
+    },
+    {
+      "check": "BP_SKM_Pistol interruption stops montage and reload voice",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol cancelled timer does not transfer ammo later",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol stale completion cannot transfer ammo",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol fire press cannot interrupt empty reload",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol empty reload still transfers exactly once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X has a muzzle socket",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X accepted shot plays feedback once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X muzzle actor attaches at actual socket",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "check": "BP_KA47_X cooldown rejects duplicate feedback",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X dry shot produces no cosmetic event",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X reload cues follow normalized game time",
+      "passed": true,
+      "actual": [
+        1,
+        0.23521829806268235,
+        "/Game/FreeWeaponSFX/Cue/AssaultRifle/Reload/sfx_wpn_ar_reload_01_magOut_Cue.sfx_wpn_ar_reload_01_magOut_Cue"
+      ]
+    },
+    {
+      "check": "BP_KA47_X sampled reload audio is a game sound",
+      "passed": true,
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0.AudioComponent_14' (0x40eade46200) Class 'AudioComponent'>"
+    },
+    {
+      "check": "BP_KA47_X empty reload plays exact source phases",
+      "passed": true,
+      "actual": [
+        4,
+        4
+      ]
+    },
+    {
+      "check": "BP_KA47_X completion clears reload voice",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X partial reload omits empty charge",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "check": "BP_KA47_X fire press interrupts loaded reload and fires immediately",
+      "passed": true,
+      "actual": [
+        false,
+        36,
+        159
+      ]
+    },
+    {
+      "check": "BP_KA47_X interruption stops montage and reload voice",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X cancelled timer does not transfer ammo later",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X stale completion cannot transfer ammo",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X fire press cannot interrupt empty reload",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X empty reload still transfers exactly once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "switch stops holstered reload audio",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "death leaves no component reload voice BP_SKM_Pistol_C_0",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "death leaves no component reload voice BP_KA47_X_C_0",
+      "passed": true,
+      "actual": null
+    }
+  ]
+}

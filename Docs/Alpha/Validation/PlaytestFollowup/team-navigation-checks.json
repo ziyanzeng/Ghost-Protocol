@@ -1,0 +1,335 @@
+{
+  "passed": true,
+  "fixture": "Actual Alpha map, baked navigation, real atomic batches and wall-clock warnings; movement frozen after spawn and explicit test damage; not normal combat or economy acceptance",
+  "results": [
+    {
+      "check": "saved map binds distinct Standard and Tank navigation",
+      "passed": true,
+      "actual": {
+        "standard": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_AlphaPrototype.Lvl_AlphaPrototype:PersistentLevel.RecastNavMesh_UAID_D011E52AB2EE761603-Standard' (0x40eafece600) Class 'RecastNavMesh'>",
+        "tank": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_AlphaPrototype.Lvl_AlphaPrototype:PersistentLevel.RecastNavMesh_UAID_D011E52AB2EE761603-Tank' (0x40eafec6400) Class 'RecastNavMesh'>",
+        "navs": [
+          {
+            "name": "RecastNavMesh_UAID_D011E52AB2EE761603-Standard",
+            "radius": 34.0
+          },
+          {
+            "name": "RecastNavMesh_UAID_D011E52AB2EE761603-Tank",
+            "radius": 44.0
+          }
+        ]
+      }
+    },
+    {
+      "check": "Standard central source platform is navigable",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x45b5bce70) {x: -0.000000, y: -0.000000, z: 220.000000}>"
+    },
+    {
+      "check": "Standard routes connect center and room 1350,1350 in both directions",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x43c723f80) {x: 1350.000000, y: 1350.000000, z: 210.000000}>"
+    },
+    {
+      "check": "Standard routes connect center and room -1350,1350 in both directions",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x45b59fa30) {x: -1350.000000, y: 1350.000000, z: 210.000000}>"
+    },
+    {
+      "check": "Standard routes connect center and room -1350,-1350 in both directions",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x45b2a7760) {x: -1350.000000, y: -1350.000000, z: 210.000000}>"
+    },
+    {
+      "check": "Standard routes connect center and room 1350,-1350 in both directions",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x43c723f80) {x: 1350.000000, y: -1350.000000, z: 210.000000}>"
+    },
+    {
+      "check": "Tank central source platform is navigable",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x45b59fa30) {x: -0.000000, y: -0.000000, z: 220.000000}>"
+    },
+    {
+      "check": "Tank routes connect center and room 1350,1350 in both directions",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x45b2a7760) {x: 1350.000000, y: 1350.000000, z: 210.000000}>"
+    },
+    {
+      "check": "Tank routes connect center and room -1350,1350 in both directions",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x45b5bce70) {x: -1350.000000, y: 1350.000000, z: 210.000000}>"
+    },
+    {
+      "check": "Tank routes connect center and room -1350,-1350 in both directions",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x43c723f80) {x: -1350.000000, y: -1350.000000, z: 210.000000}>"
+    },
+    {
+      "check": "Tank routes connect center and room 1350,-1350 in both directions",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x45b2a7760) {x: 1350.000000, y: -1350.000000, z: 210.000000}>"
+    },
+    {
+      "check": "actual batch 8.1 commits exactly forty living enemies",
+      "passed": true,
+      "actual": {
+        "alive": 40,
+        "batch": 1,
+        "pending": 0
+      }
+    },
+    {
+      "check": "actual batch 8.1 uses complete matching-agent paths",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "capacity remains capped in batch 8.1",
+      "passed": true,
+      "actual": 40
+    },
+    {
+      "check": "forty confirmed deaths settle once in batch 8.1",
+      "passed": true,
+      "actual": [
+        [
+          18,
+          580
+        ],
+        1450
+      ]
+    },
+    {
+      "check": "actual batch 8.1 does not clear its stage",
+      "passed": true,
+      "actual": [
+        4,
+        0
+      ]
+    },
+    {
+      "check": "actual warning 8.1 persists before six seconds",
+      "passed": true,
+      "actual": 0.4986777529120445
+    },
+    {
+      "check": "actual warning 8.1 advances after six seconds",
+      "passed": true,
+      "actual": 6.058864291757345
+    },
+    {
+      "check": "actual batch 8.2 commits exactly forty living enemies",
+      "passed": true,
+      "actual": {
+        "alive": 40,
+        "batch": 2,
+        "pending": 0
+      }
+    },
+    {
+      "check": "actual batch 8.2 uses complete matching-agent paths",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "batch 8.2 preserves currency ammunition growth and health",
+      "passed": true,
+      "actual": [
+        1450,
+        [
+          18,
+          580
+        ],
+        2,
+        500.0
+      ]
+    },
+    {
+      "check": "capacity remains capped in batch 8.2",
+      "passed": true,
+      "actual": 40
+    },
+    {
+      "check": "forty confirmed deaths settle once in batch 8.2",
+      "passed": true,
+      "actual": [
+        [
+          18,
+          980
+        ],
+        1550
+      ]
+    },
+    {
+      "check": "actual stage 8 clears only after all 2 batches",
+      "passed": true,
+      "actual": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "check": "actual batch 12.1 commits exactly forty living enemies",
+      "passed": true,
+      "actual": {
+        "alive": 40,
+        "batch": 1,
+        "pending": 0
+      }
+    },
+    {
+      "check": "actual batch 12.1 uses complete matching-agent paths",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "capacity remains capped in batch 12.1",
+      "passed": true,
+      "actual": 40
+    },
+    {
+      "check": "forty confirmed deaths settle once in batch 12.1",
+      "passed": true,
+      "actual": [
+        [
+          18,
+          1380
+        ],
+        1450
+      ]
+    },
+    {
+      "check": "actual batch 12.1 does not clear its stage",
+      "passed": true,
+      "actual": [
+        4,
+        0
+      ]
+    },
+    {
+      "check": "actual warning 12.1 persists before six seconds",
+      "passed": true,
+      "actual": 0.4799828343093395
+    },
+    {
+      "check": "actual warning 12.1 advances after six seconds",
+      "passed": true,
+      "actual": 6.025721458718181
+    },
+    {
+      "check": "actual batch 12.2 commits exactly forty living enemies",
+      "passed": true,
+      "actual": {
+        "alive": 40,
+        "batch": 2,
+        "pending": 0
+      }
+    },
+    {
+      "check": "actual batch 12.2 uses complete matching-agent paths",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "batch 12.2 preserves currency ammunition growth and health",
+      "passed": true,
+      "actual": [
+        1450,
+        [
+          18,
+          1380
+        ],
+        2,
+        500.0
+      ]
+    },
+    {
+      "check": "capacity remains capped in batch 12.2",
+      "passed": true,
+      "actual": 40
+    },
+    {
+      "check": "forty confirmed deaths settle once in batch 12.2",
+      "passed": true,
+      "actual": [
+        [
+          18,
+          1780
+        ],
+        1550
+      ]
+    },
+    {
+      "check": "actual batch 12.2 does not clear its stage",
+      "passed": true,
+      "actual": [
+        4,
+        0
+      ]
+    },
+    {
+      "check": "actual warning 12.2 persists before six seconds",
+      "passed": true,
+      "actual": 0.48464516550302505
+    },
+    {
+      "check": "actual warning 12.2 advances after six seconds",
+      "passed": true,
+      "actual": 6.072745000012219
+    },
+    {
+      "check": "actual batch 12.3 commits exactly forty living enemies",
+      "passed": true,
+      "actual": {
+        "alive": 40,
+        "batch": 3,
+        "pending": 0
+      }
+    },
+    {
+      "check": "actual batch 12.3 uses complete matching-agent paths",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "batch 12.3 preserves currency ammunition growth and health",
+      "passed": true,
+      "actual": [
+        3000,
+        [
+          18,
+          1780
+        ],
+        2,
+        500.0
+      ]
+    },
+    {
+      "check": "capacity remains capped in batch 12.3",
+      "passed": true,
+      "actual": 40
+    },
+    {
+      "check": "forty confirmed deaths settle once in batch 12.3",
+      "passed": true,
+      "actual": [
+        [
+          18,
+          2180
+        ],
+        1450
+      ]
+    },
+    {
+      "check": "actual stage 12 clears only after all 3 batches",
+      "passed": true,
+      "actual": [
+        2,
+        1,
+        3
+      ]
+    }
+  ]
+}

@@ -74,7 +74,7 @@ class ShopTransactionCheck:
    for index,(name,label,base,cap,step) in enumerate(UPGRADES):
     for level in range(self.level(index)+1,cap+1):
      row=f'{name}_L{level:02}';before=self.balance();result=self.buy(row)
-     self.check(f'{row} applies once at the approved escalating price',self.level(index)==level and before-self.balance()==price(base,level-1)==costs[row] and row in self.owned(),dict(result=result,level=self.level(index),cost=before-self.balance()))
+     self.check(f'{row} applies once at the approved escalating price',self.level(index)==level and before-self.balance()==price(base,level-1,name)==costs[row] and row in self.owned(),dict(result=result,level=self.level(index),cost=before-self.balance()))
     before=self.balance();result=self.buy(f'{name}_L{cap:02}')
     self.check(f'{name} cap and repeat ownership prevent another charge',self.level(index)==cap and self.balance()==before,result)
     applied=self.p.call_method('ApplyAlphaUpgrade',(index,cap+1))

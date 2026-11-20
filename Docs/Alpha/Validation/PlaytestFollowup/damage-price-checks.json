@@ -1,0 +1,162 @@
+{
+  "passed": true,
+  "method": "Decimal price generation; runtime debit/limits/refunds checked independently through TryBuyItem.",
+  "results": [
+    {
+      "upgrade": "Damage",
+      "passed": true,
+      "old": [
+        120,
+        200,
+        330,
+        540,
+        890,
+        1470,
+        2430,
+        4000,
+        6600,
+        10880
+      ],
+      "new": [
+        120,
+        200,
+        310,
+        500,
+        790,
+        1260,
+        2020,
+        3230,
+        5160,
+        8250
+      ]
+    },
+    {
+      "upgrade": "Health",
+      "passed": true,
+      "old": [
+        120,
+        200,
+        330,
+        540,
+        890,
+        1470
+      ],
+      "new": [
+        120,
+        200,
+        330,
+        540,
+        890,
+        1470
+      ]
+    },
+    {
+      "upgrade": "Speed",
+      "passed": true,
+      "old": [
+        90,
+        150,
+        250,
+        410,
+        670,
+        1110
+      ],
+      "new": [
+        90,
+        150,
+        250,
+        410,
+        670,
+        1110
+      ]
+    },
+    {
+      "upgrade": "FireRate",
+      "passed": true,
+      "old": [
+        90,
+        150,
+        250,
+        410,
+        670,
+        1110,
+        1820,
+        3000
+      ],
+      "new": [
+        90,
+        150,
+        250,
+        410,
+        670,
+        1110,
+        1820,
+        3000
+      ]
+    },
+    {
+      "upgrade": "Reload",
+      "passed": true,
+      "old": [
+        70,
+        120,
+        200,
+        320,
+        520,
+        860
+      ],
+      "new": [
+        70,
+        120,
+        200,
+        320,
+        520,
+        860
+      ]
+    },
+    {
+      "upgrade": "Heal",
+      "passed": true,
+      "old": [
+        300,
+        500,
+        820,
+        1350
+      ],
+      "new": [
+        300,
+        500,
+        820,
+        1350
+      ]
+    },
+    {
+      "upgrade": "Bounce",
+      "passed": true,
+      "old": [
+        600,
+        990,
+        1640
+      ],
+      "new": [
+        600,
+        990,
+        1640
+      ]
+    },
+    {
+      "upgrade": "Pierce",
+      "passed": true,
+      "old": [
+        450,
+        750,
+        1230
+      ],
+      "new": [
+        450,
+        750,
+        1230
+      ]
+    }
+  ]
+}

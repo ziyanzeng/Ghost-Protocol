@@ -137,3 +137,15 @@ The first-three-stage clear gate, ten consecutive stages and equal-budget
 build comparisons remain open. No `alpha-version` push or Canvas submission
 was performed in this review. The saved game assets remain at the tested
 commit; the local documentation checkpoint records the incomplete gate.
+
+## Later user play session
+
+On November 20, Tom reported approximately one hour of play on the corrected
+prototype `c2757fbdbc5b0b061d60e84d311f49920f77eefa`. He described the issues as
+limited and requested automatic empty reload, pursuit/cover-only movement with
+stall recovery, and a slightly lower Damage upgrade curve. At his explicit
+request, that exact commit was pushed before making these changes.
+
+No raw input log was collected for his session. Specific stage clears, build
+choices and ten-stage acceptance are not inferred from his report. The new
+[follow-up fixtures](PLAYTEST_FOLLOWUP.md) are separate controlled evidence.

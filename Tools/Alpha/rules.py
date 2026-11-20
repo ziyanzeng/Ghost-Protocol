@@ -26,8 +26,9 @@ def health_basis_points(stage):
 def health(kind, stage):
     return (BASE_HP[kind]*health_basis_points(stage)+5000)//10000
 
-def price(base, owned):
-    return int((Decimal(base)*Decimal('1.65')**owned/10).to_integral_value(rounding=ROUND_CEILING))*10
+def price(base, owned, upgrade=None):
+    growth = Decimal('1.60') if upgrade == 'Damage' else Decimal('1.65')
+    return int((Decimal(base)*growth**owned/10).to_integral_value(rounding=ROUND_CEILING))*10
 
 def batches(stage):
     return 1 if stage < 8 else 2 if stage < 12 else 3
@@ -50,5 +51,5 @@ def roster(stage, batch):
 
 def catalogue():
     return {name: {'label': label, 'cap': cap, 'step': step,
-                   'prices': [price(base, level) for level in range(cap)]}
+                   'prices': [price(base, level, name) for level in range(cap)]}
             for name, label, base, cap, step in UPGRADES}

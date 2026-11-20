@@ -1,0 +1,62 @@
+{
+  "original_nodes_retained": true,
+  "compilation": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase ."
+    ]
+  },
+  "damage_prices": [
+    {
+      "item": "Damage_L01",
+      "before": 120,
+      "after": 120
+    },
+    {
+      "item": "Damage_L02",
+      "before": 200,
+      "after": 200
+    },
+    {
+      "item": "Damage_L03",
+      "before": 330,
+      "after": 310
+    },
+    {
+      "item": "Damage_L04",
+      "before": 540,
+      "after": 500
+    },
+    {
+      "item": "Damage_L05",
+      "before": 890,
+      "after": 790
+    },
+    {
+      "item": "Damage_L06",
+      "before": 1470,
+      "after": 1260
+    },
+    {
+      "item": "Damage_L07",
+      "before": 2430,
+      "after": 2020
+    },
+    {
+      "item": "Damage_L08",
+      "before": 4000,
+      "after": 3230
+    },
+    {
+      "item": "Damage_L09",
+      "before": 6600,
+      "after": 5160
+    },
+    {
+      "item": "Damage_L10",
+      "before": 10880,
+      "after": 8250
+    }
+  ]
+}

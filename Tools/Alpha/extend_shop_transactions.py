@@ -48,7 +48,7 @@ def main():
  for index,(name,label,base,cap,step) in enumerate(UPGRADES):
   offsets.append(len(rows))
   for level in range(1,cap+1):
-   rows.append(dict(Name=f'{name}_L{level:02}',DisplayName=f'{label} | Level {level}/{cap}',Description=description(index,level),Cost=price(base,level-1),Enabled=True,WeaponClass='None'))
+   rows.append(dict(Name=f'{name}_L{level:02}',DisplayName=f'{label} | Level {level}/{cap}',Description=description(index,level),Cost=price(base,level-1,name),Enabled=True,WeaponClass='None'))
    kinds.append(index);levels.append(level)
  table=unreal.load_asset(ALPHA_TABLE) if unreal.EditorAssetLibrary.does_asset_exist(ALPHA_TABLE) else unreal.EditorAssetLibrary.duplicate_asset(TABLE,ALPHA_TABLE)
  assert table

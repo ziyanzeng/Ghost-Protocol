@@ -81,6 +81,7 @@ observed; **Implemented** = asset/code changed; **Verified** = a named check pas
 | INT-006 | Michael's component weapons and original input actions | Add editable ammunition, single/burst/automatic firing, timed reload, reserve accounting and retained-component switching; repair Q/E bindings | Implemented; 18 focused PIE/input checks passed. 24 enemy-death settlement checks and 77 transaction checks also passed; hold/fire/reload/switch observed in [native gameplay](NATIVE_PLAYTHROUGH.md); broader acceptance remains open |
 | INT-007 | Michael's retained component weapons with approved Fab presentation | Import paired hand/weapon clips and matching configuration without lab gameplay or UI | Implemented in `e725ed00677fb8dccf6db91ea3e17dfb53187300`; 26 fixture checks, protected asset hashes and native-input weapon observations; release gate not passed |
 | INT-008 | Source melee policy, mouse event, component weapons and team HUD/shop | Correct Basic/Fast attacks, restore 0.1 mouse scaling, adapt approved muzzle/audio and two field HUD panels, add anywhere break shopping and held-F confirmation, allow loaded-reload fire interruption | [Exact scope and Blueprint reading guide](COMBAT_UI_CORRECTIONS.md); 43 source packages with hashes; focused runtime verification is separate from normal-play acceptance |
+| INT-009 | Existing component reloads, Group B behavior tree/attack graphs and Matthew's Alpha catalogue | Automatic empty reload and ended-run cleanup; pursuit/cover-only movement with navigation recovery; Damage price growth 1.65 to 1.60 | [Playtest follow-up and validation](PLAYTEST_FOLLOWUP.md); all original graph node IDs retained, no new team branch merge |
 | LANG-001 | Authored names, docs, Blueprint comments and UI text | Enforce English throughout the delivered project content | Source/path audit and post-import asset audit passed: 107 assets, 80 widgets. Visible reviewed screens are English; full normal-gameplay review remains pending |
 | ALPHA-001 | Enemy Blueprints and their damage/death interface | Use stock Lyra Manny, role colors, three visible hit regions and a thin sniper aim line | Implemented using four children of the original role Blueprints; all source nodes retained. Four-role models-only PIE fixture passed; active-combat line/hit damage verification remains pending. See [Lyra maintenance](LYRA_ENEMIES.md). |
 | ALPHA-002 | Existing wave lifecycle | Add stages, up to three 40-enemy batches, roster themes, fixed-point health scaling, warnings and limited sniper locks | Implemented; 272 stage checks, 45 map/navigation/batch checks and 10 lock-admission checks passed. Normal combat acceptance pending. See [stages](STAGES.md) and [map](MAP.md). |
@@ -232,10 +233,12 @@ represented as entirely new team-authored work.
 
 ## Release record (to complete after acceptance)
 
-- Fixed playable Alpha commit: pending.
+- User-tested development prototype: `c2757fbdbc5b0b061d60e84d311f49920f77eefa`,
+  published before INT-009 after Tom reported approximately one hour of play.
+  This is user-reported experience, not an instrumented ten-stage/balance result.
 - Development publication: `5c1f72446c93ba987ef5c12209411da5b9fbb2e6`, verified
   equal locally/remotely on November 20 before INT-008. Accepted-release SHA
-  and publication remain pending normal-gameplay acceptance.
+  remain pending normal-gameplay acceptance; development publication was explicitly authorized.
 - Default map and exact launch steps: verified in a separate game window;
   see [startup instructions](README.md) and [launch record](Validation/default-game-launch.json).
 - Native-input observations and failed runs: [recorded](NATIVE_PLAYTHROUGH.md); three-stage clear not passed. No release-ready demonstration is asserted.

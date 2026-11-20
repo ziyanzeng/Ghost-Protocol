@@ -62,7 +62,10 @@ delivery uses editable `AlphaRifleClass`, defaulting to Michael's `BP_KA47_X`.
 as one configuration. Changing a row's identity or adding levels requires
 updating the corresponding arrays; changing its display text does not.
 
-The next price is `ceil(base_price * 1.65^owned_levels / 10) * 10`. The authoring
+The next price is `ceil(base_price * growth^owned_levels / 10) * 10`.
+After the November 20 playtest, Damage uses `growth = 1.60`; all other
+categories retain `1.65`. The first Damage price remains 120. See the
+[before/after price table](PLAYTEST_FOLLOWUP.md). The authoring
 script uses decimal arithmetic to avoid a floating-point boundary rounding up
 an otherwise exact ten-token price. See [run attributes](RUN_ATTRIBUTES.md) for
 effects and caps.

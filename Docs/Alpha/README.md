@@ -2,10 +2,11 @@
 
 **Status: integration in progress; not a release or a submission receipt.**
 
-Tom has requested publication of a pre-adjustment development checkpoint for
-teammate review. See [the checkpoint and agreed next changes](ADJUSTMENT_CHECKPOINT.md).
-This supersedes earlier statements that all branch publication is withheld;
-the gameplay acceptance gate remains open.
+The user-tested prototype `c2757fbdbc5b0b061d60e84d311f49920f77eefa` was
+published before the November 20 follow-up, at Tom's explicit request. He
+reported approximately one hour of play and requested automatic empty reload,
+more reliable enemy movement and a modest damage-price reduction. See
+[the playtest follow-up](PLAYTEST_FOLLOWUP.md) for changes and evidence.
 
 The `alpha-version` branch starts from the team's pushed work. Gameplay remains
 editable in Unreal Engine 5.8 Blueprints. The Alpha must preserve the team's
@@ -40,7 +41,7 @@ startup step: they are one-time authoring records and may reject existing assets
 | --- | --- |
 | WASD / mouse | Move / look |
 | Shift / Alt / Space | Sprint / Dash / jump |
-| LMB / R | Fire / reload; fire cancels a reload only if rounds remain loaded |
+| LMB / R | Fire / manual reload; empty magazines reload automatically when reserve exists |
 | Q / B | Switch carried weapon / change firing mode |
 | E | Open or close the shop anywhere during a whole-stage break |
 | Hold F | Confirm the next stage after 1.2 seconds |
@@ -58,7 +59,8 @@ configuration; paired reloads and return to idle have passed focused visual
 review. The [November 20 native-input review](NATIVE_PLAYTHROUGH.md) observed
 aiming, shooting, reloads, switching, earned rifle/upgrades and death/retry.
 Two attempts cleared stages 1-2 and died in stage 3, so the first-three-stage
-gate did not pass and publication is withheld. Runs used Esc between tool
+gate did not pass in those historical runs. Later publication was explicitly
+authorized for development review; it does not certify all acceptance gates. Runs used Esc between tool
 operations; continuous ten-stage play and comparative balance trials remain
 open. This is not a release-ready or submission claim.
 See the [validation register](VALIDATION.md) and [course handoff](DELIVERY.md).
@@ -86,5 +88,5 @@ Source-based start, HUD, shop, pause and retry: [Run flow](FLOW.md).
 
 The requested test-project reload animations are now integrated with the
 existing component weapons. See [presentation sources and maintenance](RELOAD_PRESENTATION.md).
-This local checkpoint does not claim completed normal-economy acceptance or
-publication of `alpha-version`.
+The presentation checkpoint is included in the published development prototype.
+It does not by itself certify the remaining normal-economy acceptance gates.

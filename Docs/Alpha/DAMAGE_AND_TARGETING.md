@@ -101,3 +101,17 @@ Authoring migrations are `extend_damage_chain.py`, `limit_sniper_locks.py` and
 integration edges or Alpha-owned functions. The first migration can resume an
 incomplete unsaved authoring attempt using its local pre-migration snapshot; a
 completed migration refuses to overwrite later teammate edits.
+
+## Alpha movement follow-up
+
+The formal Alpha now opts into two random movement intentions, pursuit and
+seeking cover, through `InitializeAlphaMovement`. The original behavior tree
+still executes movement and attacks. Each live idle enemy reconsiders its
+intention every 3-6 seconds and immediately after arriving at cover. No valid
+reachable occluded cover means pursuit. Snipers no longer hold HomePosition;
+after each shot/recovery they relocate for at least 1.25 seconds.
+
+Melee windup, locked sniper aim and recovery are bounded attack actions and
+still briefly stop movement. A two-second no-progress watchdog requests a
+reachable detour without teleporting. Details, the arrival-radius defect and
+verification limits are in [the playtest follow-up](PLAYTEST_FOLLOWUP.md).

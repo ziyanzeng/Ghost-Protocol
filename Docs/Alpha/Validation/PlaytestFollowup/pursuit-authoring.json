@@ -1,0 +1,19 @@
+{
+  "original_nodes_retained": true,
+  "behavior_tree_unchanged": true,
+  "compilation": {
+    "/Game/GroupB/Enemies/BP_EnemyBase": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'Item' is already a 'BP Tactical Cover Point', you don't need  Cast To BP_TacticalCoverPoint .",
+        "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase ."
+      ]
+    },
+    "/Game/GroupB/Waves/BP_WaveDirector": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    }
+  }
+}

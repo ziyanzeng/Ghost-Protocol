@@ -112,3 +112,17 @@ The [November 20 native-input review](NATIVE_PLAYTHROUGH.md) observed earned
 rifle purchase, both weapons in combat, reloads and Q switching. It retained
 failed stage 3 attempts; weapon observations do not certify the three-stage
 clear or publication gate.
+
+## November 20 automatic empty reload
+
+`EnsureAlphaAutomaticReload` starts the retained `BeginReload` after the last
+accepted shot and from the component update when empty reserve later becomes
+available. It requires the active living player's weapon, an active Alpha run,
+reserve ammunition and a closed shop. Holstered empty weapons wait until
+equipped. A held automatic trigger resumes fire after completion; releasing or
+switching clears that intent. Single and burst modes require a fresh press.
+
+R still starts a partial reload. Loaded-magazine fire interruption and the
+empty-magazine interruption guard are unchanged. `CancelAlphaReloadAfterRun`
+clears the timer and trigger after death/run end, preventing a late transfer.
+See [follow-up evidence](PLAYTEST_FOLLOWUP.md).
