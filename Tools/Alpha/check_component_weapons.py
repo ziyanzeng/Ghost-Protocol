@@ -92,7 +92,7 @@ class ComponentWeaponCheck:
     self.check('holstered reload finishes without refill',self.ammo(self.rifle)==[40,410-(40-self.rifle_mag)],self.ammo(self.rifle))
     self.check('pistol source socket preserved',str(self.pistol.get_attach_socket_name())=='SKM_Pistol_Socket',str(self.pistol.get_attach_socket_name()))
     self.check('rifle source socket preserved',str(self.rifle.get_attach_socket_name())=='KA47_X_Socket',str(self.rifle.get_attach_socket_name()))
-    self.check('both guns use visible first person skeleton',all(c.get_attach_parent().get_name()=='FirstPersonMesh' for c in [self.pistol,self.rifle]),[c.get_attach_parent().get_name() for c in [self.pistol,self.rifle]])
+    self.check('both guns retain the source character-mesh attachment',all(c.get_attach_parent().get_name()=='CharacterMesh0' for c in [self.pistol,self.rifle]),[c.get_attach_parent().get_name() for c in [self.pistol,self.rifle]])
     OUT.write_text(json.dumps(dict(fixture='Explicit grants; real LMB/R/Q/B; resupply calls are not enemy-death acceptance',results=self.results,passed=True),indent=2))
     unreal.SystemLibrary.execute_console_command(world,'HighResShot 1 filename='+str(ROOT/'Saved/Alpha/team-pistol-component.png'),self.pc)
     unreal.unregister_slate_post_tick_callback(self.handle)

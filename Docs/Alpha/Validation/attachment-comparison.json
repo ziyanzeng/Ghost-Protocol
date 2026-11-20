@@ -1,0 +1,34 @@
+[
+  {
+    "variant": "source-world-default",
+    "weapon": "<Object '/Game/_Project/Props/Weapons/BP_SKM_Pistol.BP_SKM_Pistol_C' (0xb426fb5f800) Class 'BlueprintGeneratedClass'>",
+    "socket": "SKM_Pistol_Socket",
+    "transform": "<Struct 'Transform' (0x433ed2f10) {rotation: {x: 0.013478, y: -0.043913, z: 0.690533, w: -0.721841}, translation: {x: -63.744651, y: -8.557623, z: 361.680727}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "player_weapon_enum": "<Enum_WeaponName.PISTOL: 1>",
+    "animation_weapon_enum": "<Enum_WeaponName.PISTOL: 1>"
+  },
+  {
+    "variant": "world-first-person",
+    "weapon": "<Object '/Game/_Project/Props/Weapons/BP_SKM_Pistol.BP_SKM_Pistol_C' (0xb426fb5f800) Class 'BlueprintGeneratedClass'>",
+    "socket": "SKM_Pistol_Socket",
+    "transform": "<Struct 'Transform' (0x433ed2f10) {rotation: {x: 0.013478, y: -0.043913, z: 0.690533, w: -0.721841}, translation: {x: -63.701460, y: -8.471021, z: 362.063186}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "player_weapon_enum": "<Enum_WeaponName.PISTOL: 1>",
+    "animation_weapon_enum": "<Enum_WeaponName.PISTOL: 1>"
+  },
+  {
+    "variant": "fp-default",
+    "weapon": "<Object '/Game/_Project/Props/Weapons/BP_SKM_Pistol.BP_SKM_Pistol_C' (0xb426fb5f800) Class 'BlueprintGeneratedClass'>",
+    "socket": "SKM_Pistol_Socket",
+    "transform": "<Struct 'Transform' (0x433ed3930) {rotation: {x: -0.087997, y: 0.028727, z: 0.756728, w: -0.647143}, translation: {x: -76.021989, y: -15.617707, z: 370.343884}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "player_weapon_enum": "<Enum_WeaponName.PISTOL: 1>",
+    "animation_weapon_enum": "<Enum_WeaponName.PISTOL: 1>"
+  },
+  {
+    "variant": "fp-first-person",
+    "weapon": "<Object '/Game/_Project/Props/Weapons/BP_SKM_Pistol.BP_SKM_Pistol_C' (0xb426fb5f800) Class 'BlueprintGeneratedClass'>",
+    "socket": "SKM_Pistol_Socket",
+    "transform": "<Struct 'Transform' (0x433ed1890) {rotation: {x: -0.093289, y: 0.026403, z: 0.758311, w: -0.644642}, translation: {x: -76.219661, y: -15.911556, z: 370.202606}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "player_weapon_enum": "<Enum_WeaponName.PISTOL: 1>",
+    "animation_weapon_enum": "<Enum_WeaponName.PISTOL: 1>"
+  }
+]

@@ -67,7 +67,7 @@
     {
       "check": "Q equips retained pistol component",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0.BP_SKM_Pistol_C_0' (0xb429e93dc00) Class 'BP_SKM_Pistol_C'>"
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0.BP_SKM_Pistol_C_0' (0xb4311a37800) Class 'BP_SKM_Pistol_C'>"
     },
     {
       "check": "switch preserves pistol ammo",
@@ -120,11 +120,11 @@
       "actual": "KA47_X_Socket"
     },
     {
-      "check": "both guns use visible first person skeleton",
+      "check": "both guns retain the source character-mesh attachment",
       "passed": true,
       "actual": [
-        "FirstPersonMesh",
-        "FirstPersonMesh"
+        "CharacterMesh0",
+        "CharacterMesh0"
       ]
     }
   ],

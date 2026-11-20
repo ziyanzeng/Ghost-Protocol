@@ -1,6 +1,6 @@
 {
-  "checked_text_files": 129,
-  "tracked_and_untracked_paths": 1253,
+  "checked_text_files": 130,
+  "tracked_and_untracked_paths": 1256,
   "violations": [],
   "passed": true,
   "limitation": "No CJK found is a targeted language guard, not proof that every possible localization is English."

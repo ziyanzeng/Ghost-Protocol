@@ -68,7 +68,7 @@ observed; **Implemented** = asset/code changed; **Verified** = a named check pas
 | --- | --- | --- | --- |
 | INT-001 | Team source branches | Merge pushed enemy and weapon branches on top of main; retain economy ancestry | Merged; exact parents and ancestry in source manifest |
 | INT-002 | Michael's `BP_ShooterCharacter`, `_Weapons`, `Get Weapon of Type`, `Set Weapon of Type`, `BP_WeaponMaster` component hierarchy | Repair the incomplete Map-to-component wiring without converting inventory into the legacy `BP_ShooterWeaponBase` actor system | Implemented: seven invalid Map-as-object nodes/reroutes replaced; 225 original Event Graph nodes and all other graphs retained. Compile verified: 0 errors, 0 warnings. Runtime/visual acceptance pending; see [repair record](Validation/inventory-repair.json). |
-| INT-003 | Michael's meshes, socket names, character/weapon animation setup | Preserve presentation configuration; verify both guns by visible pickup/equip/fire/reload/switch | Implemented interface/pose repairs; visual acceptance still pending. One enum-pose connection and the first-person attachment/projection are corrected; the original Control Rig is retained after a withdrawn experiment. See INT-003 below. |
+| INT-003 | Michael's meshes, socket names, character/weapon animation setup | Preserve presentation configuration; verify both guns by visible pickup/equip/fire/reload/switch | Implemented interface/pose repairs; visual acceptance still pending. One enum-pose connection is corrected. The original Control Rig and CharacterMesh0 attachment are restored after withdrawn experiments. See INT-003 below. |
 | INT-004 | Team FirstPerson map | Add only required run integration, navigation/spawn and readability improvements while preserving the level's authored geometry | Planned; original level actor inventory inspected |
 | INT-005 | Matthew's HUD, shop menu, item rows, wallet and transaction path | Extend display and purchase interfaces for stages/batches, eight upgrade categories, previews and per-run growth | Planned; do not replace the widget trees with a separately generated Alpha UI |
 | INT-006 | Michael's component weapons and original input actions | Add editable ammunition, single/burst/automatic firing, timed reload, reserve accounting and retained-component switching; repair Q/E bindings | Implemented; 18 focused PIE/input checks passed. Enemy-death settlement, shop purchase flow and final visual acceptance remain pending |
@@ -108,8 +108,8 @@ not this Python script.
 
 ## INT-003: existing weapon presentation repairs
 
-Inspection of the actual source assets identified an unused rifle pose and a
-first-person attachment mismatch. A separate rig diagnosis was withdrawn:
+Inspection identified an unused rifle pose. Two earlier presentation diagnoses
+were withdrawn after deeper inspection and controlled visual comparisons:
 
 1. `ABP_Unarmed / AnimGraph` connected the pistol cached pose to both the Pistol
    and Assault Rifle enum branches. The already-authored `SK_KA47_X_Anims`
@@ -122,14 +122,22 @@ first-person attachment mismatch. A separate rig diagnosis was withdrawn:
    comment change are reverted. The original rig is preserved; the earlier
    claim of unconnected identity inputs is withdrawn. Future graph inspections
    must include nested pins before changing existing logic.
-3. `SpawnWeaponPickup` attached the gun to the world-representation character
-   mesh while the visible hands use `FirstPersonMesh` and its first-person
-   projection. Attach to the visible mesh using the same authored socket and
-   snap rules, and set the component's first-person primitive type to match.
-   No replacement weapon actor, new gun mesh, socket transform, invented hand
-   offset, FOV change or new animation clip is introduced.
+3. `SpawnWeaponPickup` again uses the original `CharacterMesh0` parent, socket
+   and snap rules, with the weapon's source default projection. The attempted
+   `FirstPersonMesh`/first-person-projection change in `ed32388` made the gun
+   intersect the camera. A four-case controlled comparison isolated the parent
+   change: original-world attachment visibly improved gun position, while both
+   first-person-mesh cases showed severe clipping. Remove only the three nodes
+   added by that experiment and restore the original parent edge and execution
+   path. No socket, gun model, offset, FOV, animation clip or source rig is changed.
+   Hand alignment and complete visual acceptance are still pending. See the
+   [controlled attachment comparison](Validation/attachment-comparison.json)
+   and [restoration report](Validation/source-attachment-restoration.json).
+   A separate uncommitted arm-pose experiment did not resolve alignment and was
+   discarded; `ABP_FP_Copy` remains the original source asset.
 
-These are repairs within the existing team module, not a claim that the source
+The remaining pose repair and source restoration stay within the team module,
+not a claim that the source
 was already fully playable. Visual checks remain distinct from compilation.
 The gun's remaining firing/reload/switch integration is not completed by these
 presentation repairs. The recorded preview uses an explicit equip call and is
@@ -138,7 +146,7 @@ not a normal-input gameplay acceptance run.
 Reproducible, structure-checked editor migrations:
 [`repair_weapon_pose.py`](../../Tools/Alpha/repair_weapon_pose.py),
 and
-[`repair_weapon_attachment.py`](../../Tools/Alpha/repair_weapon_attachment.py).
+[`restore_source_weapon_attachment.py`](../../Tools/Alpha/restore_source_weapon_attachment.py).
 Do not rerun them blindly after manual graph edits.
 
 The optional authoring helper now exposes node coordinates and a layout-only
