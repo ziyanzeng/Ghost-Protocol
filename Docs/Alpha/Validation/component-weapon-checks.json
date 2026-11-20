@@ -67,7 +67,7 @@
     {
       "check": "Q equips retained pistol component",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0.BP_SKM_Pistol_C_0' (0xb4311a37800) Class 'BP_SKM_Pistol_C'>"
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0.BP_SKM_Pistol_C_0' (0x9d3ecaa4800) Class 'BP_SKM_Pistol_C'>"
     },
     {
       "check": "switch preserves pistol ammo",

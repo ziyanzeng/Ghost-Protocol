@@ -2,8 +2,9 @@
 
 Status: transaction and widget state checks pass. Final mouse interaction,
 coordinator close, next-stage preview and visual layout acceptance are pending.
-Ricochet and shield penetration can be purchased as levels, but their combat
-effects are not implemented yet. Do not present this checkpoint as a release.
+Ricochet and shield penetration combat effects are now implemented and checked
+in controlled fixtures; see [damage and targeting](DAMAGE_AND_TARGETING.md).
+Do not present this checkpoint as a release.
 
 ## Source ownership and preservation
 

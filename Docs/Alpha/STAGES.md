@@ -57,15 +57,18 @@ original Tank deploy function creates it. The original shield actor remains.
 
 ## Evidence and remaining work
 
-[Stage checks](Validation/stage-checks.json) passed 227 assertions: stage/batch
+[Stage checks](Validation/stage-checks.json) passed 272 assertions: stage/batch
 rosters through stage 30, preview isolation, real spawned health/damage/speed,
 actual Tank shield health, single stage-start/clear semantics, warning boundaries,
 shop-clock pause/resume, early progression and cleanup without death rewards.
+The additional checks cover source tactical-policy initialization, unchanged
+tactical goal identity after rescaling, and scaled shield movement.
 [Preservation check](Validation/stage-preservation-check.json) confirms that all
 original enemy and director graph nodes inspected before these migrations remain.
 
 The state-machine fixture explicitly simulates clearing and elapsed time. It is
 not a 40+40 or 40+40+40 combat/navigation acceptance run. Normal gameplay,
-map navigation coverage, source UI/wallet integration, sniper-lock limiting and
-continuous ten-stage playtesting remain pending. No test bypass belongs in the
-formal player flow.
+map navigation coverage and continuous ten-stage playtesting remain pending.
+Shop transaction/widget checks and the sniper-lock limit have separate evidence
+in [shop integration](SHOP.md) and [damage/targeting](DAMAGE_AND_TARGETING.md).
+No test bypass belongs in the formal player flow.

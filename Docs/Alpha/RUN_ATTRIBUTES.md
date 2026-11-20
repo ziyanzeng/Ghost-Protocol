@@ -19,11 +19,10 @@ it does not add the same bonus twice or implicitly heal the player.
 `GrantComponentWeapon` invokes it so a newly bought gun inherits current growth.
 
 The eight named level variables are DamageLevel, HealthLevel, SpeedLevel,
-FireRateLevel, ReloadLevel, HealLevel, BounceLevel and PierceLevel. The last two
-are reserved state for the planned damage-chain integration; their effects are
-not implemented by this change. Shop prices, caps and purchase transactions are
-also a separate pending step. Editing levels in a fixture is not evidence of a
-completed purchase flow.
+FireRateLevel, ReloadLevel, HealLevel, BounceLevel and PierceLevel. The latter
+two feed the implemented [damage chain](DAMAGE_AND_TARGETING.md). Prices, caps
+and purchase transactions use the [preserved shop flow](SHOP.md). Editing levels
+in a fixture remains separate from purchasing them through the wallet and UI.
 
 Walking speed uses the source base with +5% per speed level. Shift selects a
 first-pass sprint multiplier of 1.5 over that result. Damage/rate/reload use

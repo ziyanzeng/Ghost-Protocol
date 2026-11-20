@@ -1,0 +1,7 @@
+{
+  "original_nodes_retained": true,
+  "maximum_locked_snipers": 4,
+  "retry_seconds": 0.15,
+  "source_warning_and_shot_direction_preserved": true,
+  "runtime_acceptance": "pending"
+}

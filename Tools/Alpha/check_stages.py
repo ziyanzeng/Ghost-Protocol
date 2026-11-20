@@ -59,7 +59,11 @@ class StageCheck:
      self.check(f'health stage {stage} role {kind}',get('Health')==health(kind,stage),get('Health'))
      damage=get('BaseDamage')*(1+.04*(stage-1));speed=get('BaseSpeed')*(1+.01*min(stage-1,20))
      self.check(f'damage and speed stage {stage} role {kind}',abs(get('Damage')-damage)<.01 and abs(get('MoveSpeed')-speed)<.01,[get('Damage'),get('MoveSpeed')])
+     self.check(f'source tactical policy stage {stage} role {kind}',get('TacticalMode') and get('AttackRange')==[3000,1800,180,10000][kind],[get('TacticalMode'),get('AttackRange')])
+     goal=get('GoalActor');self.director.call_method('ApplyAlphaEnemyScaling',(enemy,))
+     self.check(f'rescaling does not recreate tactical state stage {stage} role {kind}',get('GoalActor')==goal and get('Health')==health(kind,stage),str(goal))
      if kind==2:
+      self.check(f'shield movement stage {stage}',abs(get('ShieldSpeed')-140*(1+.01*min(stage-1,20)))<.01,get('ShieldSpeed'))
       expected=150*(1+.08*min(stage-1,9)+.10*max(stage-10,0))
       enemy.call_method('TacticalDeployShield')
       shield=get('ShieldActor');actual=shield.get_editor_property('ShieldHealth') if shield else None

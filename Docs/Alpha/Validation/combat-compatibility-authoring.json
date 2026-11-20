@@ -1,0 +1,7 @@
+{
+  "original_nodes_retained": true,
+  "player_visibility": "Block during Alpha run initialization",
+  "source_tactical_policy": "Initialized before Alpha stage scaling",
+  "shield_speed": "Base 140; +1 percent per stage; +20 percent maximum",
+  "runtime_acceptance": "pending"
+}

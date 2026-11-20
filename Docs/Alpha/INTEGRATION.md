@@ -154,6 +154,27 @@ operation. [`layout_inventory_repair.py`](../../Tools/Alpha/layout_inventory_rep
 positions only the affected pickup/equip nodes and checks that graph topology
 is unchanged. Unrelated teammate graph sections are not automatically laid out.
 
+## INT-004: Alpha functional extensions on preserved modules
+
+These are Alpha integration and maintenance changes, not additional upstream
+teammate commits. Original authorship remains with the source feature owners.
+Tom supplied the Alpha progression, combat and presentation requirements;
+automated authoring and verification produced the documented integration changes.
+
+| Area | Extension and maintenance | Evidence and remaining boundary |
+| --- | --- | --- |
+| Michael's component weapons | Named firing, reload, ammo and input adapters on the original component inventory; restore original presentation attachment | [Component guide](COMPONENT_WEAPONS.md); final hand alignment remains unresolved |
+| Tom's enemy system | Stock Lyra model children, role materials, three visible query hitboxes and thinner sniper line | [Lyra guide](LYRA_ENEMIES.md); original remote enemy behavior functions retained |
+| Tom's wave controller | Multiple batches per stage, deterministic rosters, integer HP curve, base-derived growth and one whole-stage break | [Stage guide](STAGES.md); actual large-batch map navigation remains unverified |
+| Shared run state | Named player levels and one confirmed-kill currency/ammo/heal settlement | [Attribute guide](RUN_ATTRIBUTES.md); complete start/death/retry flow remains pending |
+| Matthew's wallet and shop | Preserve the debit/refund/ownership flow and all existing widget nodes/tree; add 47-row Alpha catalogue and next-level category display | Local commit `14e1a3c7f87c6be9bd73cc8ccdab7b0f155b05c9`; [shop guide](SHOP.md), 77 transaction checks and 7 widget-state checks |
+| Cross-module combat | Initialize the source tactical enemy policy at Alpha spawn; make the source player visible to its targeting channel; add finite ricochet, damage-conserving piercing and four-sniper lock admission | [Damage/targeting guide](DAMAGE_AND_TARGETING.md); controlled mechanics evidence is separate from normal gameplay |
+
+The formal team map and complete flow still require integration and acceptance.
+No replacement test-project map, controller or actor-weapon inventory is accepted
+as a substitute. Source-preservation assertions retain original node identities;
+documents also identify the execution edges and Alpha-owned functions that change.
+
 ## Excluded work and attribution boundaries
 
 The original local `Ghost-Protocol` checkout and its unpushed experiments are
