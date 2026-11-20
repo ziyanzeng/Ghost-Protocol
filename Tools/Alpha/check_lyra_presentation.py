@@ -30,7 +30,7 @@ class LyraPresentationCheck:
    if self.phase==0:
     if unreal.GameplayStatics.get_time_seconds(world)<1:return
     self.pawn=unreal.GameplayStatics.get_player_pawn(world,0);self.pc=unreal.GameplayStatics.get_player_controller(world,0)
-    self.director=unreal.GameplayStatics.get_all_actors_of_class(world,self.kind)[0]
+    self.director=next(a for a in unreal.GameplayStatics.get_all_actors_of_class(world,self.kind) if a.get_name()==self.fixture_actor.get_name())
     self.director.set_editor_property('Player',self.pawn);self.director.set_editor_property('Running',True)
     self.director.set_editor_property('WaveIndex',1)
     for index,x in enumerate([-540,-180,180,540]):
@@ -60,11 +60,14 @@ class LyraPresentationCheck:
    elif self.phase==2:
     if unreal.GameplayStatics.get_time_seconds(world)<self.due:return
     self.levels.editor_request_end_play()
-    self.actors.destroy_actor(self.fixture_actor)
     unreal.unregister_slate_post_tick_callback(self.handle)
+    self.cleanup_handle=unreal.register_slate_post_tick_callback(self.finish_cleanup)
   except Exception:
    OUT.write_text(json.dumps(dict(passed=False,error=traceback.format_exc()),indent=2))
    self.levels.editor_request_end_play()
-   self.actors.destroy_actor(self.fixture_actor)
    unreal.unregister_slate_post_tick_callback(self.handle)
+   self.cleanup_handle=unreal.register_slate_post_tick_callback(self.finish_cleanup)
+ def finish_cleanup(self,dt):
+  if unreal.EditorLevelLibrary.get_game_world():return
+  self.actors.destroy_actor(self.fixture_actor);unreal.unregister_slate_post_tick_callback(self.cleanup_handle)
 lyra_presentation_check=LyraPresentationCheck()

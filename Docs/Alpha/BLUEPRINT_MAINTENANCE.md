@@ -94,3 +94,7 @@ the formal run unless it has a necessary, verified purpose.
 
 These notes document integration work; they do not transfer credit for the
 original teammate-authored module to the integrator or to an automated tool.
+
+`Config/DefaultGame.ini` selects the English game culture. Authored UI strings,
+Blueprint comments, function/variable names, filenames and release documentation
+must remain English. Editor-generated localization metadata is not gameplay copy.

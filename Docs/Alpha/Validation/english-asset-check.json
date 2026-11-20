@@ -101,7 +101,8 @@
     "/Game/GroupB/Testing/BP_TestPlayer",
     "/Game/GroupB/Testing/BP_DebugHUD",
     "/Game/GroupB/Testing/FT_DeathAndReset",
-    "/Game/GroupB/Testing/BP_TestGameMode"
+    "/Game/GroupB/Testing/BP_TestGameMode",
+    "/Game/Variant_Shooter/Blueprints/Alpha/BP_AlphaGameMode"
   ],
   "widget_count": 78,
   "violations": [],

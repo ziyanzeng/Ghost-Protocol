@@ -20,3 +20,5 @@ acceptance results will be added after testing the integrated team modules.
 Enemy presentation and editable Blueprint reading order: [Lyra enemies](LYRA_ENEMIES.md).
 
 Stage lifecycle and configuration: [Stages and batches](STAGES.md).
+
+Run attributes and kill accounting: [Run attributes](RUN_ATTRIBUTES.md).

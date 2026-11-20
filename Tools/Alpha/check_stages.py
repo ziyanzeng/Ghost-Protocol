@@ -28,13 +28,17 @@ class StageCheck:
  def pulse(self,elapsed):
   self.set('AlphaLastPulse',unreal.GameplayStatics.get_time_seconds(self.world)-elapsed);self.director.call_method('Pulse')
  def cleanup(self):
-  self.levels.editor_request_end_play();self.actors.destroy_actor(self.fixture);unreal.unregister_slate_post_tick_callback(self.handle)
+  self.levels.editor_request_end_play();unreal.unregister_slate_post_tick_callback(self.handle)
+  self.cleanup_handle=unreal.register_slate_post_tick_callback(self.finish_cleanup)
+ def finish_cleanup(self,dt):
+  if unreal.EditorLevelLibrary.get_game_world():return
+  self.actors.destroy_actor(self.fixture);unreal.unregister_slate_post_tick_callback(self.cleanup_handle)
  def tick(self,dt):
   try:
    if time.time()-self.started>60:raise TimeoutError('Stage fixture timed out')
    self.world=unreal.EditorLevelLibrary.get_game_world()
    if not self.world or unreal.GameplayStatics.get_time_seconds(self.world)<1:return
-   self.director=unreal.GameplayStatics.get_all_actors_of_class(self.world,self.kind)[0]
+   self.director=next(a for a in unreal.GameplayStatics.get_all_actors_of_class(self.world,self.kind) if a.get_name()==self.fixture.get_name())
    player=unreal.GameplayStatics.get_player_pawn(self.world,0)
    self.set('Player',player);self.set('Running',True);self.set('RunId',123)
    self.check('Alpha child enables new lifecycle and forty cap',self.get('AlphaStages') and self.get('MaxWaveEnemies')==40,[self.get('AlphaStages'),self.get('MaxWaveEnemies')])

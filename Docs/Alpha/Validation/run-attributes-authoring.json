@@ -1,0 +1,10 @@
+[
+  {
+    "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+    "original_nodes_retained": true
+  },
+  {
+    "asset": "/Game/GroupB/Waves/BP_WaveDirector",
+    "original_nodes_retained": true
+  }
+]
