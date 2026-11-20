@@ -1,0 +1,10 @@
+{
+  "/Game/GroupC/UI/WBP_ShopItemRow": {
+    "source_nodes_retained": true,
+    "source_designer_unchanged": true
+  },
+  "/Game/GroupB/Enemies/BP_EnemyBase": {
+    "source_nodes_retained": true,
+    "source_designer_unchanged": true
+  }
+}

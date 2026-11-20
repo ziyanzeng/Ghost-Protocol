@@ -51,7 +51,8 @@ def main():
  world=unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
  world.get_world_settings().set_editor_property('default_game_mode',unreal.load_class(None,'/Game/Variant_Shooter/Blueprints/Alpha/BP_AlphaGameMode.BP_AlphaGameMode_C'))
  # The team's central platform is the supply location. Its geometry is retained.
- terminal=existing['SM_Cylinder'];tags=list(terminal.tags);tags.append(unreal.Name('AlphaSupplyTerminal'));terminal.tags=tags
+ terminal=existing['SM_Cylinder'];terminal.modify(True);tags=list(terminal.tags);tags.append(unreal.Name('AlphaSupplyTerminal'));terminal.tags=tags
+ assert unreal.EditorLoadingAndSavingUtils.save_packages([terminal.get_package()],False)
  assert level.save_current_level()
  assert digest(source_file)==source_hash
  report=dict(source_map=SOURCE,alpha_map=DEST,source_sha256_unchanged=source_hash,source_actors_retained=before,added_spawn_anchors=anchors,added_cover_points=covers,source_geometry_replaced=False,navigation_acceptance='pending bake and path checks',coordinator_acceptance='pending')

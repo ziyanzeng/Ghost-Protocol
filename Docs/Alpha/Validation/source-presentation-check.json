@@ -1,0 +1,59 @@
+{
+  "source_commit": "92accac0a98ecf968f8a1f381982ffd92c223776",
+  "passed": true,
+  "results": [
+    {
+      "path": "Content/FirstPerson/Lvl_FirstPerson.umap",
+      "source_sha256": "f8b70b20e6f5759799d6f4e1ea34d5a9006f2b4635b4e0efbebce2a9b27c5e85",
+      "actual_sha256": "f8b70b20e6f5759799d6f4e1ea34d5a9006f2b4635b4e0efbebce2a9b27c5e85",
+      "passed": true
+    },
+    {
+      "path": "Content/FirstPerson/Anims/ABP_FP_Copy.uasset",
+      "source_sha256": "a9d36cac5bb30f5a5ecdb175dc4fcbd50d8ae74405ad57802436fbedbab02455",
+      "actual_sha256": "a9d36cac5bb30f5a5ecdb175dc4fcbd50d8ae74405ad57802436fbedbab02455",
+      "passed": true
+    },
+    {
+      "path": "Content/FirstPerson/Anims/CtrlRig_FPWarp.uasset",
+      "source_sha256": "7cab27cf0fdec19da9dd6ec98c5c1e8308774c460dda518ca0753c276af85078",
+      "actual_sha256": "7cab27cf0fdec19da9dd6ec98c5c1e8308774c460dda518ca0753c276af85078",
+      "passed": true
+    },
+    {
+      "path": "Content/Characters/Mannequins/Meshes/SKM_Manny_Simple.uasset",
+      "source_sha256": "c7977e9ccbb7af6fecd4dda96c1d4e61f89d0f6d6cdfc660e3bef89c95df7b93",
+      "actual_sha256": "c7977e9ccbb7af6fecd4dda96c1d4e61f89d0f6d6cdfc660e3bef89c95df7b93",
+      "passed": true
+    },
+    {
+      "path": "Content/AnimStarterPack/UE5/UE5_Idle_Pistol.uasset",
+      "source_sha256": "b2f77d0eea31c35671f263abc80ac67debc00b54639eba1648dbd976601acea1",
+      "actual_sha256": "b2f77d0eea31c35671f263abc80ac67debc00b54639eba1648dbd976601acea1",
+      "passed": true
+    },
+    {
+      "path": "Content/AnimStarterPack/UE5/UE5_Idle_Rifle_Ironsights.uasset",
+      "source_sha256": "e4a809c650e9361b60ca95adf2d5b3c3779c1c597b45204f8606e696583d1cfe",
+      "actual_sha256": "e4a809c650e9361b60ca95adf2d5b3c3779c1c597b45204f8606e696583d1cfe",
+      "passed": true
+    },
+    {
+      "path": "Content/FPS_Weapon_Bundle/Weapons/Meshes/Ka47/SK_KA47_X.uasset",
+      "source_sha256": "aaf54429d7df6faf5c37985bd8a023519c93df6c31269c067c06158af9d8a48d",
+      "actual_sha256": "aaf54429d7df6faf5c37985bd8a023519c93df6c31269c067c06158af9d8a48d",
+      "passed": true
+    },
+    {
+      "path": "Content/FPS_Weapon_Bundle/Weapons/UE_StarterWeapons/Pistol/Meshes/SKM_Pistol.uasset",
+      "source_sha256": "5988a368b92c39d740492767acd148ecddd8744a1ef031ba8588587c98b1f104",
+      "actual_sha256": "5988a368b92c39d740492767acd148ecddd8744a1ef031ba8588587c98b1f104",
+      "passed": true
+    }
+  ],
+  "documented_exclusions": {
+    "Content/Characters/Mannequins/Meshes/SK_Mannequin.uasset": "Lyra integration adds compatible-skeleton metadata and saves this asset. It is not byte-identical; see build_lyra_presentation.py and LYRA_ENEMIES.md.",
+    "Content/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.uasset": "One documented rifle pose connection repair."
+  },
+  "limitation": "Byte preservation only for the listed assets. Component gameplay Blueprints intentionally change. This check does not inspect socket metadata in the modified shared skeleton."
+}

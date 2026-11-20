@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "mode": "UnrealEditor -game, no map argument, no GroupBEditor helper",
+  "checks": {
+    "configured_map": "/Game/FirstPerson/Lvl_AlphaPrototype",
+    "loaded_game_mode": "BP_AlphaGameMode_C",
+    "native_enter_started": true,
+    "native_escape_paused": true,
+    "visible_stage": 1,
+    "visible_batch": "1/1",
+    "visible_enemies": 5,
+    "visible_health": "500/500",
+    "visible_tokens": 0,
+    "visible_pistol_ammunition": "18/180"
+  },
+  "screenshots": [
+    "Screenshots/default-launch.png",
+    "Screenshots/default-pause.png"
+  ],
+  "limitations": [
+    "Not a packaged shipping build.",
+    "No normal-combat, weapon-alignment or mouse acceptance claim.",
+    "Installed experimental engine toolset Python initialization logs include missing AgentSkill and PythonTestRunner attributes; the game still reached the observed playable start state."
+  ]
+}

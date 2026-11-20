@@ -12,10 +12,49 @@ where required by the agreed gameplay loop.
 - [Machine-readable source manifest](source_manifest.json)
 - [Component weapon integration guide](COMPONENT_WEAPONS.md)
 
+## Open the integrated prototype
+
+1. Check out `alpha-version`, run `git lfs pull`, and open
+   `Ghost_Protocol_Game.uproject` in Unreal Engine 5.8.
+2. The editor and game default map is `/Game/FirstPerson/Lvl_AlphaPrototype`.
+   Its world settings select `BP_AlphaGameMode` and the source-derived player
+   controller. The original `Lvl_FirstPerson` remains a separate historical map.
+3. Press Play, then Enter at the instructions screen. Start with 500 maximum
+   health, zero tokens, and the source pistol with 18 loaded / 180 reserve rounds.
+4. Clear every batch. During a stage break, approach the central circular
+   platform and press E to open the source shop. Shopping pauses the countdown.
+   Close it with E or Esc; Enter starts the next stage early.
+5. Esc pauses combat. After death, Enter creates a fresh run.
+
+No Python process, command queue or authoring plugin is needed to play or edit
+the saved Blueprint implementation. Do not run the migration scripts as a normal
+startup step: they are one-time authoring records and may reject existing assets.
+
+| Input | Action |
+| --- | --- |
+| WASD / mouse | Move / look |
+| Shift / Alt / Space | Sprint / Dash / jump |
+| LMB / R | Fire / reload |
+| Q / B | Switch carried weapon / change firing mode |
+| E | Open or close the supply terminal during a stage break |
+| Esc | Close the shop, or pause/resume combat |
+| Enter | Start, retry, or begin the next stage early |
+
+All authored names, comments, documentation and player-facing text are English.
+See [language and preservation rules](BLUEPRINT_MAINTENANCE.md).
+
+## Acceptance status
+
+The implementation and controlled mechanics checks are available for review.
+Weapon hand alignment remains visibly incorrect. Native mouse acceptance,
+normal-economy first-three-stage play, a continuous ten-stage run and comparative
+balance trials are still open. This is not a release-ready or submission claim.
+See the [validation register](VALIDATION.md) and [course handoff](DELIVERY.md).
+
 The original Group B demo and its evidence remain documented in
 [the Group B guide](../GroupB/README.md). Those results are **not** acceptance
-results for the formal Alpha. Final Alpha launch instructions, screenshots and
-acceptance results will be added after testing the integrated team modules.
+results for the formal Alpha. Final release screenshots and acceptance results
+will be added after testing the integrated team modules.
 
 Enemy presentation and editable Blueprint reading order: [Lyra enemies](LYRA_ENEMIES.md).
 
@@ -28,3 +67,5 @@ Preserved economy and shop extensions: [Shop integration](SHOP.md).
 Combat traits and source AI compatibility: [Damage and targeting](DAMAGE_AND_TARGETING.md).
 
 Preserved level, rooms and navigation: [Team map integration](MAP.md).
+
+Source-based start, HUD, shop, pause and retry: [Run flow](FLOW.md).

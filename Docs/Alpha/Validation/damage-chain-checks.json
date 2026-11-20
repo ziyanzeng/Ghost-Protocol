@@ -101,11 +101,11 @@
           95.0
         ],
         "points": [
-          "<Struct 'Vector' (0x44ccf7c60) {x: -6.834380, y: -0.252154, z: 5031.597178}>",
-          "<Struct 'Vector' (0x428908830) {x: 143.165620, y: -0.252154, z: 5031.597178}>",
-          "<Struct 'Vector' (0x428908a60) {x: -6.834380, y: 219.747846, z: 5031.597178}>"
+          "<Struct 'Vector' (0x42d237080) {x: -6.833103, y: -0.251087, z: 5031.597589}>",
+          "<Struct 'Vector' (0x42d296590) {x: 143.166897, y: -0.251087, z: 5031.597589}>",
+          "<Struct 'Vector' (0x42d296810) {x: -6.833103, y: 219.748913, z: 5031.597589}>"
         ],
-        "blocker": "(<Struct 'Vector' (0x428909a50) {x: 68.165620, y: -0.252154, z: 5031.597178}>, <Struct 'Vector' (0x428908e70) {x: 10.000000, y: 50.000000, z: 200.000000}>)"
+        "blocker": "(<Struct 'Vector' (0x42d2966d0) {x: 68.166897, y: -0.251087, z: 5031.597589}>, <Struct 'Vector' (0x42d296cc0) {x: 10.000000, y: 50.000000, z: 200.000000}>)"
       }
     },
     {
@@ -180,7 +180,7 @@
       "check": "secondary ricochet can strike a shield and apply penetration within the same chain",
       "passed": true,
       "actual": {
-        "target": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_RiotShield_C_5' (0x9d3eb726400) Class 'BP_RiotShield_C'>",
+        "target": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_RiotShield_C_5' (0x51562995500) Class 'BP_RiotShield_C'>",
         "shield_health": 120.0,
         "body_loss": 20.0
       }

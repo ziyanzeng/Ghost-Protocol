@@ -16,7 +16,7 @@ class ShopTransactionCheck:
   self.levels.load_level('/Game/FirstPerson/Lvl_FirstPerson')
   self.settings=unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world().get_world_settings()
   self.previous_mode=self.settings.get_editor_property('default_game_mode')
-  self.settings.set_editor_property('default_game_mode',unreal.load_class(None,'/Game/Variant_Shooter/Blueprints/Alpha/BP_AlphaGameMode.BP_AlphaGameMode_C'))
+  self.settings.set_editor_property('default_game_mode',unreal.load_class(None,'/Game/Variant_Shooter/Blueprints/Alpha/Tests/BP_AlphaMechanicsTestGameMode.BP_AlphaMechanicsTestGameMode_C'))
   self.kind=unreal.load_class(None,'/Game/GroupB/Waves/BP_AlphaWaveDirector.BP_AlphaWaveDirector_C')
   self.fixture=self.actors.spawn_actor_from_class(self.kind,unreal.Vector());self.fixture.set_actor_label('TemporaryShopTransactionFixture')
   self.levels.editor_request_begin_play();self.handle=unreal.register_slate_post_tick_callback(self.tick)

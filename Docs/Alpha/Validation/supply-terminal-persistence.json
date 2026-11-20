@@ -1,0 +1,8 @@
+{
+  "actor": "SM_Cylinder",
+  "location": "<Struct 'Vector' (0xa2d094380) {x: 0.000000, y: 0.000000, z: 200.000000}>",
+  "package": "/Game/__ExternalActors__/FirstPerson/Lvl_AlphaPrototype/B/7I/PSXW5CLDYXPJPQ2UCI7NVE",
+  "tags": [
+    "AlphaSupplyTerminal"
+  ]
+}

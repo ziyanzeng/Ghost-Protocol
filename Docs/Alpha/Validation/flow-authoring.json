@@ -1,0 +1,21 @@
+{
+  "preservation": {
+    "/Game/Variant_Shooter/Blueprints/BP_ShooterPlayerController": {
+      "original_nodes_retained": 63,
+      "original_widgets_retained": 0
+    },
+    "/Game/Variant_Shooter/Blueprints/BP_ShooterGameMode": {
+      "original_nodes_retained": 55,
+      "original_widgets_retained": 0
+    },
+    "/Game/GroupC/UI/WBP_GameplayHUD": {
+      "original_nodes_retained": 261,
+      "original_widgets_retained": 14
+    },
+    "/Game/GroupC/UI/WBP_ShopMenu": {
+      "original_nodes_retained": 115,
+      "original_widgets_retained": 9
+    }
+  },
+  "runtime_acceptance": "pending"
+}
