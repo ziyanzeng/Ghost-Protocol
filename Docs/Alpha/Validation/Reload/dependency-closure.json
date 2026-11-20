@@ -1,0 +1,437 @@
+{
+  "roots": [
+    "/Game/FirstPersonRifleAnimations/Hands/Female/SKM_FirstPersonHand_Female",
+    "/Game/FirstPersonRifleAnimations/Hands/Female/SKM_GlovesHalf_Female",
+    "/Game/RelayNine/Armory/Deadghost/SK_DeadghostKA47",
+    "/Game/RelayNine/Armory/Animations/SK_FP_Pistol",
+    "/Game/RelayNine/Armory/Animations/A_FP_Pistol_Reload",
+    "/Game/RelayNine/Armory/Animations/A_FP_Pistol_Magazine",
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Idle",
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Walk",
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Sprint",
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Fire",
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Reload",
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Reload_Empty",
+    "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Idle",
+    "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Fire",
+    "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Reload",
+    "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Reload_Empty"
+  ],
+  "assets": {
+    "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Reload_Empty": {
+      "class": "AnimSequence",
+      "dependencies": [
+        "/Script/MovieScene",
+        "/Script/ControlRig",
+        "/Script/AnimationData",
+        "/ACLPlugin/ACLAnimBoneCompressionSettings",
+        "/Engine/Animation/DefaultVariableFrameStrippingSettings",
+        "/Engine/Animation/DefaultAnimCurveCompressionSettings",
+        "/Game/FirstPersonRifleAnimations/Meshes/Weapon/SK_Weapon_Full"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Meshes/Weapon/SK_Weapon_Full": {
+      "class": "Skeleton",
+      "dependencies": []
+    },
+    "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Reload": {
+      "class": "AnimSequence",
+      "dependencies": [
+        "/Script/MovieScene",
+        "/Script/ControlRig",
+        "/Script/AnimationData",
+        "/ACLPlugin/ACLAnimBoneCompressionSettings",
+        "/Engine/Animation/DefaultVariableFrameStrippingSettings",
+        "/Engine/Animation/DefaultAnimCurveCompressionSettings",
+        "/Game/FirstPersonRifleAnimations/Meshes/Weapon/SK_Weapon_Full"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Fire": {
+      "class": "AnimSequence",
+      "dependencies": [
+        "/Script/MovieScene",
+        "/Script/ControlRig",
+        "/Script/AnimationData",
+        "/ACLPlugin/ACLAnimBoneCompressionSettings",
+        "/Engine/Animation/DefaultVariableFrameStrippingSettings",
+        "/Engine/Animation/DefaultAnimCurveCompressionSettings",
+        "/Game/FirstPersonRifleAnimations/Meshes/Weapon/SK_Weapon_Full"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Idle": {
+      "class": "AnimSequence",
+      "dependencies": [
+        "/Script/MovieScene",
+        "/Script/ControlRig",
+        "/Script/AnimationData",
+        "/ACLPlugin/ACLAnimBoneCompressionSettings",
+        "/Engine/Animation/DefaultVariableFrameStrippingSettings",
+        "/Engine/Animation/DefaultAnimCurveCompressionSettings",
+        "/Game/FirstPersonRifleAnimations/Meshes/Weapon/SK_Weapon_Full"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Reload_Empty": {
+      "class": "AnimSequence",
+      "dependencies": [
+        "/Script/MovieScene",
+        "/Script/ControlRig",
+        "/Script/AnimationData",
+        "/ACLPlugin/ACLAnimBoneCompressionSettings",
+        "/Engine/Animation/DefaultVariableFrameStrippingSettings",
+        "/Engine/Animation/DefaultAnimCurveCompressionSettings",
+        "/Game/FirstPersonRifleAnimations/Demo/FirstPersonArms/Character/Mesh/SK_Mannequin_Arms_Skeleton"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Demo/FirstPersonArms/Character/Mesh/SK_Mannequin_Arms_Skeleton": {
+      "class": "Skeleton",
+      "dependencies": []
+    },
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Reload": {
+      "class": "AnimSequence",
+      "dependencies": [
+        "/Script/MovieScene",
+        "/Script/ControlRig",
+        "/Script/AnimationData",
+        "/ACLPlugin/ACLAnimBoneCompressionSettings",
+        "/Engine/Animation/DefaultVariableFrameStrippingSettings",
+        "/Engine/Animation/DefaultAnimCurveCompressionSettings",
+        "/Game/FirstPersonRifleAnimations/Demo/FirstPersonArms/Character/Mesh/SK_Mannequin_Arms_Skeleton"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Fire": {
+      "class": "AnimSequence",
+      "dependencies": [
+        "/Script/MovieScene",
+        "/Script/ControlRig",
+        "/Script/AnimationData",
+        "/ACLPlugin/ACLAnimBoneCompressionSettings",
+        "/Engine/Animation/DefaultVariableFrameStrippingSettings",
+        "/Engine/Animation/DefaultAnimCurveCompressionSettings",
+        "/Game/FirstPersonRifleAnimations/Demo/FirstPersonArms/Character/Mesh/SK_Mannequin_Arms_Skeleton"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Sprint": {
+      "class": "AnimSequence",
+      "dependencies": [
+        "/Script/MovieScene",
+        "/Script/ControlRig",
+        "/Script/AnimationData",
+        "/ACLPlugin/ACLAnimBoneCompressionSettings",
+        "/Engine/Animation/DefaultVariableFrameStrippingSettings",
+        "/Engine/Animation/DefaultAnimCurveCompressionSettings",
+        "/Game/FirstPersonRifleAnimations/Demo/FirstPersonArms/Character/Mesh/SK_Mannequin_Arms_Skeleton"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Walk": {
+      "class": "AnimSequence",
+      "dependencies": [
+        "/Script/MovieScene",
+        "/Script/ControlRig",
+        "/Script/AnimationData",
+        "/ACLPlugin/ACLAnimBoneCompressionSettings",
+        "/Engine/Animation/DefaultVariableFrameStrippingSettings",
+        "/Engine/Animation/DefaultAnimCurveCompressionSettings",
+        "/Game/FirstPersonRifleAnimations/Demo/FirstPersonArms/Character/Mesh/SK_Mannequin_Arms_Skeleton"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Idle": {
+      "class": "AnimSequence",
+      "dependencies": [
+        "/Script/MovieScene",
+        "/Script/ControlRig",
+        "/Script/AnimationData",
+        "/ACLPlugin/ACLAnimBoneCompressionSettings",
+        "/Engine/Animation/DefaultVariableFrameStrippingSettings",
+        "/Engine/Animation/DefaultAnimCurveCompressionSettings",
+        "/Game/FirstPersonRifleAnimations/Demo/FirstPersonArms/Character/Mesh/SK_Mannequin_Arms_Skeleton"
+      ]
+    },
+    "/Game/RelayNine/Armory/Animations/A_FP_Pistol_Magazine": {
+      "class": "AnimSequence",
+      "dependencies": [
+        "/Script/MovieScene",
+        "/Script/AnimationModifiers",
+        "/Script/ControlRig",
+        "/Script/AnimationData",
+        "/Engine/Animation/DefaultVariableFrameStrippingSettings",
+        "/Engine/Animation/DefaultAnimCurveCompressionSettings",
+        "/Engine/Animation/DefaultAnimBoneCompressionSettings",
+        "/Game/Weapons/Pistol/Mesh/SK_Pistol_Skeleton"
+      ]
+    },
+    "/Game/Weapons/Pistol/Mesh/SK_Pistol_Skeleton": {
+      "class": "Skeleton",
+      "dependencies": []
+    },
+    "/Game/RelayNine/Armory/Animations/A_FP_Pistol_Reload": {
+      "class": "AnimSequence",
+      "dependencies": [
+        "/Script/MovieScene",
+        "/Script/AnimationModifiers",
+        "/Script/ControlRig",
+        "/Script/AnimationData",
+        "/Engine/Animation/DefaultVariableFrameStrippingSettings",
+        "/Engine/Animation/DefaultAnimCurveCompressionSettings",
+        "/Engine/Animation/DefaultAnimBoneCompressionSettings",
+        "/Game/Characters/Mannequins/Meshes/SK_Mannequin"
+      ]
+    },
+    "/Game/Characters/Mannequins/Meshes/SK_Mannequin": {
+      "class": "Skeleton",
+      "dependencies": []
+    },
+    "/Game/RelayNine/Armory/Animations/SK_FP_Pistol": {
+      "class": "SkeletalMesh",
+      "dependencies": [
+        "/Game/RelayNine/Armory/MI_ServicePistol",
+        "/Game/Weapons/Pistol/Mesh/SK_Pistol_Skeleton",
+        "/Game/Weapons/Pistol/Mesh/SK_Pistol_PhysicsAsset"
+      ]
+    },
+    "/Game/Weapons/Pistol/Mesh/SK_Pistol_PhysicsAsset": {
+      "class": "PhysicsAsset",
+      "dependencies": []
+    },
+    "/Game/RelayNine/Armory/MI_ServicePistol": {
+      "class": "MaterialInstanceConstant",
+      "dependencies": [
+        "/Game/RelayNine/Armory/M_ServiceFinish",
+        "/Game/RelayNine/Armory/T_Etch_Pistol",
+        "/Game/Weapons/Pistol/Textures/T_Pistol_D",
+        "/Game/Weapons/Pistol/Textures/T_Pistol_N",
+        "/Game/Weapons/Pistol/Textures/T_Pistol_Masks",
+        "/Game/Weapons/Pistol/Textures/T_Pistol_AORM"
+      ]
+    },
+    "/Game/Weapons/Pistol/Textures/T_Pistol_AORM": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/Weapons/Pistol/Textures/T_Pistol_Masks": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/Weapons/Pistol/Textures/T_Pistol_N": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/Weapons/Pistol/Textures/T_Pistol_D": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/RelayNine/Armory/T_Etch_Pistol": {
+      "class": "Texture2D",
+      "dependencies": [
+        "/Script/InterchangeEngine"
+      ]
+    },
+    "/Game/RelayNine/Armory/M_ServiceFinish": {
+      "class": "Material",
+      "dependencies": [
+        "/Game/RelayNine/Armory/T_Etch_Pistol",
+        "/Game/Weapons/Pistol/Textures/T_Pistol_D",
+        "/Game/Weapons/Pistol/Textures/T_Pistol_N",
+        "/Game/Weapons/Pistol/Textures/T_Pistol_Masks",
+        "/Game/Weapons/Pistol/Textures/T_Pistol_AORM",
+        "/Game/EasyRecoil/Demo/FirstPersonBP/Blueprints/FPWeapon/Materials/MaterialLayers/T_ML_Aluminum01_N",
+        "/Game/EasyRecoil/Demo/FirstPersonBP/Blueprints/FPWeapon/Materials/MaterialLayers/T_ML_Rubber_Blue_01_N",
+        "/Game/EasyRecoil/Demo/FirstPersonBP/Blueprints/FPWeapon/Materials/MaterialLayers/T_ML_Aluminum01",
+        "/Game/EasyRecoil/Demo/FirstPersonBP/Blueprints/FPWeapon/Materials/MaterialLayers/T_ML_FineRubber"
+      ]
+    },
+    "/Game/EasyRecoil/Demo/FirstPersonBP/Blueprints/FPWeapon/Materials/MaterialLayers/T_ML_FineRubber": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/EasyRecoil/Demo/FirstPersonBP/Blueprints/FPWeapon/Materials/MaterialLayers/T_ML_Aluminum01": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/EasyRecoil/Demo/FirstPersonBP/Blueprints/FPWeapon/Materials/MaterialLayers/T_ML_Rubber_Blue_01_N": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/EasyRecoil/Demo/FirstPersonBP/Blueprints/FPWeapon/Materials/MaterialLayers/T_ML_Aluminum01_N": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/RelayNine/Armory/Deadghost/SK_DeadghostKA47": {
+      "class": "SkeletalMesh",
+      "dependencies": [
+        "/Game/FirstPersonRifleAnimations/Meshes/Weapon/SK_Weapon_Full",
+        "/Game/FirstPersonRifleAnimations/Meshes/Weapon/PA_Weapon_Full",
+        "/Game/FPS_Weapon_Bundle/Weapons/Materials/Ammunition/M_762x39_Empty",
+        "/Game/FPS_Weapon_Bundle/Weapons/Materials/Ka47/M_KA47"
+      ]
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Materials/Ka47/M_KA47": {
+      "class": "MaterialInstanceConstant",
+      "dependencies": [
+        "/Game/FPS_Weapon_Bundle/Weapons/Materials/Master_Material/M_Weapon_Master_USE",
+        "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA47/T_KA47_M_MSK",
+        "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA47/T_KA47_ALB",
+        "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA47/T_KA47_NRM"
+      ]
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA47/T_KA47_NRM": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA47/T_KA47_ALB": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA47/T_KA47_M_MSK": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Materials/Master_Material/M_Weapon_Master_USE": {
+      "class": "Material",
+      "dependencies": [
+        "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA74U/T_KA74U_ALB",
+        "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA74U/T_KA74U_NRM",
+        "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA74U/T_KA74U_M_MSK",
+        "/Game/FPS_Weapon_Bundle/Weapons/Textures/Patterns/T_Stripes__Pattern"
+      ]
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Textures/Patterns/T_Stripes__Pattern": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA74U/T_KA74U_M_MSK": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA74U/T_KA74U_NRM": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA74U/T_KA74U_ALB": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Materials/Ammunition/M_762x39_Empty": {
+      "class": "MaterialInstanceConstant",
+      "dependencies": [
+        "/Game/FPS_Weapon_Bundle/Weapons/Materials/Master_Material/M_Weapon_Master_USE",
+        "/Game/FPS_Weapon_Bundle/Weapons/Textures/Ammunition/T_762x39_NRM",
+        "/Game/FPS_Weapon_Bundle/Weapons/Textures/Ammunition/T_762x39_ALB",
+        "/Game/FPS_Weapon_Bundle/Weapons/Textures/Ammunition/T_762x39_M_MSK"
+      ]
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Textures/Ammunition/T_762x39_M_MSK": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Textures/Ammunition/T_762x39_ALB": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/FPS_Weapon_Bundle/Weapons/Textures/Ammunition/T_762x39_NRM": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/FirstPersonRifleAnimations/Meshes/Weapon/PA_Weapon_Full": {
+      "class": "PhysicsAsset",
+      "dependencies": []
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Female/SKM_GlovesHalf_Female": {
+      "class": "SkeletalMesh",
+      "dependencies": [
+        "/Game/FirstPersonRifleAnimations/Hands/SK_FirstPersonHands_Skeletal",
+        "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/MI_Skin_Hybrid",
+        "/Game/FirstPersonRifleAnimations/Hands/Female/PA_GlovesHalf_Female_PhysicsAsset",
+        "/Game/FirstPersonRifleAnimations/Hands/Materials/Gloves/M_Gloves",
+        "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/MI_Nail"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/MI_Nail": {
+      "class": "MaterialInstanceConstant",
+      "dependencies": [
+        "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/M_Nail",
+        "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/SSP_Nail",
+        "/Game/FirstPersonRifleAnimations/Hands/Textures/Hands/T_Nails_D"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Textures/Hands/T_Nails_D": {
+      "class": "Texture2D",
+      "dependencies": [
+        "/Script/InterchangeEngine"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/SSP_Nail": {
+      "class": "SubsurfaceProfile",
+      "dependencies": []
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/M_Nail": {
+      "class": "Material",
+      "dependencies": [
+        "/Engine/EngineMaterials/DefaultDiffuse",
+        "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/SSP_Nail"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Materials/Gloves/M_Gloves": {
+      "class": "Material",
+      "dependencies": [
+        "/Game/FirstPersonRifleAnimations/Hands/Textures/Gloves/T_Gloves_N",
+        "/Game/FirstPersonRifleAnimations/Hands/Textures/Gloves/T_Gloves_D"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Textures/Gloves/T_Gloves_D": {
+      "class": "Texture2D",
+      "dependencies": [
+        "/Script/InterchangeEngine"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Textures/Gloves/T_Gloves_N": {
+      "class": "Texture2D",
+      "dependencies": [
+        "/Script/InterchangeEngine"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Female/PA_GlovesHalf_Female_PhysicsAsset": {
+      "class": "PhysicsAsset",
+      "dependencies": []
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/MI_Skin_Hybrid": {
+      "class": "MaterialInstanceConstant",
+      "dependencies": [
+        "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/M_Skin_Hybrid",
+        "/Game/FirstPersonRifleAnimations/Hands/Textures/Hands/T_Hands_BaseColor",
+        "/Game/FirstPersonRifleAnimations/Hands/Textures/Hands/T_Hands_Normal"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Textures/Hands/T_Hands_Normal": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Textures/Hands/T_Hands_BaseColor": {
+      "class": "Texture2D",
+      "dependencies": []
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/M_Skin_Hybrid": {
+      "class": "Material",
+      "dependencies": [
+        "/Engine/EngineMaterials/DefaultDiffuse",
+        "/Engine/EngineMaterials/DefaultNormal",
+        "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/SK_FirstPersonHands_Skeletal": {
+      "class": "Skeleton",
+      "dependencies": []
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Female/SKM_FirstPersonHand_Female": {
+      "class": "SkeletalMesh",
+      "dependencies": [
+        "/Game/FirstPersonRifleAnimations/Hands/SK_FirstPersonHands_Skeletal",
+        "/Game/FirstPersonRifleAnimations/Hands/Female/PA_FirstPersonHand_Female",
+        "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/MI_Skin_Hybrid"
+      ]
+    },
+    "/Game/FirstPersonRifleAnimations/Hands/Female/PA_FirstPersonHand_Female": {
+      "class": "PhysicsAsset",
+      "dependencies": []
+    }
+  }
+}

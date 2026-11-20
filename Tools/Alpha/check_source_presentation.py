@@ -11,6 +11,10 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = '92accac0a98ecf968f8a1f381982ffd92c223776'
 PATHS = [
+    'Content/Variant_Shooter/Anims/ABP_FP_Pistol.uasset',
+    'Content/Variant_Shooter/Anims/ABP_FP_Weapon.uasset',
+    'Content/Variant_Shooter/Anims/ABP_TP_Pistol.uasset',
+    'Content/Variant_Shooter/Anims/ABP_TP_Rifle.uasset',
     'Content/FirstPerson/Lvl_FirstPerson.umap',
     'Content/FirstPerson/Anims/ABP_FP_Copy.uasset',
     'Content/FirstPerson/Anims/CtrlRig_FPWarp.uasset',

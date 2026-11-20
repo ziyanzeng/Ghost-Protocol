@@ -1,0 +1,662 @@
+{
+  "passed": true,
+  "assets": 104,
+  "warnings": 6,
+  "results": [
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BPI_Shooter",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BPI_Teammate",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Waves/BP_EnemySpawnPoint",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_ObservationSpawn",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Input/Touch/BPI_TouchInterface",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Input/BPI_Touch_Shooter",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/FirstPerson/Anims/ABP_FP_Copy",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/AI/BP_TacticalCoverPoint",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/AI/BP_TacticalGoal",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BPI_HitZones",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_ShopTerminal",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/UI/BP_PlayerPreferences",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCameraManager",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Alpha/Weapons/Presentation/ABP_AlphaRifleHands",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Input/Touch/UI_Thumbstick",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Input/UI_TouchInterface_Shooter",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Input/Touch/UI_TouchSimple",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonPlayerController",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/UI/UI_ShooterBulletCounter",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectileBase",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BP_RiotShield",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BP_EnemyBase",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'Item' is already a 'BP Tactical Cover Point', you don't need  Cast To BP_TacticalCoverPoint .",
+        "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase ."
+      ]
+    },
+    {
+      "asset": "/Game/GroupB/Waves/BP_WaveDirector",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterPlayerController",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "Default Pose  was visible but ignored"
+      ]
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/_Project/Interfaces/BPI_Interact",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/_Project/Props/Pickups/BP_PickupMaster",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/_Project/Props/Pickups/BP_WeaponPickup",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_WeaponMaster",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase ."
+      ]
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/BPI_WeaponHolder",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Anims/ABP_FP_Weapon",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/BPI_Pickups",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Bullet",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_CombatController",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'ReturnValue' is already a 'BP Shop Terminal', you don't need  Cast To BP_ShopTerminal .",
+        "'ReturnValue' is already a 'BP Wave Director', you don't need  Cast To BP_WaveDirector .",
+        "'ReturnValue' is already a 'BP Wave Director', you don't need  Cast To BP_WaveDirector .",
+        "'ReturnValue' is already a 'BP Player Preferences', you don't need  Cast To BP_PlayerPreferences ."
+      ]
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_CombatPlayer",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupC/Core/BP_PlayerState",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_KA47_X",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/_Project/Props/Pickups/BP_KA47_X_Pickup",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Anims/ABP_FP_Pistol",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/UI/WBP_CombatSettings",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BP_EnemyBasic",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/AI/BP_EnemyController",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Robots/Cap/ABP_Cap",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BP_EnemyFast",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Robots/Crimson/ABP_Crimson",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BP_EnemyShooter",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Robots/Vision/ABP_Vision",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/BP_EnemyTank",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Robots/Titan/ABP_Titan",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_DebugHUD",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'ReturnValue' is already a 'BP Wave Director', you don't need  Cast To BP_WaveDirector ."
+      ]
+    },
+    {
+      "asset": "/Game/GroupC/Testing/BP_ShopTest_GameMode",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_CombatGameMode",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_TestPlayer",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'Item' is already a 'BP Test Gate', you don't need  Cast To BP_TestGate ."
+      ]
+    },
+    {
+      "asset": "/Game/GroupB/Testing/FT_DeathAndReset",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'ReturnValue' is already a 'BP Wave Director', you don't need  Cast To BP_WaveDirector ."
+      ]
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_TestGameMode",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_SenseEnemies",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/EQS/EnvQueryContext_Target",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_TestGate",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Testing/BP_CombatHUD",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'ReturnValue' is already a 'BP Wave Director', you don't need  Cast To BP_WaveDirector .",
+        "'ReturnValue' is already a 'BP Wave Director', you don't need  Cast To BP_WaveDirector ."
+      ]
+    },
+    {
+      "asset": "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeCondition_HasLineOfSightToTarget",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_ShooterProjectile_Grenade",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/FirstPerson/Blueprints/BP_FirstPersonGameMode",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/AnimStarterPack/UE5/UE5_UE4ASP_HeroTPP_AnimBlueprint",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterAIController",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPC",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_ShootAtTarget",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/AI/BTT_Attack",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/AI/BTS_UpdateIntent",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/UI/UI_Shooter",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/BP_ShooterGameMode",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/Projectiles/BP_Shooter_GrenadeExplosion",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/_Project/Props/Weapons/BP_SKM_Pistol",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/_Project/Props/Pickups/BP_SKM_Pistol_Pickup",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_SetRandomFloat",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/Alpha/ABP_LyraEnemy",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemyBasic",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemyFast",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_FaceLocation",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemySniper",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemyTank",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupB/Waves/BP_AlphaWaveDirector",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupC/UI/WBP_ShopItemRow",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupC/Testing/BP_ShopTest_PlayerController",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupC/UI/WBP_GameplayHUD",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/GroupC/UI/WBP_ShopMenu",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/AnimStarterPack/Ue4ASP_Character",
+      "compile_errors": 0,
+      "compile_warnings": 6,
+      "messages": [
+        "InputAction Event references unknown Action 'Crouch' for  InputAction Crouch",
+        "InputAction Event references unknown Action 'Jump' for  InputAction Jump",
+        "Input Axis Event references unknown Axis 'MoveForward' for  InputAxis MoveForward",
+        "Input Axis Event references unknown Axis 'LookUp' for  InputAxis LookUp",
+        "Input Axis Event references unknown Axis 'Turn' for  InputAxis Turn",
+        "Input Axis Event references unknown Axis 'MoveRight' for  InputAxis MoveRight"
+      ]
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/BP_ShooterNPCSpawner",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Pickups/BP_ShooterPickup",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/AnimStarterPack/UE4ASP_HeroTPP_AnimBlueprint",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/AI/StateTree/StateTreeTask_FaceActor",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Alpha/BP_AlphaPlayerController",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'ReturnValue' is already a 'BP Alpha Wave Director' (which inherits from 'BP Wave Director'), so you don't need  Cast To BP_WaveDirector ."
+      ]
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Alpha/BP_AlphaGameMode",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    {
+      "asset": "/Game/Variant_Shooter/Blueprints/Alpha/Tests/BP_AlphaMechanicsTestGameMode",
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    }
+  ],
+  "limitation": "Compiler verification only; no assets are saved by this check."
+}

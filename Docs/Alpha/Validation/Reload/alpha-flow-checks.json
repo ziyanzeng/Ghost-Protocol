@@ -1,0 +1,179 @@
+{
+  "passed": true,
+  "fixture": "Actual formal map and input lifecycle; marked damage clears stage one and kills player; source wallet purchase called directly; not normal combat or mouse UI acceptance",
+  "results": [
+    {
+      "check": "formal map selects source-derived Alpha controller",
+      "passed": true,
+      "actual": "/Game/Variant_Shooter/Blueprints/Alpha/BP_AlphaPlayerController.BP_AlphaPlayerController_C"
+    },
+    {
+      "check": "title is ready without starting enemies",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "title retains source gameplay HUD",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "initial player health and wallet are 500 and zero",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "title blocks pawn firing and movement",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Enter begins one stage with five enemies",
+      "passed": true,
+      "actual": [
+        1,
+        1,
+        5
+      ]
+    },
+    {
+      "check": "first run starts with pistol only and exact ammunition",
+      "passed": true,
+      "actual": [
+        [
+          18,
+          180
+        ],
+        "{NewEnumerator0: None, NewEnumerator2: \"/Game/_Project/Props/Weapons/BP_SKM_Pistol.BP_SKM_Pistol_C'/Game/FirstPerson/UEDPIE_0_Lvl_AlphaPrototype.Lvl_AlphaPrototype:PersistentLevel.BP_ShooterCharacter_C_0.BP_SKM_Pistol_C_0'\"}",
+        "BP_SKM_Pistol_C"
+      ]
+    },
+    {
+      "check": "starting clears movement and look suppression",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "formal source LMB fires pistol",
+      "passed": true,
+      "actual": [
+        17,
+        180
+      ]
+    },
+    {
+      "check": "Escape pauses through the formal controller",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "pause freezes world time and prevents shots",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Escape works while paused and resumes",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "confirmed fixture kills earn stage-one currency and reserves",
+      "passed": true,
+      "actual": [
+        150,
+        [
+          17,
+          230
+        ]
+      ]
+    },
+    {
+      "check": "only full stage completion opens the break",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "E opens preserved shop at central terminal",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "shop previews actual next-stage composition",
+      "passed": true,
+      "actual": "NEXT STAGE 2\nBatch 1 - INTRODUCTION  6 Basic  2 Fast  0 Tank  0 Sniper"
+    },
+    {
+      "check": "shopping freezes stage countdown and pawn firing",
+      "passed": true,
+      "actual": [
+        29.672512624412775,
+        [
+          17,
+          230
+        ]
+      ]
+    },
+    {
+      "check": "stage-one earnings purchase source rifle",
+      "passed": true,
+      "actual": [
+        "<E_PurchaseResult.SUCCESS: 0>",
+        0
+      ]
+    },
+    {
+      "check": "shop purchase retains pistol reserve",
+      "passed": true,
+      "actual": [
+        17,
+        230
+      ]
+    },
+    {
+      "check": "source menu removal restores input and countdown ownership",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "E can reopen and close without duplicate ownership",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Enter starts stage two early without resetting inventory",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "death stops run and presents retry instead of automatic respawn",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "source five-second destruction does not auto-respawn",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "retry keeps controller and input sensitivity",
+      "passed": true,
+      "actual": 1.2999999523162842
+    },
+    {
+      "check": "retry creates a fresh source pawn with initial ammunition and 500 maximum health",
+      "passed": true,
+      "actual": [
+        [
+          18,
+          180
+        ],
+        464.0
+      ]
+    },
+    {
+      "check": "retry clears old ledger currency growth and enemies",
+      "passed": true,
+      "actual": null
+    }
+  ]
+}

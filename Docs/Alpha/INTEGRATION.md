@@ -108,6 +108,9 @@ not this Python script.
 
 ## INT-003: existing weapon presentation repairs
 
+This historical checkpoint precedes the approved presentation import in
+INT-005. Its pending visual findings describe that earlier configuration.
+
 Inspection identified an unused rifle pose. Two earlier presentation diagnoses
 were withdrawn after deeper inspection and controlled visual comparisons:
 
@@ -163,7 +166,7 @@ automated authoring and verification produced the documented integration changes
 
 | Area | Extension and maintenance | Evidence and remaining boundary |
 | --- | --- | --- |
-| Michael's component weapons | Named firing, reload, ammo and input adapters on the original component inventory; restore original presentation attachment | [Component guide](COMPONENT_WEAPONS.md); final hand alignment remains unresolved |
+| Michael's component weapons | Named firing, reload, ammo and input adapters on the original component inventory; restore original presentation attachment | [Component guide](COMPONENT_WEAPONS.md); INT-005 imports the approved paired presentation, with full gameplay acceptance still pending |
 | Tom's enemy system | Stock Lyra model children, role materials, three visible query hitboxes and thinner sniper line | [Lyra guide](LYRA_ENEMIES.md); original remote enemy behavior functions retained |
 | Tom's wave controller | Multiple batches per stage, deterministic rosters, integer HP curve, base-derived growth and one whole-stage break | [Stage guide](STAGES.md); actual large-batch navigation passed, normal combat pending |
 | Shared run state | Named player levels and one confirmed-kill currency/ammo/heal settlement | [Attribute guide](RUN_ATTRIBUTES.md) and [flow guide](FLOW.md); normal gameplay acceptance pending |
@@ -182,6 +185,19 @@ without a map argument or the optional authoring helper.
 No replacement test-project map, controller or actor-weapon inventory is accepted
 as a substitute. Source-preservation assertions retain original node identities;
 documents also identify the execution edges and Alpha-owned functions that change.
+
+## INT-005: approved test-project reload presentation import
+
+At Tom's explicit request, import only the `FabAssetLab` weapon presentation
+onto Michael's retained component module. The source Alpha checkpoint is
+`bee3ed140248121b0068a87a48cc7004e388418d`; upstream team SHAs above are unchanged.
+This is an Alpha maintenance change, not another teammate branch merge.
+See [the source manifest and maintenance guide](RELOAD_PRESENTATION.md) for
+per-package hashes, supplier attribution, exact Blueprint hooks, imported
+configuration, animation-compatible mesh derivatives and validation limits.
+All original weapon, inventory, transaction and map ownership is retained.
+The lab's gameplay and UI are excluded. Normal gameplay acceptance and push
+remain paused while this requested presentation change is reviewed.
 
 ## Excluded work and attribution boundaries
 

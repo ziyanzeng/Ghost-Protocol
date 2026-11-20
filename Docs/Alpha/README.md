@@ -46,9 +46,11 @@ See [language and preservation rules](BLUEPRINT_MAINTENANCE.md).
 ## Acceptance status
 
 The implementation and controlled mechanics checks are available for review.
-Weapon hand alignment remains visibly incorrect. Native mouse acceptance,
-normal-economy first-three-stage play, a continuous ten-stage run and comparative
-balance trials are still open. This is not a release-ready or submission claim.
+The approved test-project reload import replaces the earlier misaligned hand
+configuration; paired reloads and return to idle have passed focused visual
+review. Mouse aiming, normal-economy first-three-stage play, a continuous
+ten-stage run and comparative balance trials are still open. This is not a
+release-ready or submission claim.
 See the [validation register](VALIDATION.md) and [course handoff](DELIVERY.md).
 
 The original Group B demo and its evidence remain documented in
@@ -69,3 +71,10 @@ Combat traits and source AI compatibility: [Damage and targeting](DAMAGE_AND_TAR
 Preserved level, rooms and navigation: [Team map integration](MAP.md).
 
 Source-based start, HUD, shop, pause and retry: [Run flow](FLOW.md).
+
+## Reload presentation checkpoint
+
+The requested test-project reload animations are now integrated with the
+existing component weapons. See [presentation sources and maintenance](RELOAD_PRESENTATION.md).
+This local checkpoint does not claim completed normal-economy acceptance or
+publication of `alpha-version`.

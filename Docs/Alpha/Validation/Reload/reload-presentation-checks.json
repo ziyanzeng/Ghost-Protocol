@@ -1,0 +1,189 @@
+{
+  "passed": true,
+  "fixture": "Explicit grants and ammo setup. Component reload calls and sampled animated bones. Not a normal playthrough or physical mouse test.",
+  "results": [
+    {
+      "check": "initial pistol remains source component",
+      "passed": true,
+      "actual": "<Object '/Game/_Project/Props/Weapons/BP_SKM_Pistol.BP_SKM_Pistol_C' (0xa45d2228800) Class 'BlueprintGeneratedClass'>"
+    },
+    {
+      "check": "pistol animation view configured",
+      "passed": true,
+      "actual": "<Object '/Game/RelayNine/Armory/Animations/SK_FP_Pistol.SK_FP_Pistol' (0xa45c61d8200) Class 'SkeletalMesh'>"
+    },
+    {
+      "check": "pistol reload starts immediately",
+      "passed": true,
+      "actual": {
+        "Magazine Capacity": "18",
+        "Magazine Ammo": "17",
+        "Reserve Ammo": "180",
+        "Reloading": "True",
+        "AlphaReloadClip": "<Object '/Game/RelayNine/Armory/Animations/A_FP_Pistol_Reload.A_FP_Pistol_Reload' (0xa45c37c5000) Class 'AnimSequence'>"
+      }
+    },
+    {
+      "check": "pistol hand montage is playing",
+      "passed": true,
+      "actual": {
+        "AlphaReloadClip": "<Object '/Game/RelayNine/Armory/Animations/A_FP_Pistol_Reload.A_FP_Pistol_Reload' (0xa45c37c5000) Class 'AnimSequence'>",
+        "AlphaMechanicsClip": "<Object '/Game/RelayNine/Armory/Animations/A_FP_Pistol_Magazine.A_FP_Pistol_Magazine' (0xa45c37c5a00) Class 'AnimSequence'>",
+        "AlphaReloadDuration": "1.5",
+        "AlphaReloadEndsAt": "2.8921359591186047",
+        "Reloading": "True",
+        "Magazine Ammo": "17",
+        "Reserve Ammo": "180",
+        "AlphaViewShown": "True",
+        "AlphaReloadInstance": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0.FirstPersonMesh.ABP_FP_Pistol_C_0' (0xa45cc2fd000) Class 'ABP_FP_Pistol_C'>",
+        "AlphaReloadMontage": "<Object '/Engine/Transient.AnimMontage_42' (0xa45c697d580) Class 'AnimMontage'>"
+      }
+    },
+    {
+      "check": "pistol magazine uses paired clip",
+      "passed": true,
+      "actual": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>"
+    },
+    {
+      "check": "pistol reserve unchanged until completion",
+      "passed": true,
+      "actual": [
+        17,
+        180
+      ]
+    },
+    {
+      "check": "pistol magazine bone moves",
+      "passed": true,
+      "actual": [
+        [
+          10.565110756915544,
+          -13.307215218936662,
+          -5.379978656773101
+        ],
+        [
+          0.38028686199384865,
+          -2.637089654266517,
+          -5.671154499053961
+        ]
+      ]
+    },
+    {
+      "check": "pistol finishes with current reserve",
+      "passed": true,
+      "actual": [
+        18,
+        189
+      ]
+    },
+    {
+      "check": "pistol framing restored",
+      "passed": true,
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0.FirstPersonCamera' (0xa45e28b8400) Class 'CameraComponent'>"
+    },
+    {
+      "check": "rifle keeps teammate class",
+      "passed": true,
+      "actual": "<Object '/Game/_Project/Props/Weapons/BP_KA47_X.BP_KA47_X_C' (0xa45ce689800) Class 'BlueprintGeneratedClass'>"
+    },
+    {
+      "check": "only rifle hands are shown",
+      "passed": true,
+      "actual": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "check": "source paired attachment restored",
+      "passed": true,
+      "actual": "<Struct 'Transform' (0x45c7d11d0) {rotation: {x: -0.100499, y: -0.086098, z: 0.986318, w: 0.098306}, translation: {x: -8.663700, y: 2.838700, z: 0.827400}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>"
+    },
+    {
+      "check": "partial rifle selects partial pair",
+      "passed": true,
+      "actual": "<Object '/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Reload.AS_Rifle_Reload' (0xa45c37c1400) Class 'AnimSequence'>"
+    },
+    {
+      "check": "rifle hands actually play",
+      "passed": true,
+      "actual": "<Object '/Engine/Transient.AnimMontage_43' (0xa45e5cfcb00) Class 'AnimMontage'>"
+    },
+    {
+      "check": "paired rifle magazine and hand move",
+      "passed": true,
+      "actual": [
+        66.72148778373726,
+        16.038216509361156
+      ]
+    },
+    {
+      "check": "switch stops old montage and hides rifle hands",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "holster retains existing reload timer",
+      "passed": true,
+      "actual": [
+        8,
+        400
+      ]
+    },
+    {
+      "check": "switch back resumes remaining animation",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "single transfer after switch and resume",
+      "passed": true,
+      "actual": [
+        40,
+        368
+      ]
+    },
+    {
+      "check": "empty rifle selects empty pair",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "upgraded duration follows existing timer",
+      "passed": true,
+      "actual": 1.0526315789473684
+    },
+    {
+      "check": "resupply during empty reload stays in reserve",
+      "passed": true,
+      "actual": [
+        0,
+        378
+      ]
+    },
+    {
+      "check": "upgraded reload completes exact transfer",
+      "passed": true,
+      "actual": [
+        40,
+        338
+      ]
+    },
+    {
+      "check": "full magazine does not replay reload",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "empty reserve does not start animation",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "death hides imported hands",
+      "passed": true,
+      "actual": null
+    }
+  ]
+}

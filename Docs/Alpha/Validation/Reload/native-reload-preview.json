@@ -1,0 +1,86 @@
+{
+  "scope": "Explicit loadout; no scripted fire/reload/swap. Native input review, not normal-economy play.",
+  "events": [
+    {
+      "time": 2.062184039503336,
+      "weapon": "BP_KA47_X_C",
+      "magazine": 40,
+      "reserve": 400,
+      "reloading": false,
+      "shots": 0,
+      "shown": true
+    },
+    {
+      "time": 11.408774331212044,
+      "weapon": "BP_KA47_X_C",
+      "magazine": 39,
+      "reserve": 400,
+      "reloading": false,
+      "shots": 1,
+      "shown": true
+    },
+    {
+      "time": 11.521100495010614,
+      "weapon": "BP_KA47_X_C",
+      "magazine": 38,
+      "reserve": 400,
+      "reloading": false,
+      "shots": 2,
+      "shown": true
+    },
+    {
+      "time": 11.638342373073101,
+      "weapon": "BP_KA47_X_C",
+      "magazine": 37,
+      "reserve": 400,
+      "reloading": false,
+      "shots": 3,
+      "shown": true
+    },
+    {
+      "time": 11.732036538422108,
+      "weapon": "BP_KA47_X_C",
+      "magazine": 37,
+      "reserve": 400,
+      "reloading": true,
+      "shots": 3,
+      "shown": true
+    },
+    {
+      "time": 13.74962154775858,
+      "weapon": "BP_KA47_X_C",
+      "magazine": 40,
+      "reserve": 397,
+      "reloading": false,
+      "shots": 3,
+      "shown": true
+    },
+    {
+      "time": 15.388162340968847,
+      "weapon": "BP_SKM_Pistol_C",
+      "magazine": 18,
+      "reserve": 180,
+      "reloading": false,
+      "shots": 0,
+      "shown": true
+    },
+    {
+      "time": 20.20865496993065,
+      "weapon": "BP_SKM_Pistol_C",
+      "magazine": 17,
+      "reserve": 180,
+      "reloading": true,
+      "shots": 1,
+      "shown": true
+    },
+    {
+      "time": 21.720478720963,
+      "weapon": "BP_SKM_Pistol_C",
+      "magazine": 18,
+      "reserve": 179,
+      "reloading": false,
+      "shots": 1,
+      "shown": true
+    }
+  ]
+}

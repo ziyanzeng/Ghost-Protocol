@@ -1,0 +1,445 @@
+{
+  "source_project": "FabAssetLab",
+  "source_role": "Local Epic Library / Fab presentation experiment",
+  "roots": [
+    "/Game/FirstPersonRifleAnimations/Hands/Female/SKM_FirstPersonHand_Female",
+    "/Game/FirstPersonRifleAnimations/Hands/Female/SKM_GlovesHalf_Female",
+    "/Game/RelayNine/Armory/Deadghost/SK_DeadghostKA47",
+    "/Game/RelayNine/Armory/Animations/SK_FP_Pistol",
+    "/Game/RelayNine/Armory/Animations/A_FP_Pistol_Reload",
+    "/Game/RelayNine/Armory/Animations/A_FP_Pistol_Magazine",
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Idle",
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Walk",
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Sprint",
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Fire",
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Reload",
+    "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Reload_Empty",
+    "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Idle",
+    "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Fire",
+    "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Reload",
+    "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Reload_Empty"
+  ],
+  "assets": [
+    {
+      "package": "/Game/Characters/Mannequins/Meshes/SK_Mannequin",
+      "asset_class": "Skeleton",
+      "action": "preserved-existing",
+      "source_sha256": "22029d47455f24471195b26a0e04a1e1389f27d6a924e88c9f46a0f600c9a530",
+      "alpha_sha256": "13333a4024f67612ae2f0f2f5b78fc55cbd98a673577e076880b838a27348ba0"
+    },
+    {
+      "package": "/Game/EasyRecoil/Demo/FirstPersonBP/Blueprints/FPWeapon/Materials/MaterialLayers/T_ML_Aluminum01",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "7d26c56228ee6d8c0c79295feeae8e39ae1cc3eed44b13ce89c6d7ef16247ed0",
+      "alpha_sha256": "7d26c56228ee6d8c0c79295feeae8e39ae1cc3eed44b13ce89c6d7ef16247ed0"
+    },
+    {
+      "package": "/Game/EasyRecoil/Demo/FirstPersonBP/Blueprints/FPWeapon/Materials/MaterialLayers/T_ML_Aluminum01_N",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "4a75e2316f3ab8bb5be292c4e9b5d6fe43a77cff35d9cfdf62040cf506a54e86",
+      "alpha_sha256": "4a75e2316f3ab8bb5be292c4e9b5d6fe43a77cff35d9cfdf62040cf506a54e86"
+    },
+    {
+      "package": "/Game/EasyRecoil/Demo/FirstPersonBP/Blueprints/FPWeapon/Materials/MaterialLayers/T_ML_FineRubber",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "06b8f5adebcac41b073f890d4ddbc2da0fa5174ecdaafa1839750f4b73ed58b3",
+      "alpha_sha256": "06b8f5adebcac41b073f890d4ddbc2da0fa5174ecdaafa1839750f4b73ed58b3"
+    },
+    {
+      "package": "/Game/EasyRecoil/Demo/FirstPersonBP/Blueprints/FPWeapon/Materials/MaterialLayers/T_ML_Rubber_Blue_01_N",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "66ce68a6322999921323519fe75424409c66fe69b8d0753532561ff6c5dda32b",
+      "alpha_sha256": "66ce68a6322999921323519fe75424409c66fe69b8d0753532561ff6c5dda32b"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Materials/Ammunition/M_762x39_Empty",
+      "asset_class": "MaterialInstanceConstant",
+      "action": "reused-identical",
+      "source_sha256": "7a888536ac3cb7c9f1fa14763cb4f85ed928d535605fcfae1f8d21e5227c1ff2",
+      "alpha_sha256": "7a888536ac3cb7c9f1fa14763cb4f85ed928d535605fcfae1f8d21e5227c1ff2"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Materials/Ka47/M_KA47",
+      "asset_class": "MaterialInstanceConstant",
+      "action": "reused-identical",
+      "source_sha256": "17ae17bf9bf3928110895d7fc75a88a0e46f0ceba0d925c5c825c86a66c7ea10",
+      "alpha_sha256": "17ae17bf9bf3928110895d7fc75a88a0e46f0ceba0d925c5c825c86a66c7ea10"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Materials/Master_Material/M_Weapon_Master_USE",
+      "asset_class": "Material",
+      "action": "reused-identical",
+      "source_sha256": "73cf63ad94b5d03c25259f0553a09a35d866cf90b2f7cdccc029966c0f8c7adc",
+      "alpha_sha256": "73cf63ad94b5d03c25259f0553a09a35d866cf90b2f7cdccc029966c0f8c7adc"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Textures/Ammunition/T_762x39_ALB",
+      "asset_class": "Texture2D",
+      "action": "reused-identical",
+      "source_sha256": "bd24f11f4844a099e2ea9182a5b42d4bcd901042d940c26c48804dd2aa660dc1",
+      "alpha_sha256": "bd24f11f4844a099e2ea9182a5b42d4bcd901042d940c26c48804dd2aa660dc1"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Textures/Ammunition/T_762x39_M_MSK",
+      "asset_class": "Texture2D",
+      "action": "reused-identical",
+      "source_sha256": "b13b11f547b697534f521aa551a0c0671b4872cbf0df262af7794e1473b7feae",
+      "alpha_sha256": "b13b11f547b697534f521aa551a0c0671b4872cbf0df262af7794e1473b7feae"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Textures/Ammunition/T_762x39_NRM",
+      "asset_class": "Texture2D",
+      "action": "reused-identical",
+      "source_sha256": "00149987fba5a0ced5894326f6968c8d38e7e3829b6c9d91c050a1d230cabb80",
+      "alpha_sha256": "00149987fba5a0ced5894326f6968c8d38e7e3829b6c9d91c050a1d230cabb80"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA47/T_KA47_ALB",
+      "asset_class": "Texture2D",
+      "action": "reused-identical",
+      "source_sha256": "8939f636740f31abdb89671b48b43cf13dfaeadbbe66c6105646d836304ec956",
+      "alpha_sha256": "8939f636740f31abdb89671b48b43cf13dfaeadbbe66c6105646d836304ec956"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA47/T_KA47_M_MSK",
+      "asset_class": "Texture2D",
+      "action": "reused-identical",
+      "source_sha256": "566feb37bb14d622affb9a9039ce4f70b0a3d009356476e2eef25e36c7695856",
+      "alpha_sha256": "566feb37bb14d622affb9a9039ce4f70b0a3d009356476e2eef25e36c7695856"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA47/T_KA47_NRM",
+      "asset_class": "Texture2D",
+      "action": "reused-identical",
+      "source_sha256": "b9051e3701268cb056f39d095cc8794ea449347ff6f5b0a0900e21b9310b1072",
+      "alpha_sha256": "b9051e3701268cb056f39d095cc8794ea449347ff6f5b0a0900e21b9310b1072"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA74U/T_KA74U_ALB",
+      "asset_class": "Texture2D",
+      "action": "reused-identical",
+      "source_sha256": "16bca0793b3fc2161b0eceb42c2722bd34409b32e93294537298bb30ff20dbf5",
+      "alpha_sha256": "16bca0793b3fc2161b0eceb42c2722bd34409b32e93294537298bb30ff20dbf5"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA74U/T_KA74U_M_MSK",
+      "asset_class": "Texture2D",
+      "action": "reused-identical",
+      "source_sha256": "7de56c3bba234d318c2281efa5d2d74d7409f789d5476b64cd95fe893c980a95",
+      "alpha_sha256": "7de56c3bba234d318c2281efa5d2d74d7409f789d5476b64cd95fe893c980a95"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Textures/KA74U/T_KA74U_NRM",
+      "asset_class": "Texture2D",
+      "action": "reused-identical",
+      "source_sha256": "6c17917a9c4792f81f30a8d043b6bb16900ed5d9d10a85a14aed77e52abae6ae",
+      "alpha_sha256": "6c17917a9c4792f81f30a8d043b6bb16900ed5d9d10a85a14aed77e52abae6ae"
+    },
+    {
+      "package": "/Game/FPS_Weapon_Bundle/Weapons/Textures/Patterns/T_Stripes__Pattern",
+      "asset_class": "Texture2D",
+      "action": "reused-identical",
+      "source_sha256": "78e70a8c224b47f24cbc2192c662065c023e73434408d600bade62e4f3294c33",
+      "alpha_sha256": "78e70a8c224b47f24cbc2192c662065c023e73434408d600bade62e4f3294c33"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Fire",
+      "asset_class": "AnimSequence",
+      "action": "imported",
+      "source_sha256": "9db26330a16d1b57161b08db5416fe8dbfbf422839014d3cff6e12b74b2c9fad",
+      "alpha_sha256": "9db26330a16d1b57161b08db5416fe8dbfbf422839014d3cff6e12b74b2c9fad"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Idle",
+      "asset_class": "AnimSequence",
+      "action": "imported",
+      "source_sha256": "247eb99b65302a38469c5e761cb8232b93b441d58581d62cf9e0223701d21b32",
+      "alpha_sha256": "247eb99b65302a38469c5e761cb8232b93b441d58581d62cf9e0223701d21b32"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Reload",
+      "asset_class": "AnimSequence",
+      "action": "imported",
+      "source_sha256": "3a2275bdf911b4f718c4f558e8ace41adc91be2db6676a249bd5a8b33bc120c9",
+      "alpha_sha256": "3a2275bdf911b4f718c4f558e8ace41adc91be2db6676a249bd5a8b33bc120c9"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Reload_Empty",
+      "asset_class": "AnimSequence",
+      "action": "imported",
+      "source_sha256": "6c3e40788f26b010fd8f76c460eadb638d5d488c01738fa7a6182dae77fe1e7b",
+      "alpha_sha256": "6c3e40788f26b010fd8f76c460eadb638d5d488c01738fa7a6182dae77fe1e7b"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Sprint",
+      "asset_class": "AnimSequence",
+      "action": "imported",
+      "source_sha256": "31d0e076ad50bc2489bee4c4a32e1765b49109ad38eb51e279be97f3fd7bd01c",
+      "alpha_sha256": "31d0e076ad50bc2489bee4c4a32e1765b49109ad38eb51e279be97f3fd7bd01c"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Animations/AS_Rifle_Walk",
+      "asset_class": "AnimSequence",
+      "action": "imported",
+      "source_sha256": "3a528d1e4478ad50f4c806d91ed1e752ed6ae40d687fb4d5f9564e1c859949e7",
+      "alpha_sha256": "3a528d1e4478ad50f4c806d91ed1e752ed6ae40d687fb4d5f9564e1c859949e7"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Fire",
+      "asset_class": "AnimSequence",
+      "action": "imported",
+      "source_sha256": "6e031b71c531b30c2aa71691cab48fbc00baf1f155aea9063be72f4fe4f4c9b8",
+      "alpha_sha256": "6e031b71c531b30c2aa71691cab48fbc00baf1f155aea9063be72f4fe4f4c9b8"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Idle",
+      "asset_class": "AnimSequence",
+      "action": "imported",
+      "source_sha256": "1f4a5944e27fa3afb80487846c12c56fd431ee1362ac41e5da579b1493559a83",
+      "alpha_sha256": "1f4a5944e27fa3afb80487846c12c56fd431ee1362ac41e5da579b1493559a83"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Reload",
+      "asset_class": "AnimSequence",
+      "action": "imported",
+      "source_sha256": "6b9c1016b1c922469f3abb6d89a08abba0b79da738ae2669f0ec356249e549e5",
+      "alpha_sha256": "6b9c1016b1c922469f3abb6d89a08abba0b79da738ae2669f0ec356249e549e5"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Animations/Weapons/AS_Weapon_Rifle_Reload_Empty",
+      "asset_class": "AnimSequence",
+      "action": "imported",
+      "source_sha256": "50128f1f1cfa40f3c8c99a7449e4913e3a7f879e59714b8f3f5608a1371cf7e5",
+      "alpha_sha256": "50128f1f1cfa40f3c8c99a7449e4913e3a7f879e59714b8f3f5608a1371cf7e5"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Demo/FirstPersonArms/Character/Mesh/SK_Mannequin_Arms_Skeleton",
+      "asset_class": "Skeleton",
+      "action": "imported",
+      "source_sha256": "4b612a08764171e2c97c7c65a60f5e067257fb0ee3b6523663aff592e923c196",
+      "alpha_sha256": "4b612a08764171e2c97c7c65a60f5e067257fb0ee3b6523663aff592e923c196"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Female/PA_FirstPersonHand_Female",
+      "asset_class": "PhysicsAsset",
+      "action": "imported",
+      "source_sha256": "38942dcbf82b47a748ab4b427378643c5841fe96b1616e8b36d6a8914e8914c1",
+      "alpha_sha256": "38942dcbf82b47a748ab4b427378643c5841fe96b1616e8b36d6a8914e8914c1"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Female/PA_GlovesHalf_Female_PhysicsAsset",
+      "asset_class": "PhysicsAsset",
+      "action": "imported",
+      "source_sha256": "4c07b0b4e7d8db64dd15fed24f0e79491d972c14fe842bb4bc066087d843f83a",
+      "alpha_sha256": "4c07b0b4e7d8db64dd15fed24f0e79491d972c14fe842bb4bc066087d843f83a"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Female/SKM_FirstPersonHand_Female",
+      "asset_class": "SkeletalMesh",
+      "action": "imported",
+      "source_sha256": "4023d90ffd332347329a980b91c56efee6b396ead83698aec85cc9a661e0c1da",
+      "alpha_sha256": "4023d90ffd332347329a980b91c56efee6b396ead83698aec85cc9a661e0c1da"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Female/SKM_GlovesHalf_Female",
+      "asset_class": "SkeletalMesh",
+      "action": "imported",
+      "source_sha256": "94983a212b9ed70dccb76a8266b300443785e1ff6a16632ad516554803360a61",
+      "alpha_sha256": "94983a212b9ed70dccb76a8266b300443785e1ff6a16632ad516554803360a61"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Materials/Gloves/M_Gloves",
+      "asset_class": "Material",
+      "action": "imported",
+      "source_sha256": "b846fa990465fc734da9092d63f5b839945e46f5562037868e8a34301f9e4f38",
+      "alpha_sha256": "b846fa990465fc734da9092d63f5b839945e46f5562037868e8a34301f9e4f38"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/MI_Nail",
+      "asset_class": "MaterialInstanceConstant",
+      "action": "imported",
+      "source_sha256": "c01a4e9c020b061ffb5aecc5b54049c29b49ea68a55bf0a07f8e6766d6246d79",
+      "alpha_sha256": "c01a4e9c020b061ffb5aecc5b54049c29b49ea68a55bf0a07f8e6766d6246d79"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/MI_Skin_Hybrid",
+      "asset_class": "MaterialInstanceConstant",
+      "action": "imported",
+      "source_sha256": "9dc2006539e14c69cd368f370c8fa36a57af9dc57aa9d13d0fc4eccd335739ae",
+      "alpha_sha256": "9dc2006539e14c69cd368f370c8fa36a57af9dc57aa9d13d0fc4eccd335739ae"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/M_Nail",
+      "asset_class": "Material",
+      "action": "imported",
+      "source_sha256": "8490e71724ac0dba539ac7e60a7e2d3e859d0af9e92f62c130123224ed26148e",
+      "alpha_sha256": "8490e71724ac0dba539ac7e60a7e2d3e859d0af9e92f62c130123224ed26148e"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/M_Skin_Hybrid",
+      "asset_class": "Material",
+      "action": "imported",
+      "source_sha256": "9328b6dcce3d8edfc36050279129768d6837ae2d5dcd2135535d7c326a6653e3",
+      "alpha_sha256": "9328b6dcce3d8edfc36050279129768d6837ae2d5dcd2135535d7c326a6653e3"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Materials/Skin/SSP_Nail",
+      "asset_class": "SubsurfaceProfile",
+      "action": "imported",
+      "source_sha256": "44f3d8a623c3c8c6786335e6830d6ffdee8832a2adf57a9f0fadd2161582ef26",
+      "alpha_sha256": "44f3d8a623c3c8c6786335e6830d6ffdee8832a2adf57a9f0fadd2161582ef26"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/SK_FirstPersonHands_Skeletal",
+      "asset_class": "Skeleton",
+      "action": "imported",
+      "source_sha256": "f1e4911346543fa40a13d3ff2692014657c7c7ed83def846615bf15d25253464",
+      "alpha_sha256": "f1e4911346543fa40a13d3ff2692014657c7c7ed83def846615bf15d25253464"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Textures/Gloves/T_Gloves_D",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "290fb7ce7d8d3acc0db1025cb6d107fc7842d01a64d3426be96786cd562834c2",
+      "alpha_sha256": "290fb7ce7d8d3acc0db1025cb6d107fc7842d01a64d3426be96786cd562834c2"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Textures/Gloves/T_Gloves_N",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "213dea5cd3745f69ab58c6e52cdbe005bf951ac42dd931a087d330100c166dc3",
+      "alpha_sha256": "213dea5cd3745f69ab58c6e52cdbe005bf951ac42dd931a087d330100c166dc3"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Textures/Hands/T_Hands_BaseColor",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "eb007bace11f3259269c177c6f164478235ed5e0276a78bc4b2dcde714419b22",
+      "alpha_sha256": "eb007bace11f3259269c177c6f164478235ed5e0276a78bc4b2dcde714419b22"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Textures/Hands/T_Hands_Normal",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "a44e348b20f2b59169769ed3340379efeb4ffba5e0efda8ea4f2ce97e3e6bac0",
+      "alpha_sha256": "a44e348b20f2b59169769ed3340379efeb4ffba5e0efda8ea4f2ce97e3e6bac0"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Hands/Textures/Hands/T_Nails_D",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "8b1819c5cbf0daea03ceb2305b50323ad17139f20be495c3627c96e7b1f9f9f4",
+      "alpha_sha256": "8b1819c5cbf0daea03ceb2305b50323ad17139f20be495c3627c96e7b1f9f9f4"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Meshes/Weapon/PA_Weapon_Full",
+      "asset_class": "PhysicsAsset",
+      "action": "imported",
+      "source_sha256": "439db597afac5b3e03afb09cd7a2b5340a371cda77f4b1171d69cb5a9d577bdc",
+      "alpha_sha256": "439db597afac5b3e03afb09cd7a2b5340a371cda77f4b1171d69cb5a9d577bdc"
+    },
+    {
+      "package": "/Game/FirstPersonRifleAnimations/Meshes/Weapon/SK_Weapon_Full",
+      "asset_class": "Skeleton",
+      "action": "imported",
+      "source_sha256": "efc6eefde798612debcd5f050cb23fbff0bd9ab46c5db716c00546e947aa8639",
+      "alpha_sha256": "efc6eefde798612debcd5f050cb23fbff0bd9ab46c5db716c00546e947aa8639"
+    },
+    {
+      "package": "/Game/RelayNine/Armory/Animations/A_FP_Pistol_Magazine",
+      "asset_class": "AnimSequence",
+      "action": "imported",
+      "source_sha256": "56a250818c554452e4fd1d0258db7a0f0f4d67de30d72a81ac21d4e48665733a",
+      "alpha_sha256": "56a250818c554452e4fd1d0258db7a0f0f4d67de30d72a81ac21d4e48665733a"
+    },
+    {
+      "package": "/Game/RelayNine/Armory/Animations/A_FP_Pistol_Reload",
+      "asset_class": "AnimSequence",
+      "action": "imported",
+      "source_sha256": "1feed7b53de152a62fe896d669fc5fa24fe45d28b3e8694750425dc9b47077bc",
+      "alpha_sha256": "1feed7b53de152a62fe896d669fc5fa24fe45d28b3e8694750425dc9b47077bc"
+    },
+    {
+      "package": "/Game/RelayNine/Armory/Animations/SK_FP_Pistol",
+      "asset_class": "SkeletalMesh",
+      "action": "imported",
+      "source_sha256": "7f1faa2764e99f5a3ce7b198165940ea4fd2b9a04f90d859086c6e447091c6ae",
+      "alpha_sha256": "7f1faa2764e99f5a3ce7b198165940ea4fd2b9a04f90d859086c6e447091c6ae"
+    },
+    {
+      "package": "/Game/RelayNine/Armory/Deadghost/SK_DeadghostKA47",
+      "asset_class": "SkeletalMesh",
+      "action": "imported",
+      "source_sha256": "59e13c5e0231b3fde5ed59cd8816c188f802de8d4ad095605c1f7629b6b153a9",
+      "alpha_sha256": "59e13c5e0231b3fde5ed59cd8816c188f802de8d4ad095605c1f7629b6b153a9"
+    },
+    {
+      "package": "/Game/RelayNine/Armory/MI_ServicePistol",
+      "asset_class": "MaterialInstanceConstant",
+      "action": "imported",
+      "source_sha256": "bbb2fa7fd5900c8609f7af0bffe5d3a6fbf09e45a9b79652b3e832610ff9c4a8",
+      "alpha_sha256": "bbb2fa7fd5900c8609f7af0bffe5d3a6fbf09e45a9b79652b3e832610ff9c4a8"
+    },
+    {
+      "package": "/Game/RelayNine/Armory/M_ServiceFinish",
+      "asset_class": "Material",
+      "action": "imported",
+      "source_sha256": "2721708d6107062a5c13fccdde3bda724ea734243d2fb1080a1067bf4a54e5b3",
+      "alpha_sha256": "2721708d6107062a5c13fccdde3bda724ea734243d2fb1080a1067bf4a54e5b3"
+    },
+    {
+      "package": "/Game/RelayNine/Armory/T_Etch_Pistol",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "adeb267c92170ddb27a8cd3472c0d793244ee57033266ee612690c1c13d7bf62",
+      "alpha_sha256": "adeb267c92170ddb27a8cd3472c0d793244ee57033266ee612690c1c13d7bf62"
+    },
+    {
+      "package": "/Game/Weapons/Pistol/Mesh/SK_Pistol_PhysicsAsset",
+      "asset_class": "PhysicsAsset",
+      "action": "imported",
+      "source_sha256": "c6b630c7ed70a80ddb1843482d2926991ffe739ae6301581b08dc60a03765afa",
+      "alpha_sha256": "c6b630c7ed70a80ddb1843482d2926991ffe739ae6301581b08dc60a03765afa"
+    },
+    {
+      "package": "/Game/Weapons/Pistol/Mesh/SK_Pistol_Skeleton",
+      "asset_class": "Skeleton",
+      "action": "imported",
+      "source_sha256": "efabf5c89245f4d5808d930d8ecd7c77c09e40345899cd90458df746f6aa6a5c",
+      "alpha_sha256": "efabf5c89245f4d5808d930d8ecd7c77c09e40345899cd90458df746f6aa6a5c"
+    },
+    {
+      "package": "/Game/Weapons/Pistol/Textures/T_Pistol_AORM",
+      "asset_class": "Texture2D",
+      "action": "preserved-existing",
+      "source_sha256": "2a98be1507db778432e695fb2cb8fb32f172f639bd01a466322557925a0c3047",
+      "alpha_sha256": "5310ee66fdfcdcd11b1f35976d34b29ab39887a1ec3ec301052c042c28411630"
+    },
+    {
+      "package": "/Game/Weapons/Pistol/Textures/T_Pistol_D",
+      "asset_class": "Texture2D",
+      "action": "preserved-existing",
+      "source_sha256": "e30137aad0397b7ff55b3613fa60a80878e692e3b59c6deb2700c0b687a5bd0e",
+      "alpha_sha256": "1e9a5125b1b0048ec7c5860cbefb80ba38f0a4c4c799d02b7adc00f1d51744ff"
+    },
+    {
+      "package": "/Game/Weapons/Pistol/Textures/T_Pistol_Masks",
+      "asset_class": "Texture2D",
+      "action": "preserved-existing",
+      "source_sha256": "d9e6b4cc7eba458f2a373e48e1736dc78af5da4ea6ad74cde34ce4b7e1e641e0",
+      "alpha_sha256": "8c48991882e80021a62ee42ac571b1882597e5a53f1c1ff1a49d91cccbe792c0"
+    },
+    {
+      "package": "/Game/Weapons/Pistol/Textures/T_Pistol_N",
+      "asset_class": "Texture2D",
+      "action": "preserved-existing",
+      "source_sha256": "08288bcf461014c8e0bc51baf1bc9f1aa718108e75493ec222c2b42ece255dc8",
+      "alpha_sha256": "e50383cd799e05b48a4100b9088df21497188f51ea14bf9ed8e261259835ca01"
+    }
+  ],
+  "exclusions": "No lab gameplay, UI, map, input mapping or economy assets. Existing package conflicts are never overwritten."
+}

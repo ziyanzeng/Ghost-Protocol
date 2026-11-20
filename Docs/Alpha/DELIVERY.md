@@ -39,7 +39,7 @@ asset or automated check does not itself prove the full row is accepted. See
 
 | ID | Feature | Current Alpha implementation and evidence |
 | --- | --- | --- |
-| F001a | First-person camera | Source character/camera retained; weapon-hand presentation unresolved |
+| F001a | First-person camera | Source character/camera retained; approved paired reload import reviewed in a focused fixture; full combat acceptance pending |
 | F001b | Movement | Source movement/input retained; complete normal-input review pending |
 | F001c | Player health and cooldown | Source damage interface plus base-derived Alpha attributes; flow/settlement checks |
 | F001d | Player death | Source death camera/destruction plus Alpha run stop; flow checks |

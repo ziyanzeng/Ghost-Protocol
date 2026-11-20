@@ -92,3 +92,12 @@ All runtime functions above are saved, editable Blueprints. Python migrations
 and the optional editor helper are not required to play or manually maintain
 these functions. Migration guards intentionally refuse blind reapplication
 after the original source nodes have changed.
+
+## Approved reload presentation import
+
+[INT-005](RELOAD_PRESENTATION.md) adds the requested Epic Library/Fab test
+presentation to these same component classes. Read that guide for the named
+functions and per-package provenance. The original source mesh/animation assets
+remain intact; runtime uses the imported animation-compatible derivatives and
+the matching existing shooter animation Blueprints. Ammo, upgrades and the
+source inventory remain authoritative.
