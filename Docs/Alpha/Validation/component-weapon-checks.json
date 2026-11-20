@@ -1,0 +1,132 @@
+{
+  "fixture": "Explicit grants; real LMB/R/Q/B; resupply calls are not enemy-death acceptance",
+  "results": [
+    {
+      "check": "pistol initial ammunition",
+      "passed": true,
+      "actual": [
+        18,
+        180
+      ]
+    },
+    {
+      "check": "pistol source component class",
+      "passed": true,
+      "actual": "/Game/_Project/Props/Weapons/BP_SKM_Pistol.BP_SKM_Pistol_C"
+    },
+    {
+      "check": "held single fire consumes exactly one round",
+      "passed": true,
+      "actual": [
+        17,
+        180
+      ]
+    },
+    {
+      "check": "R starts timed reload",
+      "passed": true,
+      "actual": true
+    },
+    {
+      "check": "resupply during reload leaves magazine unchanged",
+      "passed": true,
+      "actual": [
+        17,
+        190
+      ]
+    },
+    {
+      "check": "reload uses current reserve and deficit",
+      "passed": true,
+      "actual": [
+        18,
+        189
+      ]
+    },
+    {
+      "check": "rifle initial ammunition",
+      "passed": true,
+      "actual": [
+        40,
+        400
+      ]
+    },
+    {
+      "check": "pistol retained and hidden on purchase",
+      "passed": true,
+      "actual": false
+    },
+    {
+      "check": "automatic LMB consumes rounds at weapon cadence",
+      "passed": true,
+      "actual": [
+        36,
+        400
+      ]
+    },
+    {
+      "check": "Q equips retained pistol component",
+      "passed": true,
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0.BP_SKM_Pistol_C_0' (0xb429e93dc00) Class 'BP_SKM_Pistol_C'>"
+    },
+    {
+      "check": "switch preserves pistol ammo",
+      "passed": true,
+      "actual": [
+        18,
+        189
+      ]
+    },
+    {
+      "check": "holstered rifle stops firing",
+      "passed": true,
+      "actual": false
+    },
+    {
+      "check": "each carried component receives reserve only",
+      "passed": true,
+      "actual": [
+        [
+          18,
+          199
+        ],
+        [
+          36,
+          410
+        ]
+      ]
+    },
+    {
+      "check": "B cycles rifle automatic to single",
+      "passed": true,
+      "actual": 0
+    },
+    {
+      "check": "holstered reload finishes without refill",
+      "passed": true,
+      "actual": [
+        40,
+        406
+      ]
+    },
+    {
+      "check": "pistol source socket preserved",
+      "passed": true,
+      "actual": "SKM_Pistol_Socket"
+    },
+    {
+      "check": "rifle source socket preserved",
+      "passed": true,
+      "actual": "KA47_X_Socket"
+    },
+    {
+      "check": "both guns use visible first person skeleton",
+      "passed": true,
+      "actual": [
+        "FirstPersonMesh",
+        "FirstPersonMesh"
+      ]
+    }
+  ],
+  "passed": true
+}

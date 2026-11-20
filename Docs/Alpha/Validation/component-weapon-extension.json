@@ -1,0 +1,28 @@
+{
+  "original_master_variables_retained": [
+    "Damage",
+    "Range",
+    "Weapon Type",
+    "Weapon Name",
+    "Socket Name",
+    "Pickup Class",
+    "Firing Animation",
+    "Weapon Class"
+  ],
+  "original_event_nodes_retained": [
+    "EE220D454ABBEA47FD21BE96E451A106",
+    "B945D1514DB27AD5EFDBBEABC39EFB19"
+  ],
+  "added_functions": [
+    "StartFiring",
+    "StopFiring",
+    "TryFire",
+    "UpdateFiring",
+    "FireFromCamera",
+    "BeginReload",
+    "CompleteReload",
+    "AddReserveAmmo",
+    "CycleFireMode"
+  ],
+  "runtime_acceptance": "pending"
+}

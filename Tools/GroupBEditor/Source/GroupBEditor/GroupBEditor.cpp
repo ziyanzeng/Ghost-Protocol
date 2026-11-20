@@ -237,6 +237,20 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
    }
   }
  }else if(A==TEXT("inspect")){
+  // Read-only designer inventory supports language and preservation audits.
+  if(auto WidgetBP=Cast<UWidgetBlueprint>(B))if(WidgetBP->WidgetTree){
+   TArray<TSharedPtr<FJsonValue>> Widgets;
+   WidgetBP->WidgetTree->ForEachWidget([&](UWidget* Widget){
+    J Item=MakeShared<FJsonObject>();
+    Item->SetStringField(TEXT("name"),Widget->GetName());
+    Item->SetStringField(TEXT("class"),Widget->GetClass()->GetPathName());
+    if(auto TextProperty=FindFProperty<FTextProperty>(Widget->GetClass(),TEXT("Text")))
+     Item->SetStringField(TEXT("text"),TextProperty->GetPropertyValue_InContainer(Widget).ToString());
+    Item->SetStringField(TEXT("tooltip"),Widget->GetToolTipText().ToString());
+    Widgets.Add(MakeShared<FJsonValueObject>(Item));
+   });
+   R->SetArrayField(TEXT("widgets"),Widgets);
+  }
   R->SetStringField(TEXT("parent"),B->ParentClass?B->ParentClass->GetPathName():TEXT(""));
   TArray<TSharedPtr<FJsonValue>> Vars;for(const auto& V:B->NewVariables){J Q=MakeShared<FJsonObject>();Q->SetStringField(TEXT("name"),V.VarName.ToString());Q->SetStringField(TEXT("default"),V.DefaultValue);Vars.Add(MakeShared<FJsonValueObject>(Q));}R->SetArrayField(TEXT("variables"),Vars);
   TArray<TSharedPtr<FJsonValue>> Interfaces;for(const auto& I:B->ImplementedInterfaces)if(I.Interface)Interfaces.Add(MakeShared<FJsonValueString>(I.Interface->GetPathName()));R->SetArrayField(TEXT("interfaces"),Interfaces);

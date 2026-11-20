@@ -27,6 +27,8 @@ The immutable commit, rather than the branch's future tip, defines each input.
 | `origin/feature/economy` | `f074a5a0c7d9e1fcc64dd2bbb8d20db0e6697f8e` | Already an ancestor of main, through merge `6d60ceed5c4b400f25d4af0f85decb8f913d2335`; not merged a second time | Wallet, purchase/delivery checks, shop data, HUD/shop UI and input ownership fixes |
 
 The merged baseline is `535e04f777d71e9b5966b0b3183fc4a328b48863`.
+Documentation rules were introduced in `e728eef62fdbcef9db55d2fe32ae4704b1ae38ab`; the initial scoped inventory
+and presentation repairs are in `92abddcd676e45c22721ca5ce4da83313783b99f`. Both are local Alpha commits.
 [Repository history](https://github.com/ziyanzeng/Ghost-Protocol/commits/alpha-version)
 will be accessible at that branch after publication. Publication has not yet
 been recorded in this document.
@@ -66,9 +68,11 @@ observed; **Implemented** = asset/code changed; **Verified** = a named check pas
 | --- | --- | --- | --- |
 | INT-001 | Team source branches | Merge pushed enemy and weapon branches on top of main; retain economy ancestry | Merged; exact parents and ancestry in source manifest |
 | INT-002 | Michael's `BP_ShooterCharacter`, `_Weapons`, `Get Weapon of Type`, `Set Weapon of Type`, `BP_WeaponMaster` component hierarchy | Repair the incomplete Map-to-component wiring without converting inventory into the legacy `BP_ShooterWeaponBase` actor system | Implemented: seven invalid Map-as-object nodes/reroutes replaced; 225 original Event Graph nodes and all other graphs retained. Compile verified: 0 errors, 0 warnings. Runtime/visual acceptance pending; see [repair record](Validation/inventory-repair.json). |
-| INT-003 | Michael's meshes, socket names, character/weapon animation setup | Preserve presentation configuration; verify both guns by visible pickup/equip/fire/reload/switch | Implemented interface/pose repairs; visual acceptance still pending. One enum-pose connection, two existing rig inputs and the first-person attachment/projection are corrected; assets and sockets retained. See INT-003 below. |
+| INT-003 | Michael's meshes, socket names, character/weapon animation setup | Preserve presentation configuration; verify both guns by visible pickup/equip/fire/reload/switch | Implemented interface/pose repairs; visual acceptance still pending. One enum-pose connection and the first-person attachment/projection are corrected; the original Control Rig is retained after a withdrawn experiment. See INT-003 below. |
 | INT-004 | Team FirstPerson map | Add only required run integration, navigation/spawn and readability improvements while preserving the level's authored geometry | Planned; original level actor inventory inspected |
 | INT-005 | Matthew's HUD, shop menu, item rows, wallet and transaction path | Extend display and purchase interfaces for stages/batches, eight upgrade categories, previews and per-run growth | Planned; do not replace the widget trees with a separately generated Alpha UI |
+| INT-006 | Michael's component weapons and original input actions | Add editable ammunition, single/burst/automatic firing, timed reload, reserve accounting and retained-component switching; repair Q/E bindings | Implemented; 18 focused PIE/input checks passed. Enemy-death settlement, shop purchase flow and final visual acceptance remain pending |
+| LANG-001 | Authored names, docs, Blueprint comments and UI text | Enforce English throughout the delivered project content | Source/path audit and read-only asset audit passed: 96 assets, 78 widgets. Final runtime text review remains pending |
 | ALPHA-001 | Enemy Blueprints and their damage/death interface | Use stock Lyra Manny, role colors, three visible hit regions and a thin sniper aim line | Planned for the team-module integration; local experimental evidence is excluded |
 | ALPHA-002 | Existing wave lifecycle | Add stages, up to three 40-enemy batches, roster themes, fixed-point health scaling, warnings and limited sniper locks | Planned for this integration |
 | ALPHA-003 | Component weapons and confirmed enemy death event | Add 10 reserve rounds to every carried weapon per valid kill; shared run upgrades, reload accounting, healing, shield penetration and finite ricochets | Planned for this integration |
@@ -104,18 +108,20 @@ not this Python script.
 
 ## INT-003: existing weapon presentation repairs
 
-Inspection of the actual source assets identified three independent defects:
+Inspection of the actual source assets identified an unused rifle pose and a
+first-person attachment mismatch. A separate rig diagnosis was withdrawn:
 
 1. `ABP_Unarmed / AnimGraph` connected the pistol cached pose to both the Pistol
    and Assault Rifle enum branches. The already-authored `SK_KA47_X_Anims`
    cache was unused. Connect that cache to `BlendPose_3`; retain all 19 original
    AnimGraph nodes, every state machine and the existing animation clips.
-2. `CtrlRig_FPWarp / RigVMModel` executed two upper-arm Set Transform nodes with
-   unconnected identity Value inputs. Connect the already-present matching
-   `upperarm_l` / `upperarm_r` transform getters to those inputs. Retain all 13
-   original rig nodes and the spine/head warp; update the shoulder comment to
-   explain the correction. This rig is inherited from initial commit
-   `13dd743c119368fd4333c3ada3640022de84e74d`.
+2. `CtrlRig_FPWarp / RigVMModel` is restored exactly from the merged team
+   baseline. The source connects rotation, translation and scale through split
+   Transform pins. An initial top-level-only inspection missed these links and
+   led to an unnecessary whole-transform edit in `92abddc`. That edit and its
+   comment change are reverted. The original rig is preserved; the earlier
+   claim of unconnected identity inputs is withdrawn. Future graph inspections
+   must include nested pins before changing existing logic.
 3. `SpawnWeaponPickup` attached the gun to the world-representation character
    mesh while the visible hands use `FirstPersonMesh` and its first-person
    projection. Attach to the visible mesh using the same authored socket and
@@ -131,7 +137,7 @@ not a normal-input gameplay acceptance run.
 
 Reproducible, structure-checked editor migrations:
 [`repair_weapon_pose.py`](../../Tools/Alpha/repair_weapon_pose.py),
-[`repair_first_person_rig.py`](../../Tools/Alpha/repair_first_person_rig.py), and
+and
 [`repair_weapon_attachment.py`](../../Tools/Alpha/repair_weapon_attachment.py).
 Do not rerun them blindly after manual graph edits.
 

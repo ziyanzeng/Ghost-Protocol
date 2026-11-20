@@ -1,0 +1,8 @@
+{
+  "changes": [
+    "IA_SwapWeapon: Left Shift -> Q",
+    "E: Group C action -> existing character pickup action IA_My_Interact"
+  ],
+  "other_mappings_preserved": true,
+  "runtime_acceptance": "pending"
+}

@@ -1,0 +1,12 @@
+{
+  "original_event_nodes_retained": 237,
+  "added_functions": [
+    "SwapComponentWeapon",
+    "ReloadComponentWeapon",
+    "CycleComponentFireMode",
+    "GrantComponentWeapon"
+  ],
+  "compile_errors": 0,
+  "compile_warnings": 0,
+  "runtime_acceptance": "pending"
+}

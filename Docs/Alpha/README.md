@@ -10,6 +10,7 @@ where required by the agreed gameplay loop.
 - [Source branches, commits and feature provenance](INTEGRATION.md)
 - [Blueprint ownership and maintenance guide](BLUEPRINT_MAINTENANCE.md)
 - [Machine-readable source manifest](source_manifest.json)
+- [Component weapon integration guide](COMPONENT_WEAPONS.md)
 
 The original Group B demo and its evidence remain documented in
 [the Group B guide](../GroupB/README.md). Those results are **not** acceptance

@@ -37,12 +37,6 @@ request('layout',graph='EventGraph',nodes=[dict(id=store,x=1800,y=2224)])
 after=request('inspect')
 assert {n['id'] for n in g['nodes']}.issubset({n['id'] for n in next(g for g in after['graphs'] if g['name']=='EventGraph')['nodes']})
 assert unreal.EditorAssetLibrary.save_asset(ASSET,only_if_is_dirty=False)
-# Update the existing rig comment so it describes the repaired behavior.
-rig=unreal.load_asset('/Game/FirstPerson/Anims/CtrlRig_FPWarp');model=rig.get_all_models()[0]
-controller=rig.get_controller(model)
-comment=next(n for n in model.get_nodes() if n.get_name()=='EdGraphNode_Comment_3')
-assert controller.set_comment_text(comment,'Alpha INT-003: preserve animated shoulder transforms. Unconnected Value inputs previously moved both upper arms to the origin. Existing transform getters now supply each matching arm.',18,False,False)
-assert unreal.EditorAssetLibrary.save_asset('/Game/FirstPerson/Anims/CtrlRig_FPWarp',only_if_is_dirty=False)
 (ROOT/'Saved/Alpha/weapon-attachment-repair.json').write_text(json.dumps(dict(
  repair='INT-003',source='92accac0a98ecf968f8a1f381982ffd92c223776',
  original_nodes_retained=len(g['nodes']),socket_and_snap_rules_unchanged=True,

@@ -23,3 +23,7 @@ Plugins/**/Intermediate/
 *.exe
 .DS_Store
 Thumbs.db
+
+# Python editor-tool caches
+__pycache__/
+*.py[cod]

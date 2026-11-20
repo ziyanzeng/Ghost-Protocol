@@ -1,5 +1,21 @@
 # Blueprint ownership and maintenance guide
 
+## Language standard
+
+All authored function, variable, event, asset and file names, Blueprint comments,
+documentation and player-facing text must be English. This includes menus,
+instructions, HUD, shop items, feedback, warnings, pause/death/retry screens and
+debug text visible in a delivered build. Unreal Editor may translate built-in
+node titles according to a developer's locale; those localized engine labels
+are not authored project text. Review custom labels and widget defaults as well
+as source files. English-content validation is a release requirement.
+
+Use `python3 Tools/Alpha/check_english.py` for authored source/path checks and
+`Tools/Alpha/check_english_assets.py` in the editor for Blueprint custom names,
+comments, text literals, widget defaults/tooltips and data-table content. The
+checks inspect content without regenerating the team assets. Review their
+reported scope and limitations; final visible gameplay text also needs review.
+
 ## Editing principles
 
 1. Preserve existing Blueprint asset paths, inheritance, meaningful variable and
@@ -7,7 +23,8 @@
    possible. Keep teammates' working graphs and comments intact.
 2. Prefer a small repair to the affected graph, an explicitly named helper
    function, or a narrow reusable component over regenerating an entire asset.
-   Explain any removed or replaced nodes. Do not reparent team classes merely
+   Explain any removed or replaced nodes. Inspect split/nested pins as well as
+   top-level pins; a disconnected parent pin can have connected child pins. Do not reparent team classes merely
    to import a Group B testing implementation.
 3. Keep runtime logic in ordinary Blueprint graphs. Editor Python and the
    optional `GroupBEditor` plugin are authoring/test tools, not runtime services.

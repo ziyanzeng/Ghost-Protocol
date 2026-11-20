@@ -1,0 +1,77 @@
+{
+  "source": "535e04f777d71e9b5966b0b3183fc4a328b48863",
+  "connections": [
+    {
+      "target": "Set Transform.ExecutePin",
+      "sources": [
+        "FABRIKItemArray.ExecutePin"
+      ]
+    },
+    {
+      "target": "Set Transform.Value",
+      "sources": [
+        "RigUnit_GetTransform_2.Transform"
+      ]
+    },
+    {
+      "target": "FABRIKItemArray.ExecutePin",
+      "sources": [
+        "RigUnit_BeginExecution.ExecutePin"
+      ]
+    },
+    {
+      "target": "FABRIKItemArray.EffectorTransform",
+      "sources": [
+        "RigUnit_GetTransform_4.Transform"
+      ]
+    },
+    {
+      "target": "Set Transform_1.ExecutePin",
+      "sources": [
+        "Set Transform.ExecutePin"
+      ]
+    },
+    {
+      "target": "Set Transform_1.Value.Rotation",
+      "sources": [
+        "GetTransform.Transform.Rotation"
+      ]
+    },
+    {
+      "target": "Set Transform_1.Value.Translation",
+      "sources": [
+        "RigUnit_GetTransform_3.Transform.Translation"
+      ]
+    },
+    {
+      "target": "Set Transform_1.Value.Scale3D",
+      "sources": [
+        "GetTransform.Transform.Scale3D"
+      ]
+    },
+    {
+      "target": "Set Transform_2.ExecutePin",
+      "sources": [
+        "Set Transform_1.ExecutePin"
+      ]
+    },
+    {
+      "target": "Set Transform_2.Value.Rotation",
+      "sources": [
+        "GetTransform_1.Transform.Rotation"
+      ]
+    },
+    {
+      "target": "Set Transform_2.Value.Translation",
+      "sources": [
+        "RigUnit_GetTransform_5.Transform.Translation"
+      ]
+    },
+    {
+      "target": "Set Transform_2.Value.Scale3D",
+      "sources": [
+        "GetTransform_1.Transform.Scale3D"
+      ]
+    }
+  ]
+}
