@@ -48,15 +48,18 @@ See [language and preservation rules](BLUEPRINT_MAINTENANCE.md).
 The implementation and controlled mechanics checks are available for review.
 The approved test-project reload import replaces the earlier misaligned hand
 configuration; paired reloads and return to idle have passed focused visual
-review. Mouse aiming, normal-economy first-three-stage play, a continuous
-ten-stage run and comparative balance trials are still open. This is not a
-release-ready or submission claim.
+review. The [November 20 native-input review](NATIVE_PLAYTHROUGH.md) observed
+aiming, shooting, reloads, switching, earned rifle/upgrades and death/retry.
+Two attempts cleared stages 1-2 and died in stage 3, so the first-three-stage
+gate did not pass and publication is withheld. Runs used Esc between tool
+operations; continuous ten-stage play and comparative balance trials remain
+open. This is not a release-ready or submission claim.
 See the [validation register](VALIDATION.md) and [course handoff](DELIVERY.md).
 
 The original Group B demo and its evidence remain documented in
 [the Group B guide](../GroupB/README.md). Those results are **not** acceptance
-results for the formal Alpha. Final release screenshots and acceptance results
-will be added after testing the integrated team modules.
+results for the formal Alpha. Alpha review screenshots and acceptance results
+are kept separately, with failed runs and incomplete gates explicitly recorded.
 
 Enemy presentation and editable Blueprint reading order: [Lyra enemies](LYRA_ENEMIES.md).
 

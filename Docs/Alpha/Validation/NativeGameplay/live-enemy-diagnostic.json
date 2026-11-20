@@ -1,0 +1,20 @@
+[
+  {
+    "valid": true,
+    "name": "BP_AlphaEnemyFast_C_4",
+    "kind": 1,
+    "health": 77.0,
+    "z": 92.15000337476499,
+    "movement": "<MovementMode.MOVE_WALKING: 1>",
+    "controller": "<Object '/Game/FirstPerson/Lvl_AlphaPrototype.Lvl_AlphaPrototype:PersistentLevel.BP_EnemyController_C_40' (0xab9776f1e00) Class 'BP_EnemyController_C'>"
+  },
+  {
+    "valid": true,
+    "name": "BP_AlphaEnemyFast_C_5",
+    "kind": 1,
+    "health": 77.0,
+    "z": 289.27673572932076,
+    "movement": "<MovementMode.MOVE_WALKING: 1>",
+    "controller": "<Object '/Game/FirstPerson/Lvl_AlphaPrototype.Lvl_AlphaPrototype:PersistentLevel.BP_EnemyController_C_41' (0xab92aa2a200) Class 'BP_EnemyController_C'>"
+  }
+]

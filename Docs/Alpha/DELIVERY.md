@@ -4,6 +4,11 @@
 not complete.** This document is an evidence map, not a grading prediction or
 submission receipt.
 
+The [November 20 native-input review](NATIVE_PLAYTHROUGH.md) cleared stages 1-2
+in two attempts, demonstrated earned rifle/upgrades and death/retry, and died
+in stage 3 both times. Publication is withheld. The runs used ordinary Esc
+pauses between tool operations and are not continuous playability certification.
+
 The [Canvas Alpha Prototype assignment](https://canvas.illinois.edu/courses/70592/assignments/1645216)
 allocates 10 points to playability, 10 to the original High-priority features and
 5 to the meeting/documentation requirement. The recorded deadline is November
@@ -39,16 +44,16 @@ asset or automated check does not itself prove the full row is accepted. See
 
 | ID | Feature | Current Alpha implementation and evidence |
 | --- | --- | --- |
-| F001a | First-person camera | Source character/camera retained; approved paired reload import reviewed in a focused fixture; full combat acceptance pending |
+| F001a | First-person camera | Source character/camera retained; imported paired presentation observed in native-input combat; three-stage acceptance not passed |
 | F001b | Movement | Source movement/input retained; complete normal-input review pending |
 | F001c | Player health and cooldown | Source damage interface plus base-derived Alpha attributes; flow/settlement checks |
-| F001d | Player death | Source death camera/destruction plus Alpha run stop; flow checks |
+| F001d | Player death | Source death camera/destruction plus Alpha run stop; natural stage 3 deaths and Enter retries observed |
 | F002a | Shooting | Source component weapons with named firing adapter; component and damage checks |
 | F002b | Ammunition and reload | Per-component magazine/reserve and timed reload; component/settlement checks |
 | F002c | Inventory | Source `_Weapons` map and retained components; component/transaction checks |
 | F002d | Weapon attributes | Base-derived damage, fire rate and reload upgrades; transaction checks |
-| F002e | Handgun | Source pistol, 18/180 initial ammunition; component checks, visual review open |
-| F002f | Rifle | Source KA47, purchased for 150 tokens with 40/400 ammunition; transaction/component checks |
+| F002e | Handgun | Source component pistol, 18/180 initial ammunition; hold/fire/reload observed with normal input |
+| F002f | Rifle | Source KA47 component with approved presentation import; earned 150-token purchase, hold/fire/partial and empty reload observed |
 | F003a | Enemy base | Original enemy interface/death lifecycle retained; Alpha model children |
 | F003b | Enemy navigation | Source AI and separate Standard/Tank navigation; real-map path checks |
 | F003c | Melee attack | Source attack timing and player damage retained; human combat review open |
@@ -59,7 +64,7 @@ asset or automated check does not itself prove the full row is accepted. See
 | F004c | Difficulty scaling | Fixed-point health, damage, speed and shield curves; stage checks |
 | F004e | Stage break | Full-stage-only 30-second break, shop pause and early start; flow/map checks |
 | F005a | Currency | Source wallet and one confirmed-kill ledger; settlement checks |
-| F005b | Shop | Source menu/rows with full Alpha catalogue and next-stage preview; pointer review open |
+| F005b | Shop | Source menu/rows with full Alpha catalogue and preview; native pointer scrolling/purchases observed, closing used E |
 | F005c | Purchasing | Source debit, delivery validation and refund path; 77 transaction checks |
 | F006a | Attribute modifiers | Eight upgrade categories with level caps and recalculation; transaction/damage checks |
 | F007a | Connected rooms | Source level plus four two-door room partitions; map authoring/path evidence |
@@ -67,7 +72,7 @@ asset or automated check does not itself prove the full row is accepted. See
 | F007c | Shop placement | Tagged source central platform; proximity and formal flow checks |
 | F010a | HUD | Original HUD extended with health, stage/batch, enemies, ammo and tokens; visible English review |
 | F010b | Shop UI | Original widget tree and transaction bindings preserved; rows and preview checked |
-| F010d | Death and retry UI | Original HUD fields and Alpha controller; 27 flow checks |
+| F010d | Death and retry UI | Original HUD fields and Alpha controller; 27 flow checks plus two natural deaths and reset observations |
 | F010f | Integration tests | Versioned authoring preservation and scoped mechanics reports; normal-play gates still open |
 
 Fast, Tank and Sniper roles, multiple batches, composition previews, kill supply,

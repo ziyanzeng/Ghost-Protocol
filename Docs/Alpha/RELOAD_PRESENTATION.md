@@ -107,8 +107,11 @@ used mouse clicks, R, Q and movement keys after an explicit loadout grant. The
 observer only read state and captured frames. Rifle shots reduced 40 to 37;
 reload produced 40/397. Pistol fire reduced 18 to 17; reload produced 18/179.
 Both reloads and the return to the matching pistol idle pose were visibly
-reviewed. These results do not certify mouse aiming, shop interaction or the
-first three stages. Those acceptance tasks and publication remain paused.
+reviewed. Those fixture results do not certify mouse aiming, shop interaction
+or the first three stages. A later [normal-economy native-input review](NATIVE_PLAYTHROUGH.md)
+observed both weapons in combat, earned purchases and death/retry at commit
+`e725ed00677fb8dccf6db91ea3e17dfb53187300`. Two attempts died in stage 3;
+publication remains withheld because the three-stage clear gate did not pass.
 
 After the final animation-class selection, the [formal-flow regression](Validation/Reload/alpha-flow-checks.json)
 passed all 27 checks, including death and retry. The [compiler pass](Validation/Reload/blueprint-compilation.json)

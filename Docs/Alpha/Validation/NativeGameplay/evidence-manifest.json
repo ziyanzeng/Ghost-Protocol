@@ -1,0 +1,47 @@
+{
+  "tested_commit": "e725ed00677fb8dccf6db91ea3e17dfb53187300",
+  "result": "first_three_stage_clear_not_passed",
+  "publication": "withheld",
+  "files": [
+    {
+      "path": "live-enemy-diagnostic.json",
+      "bytes": 703,
+      "sha256": "a2f3fe82d203a01cd23e2a246d9d6e6362e4b6064550abaea684523829af785a"
+    },
+    {
+      "path": "native-mouse-sequence.py",
+      "bytes": 1776,
+      "sha256": "8ce187fee01757af2af0f754e93b6661f1fb48794c722903dd2b0f9c5d4d387c"
+    },
+    {
+      "path": "native-relative-mouse.py",
+      "bytes": 2154,
+      "sha256": "6ee2cf94725ba1dbba58bcb3fac870f8908174f50dd7fe1f460ad3df2b687643"
+    },
+    {
+      "path": "purchased-rifle-idle.png",
+      "bytes": 1748928,
+      "sha256": "913d0fdf177354ffb8b36231ade1969e04f44e86492d9287891e4f228c176dc9"
+    },
+    {
+      "path": "rifle-empty-reload-magazine-grip.png",
+      "bytes": 1991589,
+      "sha256": "413088cdb5c9924ee759a9b7ee3421bf0a021f9bca8033e8b37f6b6c8047535d"
+    },
+    {
+      "path": "session-20261120-002623.json",
+      "bytes": 589862,
+      "sha256": "2670b8c7f885f7425a6b94bd520a2c9f3df73bfbdf89d2d283c9f7871031a77d"
+    },
+    {
+      "path": "stage-one-pistol-empty-reload.png",
+      "bytes": 1906325,
+      "sha256": "31f0100a0dd3d86fd3272ada59c7a86bc754c96a8ea876aa6552f18883794e62"
+    },
+    {
+      "path": "stage-two-rifle-partial-reload.png",
+      "bytes": 1905418,
+      "sha256": "9ff8f917bc5cb427a7a46b0cac6d2271edb2a21af66aea668328a228a7c25662"
+    }
+  ]
+}

@@ -18,6 +18,8 @@ not independent play sessions. The report files retain their own fixture limits.
 | Authored English content | Passed after reload import | [Source](Validation/Reload/english-source-check.json), [assets](Validation/Reload/english-asset-check.json) | CJK guard and inspected custom Blueprint/widget/table text; not a proof of all possible localization paths |
 | Blueprint compilation | 104 assets, 0 errors after reload import | [Compiler report](Validation/Reload/blueprint-compilation.json) | Six legacy input warnings in unused `AnimStarterPack/Ue4ASP_Character`; no compiler warnings on the formal Alpha modules |
 | Source node and designer preservation | Passed | [Flow authoring](Validation/flow-authoring.json), [UI authoring](Validation/ui-readability-authoring.json) | Original node IDs and designer definitions retained; guarded execution edges and new functions are documented changes |
+| Native-input weapons, earned purchases and retry | Observed in normal-economy runs | [November 20 review](NATIVE_PLAYTHROUGH.md) | Pause-assisted native macOS input; no grants or forced kills; observed poses and actions only |
+| First three stages cleared | Not passed | [Failed attempts and raw events](NATIVE_PLAYTHROUGH.md) | Two attempts cleared stages 1-2 and died in stage 3; a third remained incomplete; publication withheld |
 
 The transaction, settlement, damage-chain and sniper-lock checks were rerun
 after adding the formal controller. Isolated tests use a clearly named mechanics
@@ -31,18 +33,20 @@ death summary. The four Alpha roles use the Lyra model and requested colors.
 The source shop's Designer hierarchy remains intact; Alpha layout adjustments
 are applied at runtime only.
 
-A separate game window accepted Enter to start and Esc to pause. Automated
-pointer events did not change look direction or activate the shop, and also
-failed to activate the editor's own Stop button. This session therefore cannot
-certify mouse input. It is not evidence of a shop-only defect. A focused source
-Close button accepted native Space input.
+An earlier game window accepted Enter and Esc, but Computer Use pointer events
+did not update Unreal's polled mouse coordinates. The November 20 review used
+explicitly authorized native macOS cursor and AppKit events. Aiming, shooting,
+shop scrolling and purchases then worked. The earlier input limitation is not
+evidence of a shop-only defect. See [the exact input method](NATIVE_PLAYTHROUGH.md).
 
 The original hand-alignment investigation was superseded by Tom's explicit
 request to import the local Epic Library/Fab test project's paired reload
-presentation. [INT-005](RELOAD_PRESENTATION.md) now selects the matching hand,
+presentation. [INT-007](RELOAD_PRESENTATION.md) now selects the matching hand,
 weapon and animation configurations on the source components. Both reloads and
 pistol return to idle were reviewed with native input in an explicit-loadout
-fixture. Full combat, mouse aiming and normal-economy acceptance remain pending.
+fixture. Subsequent normal-economy combat showed both guns, reloads and Q
+switching; earned purchases and death/retry were also observed. The required
+three-stage clear did not pass. These observations do not close the release gate.
 
 The [byte-preservation check](Validation/source-presentation-check.json) compares
 the original eight protected level/mesh/pose/rig assets directly with the weapon source
@@ -60,11 +64,13 @@ The game ran without the optional GroupBEditor authoring helper.
 
 ## Remaining acceptance work
 
-- Play stages 1-3 through ordinary input, real shot damage and earned currency.
-  Buy the rifle and an upgrade, then demonstrate death and retry.
-- Extend the focused imported-presentation review to ordinary combat with both
-  weapons, including equip, movement, fire, reload and switching.
-- Validate pointer-driven scrolling, purchasing and closing in a game window.
+- Clear stage 3 after stages 1-2 through ordinary input and earned currency.
+  Both recorded attempts died in stage 3. Purchases, upgrades and death/retry
+  were observed; retain the failed runs when repeating this gate.
+- Extend the observed weapon poses/actions to continuous player review and
+  broader interruption/movement cases. Native runs used Esc between tool calls.
+- A pointer click on Close remains unverified; scrolling and Buy clicks passed,
+  and E closed the shop during the recorded gameplay.
 - Complete at least ten consecutive stages without test damage, invulnerability,
   direct currency changes, teleportation or shortened timers.
 - Compare equal-budget damage, sustain, crowd-clear and shield-pierce purchases.
@@ -92,5 +98,6 @@ confirmed-kill settlement regression passed all 24 checks after integration.
 The final configuration also passed 27 formal-flow checks and compiled all
 104 Blueprint assets without errors. Its English asset audit inspected 107
 assets and 80 widget instances without authored-text violations.
-The earlier first-three-stage playthrough and publication work was paused at
-the user's request; fixture results do not replace it.
+The resumed first-three-stage playthrough did not pass on November 20.
+Publication remains withheld under the user's acceptance condition; fixture
+results do not replace the failed normal-economy gate.

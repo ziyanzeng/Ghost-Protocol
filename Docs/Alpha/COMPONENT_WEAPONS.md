@@ -95,9 +95,14 @@ after the original source nodes have changed.
 
 ## Approved reload presentation import
 
-[INT-005](RELOAD_PRESENTATION.md) adds the requested Epic Library/Fab test
+[INT-007](RELOAD_PRESENTATION.md) adds the requested Epic Library/Fab test
 presentation to these same component classes. Read that guide for the named
 functions and per-package provenance. The original source mesh/animation assets
 remain intact; runtime uses the imported animation-compatible derivatives and
 the matching existing shooter animation Blueprints. Ammo, upgrades and the
 source inventory remain authoritative.
+
+The [November 20 native-input review](NATIVE_PLAYTHROUGH.md) observed earned
+rifle purchase, both weapons in combat, reloads and Q switching. It retained
+failed stage 3 attempts; weapon observations do not certify the three-stage
+clear or publication gate.

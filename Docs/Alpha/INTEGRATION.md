@@ -67,17 +67,18 @@ observed; **Implemented** = asset/code changed; **Verified** = a named check pas
 | ID | Area and retained implementation | Alpha change and reason | Current evidence / status |
 | --- | --- | --- | --- |
 | INT-001 | Team source branches | Merge pushed enemy and weapon branches on top of main; retain economy ancestry | Merged; exact parents and ancestry in source manifest |
-| INT-002 | Michael's `BP_ShooterCharacter`, `_Weapons`, `Get Weapon of Type`, `Set Weapon of Type`, `BP_WeaponMaster` component hierarchy | Repair the incomplete Map-to-component wiring without converting inventory into the legacy `BP_ShooterWeaponBase` actor system | Implemented: seven invalid Map-as-object nodes/reroutes replaced; 225 original Event Graph nodes and all other graphs retained. Compile verified: 0 errors, 0 warnings. Runtime/visual acceptance pending; see [repair record](Validation/inventory-repair.json). |
-| INT-003 | Michael's meshes, socket names, character/weapon animation setup | Preserve presentation configuration; verify both guns by visible pickup/equip/fire/reload/switch | Implemented interface/pose repairs; visual acceptance still pending. One enum-pose connection is corrected. The original Control Rig and CharacterMesh0 attachment are restored after withdrawn experiments. See INT-003 below. |
+| INT-002 | Michael's `BP_ShooterCharacter`, `_Weapons`, `Get Weapon of Type`, `Set Weapon of Type`, `BP_WeaponMaster` component hierarchy | Repair the incomplete Map-to-component wiring without converting inventory into the legacy `BP_ShooterWeaponBase` actor system | Implemented: seven invalid Map-as-object nodes/reroutes replaced; 225 original Event Graph nodes and all other graphs retained. Compile verified: 0 errors, 0 warnings. Normal-input inventory use observed; three-stage gate not passed. See [repair record](Validation/inventory-repair.json). |
+| INT-003 | Michael's meshes, socket names, character/weapon animation setup | Preserve presentation configuration; verify both guns by visible pickup/equip/fire/reload/switch | Historical interface/pose repairs; presentation selection later superseded by approved INT-007. The original Control Rig is restored after withdrawn experiments. See INT-003 below. |
 | INT-004 | Team FirstPerson map | Copy the existing level; retain its 68 actors and add room partitions, source spawn/cover actors and two-agent navigation | Implemented; 45 real-map navigation/batch checks passed. Fresh editor resolves saved navigation references. Normal combat pending; formal flow has 27 scoped checks. See [map integration](MAP.md). |
-| INT-005 | Matthew's HUD, shop menu, item rows, wallet and transaction path | Extend existing widgets and transaction flow for stages/batches, eight upgrade categories, previews and per-run growth | Implemented; 77 transaction checks, 7 widget-state checks and flow checks passed. Mouse/UI acceptance pending. See [shop](SHOP.md) and [flow](FLOW.md). |
-| INT-006 | Michael's component weapons and original input actions | Add editable ammunition, single/burst/automatic firing, timed reload, reserve accounting and retained-component switching; repair Q/E bindings | Implemented; 18 focused PIE/input checks passed. 24 enemy-death settlement checks and 77 transaction checks also passed; final visual acceptance remains pending |
-| LANG-001 | Authored names, docs, Blueprint comments and UI text | Enforce English throughout the delivered project content | Source/path audit and read-only asset audit passed: 106 assets, 80 widgets. Visible reviewed screens are English; full normal-gameplay review remains pending |
+| INT-005 | Matthew's HUD, shop menu, item rows, wallet and transaction path | Extend existing widgets and transaction flow for stages/batches, eight upgrade categories, previews and per-run growth | Implemented; 77 transaction checks, 7 widget-state checks and flow checks passed. Native pointer scrolling and earned purchases observed; E used to close. See [shop](SHOP.md) and [flow](FLOW.md). |
+| INT-006 | Michael's component weapons and original input actions | Add editable ammunition, single/burst/automatic firing, timed reload, reserve accounting and retained-component switching; repair Q/E bindings | Implemented; 18 focused PIE/input checks passed. 24 enemy-death settlement checks and 77 transaction checks also passed; hold/fire/reload/switch observed in [native gameplay](NATIVE_PLAYTHROUGH.md); broader acceptance remains open |
+| INT-007 | Michael's retained component weapons with approved Fab presentation | Import paired hand/weapon clips and matching configuration without lab gameplay or UI | Implemented in `e725ed00677fb8dccf6db91ea3e17dfb53187300`; 26 fixture checks, protected asset hashes and native-input weapon observations; release gate not passed |
+| LANG-001 | Authored names, docs, Blueprint comments and UI text | Enforce English throughout the delivered project content | Source/path audit and post-import asset audit passed: 107 assets, 80 widgets. Visible reviewed screens are English; full normal-gameplay review remains pending |
 | ALPHA-001 | Enemy Blueprints and their damage/death interface | Use stock Lyra Manny, role colors, three visible hit regions and a thin sniper aim line | Implemented using four children of the original role Blueprints; all source nodes retained. Four-role models-only PIE fixture passed; active-combat line/hit damage verification remains pending. See [Lyra maintenance](LYRA_ENEMIES.md). |
 | ALPHA-002 | Existing wave lifecycle | Add stages, up to three 40-enemy batches, roster themes, fixed-point health scaling, warnings and limited sniper locks | Implemented; 272 stage checks, 45 map/navigation/batch checks and 10 lock-admission checks passed. Normal combat acceptance pending. See [stages](STAGES.md) and [map](MAP.md). |
 | ALPHA-003 | Component weapons and confirmed enemy death event | Add 10 reserve rounds to every carried weapon per valid kill; shared run upgrades, reload accounting, healing, shield penetration and finite ricochets | Implemented; 24 settlement and 25 damage-chain checks passed. See [run attributes](RUN_ATTRIBUTES.md) and [damage traits](DAMAGE_AND_TARGETING.md). |
-| ALPHA-004 | Existing controller/UI flow | Add start/instructions/pause/death/retry, preserving the controller and clearing run-scoped state | Implemented; 27 flow/input checks passed. Normal gameplay and mouse UI acceptance pending. See [flow](FLOW.md). |
-| QA-001 | Team-module playable build | Normal-input, normal-economy first-three-stage playthrough; continuous ten-stage test; boundary and late-stage fixtures | Pending; earlier experimental reports are not formal Alpha acceptance |
+| ALPHA-004 | Existing controller/UI flow | Add start/instructions/pause/death/retry, preserving the controller and clearing run-scoped state | Implemented; 27 flow/input checks passed. Natural death and Enter retry observed in [native gameplay](NATIVE_PLAYTHROUGH.md); three-stage clear not passed. See [flow](FLOW.md). |
+| QA-001 | Team-module playable build | Normal-input, normal-economy first-three-stage playthrough; continuous ten-stage test; boundary and late-stage fixtures | Three-stage clear not passed: two native-input attempts cleared stages 1-2 then died in stage 3. Ten stages and balance comparisons remain open; see [review](NATIVE_PLAYTHROUGH.md) |
 
 For each completed repair, add: the implementing commit, exact asset/function
 names, preserved behavior, changed behavior, rationale, test/report location,
@@ -109,7 +110,7 @@ not this Python script.
 ## INT-003: existing weapon presentation repairs
 
 This historical checkpoint precedes the approved presentation import in
-INT-005. Its pending visual findings describe that earlier configuration.
+INT-007. Its pending visual findings describe that earlier configuration.
 
 Inspection identified an unused rifle pose. Two earlier presentation diagnoses
 were withdrawn after deeper inspection and controlled visual comparisons:
@@ -157,7 +158,7 @@ operation. [`layout_inventory_repair.py`](../../Tools/Alpha/layout_inventory_rep
 positions only the affected pickup/equip nodes and checks that graph topology
 is unchanged. Unrelated teammate graph sections are not automatically laid out.
 
-## INT-004: Alpha functional extensions on preserved modules
+## Alpha functional extensions on preserved modules
 
 These are Alpha integration and maintenance changes, not additional upstream
 teammate commits. Original authorship remains with the source feature owners.
@@ -166,7 +167,7 @@ automated authoring and verification produced the documented integration changes
 
 | Area | Extension and maintenance | Evidence and remaining boundary |
 | --- | --- | --- |
-| Michael's component weapons | Named firing, reload, ammo and input adapters on the original component inventory; restore original presentation attachment | [Component guide](COMPONENT_WEAPONS.md); INT-005 imports the approved paired presentation, with full gameplay acceptance still pending |
+| Michael's component weapons | Named firing, reload, ammo and input adapters on the original component inventory; restore original presentation attachment | [Component guide](COMPONENT_WEAPONS.md); INT-007 imports the approved paired presentation; native-input weapon review is recorded, while the three-stage clear failed |
 | Tom's enemy system | Stock Lyra model children, role materials, three visible query hitboxes and thinner sniper line | [Lyra guide](LYRA_ENEMIES.md); original remote enemy behavior functions retained |
 | Tom's wave controller | Multiple batches per stage, deterministic rosters, integer HP curve, base-derived growth and one whole-stage break | [Stage guide](STAGES.md); actual large-batch navigation passed, normal combat pending |
 | Shared run state | Named player levels and one confirmed-kill currency/ammo/heal settlement | [Attribute guide](RUN_ATTRIBUTES.md) and [flow guide](FLOW.md); normal gameplay acceptance pending |
@@ -186,7 +187,7 @@ No replacement test-project map, controller or actor-weapon inventory is accepte
 as a substitute. Source-preservation assertions retain original node identities;
 documents also identify the execution edges and Alpha-owned functions that change.
 
-## INT-005: approved test-project reload presentation import
+## INT-007: approved test-project reload presentation import
 
 At Tom's explicit request, import only the `FabAssetLab` weapon presentation
 onto Michael's retained component module. The source Alpha checkpoint is
@@ -196,8 +197,15 @@ See [the source manifest and maintenance guide](RELOAD_PRESENTATION.md) for
 per-package hashes, supplier attribution, exact Blueprint hooks, imported
 configuration, animation-compatible mesh derivatives and validation limits.
 All original weapon, inventory, transaction and map ownership is retained.
-The lab's gameplay and UI are excluded. Normal gameplay acceptance and push
-remain paused while this requested presentation change is reviewed.
+The lab's gameplay and UI are excluded. The import is committed at
+`e725ed00677fb8dccf6db91ea3e17dfb53187300`. The [November 20 review](NATIVE_PLAYTHROUGH.md)
+observed both weapons, earned transactions and death/retry through native input.
+Two attempts died in stage 3; the three-stage clear gate did not pass and push
+is withheld. No gameplay assets or tuning were changed during that review.
+
+The reload-import section previously reused INT-005, already assigned to shop
+integration. INT-007 is its corrected unique identifier; source commits and
+feature attribution are unchanged.
 
 ## Excluded work and attribution boundaries
 
@@ -220,6 +228,6 @@ represented as entirely new team-authored work.
 - Remote branch/SHA equality: pending push and verification.
 - Default map and exact launch steps: verified in a separate game window;
   see [startup instructions](README.md) and [launch record](Validation/default-game-launch.json).
-- Normal gameplay demonstration and known issues: pending.
+- Native-input observations and failed runs: [recorded](NATIVE_PLAYTHROUGH.md); three-stage clear not passed. No release-ready demonstration is asserted.
 - Course documents and contributions reconciled with this ledger: pending.
 - Canvas submission: not performed.
