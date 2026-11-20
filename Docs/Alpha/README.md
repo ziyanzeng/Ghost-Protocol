@@ -22,3 +22,5 @@ Enemy presentation and editable Blueprint reading order: [Lyra enemies](LYRA_ENE
 Stage lifecycle and configuration: [Stages and batches](STAGES.md).
 
 Run attributes and kill accounting: [Run attributes](RUN_ATTRIBUTES.md).
+
+Preserved economy and shop extensions: [Shop integration](SHOP.md).

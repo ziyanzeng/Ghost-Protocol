@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "fixture": "Fixture currency; original shop UMG construction, row refresh and wallet delegates. Purchases call the wallet directly. Mouse click, coordinator close and final visual layout acceptance remain pending.",
+  "results": [
+    {
+      "check": "original menu displays rifle plus eight upgrade categories",
+      "passed": true,
+      "actual": [
+        "Rifle",
+        "Damage_L01",
+        "Health_L01",
+        "Speed_L01",
+        "FireRate_L01",
+        "Reload_L01",
+        "Heal_L01",
+        "Bounce_L01",
+        "Pierce_L01"
+      ]
+    },
+    {
+      "check": "first level displays before and after values with exact price",
+      "passed": true,
+      "actual": [
+        "DAMAGE | Level 1/10",
+        "Damage: 100% -> 112% of weapon base.",
+        "120 tokens"
+      ]
+    },
+    {
+      "check": "purchase notification advances the same widget to the next level",
+      "passed": true,
+      "actual": [
+        "DAMAGE | Level 2/10",
+        "Damage: 112% -> 124% of weapon base.",
+        "200 tokens"
+      ]
+    },
+    {
+      "check": "source balance and feedback update from wallet delegates",
+      "passed": true,
+      "actual": [
+        "Tokens: 9880",
+        "Purchased Damage_L01 (-120)"
+      ]
+    },
+    {
+      "check": "maximum level keeps the category visible and disables buying",
+      "passed": true,
+      "actual": [
+        "SHIELD PIERCE | Level 3/3",
+        "MAX LEVEL",
+        "OWNED"
+      ]
+    },
+    {
+      "check": "reopening rebuilds nine categories at current levels",
+      "passed": true,
+      "actual": [
+        "Rifle",
+        "Damage_L02",
+        "Health_L01",
+        "Speed_L01",
+        "FireRate_L01",
+        "Reload_L01",
+        "Heal_L01",
+        "Bounce_L01",
+        "Pierce_L03"
+      ]
+    },
+    {
+      "check": "reopened shop buys once and refreshes the current row",
+      "passed": true,
+      "actual": null
+    }
+  ]
+}

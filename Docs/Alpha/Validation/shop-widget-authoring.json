@@ -1,0 +1,13 @@
+{
+  "preservation": {
+    "/Game/GroupC/UI/WBP_ShopMenu": {
+      "original_graph_nodes_retained": 73,
+      "original_designer_widgets_retained": 9
+    },
+    "/Game/GroupC/UI/WBP_ShopItemRow": {
+      "original_graph_nodes_retained": 77,
+      "original_designer_widgets_retained": 8
+    }
+  },
+  "runtime_acceptance": "pending"
+}

@@ -1,0 +1,384 @@
+{
+  "original_player_wallet_nodes_retained": true,
+  "original_spend_refund_ownership_nodes_retained": true,
+  "catalogue_rows": [
+    {
+      "Name": "Rifle",
+      "DisplayName": "NSLOCTEXT(\"[83AD0A81E8F54E7A038C42471AD41F1C]\", \"30AFBD5642E94449F9D24BA5FEDEA357\", \"Rifle\")",
+      "Description": "KA47 rifle: 40-round magazine and 400 reserve. Q switches carried weapons.",
+      "Cost": 150,
+      "Enabled": true,
+      "WeaponClass": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C"
+    },
+    {
+      "Name": "Damage_L01",
+      "DisplayName": "DAMAGE | Level 1/10",
+      "Description": "Damage: 100% -> 112% of weapon base.",
+      "Cost": 120,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Damage_L02",
+      "DisplayName": "DAMAGE | Level 2/10",
+      "Description": "Damage: 112% -> 124% of weapon base.",
+      "Cost": 200,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Damage_L03",
+      "DisplayName": "DAMAGE | Level 3/10",
+      "Description": "Damage: 124% -> 136% of weapon base.",
+      "Cost": 330,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Damage_L04",
+      "DisplayName": "DAMAGE | Level 4/10",
+      "Description": "Damage: 136% -> 148% of weapon base.",
+      "Cost": 540,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Damage_L05",
+      "DisplayName": "DAMAGE | Level 5/10",
+      "Description": "Damage: 148% -> 160% of weapon base.",
+      "Cost": 890,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Damage_L06",
+      "DisplayName": "DAMAGE | Level 6/10",
+      "Description": "Damage: 160% -> 172% of weapon base.",
+      "Cost": 1470,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Damage_L07",
+      "DisplayName": "DAMAGE | Level 7/10",
+      "Description": "Damage: 172% -> 184% of weapon base.",
+      "Cost": 2430,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Damage_L08",
+      "DisplayName": "DAMAGE | Level 8/10",
+      "Description": "Damage: 184% -> 196% of weapon base.",
+      "Cost": 4000,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Damage_L09",
+      "DisplayName": "DAMAGE | Level 9/10",
+      "Description": "Damage: 196% -> 208% of weapon base.",
+      "Cost": 6600,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Damage_L10",
+      "DisplayName": "DAMAGE | Level 10/10",
+      "Description": "Damage: 208% -> 220% of weapon base.",
+      "Cost": 10880,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Health_L01",
+      "DisplayName": "MAX HEALTH | Level 1/6",
+      "Description": "Maximum health: 500 -> 600 HP. Restore 100 HP on purchase.",
+      "Cost": 120,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Health_L02",
+      "DisplayName": "MAX HEALTH | Level 2/6",
+      "Description": "Maximum health: 600 -> 700 HP. Restore 100 HP on purchase.",
+      "Cost": 200,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Health_L03",
+      "DisplayName": "MAX HEALTH | Level 3/6",
+      "Description": "Maximum health: 700 -> 800 HP. Restore 100 HP on purchase.",
+      "Cost": 330,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Health_L04",
+      "DisplayName": "MAX HEALTH | Level 4/6",
+      "Description": "Maximum health: 800 -> 900 HP. Restore 100 HP on purchase.",
+      "Cost": 540,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Health_L05",
+      "DisplayName": "MAX HEALTH | Level 5/6",
+      "Description": "Maximum health: 900 -> 1000 HP. Restore 100 HP on purchase.",
+      "Cost": 890,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Health_L06",
+      "DisplayName": "MAX HEALTH | Level 6/6",
+      "Description": "Maximum health: 1000 -> 1100 HP. Restore 100 HP on purchase.",
+      "Cost": 1470,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Speed_L01",
+      "DisplayName": "MOVE SPEED | Level 1/6",
+      "Description": "Walk and sprint speed: 100% -> 105% of base.",
+      "Cost": 90,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Speed_L02",
+      "DisplayName": "MOVE SPEED | Level 2/6",
+      "Description": "Walk and sprint speed: 105% -> 110% of base.",
+      "Cost": 150,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Speed_L03",
+      "DisplayName": "MOVE SPEED | Level 3/6",
+      "Description": "Walk and sprint speed: 110% -> 115% of base.",
+      "Cost": 250,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Speed_L04",
+      "DisplayName": "MOVE SPEED | Level 4/6",
+      "Description": "Walk and sprint speed: 115% -> 120% of base.",
+      "Cost": 410,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Speed_L05",
+      "DisplayName": "MOVE SPEED | Level 5/6",
+      "Description": "Walk and sprint speed: 120% -> 125% of base.",
+      "Cost": 670,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Speed_L06",
+      "DisplayName": "MOVE SPEED | Level 6/6",
+      "Description": "Walk and sprint speed: 125% -> 130% of base.",
+      "Cost": 1110,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "FireRate_L01",
+      "DisplayName": "FIRE RATE | Level 1/8",
+      "Description": "Fire rate: 100% -> 110% of base.",
+      "Cost": 90,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "FireRate_L02",
+      "DisplayName": "FIRE RATE | Level 2/8",
+      "Description": "Fire rate: 110% -> 120% of base.",
+      "Cost": 150,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "FireRate_L03",
+      "DisplayName": "FIRE RATE | Level 3/8",
+      "Description": "Fire rate: 120% -> 130% of base.",
+      "Cost": 250,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "FireRate_L04",
+      "DisplayName": "FIRE RATE | Level 4/8",
+      "Description": "Fire rate: 130% -> 140% of base.",
+      "Cost": 410,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "FireRate_L05",
+      "DisplayName": "FIRE RATE | Level 5/8",
+      "Description": "Fire rate: 140% -> 150% of base.",
+      "Cost": 670,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "FireRate_L06",
+      "DisplayName": "FIRE RATE | Level 6/8",
+      "Description": "Fire rate: 150% -> 160% of base.",
+      "Cost": 1110,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "FireRate_L07",
+      "DisplayName": "FIRE RATE | Level 7/8",
+      "Description": "Fire rate: 160% -> 170% of base.",
+      "Cost": 1820,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "FireRate_L08",
+      "DisplayName": "FIRE RATE | Level 8/8",
+      "Description": "Fire rate: 170% -> 180% of base.",
+      "Cost": 3000,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Reload_L01",
+      "DisplayName": "RELOAD SPEED | Level 1/6",
+      "Description": "Reload speed: 100% -> 115% of base.",
+      "Cost": 70,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Reload_L02",
+      "DisplayName": "RELOAD SPEED | Level 2/6",
+      "Description": "Reload speed: 115% -> 130% of base.",
+      "Cost": 120,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Reload_L03",
+      "DisplayName": "RELOAD SPEED | Level 3/6",
+      "Description": "Reload speed: 130% -> 145% of base.",
+      "Cost": 200,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Reload_L04",
+      "DisplayName": "RELOAD SPEED | Level 4/6",
+      "Description": "Reload speed: 145% -> 160% of base.",
+      "Cost": 320,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Reload_L05",
+      "DisplayName": "RELOAD SPEED | Level 5/6",
+      "Description": "Reload speed: 160% -> 175% of base.",
+      "Cost": 520,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Reload_L06",
+      "DisplayName": "RELOAD SPEED | Level 6/6",
+      "Description": "Reload speed: 175% -> 190% of base.",
+      "Cost": 860,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Heal_L01",
+      "DisplayName": "HEAL ON KILL | Level 1/4",
+      "Description": "Healing per confirmed kill: 0% -> 0.5% of maximum health.",
+      "Cost": 300,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Heal_L02",
+      "DisplayName": "HEAL ON KILL | Level 2/4",
+      "Description": "Healing per confirmed kill: 0.5% -> 1% of maximum health.",
+      "Cost": 500,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Heal_L03",
+      "DisplayName": "HEAL ON KILL | Level 3/4",
+      "Description": "Healing per confirmed kill: 1% -> 1.5% of maximum health.",
+      "Cost": 820,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Heal_L04",
+      "DisplayName": "HEAL ON KILL | Level 4/4",
+      "Description": "Healing per confirmed kill: 1.5% -> 2% of maximum health.",
+      "Cost": 1350,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Bounce_L01",
+      "DisplayName": "RICOCHET | Level 1/3",
+      "Description": "Extra ricochet targets: 0 -> 1. Each hop retains 50% damage; 6 m range and clear sight required.",
+      "Cost": 600,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Bounce_L02",
+      "DisplayName": "RICOCHET | Level 2/3",
+      "Description": "Extra ricochet targets: 1 -> 2. Each hop retains 55% damage; 6 m range and clear sight required.",
+      "Cost": 990,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Bounce_L03",
+      "DisplayName": "RICOCHET | Level 3/3",
+      "Description": "Extra ricochet targets: 2 -> 3. Each hop retains 60% damage; 6 m range and clear sight required.",
+      "Cost": 1640,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Pierce_L01",
+      "DisplayName": "SHIELD PIERCE | Level 1/3",
+      "Description": "Shield penetration: 0% -> 25% of the same hit damage.",
+      "Cost": 450,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Pierce_L02",
+      "DisplayName": "SHIELD PIERCE | Level 2/3",
+      "Description": "Shield penetration: 25% -> 40% of the same hit damage.",
+      "Cost": 750,
+      "Enabled": true,
+      "WeaponClass": "None"
+    },
+    {
+      "Name": "Pierce_L03",
+      "DisplayName": "SHIELD PIERCE | Level 3/3",
+      "Description": "Shield penetration: 40% -> 55% of the same hit damage.",
+      "Cost": 1230,
+      "Enabled": true,
+      "WeaponClass": "None"
+    }
+  ],
+  "source_table_unchanged": true,
+  "runtime_acceptance": "pending"
+}

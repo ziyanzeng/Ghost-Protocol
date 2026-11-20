@@ -187,6 +187,13 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
   TArray<TSharedPtr<FJsonValue>> Descs;
   for(auto V:O->GetArrayField(TEXT("nodes"))){auto Q=V->AsObject();auto K=S(Q,TEXT("kind"));UEdGraphNode* X=nullptr;
    if(K==TEXT("call")||K==TEXT("parent")){auto FClass=Cl(S(Q,TEXT("class")));if(!FClass)FClass=B->SkeletonGeneratedClass;auto Fn=FClass?FClass->FindFunctionByName(FName(S(Q,TEXT("function")))):nullptr;if(!Fn)return Fail(TEXT("Function missing: ")+S(Q,TEXT("function")));UK2Node_CallFunction* C=K==TEXT("parent")?static_cast<UK2Node_CallFunction*>(NewObject<UK2Node_CallParentFunction>(G)):(Fn->HasMetaData(TEXT("ArrayParm"))?static_cast<UK2Node_CallFunction*>(NewObject<UK2Node_CallArrayFunction>(G)):NewObject<UK2Node_CallFunction>(G));C->SetFromFunction(Fn);X=C;
+   }else if(K==TEXT("return")){
+    // Add a distinct return path when adapting a teammate function in place.
+    // This avoids evaluating the original path's pure inputs on an Alpha path.
+    UK2Node_FunctionEntry* Entry=nullptr;
+    for(auto Node:G->Nodes)if(auto Candidate=Cast<UK2Node_FunctionEntry>(Node)){Entry=Candidate;break;}
+    if(!Entry)return Fail(TEXT("Return node requires a function graph"));
+    auto C=NewObject<UK2Node_FunctionResult>(G);C->FunctionReference=Entry->FunctionReference;X=C;
    }else if(K==TEXT("anim")){
     auto Type=Cl(S(Q,TEXT("class")));if(!Type||!Type->IsChildOf(UAnimGraphNode_Base::StaticClass()))return Fail(TEXT("Invalid animation node class"));
     auto C=NewObject<UAnimGraphNode_Base>(G,Type);if(Q->HasField(TEXT("props")))Props(C,Q->GetObjectField(TEXT("props")));
@@ -210,6 +217,12 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
    }else if(K==TEXT("comment")){auto C=NewObject<UEdGraphNode_Comment>(G);C->NodeWidth=N(Q,TEXT("w"),1200);C->NodeHeight=N(Q,TEXT("h"),400);C->NodeComment=S(Q,TEXT("text"));X=C;
    }else return Fail(TEXT("Unknown node kind: ")+K);
    X->CreateNewGuid();X->NodePosX=N(Q,TEXT("x"));X->NodePosY=N(Q,TEXT("y"));G->AddNode(X,false,false);X->AllocateDefaultPins();X->PostPlacedNewNode();X->NodeComment=K==TEXT("comment")?S(Q,TEXT("text")):S(Q,TEXT("id"));
+   if(K==TEXT("return")&&Q->HasField(TEXT("outputs"))){
+    auto Result=CastChecked<UK2Node_FunctionResult>(X);
+    for(auto Output:Q->GetArrayField(TEXT("outputs"))){auto Spec=Output->AsObject();
+     if(!Result->FindPin(FName(S(Spec,TEXT("name")))))Result->CreateUserDefinedPin(FName(S(Spec,TEXT("name"))),PT(Spec),EGPD_Input);
+    }
+   }
    if(K==TEXT("anim")&&Q->HasField(TEXT("expose"))){auto C=CastChecked<UAnimGraphNode_Base>(X);for(auto PinValue:Q->GetArrayField(TEXT("expose")))for(int32 I=0;I<C->ShowPinForProperties.Num();I++)if(C->ShowPinForProperties[I].PropertyName.ToString()==PinValue->AsString())C->SetPinVisibility(true,I);C->ReconstructNode();}
    if(K==TEXT("custom")&&Q->HasField(TEXT("inputs"))){for(auto I:Q->GetArrayField(TEXT("inputs"))){auto Ii=I->AsObject();CastChecked<UK2Node_CustomEvent>(X)->CreateUserDefinedPin(FName(S(Ii,TEXT("name"))),PT(Ii),EGPD_Output);}}
    Nodes.Add(S(Q,TEXT("id")),X);auto D=Describe(X);D->SetStringField(TEXT("id"),S(Q,TEXT("id")));Descs.Add(MakeShared<FJsonValueObject>(D));
