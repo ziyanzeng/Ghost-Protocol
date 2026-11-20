@@ -173,6 +173,12 @@ automated authoring and verification produced the documented integration changes
 The formal team map was integrated in `39ca3cae8967b90257c2bbd1779340254c4d6471`.
 Combat traits and targeting were integrated in `9fd8f1235eec5c4edd25b76a453326354616af5d`.
 The complete flow is implemented and still requires normal gameplay acceptance.
+Its implementing checkpoint is `27f788229a6973978fb772b7269888e351ca9c45`:
+source-derived start/pause/death/retry coordination, preserved HUD/shop extensions,
+English content checks, default Alpha map selection, isolated mechanics test mode
+and the course handoff/evidence register. This is a local integration checkpoint,
+not an accepted release commit. The default game launch was visibly checked
+without a map argument or the optional authoring helper.
 No replacement test-project map, controller or actor-weapon inventory is accepted
 as a substitute. Source-preservation assertions retain original node identities;
 documents also identify the execution edges and Alpha-owned functions that change.
@@ -196,7 +202,8 @@ represented as entirely new team-authored work.
 
 - Fixed playable Alpha commit: pending.
 - Remote branch/SHA equality: pending push and verification.
-- Default map and exact launch steps: pending integrated runtime verification.
+- Default map and exact launch steps: verified in a separate game window;
+  see [startup instructions](README.md) and [launch record](Validation/default-game-launch.json).
 - Normal gameplay demonstration and known issues: pending.
 - Course documents and contributions reconciled with this ledger: pending.
 - Canvas submission: not performed.
