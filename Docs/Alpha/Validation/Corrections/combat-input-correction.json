@@ -1,0 +1,55 @@
+{
+  "preservation": {
+    "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter": {
+      "source_nodes_retained": true,
+      "compilation": {
+        "compile_errors": 0,
+        "compile_warnings": 0,
+        "messages": []
+      }
+    },
+    "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter": {
+      "source_nodes_retained": true,
+      "compilation": {
+        "compile_errors": 0,
+        "compile_warnings": 0,
+        "messages": []
+      }
+    },
+    "/Game/GroupB/Enemies/BP_EnemyBase": {
+      "source_nodes_retained": true,
+      "compilation": {
+        "compile_errors": 0,
+        "compile_warnings": 0,
+        "messages": [
+          "'Item' is already a 'BP Tactical Cover Point', you don't need  Cast To BP_TacticalCoverPoint .",
+          "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase ."
+        ]
+      }
+    },
+    "/Game/GroupB/Waves/BP_WaveDirector": {
+      "source_nodes_retained": true,
+      "compilation": {
+        "compile_errors": 0,
+        "compile_warnings": 0,
+        "messages": []
+      }
+    },
+    "/Game/GroupB/Enemies/Alpha/ABP_LyraEnemy": {
+      "source_nodes_retained": true,
+      "compilation": {
+        "compile_errors": 0,
+        "compile_warnings": 0,
+        "messages": []
+      }
+    }
+  },
+  "mouse_multiplier": 0.1,
+  "policy": [
+    "legacy melee",
+    "legacy melee",
+    "shield melee",
+    "warned ranged"
+  ],
+  "runtime_acceptance": "pending"
+}

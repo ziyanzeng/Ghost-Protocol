@@ -1,6 +1,11 @@
 # Native-input gameplay review, November 20, 2026
 
 **Release gate: not passed. Do not publish this checkpoint as an accepted Alpha.**
+This is a historical review of the build identified below. The later discovery
+of incorrect ranged Basic/Fast initialization means these runs do not assess
+the intended melee design. See [the correction record](COMBAT_UI_CORRECTIONS.md).
+Tom subsequently authorized publishing an unfinished development checkpoint;
+that publication does not change the results or release gate recorded here.
 Two normal-economy attempts cleared stages 1 and 2, bought the rifle and two
 upgrades, then died in stage 3. A third attempt was left paused in stage 1.
 Weapon presentation and transaction observations below are narrower findings;

@@ -11,11 +11,11 @@ The Alpha-owned `FireFromCamera` extension now calls `ResolveProjectileHit`.
 Existing enemy `ApplyDamage`, shield damage/break, hurt, death and
 `ReportEnemyDeath` paths remain responsible for their original behavior.
 
-The merged enemy policy was opt-in in the original enemy demo. Alpha now calls
-the existing `TacticalInitialize` once from `BP_WaveDirector.SpawnKind`, before
-stage scaling. This activates the existing rifle, flanker, riot tank and sniper
-roles, including their original attack ranges and timers. Calling
-`ApplyAlphaEnemyScaling` again does not recreate tactical goal actors.
+`BP_WaveDirector.InitializeAlphaEnemyCombat` now restores Basic/Fast to the
+source dodgeable melee policy. Only Tank/Sniper call `TacticalInitialize` before
+stage scaling. The earlier all-role tactical initialization was an integration
+defect, corrected in the [combat/UI maintenance](COMBAT_UI_CORRECTIONS.md).
+Calling `ApplyAlphaEnemyScaling` again does not recreate tactical goal actors.
 
 The source player capsule ignores the Visibility channel by default. The enemy
 sight/ranged traces use that channel, so an unadapted source player was invisible

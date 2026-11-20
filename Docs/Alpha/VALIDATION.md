@@ -7,19 +7,20 @@ not independent play sessions. The report files retain their own fixture limits.
 | Area | Result | Evidence | Boundary |
 | --- | --- | --- | --- |
 | Component weapons and LMB/R/Q/B routes | 18 passed | [Component checks](Validation/component-weapon-checks.json) | Explicit fixture grants; no final visual acceptance |
-| Stage rosters, curves and lifecycle | 272 passed | [Stage checks](Validation/stage-checks.json) | Queried/simulated state plus actual scaling; not normal combat |
+| Stage rosters, curves and lifecycle | 275 passed after corrections | [Stage checks](Validation/stage-checks.json) | Includes melee role selection and no automatic stage start; not normal combat |
 | Actual map paths and large batches | 45 passed | [Navigation checks](Validation/team-navigation-checks.json) | Both agent sizes and 40+40 / 40+40+40; enemies frozen after spawning, explicit test damage |
 | Wallet, caps, prices, delivery and refunds | 77 passed | [Transactions](Validation/shop-transaction-checks.json) | Isolated transaction fixture; not mouse shopping |
 | Source shop category rows | 7 passed | [Widget checks](Validation/shop-widget-checks.json) | Widget state and bindings; not pointer acceptance |
 | Kill currency, reserve supply and healing | 24 passed | [Settlement](Validation/kill-settlement-checks.json) | Explicit valid/invalid death events |
 | Ricochet, obstruction and shield conservation | 25 passed | [Damage chain](Validation/damage-chain-checks.json) | Controlled geometry and hit scenarios |
 | Four concurrent sniper locks | 10 passed | [Sniper locks](Validation/sniper-lock-checks.json) | Admission/defer behavior; not human dodge difficulty |
-| Start, pause, shop ownership, death and retry | 27 passed after reload import | [Formal flow](Validation/Reload/alpha-flow-checks.json) | Input events through the formal controller; stage cleared with marked test damage and purchase called through the wallet |
-| Authored English content | Passed after reload import | [Source](Validation/Reload/english-source-check.json), [assets](Validation/Reload/english-asset-check.json) | CJK guard and inspected custom Blueprint/widget/table text; not a proof of all possible localization paths |
-| Blueprint compilation | 104 assets, 0 errors after reload import | [Compiler report](Validation/Reload/blueprint-compilation.json) | Six legacy input warnings in unused `AnimStarterPack/Ue4ASP_Character`; no compiler warnings on the formal Alpha modules |
+| Start, pause, shop ownership, death and retry | 35 passed after corrections | [Formal flow](Validation/alpha-flow-checks.json) | Includes ported HUD, anywhere shopping, held-F confirmation and pause cancellation; marked test damage and direct wallet purchase |
+| Melee roles, 0.1 mouse input, feedback and reload interruption | 50 passed | [Correction checks](Validation/Corrections/combat-input-feedback-checks.json) | Isolated placements, injected input, explicit grants/ammo; no subjective sound or normal-play claim |
+| Authored English content | Passed after corrections | [Source](Validation/Corrections/english-source-check.json), [assets](Validation/Corrections/english-asset-check.json) | 108 assets / 104 widgets; custom authored text, not a proof of all possible localization paths |
+| Blueprint compilation | 105 assets, 0 errors after corrections | [Compiler report](Validation/Corrections/blueprint-compilation.json) | Six legacy input warnings in unused `AnimStarterPack/Ue4ASP_Character`; no compiler warnings on the formal Alpha modules |
 | Source node and designer preservation | Passed | [Flow authoring](Validation/flow-authoring.json), [UI authoring](Validation/ui-readability-authoring.json) | Original node IDs and designer definitions retained; guarded execution edges and new functions are documented changes |
 | Native-input weapons, earned purchases and retry | Observed in normal-economy runs | [November 20 review](NATIVE_PLAYTHROUGH.md) | Pause-assisted native macOS input; no grants or forced kills; observed poses and actions only |
-| First three stages cleared | Not passed | [Failed attempts and raw events](NATIVE_PLAYTHROUGH.md) | Two attempts cleared stages 1-2 and died in stage 3; a third remained incomplete; publication withheld |
+| First three stages cleared | New corrected-build run pending | [Earlier attempts and raw events](NATIVE_PLAYTHROUGH.md) | Earlier runs used the incorrect ranged Basic/Fast policy; development checkpoint publication was later explicitly authorized |
 
 The transaction, settlement, damage-chain and sniper-lock checks were rerun
 after adding the formal controller. Isolated tests use a clearly named mechanics

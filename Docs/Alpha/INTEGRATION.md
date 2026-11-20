@@ -36,8 +36,9 @@ The merged baseline is `535e04f777d71e9b5966b0b3183fc4a328b48863`.
 Documentation rules were introduced in `e728eef62fdbcef9db55d2fe32ae4704b1ae38ab`; the initial scoped inventory
 and presentation repairs are in `92abddcd676e45c22721ca5ce4da83313783b99f`. Both are local Alpha commits.
 [Repository history](https://github.com/ziyanzeng/Ghost-Protocol/commits/alpha-version)
-will be accessible at that branch after publication. Publication has not yet
-been recorded in this document.
+is available. The first development publication is
+`5c1f72446c93ba987ef5c12209411da5b9fbb2e6`; all 241 required LFS objects were
+uploaded and local/remote branch equality was verified before corrections.
 
 The accompanying [source manifest](source_manifest.json) lists every commit
 reachable from each incoming branch but not from the selected main baseline,
@@ -79,6 +80,7 @@ observed; **Implemented** = asset/code changed; **Verified** = a named check pas
 | INT-005 | Matthew's HUD, shop menu, item rows, wallet and transaction path | Extend existing widgets and transaction flow for stages/batches, eight upgrade categories, previews and per-run growth | Implemented; 77 transaction checks, 7 widget-state checks and flow checks passed. Native pointer scrolling and earned purchases observed; E used to close. See [shop](SHOP.md) and [flow](FLOW.md). |
 | INT-006 | Michael's component weapons and original input actions | Add editable ammunition, single/burst/automatic firing, timed reload, reserve accounting and retained-component switching; repair Q/E bindings | Implemented; 18 focused PIE/input checks passed. 24 enemy-death settlement checks and 77 transaction checks also passed; hold/fire/reload/switch observed in [native gameplay](NATIVE_PLAYTHROUGH.md); broader acceptance remains open |
 | INT-007 | Michael's retained component weapons with approved Fab presentation | Import paired hand/weapon clips and matching configuration without lab gameplay or UI | Implemented in `e725ed00677fb8dccf6db91ea3e17dfb53187300`; 26 fixture checks, protected asset hashes and native-input weapon observations; release gate not passed |
+| INT-008 | Source melee policy, mouse event, component weapons and team HUD/shop | Correct Basic/Fast attacks, restore 0.1 mouse scaling, adapt approved muzzle/audio and two field HUD panels, add anywhere break shopping and held-F confirmation, allow loaded-reload fire interruption | [Exact scope and Blueprint reading guide](COMBAT_UI_CORRECTIONS.md); 43 source packages with hashes; focused runtime verification is separate from normal-play acceptance |
 | LANG-001 | Authored names, docs, Blueprint comments and UI text | Enforce English throughout the delivered project content | Source/path audit and post-import asset audit passed: 107 assets, 80 widgets. Visible reviewed screens are English; full normal-gameplay review remains pending |
 | ALPHA-001 | Enemy Blueprints and their damage/death interface | Use stock Lyra Manny, role colors, three visible hit regions and a thin sniper aim line | Implemented using four children of the original role Blueprints; all source nodes retained. Four-role models-only PIE fixture passed; active-combat line/hit damage verification remains pending. See [Lyra maintenance](LYRA_ENEMIES.md). |
 | ALPHA-002 | Existing wave lifecycle | Add stages, up to three 40-enemy batches, roster themes, fixed-point health scaling, warnings and limited sniper locks | Implemented; 272 stage checks, 45 map/navigation/batch checks and 10 lock-admission checks passed. Normal combat acceptance pending. See [stages](STAGES.md) and [map](MAP.md). |
@@ -231,7 +233,9 @@ represented as entirely new team-authored work.
 ## Release record (to complete after acceptance)
 
 - Fixed playable Alpha commit: pending.
-- Remote branch/SHA equality: pending push and verification.
+- Development publication: `5c1f72446c93ba987ef5c12209411da5b9fbb2e6`, verified
+  equal locally/remotely on November 20 before INT-008. Accepted-release SHA
+  and publication remain pending normal-gameplay acceptance.
 - Default map and exact launch steps: verified in a separate game window;
   see [startup instructions](README.md) and [launch record](Validation/default-game-launch.json).
 - Native-input observations and failed runs: [recorded](NATIVE_PLAYTHROUGH.md); three-stage clear not passed. No release-ready demonstration is asserted.

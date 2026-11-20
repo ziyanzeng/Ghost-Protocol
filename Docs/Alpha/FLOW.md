@@ -15,9 +15,11 @@ The game mode similarly skips the template scoreboard for Alpha while retaining
 its source local-player initialization. Source defaults remain false; the Alpha
 children opt in. The Alpha game mode uses the source pawn and Matthew's wallet.
 
-The original HUD designer fields display the run state, health, ammunition and
-instructions. Original currency notifications, popup animation, timer cleanup
-and delegate unbinding remain. One crosshair is added. The shop retains its
+The original HUD designer fields display run state and instructions. Approved
+experimental vitals/ammo panels now display health and component ammunition;
+see [the field HUD adaptation](COMBAT_UI_CORRECTIONS.md). Original currency
+notifications, popup animation, timer cleanup and delegate unbinding remain.
+One crosshair is added. The shop retains its
 source designer tree and adds one next-stage preview text field. Runtime Alpha
 layout adjustments expand the menu and wrap row descriptions below the price
 and purchase button. Historical widget layouts remain unchanged.
@@ -32,8 +34,9 @@ and purchase button. Historical widget layouts remain unchanged.
 | `CreateAlphaPawn` | Replace only the pawn on retry; retain the controller and local-player input settings |
 | `SetAlphaInput` / `StopAlphaWeapons` | Stop held/burst fire before disabling pawn input; restore move/look control on return |
 | `PulseAlphaFlow` | Observe death or menu removal and refresh the source HUD |
-| `CanUseAlphaShop` | Require a live stage break and proximity within 450 cm of the central platform |
-| `OpenAlphaShop` / `CloseAlphaShop` | Create/remove the original shop; own the stage-countdown pause and input transition |
+| `CanUseAlphaShop` | Require a live whole-stage break; allow shopping at any location |
+| `OpenAlphaShop` / `CloseAlphaShop` | Create/remove the original shop; own shop state and input transition |
+| `PulseAlphaReady` / `CancelAlphaReadyHold` | Require a fresh 1.2-second F hold; reset progress on release or incompatible flow |
 | `ToggleAlphaPause` | Pause world time; Esc remains executable while paused |
 | `EndAlphaRun` | Snapshot stage/kills/balance, stop enemy combat and rewards, show retry instructions |
 | HUD `RefreshAlphaStatus` / `RefreshAlphaWeapon` | Read source run and component-weapon state without legacy actor-weapon assumptions |
@@ -41,8 +44,9 @@ and purchase button. Historical widget layouts remain unchanged.
 
 `FlowState` is 0 instructions, 1 playing (including stage breaks), 2 paused,
 3 shopping, 4 run over. This is separate from the director's batch lifecycle.
-Enter starts/retries or starts the next stage early during a break. E opens or
-closes the supply menu. Esc closes the shop first, or pauses/resumes combat.
+Enter starts/retries. During whole-stage breaks, E opens/closes the shop
+anywhere and a 1.2-second F hold confirms the next stage. There is no automatic
+30-second start. Esc closes the shop first, or pauses/resumes combat.
 The menu-owned close action removes the widget; the controller observes removal
 and restores input without binding duplicate purchase or close callbacks.
 
@@ -54,23 +58,21 @@ rather than recreating mouse/input configuration.
 
 ## Validation boundary
 
-[The flow fixture](Validation/alpha-flow-checks.json) passed 27 checks covering
-real Enter/E/Esc input routing, source pistol firing, paused world time, shopping
+[The flow fixture](Validation/alpha-flow-checks.json) passed 35 checks covering
+injected Enter/E/Esc/F input routing, source pistol firing, paused world time, shopping
 countdown/ammo protection, stage-one reward delivery, rifle purchase, menu removal,
-early progression, death, delayed destruction, retry and retained controller scale.
+ported HUD values, far-from-terminal shop access, F hold progress/cancellation, blocked shop ready
+input, cancellation across pause, death, delayed destruction, retry and retained controller scale.
 The fixture uses explicitly marked damage to clear stage one and kill the player,
 and calls the source wallet transaction directly. It does not prove normal
 combat or mouse-button acceptance. Enemy attacks are live on retry; its later
 health snapshot can be below 500 while maximum health remains 500.
 
-Native screen inspection confirmed the English instructions, stage/batch HUD,
-Lyra enemies, supply preview and death summary. A separate game window also
-accepted Enter to start and Esc to pause. Automated pointer input did not move
-the view or activate either the shop button or the editor's own Stop button.
-This prevents mouse acceptance in the current automation session; it does not
-establish a shop-specific defect. A focused source Close button did accept
-native Space input. Manual mouse acceptance remains open. Weapon hand alignment
-is still unresolved. No release acceptance is claimed here.
+Historical native screen/input observations are recorded in
+[the gameplay review](NATIVE_PLAYTHROUGH.md). The approved paired hand/weapon
+presentation subsequently replaced the earlier misaligned configuration.
+Those observations precede the field HUD and melee corrections; they do not
+certify this revised flow or a first-three-stage clear.
 
 `BP_AlphaMechanicsTestGameMode`, under `Alpha/Tests`, uses the source controller
 without the formal start coordinator. Isolated mechanics fixtures select it

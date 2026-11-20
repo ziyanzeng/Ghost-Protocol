@@ -95,6 +95,12 @@ after the original source nodes have changed.
 
 ## Approved reload presentation import
 
+The follow-up [combat/UI correction](COMBAT_UI_CORRECTIONS.md) adds source muzzle
+and SoundLab1 feedback to the same component. A fire press now cancels a reload
+with rounds still loaded, stops its animation/audio and shoots normally without
+transferring reserve. Empty reloads remain uninterrupted; stale completion calls
+cannot transfer ammunition after cancellation.
+
 [INT-007](RELOAD_PRESENTATION.md) adds the requested Epic Library/Fab test
 presentation to these same component classes. Read that guide for the named
 functions and per-package provenance. The original source mesh/animation assets

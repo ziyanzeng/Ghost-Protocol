@@ -21,8 +21,9 @@ No completed meeting or Canvas submission is asserted here.
 Ghost Protocol's Alpha is a first-person survival shooter with a repeated
 combat-to-shopping loop. A stage contains one to three batches, each capped at
 40 enemies. Players retain health, carried weapons, ammunition and purchased
-growth between batches. A full stage clear opens a 30-second break at the central
-supply terminal. Its preview shows the next stage's enemy composition so players
+growth between batches. A full stage clear opens a player-controlled break.
+Press E anywhere to shop and hold F when ready to continue. The shop preview
+shows the next stage's enemy composition so players
 can choose damage, survival, mobility, weapon speed, healing, ricochet or shield
 penetration. Every confirmed kill supplies ten reserve rounds to each currently
 carried weapon. Death ends the run; retry restores the initial pistol, health,
@@ -62,15 +63,15 @@ asset or automated check does not itself prove the full row is accepted. See
 | F004a | Spawning | Source validated atomic spawns and 40-enemy cap; map checks |
 | F004b | Wave controller | Source lifecycle extended to stage/batch state; stage/map checks |
 | F004c | Difficulty scaling | Fixed-point health, damage, speed and shield curves; stage checks |
-| F004e | Stage break | Full-stage-only 30-second break, shop pause and early start; flow/map checks |
+| F004e | Stage break | Full-stage-only break with no automatic start; anywhere shop and held-F confirmation; flow checks |
 | F005a | Currency | Source wallet and one confirmed-kill ledger; settlement checks |
 | F005b | Shop | Source menu/rows with full Alpha catalogue and preview; native pointer scrolling/purchases observed, closing used E |
 | F005c | Purchasing | Source debit, delivery validation and refund path; 77 transaction checks |
 | F006a | Attribute modifiers | Eight upgrade categories with level caps and recalculation; transaction/damage checks |
 | F007a | Connected rooms | Source level plus four two-door room partitions; map authoring/path evidence |
 | F007b | Collision and navigation | Preserved geometry and two agent sizes; real-map checks |
-| F007c | Shop placement | Tagged source central platform; proximity and formal flow checks |
-| F010a | HUD | Original HUD extended with health, stage/batch, enemies, ammo and tokens; visible English review |
+| F007c | Shop placement | Revised by request: shop available anywhere during whole-stage breaks; central geometry retained |
+| F010a | HUD | Team HUD retains stage/batch, enemies and tokens; approved tested vitals/ammo panels adapted to source data |
 | F010b | Shop UI | Original widget tree and transaction bindings preserved; rows and preview checked |
 | F010d | Death and retry UI | Original HUD fields and Alpha controller; 27 flow checks plus two natural deaths and reset observations |
 | F010f | Integration tests | Versioned authoring preservation and scoped mechanics reports; normal-play gates still open |

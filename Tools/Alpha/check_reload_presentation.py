@@ -26,7 +26,10 @@ class ReloadPresentationCheck(AlphaPIEFixture):
  def playing(self,w):
   instance=prop(w,'AlphaReloadInstance');montage=prop(w,'AlphaReloadMontage')
   return bool(instance and montage and instance.montage_is_playing(montage))
- def screenshot(self,name):u.SystemLibrary.execute_console_command(self.world,'HighResShot 1 filename='+str(ROOT/'Saved/Alpha/AnimationImport'/name),self.controller)
+ def screenshot(self,name):
+  # Captures can stall rendering long enough to consume a two-second reload.
+  # Keep timed regression separate from optional visual capture sessions.
+  if globals().get('ALPHA_CAPTURE_RELOAD',False):u.SystemLibrary.execute_console_command(self.world,'HighResShot 1 filename='+str(ROOT/'Saved/Alpha/AnimationImport'/name),self.controller)
  def steps(self):
   self.player.call_method('GrantComponentWeapon',(self.gunclass('BP_SKM_Pistol'),))
   yield .35
@@ -57,12 +60,19 @@ class ReloadPresentationCheck(AlphaPIEFixture):
   self.screenshot('rifle-reload-start.png');yield .55
   second=self.rifle.get_socket_transform('mag01',u.RelativeTransformSpace.RTS_COMPONENT).translation;hand_second=hands.get_socket_transform('hand_l',u.RelativeTransformSpace.RTS_COMPONENT).translation
   self.check('paired rifle magazine and hand move',first.distance(second)>1 and hand_first.distance(hand_second)>1,[first.distance(second),hand_first.distance(hand_second)])
-  self.screenshot('rifle-reload-middle.png');yield .1
+  self.screenshot('rifle-reload-middle.png')
+  # Bone inspection/capture and holster/resume use separate reloads, so slow
+  # editor frames cannot consume the entire two-second interruption window.
+  yield max(.1,prop(self.rifle,'AlphaReloadEndsAt')-u.GameplayStatics.get_time_seconds(self.world)+.15)
+  self.rifle.set_editor_property('Magazine Ammo',8,u.PropertyAccessChangeNotifyMode.NEVER)
+  self.rifle.set_editor_property('Reserve Ammo',400,u.PropertyAccessChangeNotifyMode.NEVER)
+  self.rifle.call_method('BeginReload');yield .1
   self.player.call_method('SwapComponentWeapon');yield .2
   self.check('switch stops old montage and hides rifle hands',not prop(self.rifle,'AlphaViewShown') and not hands.is_visible() and fp.is_visible() and not self.playing(self.rifle),None)
   self.check('holster retains existing reload timer',prop(self.rifle,'Reloading') and ammo(self.rifle)==[8,400],ammo(self.rifle))
   self.player.call_method('SwapComponentWeapon');yield .15
-  self.check('switch back resumes remaining animation',self.playing(self.rifle) and prop(self.rifle,'Reloading'),None);yield 1.0
+  self.check('switch back resumes remaining animation',self.playing(self.rifle) and prop(self.rifle,'Reloading'),dict(playing=self.playing(self.rifle),reloading=prop(self.rifle,'Reloading'),ammo=ammo(self.rifle),remaining=prop(self.rifle,'AlphaReloadEndsAt')-u.GameplayStatics.get_time_seconds(self.world)))
+  yield max(.1,prop(self.rifle,'AlphaReloadEndsAt')-u.GameplayStatics.get_time_seconds(self.world)+.15)
   self.check('single transfer after switch and resume',ammo(self.rifle)==[40,368] and not prop(self.rifle,'Reloading'),ammo(self.rifle))
   self.rifle.set_editor_property('Magazine Ammo',0,u.PropertyAccessChangeNotifyMode.NEVER);self.rifle.set_editor_property('Reload Speed Multiplier',1.9,u.PropertyAccessChangeNotifyMode.NEVER);self.rifle.call_method('BeginReload');yield .2
   self.check('empty rifle selects empty pair',str(prop(self.rifle,'AlphaReloadClip').get_name())=='AS_Rifle_Reload_Empty' and str(prop(self.rifle,'AlphaMechanicsClip').get_name())=='AS_Weapon_Rifle_Reload_Empty',None)

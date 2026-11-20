@@ -21,7 +21,8 @@ submitted level by Yousif. Source branch attribution is in [the ledger](INTEGRAT
 - One `BP_AlphaWaveDirector` is configured with automatic start disabled. The
   Alpha game mode will coordinate the formal start/retry flow.
 - The existing central platform is tagged `AlphaSupplyTerminal`; its geometry
-  is unchanged. Source weapon pickup actors remain authored. Their Alpha runtime
+  is unchanged. The later anywhere-shop change no longer requires this tag or
+  proximity to the platform. Source weapon pickup actors remain authored. Their Alpha runtime
   availability is part of the flow integration, not an edit to the original map.
 
 Open the copied level to inspect these ordinary level actors. The authoring tools

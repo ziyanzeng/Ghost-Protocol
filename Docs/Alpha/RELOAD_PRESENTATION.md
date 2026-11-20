@@ -84,6 +84,10 @@ The old shared-skeleton compatibility change is still documented separately.
 
 ## Reproduction and validation
 
+Follow-up muzzle/audio integration and loaded-reload interruption are documented
+in [the correction record](COMBAT_UI_CORRECTIONS.md). The evidence below describes
+the original paired-animation import; it is not evidence for those later hooks.
+
 `Tools/Alpha/export_reload_dependencies.py` reads the source project through an
 Unreal Python commandlet and writes `Saved/AlphaReloadExport`. The retained
 [dependency closure](Validation/Reload/dependency-closure.json) can also be used

@@ -2,6 +2,11 @@
 
 **Development checkpoint for teammate review; not an accepted Alpha release.**
 
+This historical checkpoint was published as
+`5c1f72446c93ba987ef5c12209411da5b9fbb2e6`. Subsequent implementation and the later
+decision to remove automatic stage starts are tracked in
+[the correction record](COMBAT_UI_CORRECTIONS.md).
+
 Tom requested that the current `alpha-version` work be committed and published
 before the next corrections. This explicitly authorizes sharing the unfinished
 branch. It does not mark the normal-gameplay acceptance gate as passed.

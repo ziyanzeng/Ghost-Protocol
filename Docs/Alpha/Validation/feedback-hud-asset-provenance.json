@@ -1,0 +1,323 @@
+{
+  "source_project": "FabAssetLab",
+  "source_kind": "Approved local presentation experiment",
+  "assets": [
+    {
+      "package": "/Game/COMBAT_EQS_AI/Effects/Materials/MuzzleFlash_Master",
+      "asset_class": "Material",
+      "action": "imported",
+      "source_sha256": "0d6cf373f9fb975fc2f112c86eca3a2965d962783d5f7813bac56e64bd3cf10b",
+      "alpha_sha256": "0d6cf373f9fb975fc2f112c86eca3a2965d962783d5f7813bac56e64bd3cf10b"
+    },
+    {
+      "package": "/Game/COMBAT_EQS_AI/Effects/Materials/MuzzleFlash_Master_Inst_2",
+      "asset_class": "MaterialInstanceConstant",
+      "action": "imported",
+      "source_sha256": "509ae3a9f2eb483eeecf540bfa5e90ae5c896897a484dd3828467814031fd823",
+      "alpha_sha256": "509ae3a9f2eb483eeecf540bfa5e90ae5c896897a484dd3828467814031fd823"
+    },
+    {
+      "package": "/Game/COMBAT_EQS_AI/Effects/P_Muzzle_Large",
+      "asset_class": "ParticleSystem",
+      "action": "imported",
+      "source_sha256": "b7298bc83cae4b657fd0cff2c046ad6f041dbab0b65f72c4a780638810cc8606",
+      "alpha_sha256": "b7298bc83cae4b657fd0cff2c046ad6f041dbab0b65f72c4a780638810cc8606"
+    },
+    {
+      "package": "/Game/COMBAT_EQS_AI/Effects/Textures/Smoke/T_MuzzleSmokeOne_1024_11x11",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "19443b6bb6aa9c92e4ba2b070d53bf772a24b49254f17e2b0c71ad7a19e4ddf1",
+      "alpha_sha256": "19443b6bb6aa9c92e4ba2b070d53bf772a24b49254f17e2b0c71ad7a19e4ddf1"
+    },
+    {
+      "package": "/Game/COMBAT_EQS_AI/Effects/Textures/Smoke/T_MuzzleTwo_2048_6x6",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "d8d349f1e32fa30f1e65126910acff1eca85e3c62bba3e46ff8e9aa6d8f7c38d",
+      "alpha_sha256": "d8d349f1e32fa30f1e65126910acff1eca85e3c62bba3e46ff8e9aa6d8f7c38d"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/AssaultRifle/Gunshots/sfx_wpn_ar_gunshot_01_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "cddc0b5e5fdacd0d500881e3203d0ce198956d35d6506ad679028d7a5394f07f",
+      "alpha_sha256": "cddc0b5e5fdacd0d500881e3203d0ce198956d35d6506ad679028d7a5394f07f"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/AssaultRifle/Gunshots/sfx_wpn_ar_gunshot_02_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "1ceb7c546aecc9608768456529faab3d1369d5930f9564331fe1bb19a04acea7",
+      "alpha_sha256": "1ceb7c546aecc9608768456529faab3d1369d5930f9564331fe1bb19a04acea7"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/AssaultRifle/Gunshots/sfx_wpn_ar_gunshot_03_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "0d8b29386a09eadd5998980852fc54d4580acfe6652bc323d218d140fc44c829",
+      "alpha_sha256": "0d8b29386a09eadd5998980852fc54d4580acfe6652bc323d218d140fc44c829"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/AssaultRifle/Reload/sfx_wpn_ar_reload_01_magOut_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "dd7f9d0e42f5e4c87ad83dfa07eee5fa72dde314eda6c942dba01831c23b1287",
+      "alpha_sha256": "dd7f9d0e42f5e4c87ad83dfa07eee5fa72dde314eda6c942dba01831c23b1287"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/AssaultRifle/Reload/sfx_wpn_ar_reload_02_magDraw_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "875c844ebd34e03178920e9e21094f41adcdc47b26ea6a0eff0294b678ad878b",
+      "alpha_sha256": "875c844ebd34e03178920e9e21094f41adcdc47b26ea6a0eff0294b678ad878b"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/AssaultRifle/Reload/sfx_wpn_ar_reload_03_magIn_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "96642952b2e964025db58a3b3b859ad063ab5232d7faafea6a6908994240e945",
+      "alpha_sha256": "96642952b2e964025db58a3b3b859ad063ab5232d7faafea6a6908994240e945"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/AssaultRifle/Reload/sfx_wpn_ar_reload_04_charge_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "b98e8fd55f83991905845694a54957cd7fd4721064ba19e0cd046a4563c0e68f",
+      "alpha_sha256": "b98e8fd55f83991905845694a54957cd7fd4721064ba19e0cd046a4563c0e68f"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/Handgun/Gunshots/sfx_wpn_hgn_gunshot_01_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "1c5530c5adcd11cebf5e7eabef521641e908a6373cbde758ae1589f776cc5394",
+      "alpha_sha256": "1c5530c5adcd11cebf5e7eabef521641e908a6373cbde758ae1589f776cc5394"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/Handgun/Gunshots/sfx_wpn_hgn_gunshot_02_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "e75e278aa9f4acd84865838e340c35b976cffce6234396a5e60530f8f061b0c8",
+      "alpha_sha256": "e75e278aa9f4acd84865838e340c35b976cffce6234396a5e60530f8f061b0c8"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/Handgun/Gunshots/sfx_wpn_hgn_gunshot_03_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "0184392e911ee052b9b830c4d278d23e155bec7d26fcbb5b6412c2e33c6ba13f",
+      "alpha_sha256": "0184392e911ee052b9b830c4d278d23e155bec7d26fcbb5b6412c2e33c6ba13f"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/Handgun/Reload/sfx_wpn_hgn_reload_01_slideLock_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "2860f5896adfd93e7633307bf6b531887f0e3fa7f6fe848c350dc624bba9b476",
+      "alpha_sha256": "2860f5896adfd93e7633307bf6b531887f0e3fa7f6fe848c350dc624bba9b476"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/Handgun/Reload/sfx_wpn_hgn_reload_02_magOut_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "06a68873b3fd7dff2ecfc495b4267f873a3bdf14278cd98b339e9a833a11544c",
+      "alpha_sha256": "06a68873b3fd7dff2ecfc495b4267f873a3bdf14278cd98b339e9a833a11544c"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/Handgun/Reload/sfx_wpn_hgn_reload_03_magDraw_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "dc253b44c750dce3d40e6b79909f857358d8a17edc45dab3090a2a2d21cd42bd",
+      "alpha_sha256": "dc253b44c750dce3d40e6b79909f857358d8a17edc45dab3090a2a2d21cd42bd"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/Handgun/Reload/sfx_wpn_hgn_reload_04_magIn_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "d2d7b37f13688e0ba0fb2bfd88b05ade9a74ddff1c0b844db167bdf1a6929b7b",
+      "alpha_sha256": "d2d7b37f13688e0ba0fb2bfd88b05ade9a74ddff1c0b844db167bdf1a6929b7b"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Cue/Handgun/Reload/sfx_wpn_hgn_reload_05_charge_Cue",
+      "asset_class": "SoundCue",
+      "action": "imported",
+      "source_sha256": "42ec9c10fa9ab427f217596fe3aed6afa6fdaec947c921fb37c1568c6b1c1dc2",
+      "alpha_sha256": "42ec9c10fa9ab427f217596fe3aed6afa6fdaec947c921fb37c1568c6b1c1dc2"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/AssaultRifle/Gunshots/sfx_wpn_ar_gunshot_01",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "df3f2f5c95fa1df1ccbabf00d5b68180f0bd21ffd1836971585510e4236de3fd",
+      "alpha_sha256": "df3f2f5c95fa1df1ccbabf00d5b68180f0bd21ffd1836971585510e4236de3fd"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/AssaultRifle/Gunshots/sfx_wpn_ar_gunshot_02",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "bd249066c004e72b2e6197e767bf58294ff9fd47a6fb730d3d98a15f125b4eeb",
+      "alpha_sha256": "bd249066c004e72b2e6197e767bf58294ff9fd47a6fb730d3d98a15f125b4eeb"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/AssaultRifle/Gunshots/sfx_wpn_ar_gunshot_03",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "fd4188acd20e9c0b40c3d8b0fb275874f332bd1ddb55048b0d88a24b694939cb",
+      "alpha_sha256": "fd4188acd20e9c0b40c3d8b0fb275874f332bd1ddb55048b0d88a24b694939cb"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/AssaultRifle/Reload/sfx_wpn_ar_reload_01_magOut",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "0ecd1589b4a3f9ecf435472227a7c9d845767beaf399d94088e695b8378db6c7",
+      "alpha_sha256": "0ecd1589b4a3f9ecf435472227a7c9d845767beaf399d94088e695b8378db6c7"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/AssaultRifle/Reload/sfx_wpn_ar_reload_02_magDraw",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "f45d86401b9375711537cde3a647c92a497deba5991b17f757fd97abf3211f4b",
+      "alpha_sha256": "f45d86401b9375711537cde3a647c92a497deba5991b17f757fd97abf3211f4b"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/AssaultRifle/Reload/sfx_wpn_ar_reload_03_magIn",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "d93cd3e581b7470c393b2241d81288f80cdecfdcd0f6bfc50e83a22ae0de5f7f",
+      "alpha_sha256": "d93cd3e581b7470c393b2241d81288f80cdecfdcd0f6bfc50e83a22ae0de5f7f"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/AssaultRifle/Reload/sfx_wpn_ar_reload_04_charge",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "1d429da180601701fb73e8228e4200a80f2880447016c3d15918d72303fbad9f",
+      "alpha_sha256": "1d429da180601701fb73e8228e4200a80f2880447016c3d15918d72303fbad9f"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/Handgun/Gunshots/sfx_wpn_hgn_gunshot_01",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "166ed58adf931e45b07c1b829b342f8e5e9fb867052ce76941493344377d7084",
+      "alpha_sha256": "166ed58adf931e45b07c1b829b342f8e5e9fb867052ce76941493344377d7084"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/Handgun/Gunshots/sfx_wpn_hgn_gunshot_02",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "85bfd796e4e42e4142b94cbe1c5406f463c13aafa1b842b4d345d1ce3805a361",
+      "alpha_sha256": "85bfd796e4e42e4142b94cbe1c5406f463c13aafa1b842b4d345d1ce3805a361"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/Handgun/Gunshots/sfx_wpn_hgn_gunshot_03",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "3684c6b19ad2bcd116ce406a1c1d3d30d20e7c4f4760cce98cf02526db01701f",
+      "alpha_sha256": "3684c6b19ad2bcd116ce406a1c1d3d30d20e7c4f4760cce98cf02526db01701f"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/Handgun/Reload/sfx_wpn_hgn_reload_01_slideLock",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "488917b0b22e6eaaed9b4fa5b81d44f08498ca63961793b55d7a753b19efdeae",
+      "alpha_sha256": "488917b0b22e6eaaed9b4fa5b81d44f08498ca63961793b55d7a753b19efdeae"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/Handgun/Reload/sfx_wpn_hgn_reload_02_magOut",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "0b71fd1cdfff3ca6b3976a41c560499d44b42bb1028fbf7ca8cba045def5cd0e",
+      "alpha_sha256": "0b71fd1cdfff3ca6b3976a41c560499d44b42bb1028fbf7ca8cba045def5cd0e"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/Handgun/Reload/sfx_wpn_hgn_reload_03_magDraw",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "f4b69e67773079afae8256ac6f37005446e8ee100116a2154d800a8b91d372fa",
+      "alpha_sha256": "f4b69e67773079afae8256ac6f37005446e8ee100116a2154d800a8b91d372fa"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/Handgun/Reload/sfx_wpn_hgn_reload_04_magIn",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "bc5ad45228810388d8ba8e5cf6e5d89beec5c38c6e28dae57b179a966d5db8ee",
+      "alpha_sha256": "bc5ad45228810388d8ba8e5cf6e5d89beec5c38c6e28dae57b179a966d5db8ee"
+    },
+    {
+      "package": "/Game/FreeWeaponSFX/Wav/Handgun/Reload/sfx_wpn_hgn_reload_05_charge",
+      "asset_class": "SoundWave",
+      "action": "imported",
+      "source_sha256": "fbd0cc7f422b27cba79107ad4a866ad03b979e65f9e632e37e60921507d78544",
+      "alpha_sha256": "fbd0cc7f422b27cba79107ad4a866ad03b979e65f9e632e37e60921507d78544"
+    },
+    {
+      "package": "/Game/RelayNine/Armory/Effects/BP_ShotFlash",
+      "asset_class": "Blueprint",
+      "action": "imported",
+      "source_sha256": "1916592d76520347822cb2f73212244469a1715183497cdadbe7f51b5569ed00",
+      "alpha_sha256": "96319af4c4ad9646f13b690910002beb67f005d506c8d3dcd1256c21344bc2e8",
+      "maintenance": "Three disconnected, engine-generated event comments translated to English; node IDs, pins, edges and defaults retained."
+    },
+    {
+      "package": "/Game/RelayNine/Armory/Effects/M_MuzzleAmber",
+      "asset_class": "Material",
+      "action": "imported",
+      "source_sha256": "e98cc213fb6daa9b5e1ce24e4b840c52d3eada181f6243d408cb9990b8d6f0ff",
+      "alpha_sha256": "e98cc213fb6daa9b5e1ce24e4b840c52d3eada181f6243d408cb9990b8d6f0ff"
+    },
+    {
+      "package": "/Game/RelayNine/Armory/Effects/M_MuzzleCore",
+      "asset_class": "Material",
+      "action": "imported",
+      "source_sha256": "2c0ff19572633db44e2ba94e7ee1c5cc983779f520d3977b05c39ce6b8a17547",
+      "alpha_sha256": "2c0ff19572633db44e2ba94e7ee1c5cc983779f520d3977b05c39ce6b8a17547"
+    },
+    {
+      "package": "/Game/RelayNine/Armory/Effects/SM_MuzzleFlame",
+      "asset_class": "StaticMesh",
+      "action": "imported",
+      "source_sha256": "7b39cf4fda587845dffaeb24396e0d607eb0af911a34888d0bc29b8575e3504d",
+      "alpha_sha256": "7b39cf4fda587845dffaeb24396e0d607eb0af911a34888d0bc29b8575e3504d"
+    },
+    {
+      "package": "/Game/RelayNine/UI/Art/ScrimLeft",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "edccfe60adc676655f493d0af46ff4f5f4ca1efca642565a20132d09d197bc0d",
+      "alpha_sha256": "edccfe60adc676655f493d0af46ff4f5f4ca1efca642565a20132d09d197bc0d"
+    },
+    {
+      "package": "/Game/RelayNine/UI/Art/ScrimRight",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "b8ddaba4c899a5d871427fa926bb7f2b990b8b7183e7606870f498dae119319b",
+      "alpha_sha256": "b8ddaba4c899a5d871427fa926bb7f2b990b8b7183e7606870f498dae119319b"
+    },
+    {
+      "package": "/Game/RelayNine/UI/Art/ServiceRifle",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "3eaa81ec169def2d0a45085f6c297eaf1dad031ca3feae17f0e48d1bcfb8ac44",
+      "alpha_sha256": "3eaa81ec169def2d0a45085f6c297eaf1dad031ca3feae17f0e48d1bcfb8ac44"
+    },
+    {
+      "package": "/Game/RelayNine/UI/Art/Sidearm",
+      "asset_class": "Texture2D",
+      "action": "imported",
+      "source_sha256": "635d13bf5f8cf4d27533e3f3946c1b51d401b275f2187a13e22c15f3bd5c9f49",
+      "alpha_sha256": "635d13bf5f8cf4d27533e3f3946c1b51d401b275f2187a13e22c15f3bd5c9f49"
+    }
+  ],
+  "authoring_sources": [
+    {
+      "path": "Tools/RelayNine/field_hud.py",
+      "sha256": "a173911c208bb2c298d538888bd132e89a60b52ed04187bf62a9cce4bd77f8f5"
+    },
+    {
+      "path": "Tools/RelayNine/shot_feedback.py",
+      "sha256": "3ffbc878b8e8b6325be33347ee0cece20a335b01b16ddf3790cef45779226430"
+    },
+    {
+      "path": "Tools/RelayNine/soundlab_audio.py",
+      "sha256": "d5760e043f2daec9abc9beb82c25367a45adf61e00cb963eec8cc0c06dc9a445"
+    }
+  ],
+  "exclusions": "No lab inventory, controller, level, gameplay HUD Blueprint, economy or combat policy is imported. BP_ShotFlash is the short-lived cosmetic muzzle actor only."
+}

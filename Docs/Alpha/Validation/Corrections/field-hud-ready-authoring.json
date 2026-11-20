@@ -1,0 +1,32 @@
+{
+  "source_nodes_retained": true,
+  "original_widgets_retained": true,
+  "source_layout": "FabAssetLab Tools/RelayNine/field_hud.py, vitals and ammo panels only",
+  "hold_seconds": 1.2,
+  "automatic_stage_advance": false,
+  "compilation": {
+    "/Game/GroupC/UI/WBP_GameplayHUD": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    "/Game/GroupC/UI/WBP_ShopMenu": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    "/Game/Variant_Shooter/Blueprints/Alpha/BP_AlphaPlayerController": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'ReturnValue' is already a 'BP Alpha Wave Director' (which inherits from 'BP Wave Director'), so you don't need  Cast To BP_WaveDirector ."
+      ]
+    },
+    "/Game/GroupB/Waves/BP_WaveDirector": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    }
+  },
+  "runtime_acceptance": "pending"
+}

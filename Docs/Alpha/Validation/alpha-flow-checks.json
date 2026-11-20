@@ -49,6 +49,15 @@
       ]
     },
     {
+      "check": "ported vitals and ammo panels read source values",
+      "passed": true,
+      "actual": [
+        "18",
+        "180",
+        "500"
+      ]
+    },
+    {
       "check": "starting clears movement and look suppression",
       "passed": true,
       "actual": null
@@ -93,7 +102,7 @@
       "actual": null
     },
     {
-      "check": "E opens preserved shop at central terminal",
+      "check": "E opens preserved shop during break",
       "passed": true,
       "actual": null
     },
@@ -106,7 +115,7 @@
       "check": "shopping freezes stage countdown and pawn firing",
       "passed": true,
       "actual": [
-        29.58877446502447,
+        30.0,
         [
           17,
           230
@@ -140,7 +149,49 @@
       "actual": null
     },
     {
-      "check": "Enter starts stage two early without resetting inventory",
+      "check": "shop opens far from the old terminal",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "check": "holding F in shop cannot start a stage",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "check": "Enter no longer bypasses ready confirmation",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "hold progress is visible before confirmation",
+      "passed": true,
+      "actual": {
+        "progress": 0.27777791023254395,
+        "armed": true,
+        "holding": true,
+        "flow": 1,
+        "phase": 2,
+        "allowed": true
+      }
+    },
+    {
+      "check": "release cancels hold without starting stage",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "pause cancels partial ready progress",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "held F cannot carry confirmation through pause",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "full F hold starts stage two without resetting inventory",
       "passed": true,
       "actual": null
     },
@@ -167,7 +218,7 @@
           18,
           180
         ],
-        464.0
+        500.0
       ]
     },
     {

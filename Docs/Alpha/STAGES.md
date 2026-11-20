@@ -23,14 +23,16 @@ roster and reuses this implementation. `MaxAlive` and `MaxWaveEnemies` are 40.
 | `PrepareAlphaBatch` | Supply the exact roster to original batch preparation |
 | `PulseAlphaStage` | Advance preparation, combat, batch warning or stage break |
 | `ClearAlphaBatch` | Emit a batch event; emit original stage-clear only after the final batch |
-| `RequestNextStage` | Allow early progression during the stage break |
+| `RequestNextStage` | Accept confirmed progression during a live, closed-shop stage break |
 | `ApplyAlphaEnemyScaling` | Recompute spawned enemy values from bases and stage |
 
 Phases remain 0 stopped, 1 combat, 2 stage break, 3 source batch preparation;
 4 adds the six-second batch warning. Batch transitions do not call `ResetRun` or
 emit stage-start/clear events. They do not touch the player's equipment, health,
-ammunition or wallet. The 30-second stage-break clock pauses while
-`AlphaShopOpen` is true. UI wiring to this flag is a separate integration step.
+ammunition or wallet. Whole-stage breaks now wait indefinitely for a 1.2-second
+F hold. `AlphaRequireReadyConfirmation` prevents the old 30-second countdown
+path from advancing the stage. `AlphaShopOpen` also rejects progression while
+shopping. E opens the shop anywhere in this phase, never between batches.
 
 ## Configuration
 
@@ -57,11 +59,11 @@ original Tank deploy function creates it. The original shield actor remains.
 
 ## Evidence and remaining work
 
-[Stage checks](Validation/stage-checks.json) passed 272 assertions: stage/batch
+[Stage checks](Validation/stage-checks.json) passed 275 assertions: stage/batch
 rosters through stage 30, preview isolation, real spawned health/damage/speed,
 actual Tank shield health, single stage-start/clear semantics, warning boundaries,
-shop-clock pause/resume, early progression and cleanup without death rewards.
-The additional checks cover source tactical-policy initialization, unchanged
+player-controlled breaks, closed-shop confirmation and cleanup without death rewards.
+The additional checks cover corrected melee/Tank/Sniper role initialization, unchanged
 tactical goal identity after rescaling, and scaled shield movement.
 [Preservation check](Validation/stage-preservation-check.json) confirms that all
 original enemy and director graph nodes inspected before these migrations remain.

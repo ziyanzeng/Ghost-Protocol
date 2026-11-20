@@ -1824,17 +1824,17 @@
       ]
     },
     {
-      "check": "source tactical policy stage 1 role 0",
+      "check": "designed Alpha combat policy stage 1 role 0",
       "passed": true,
       "actual": [
-        true,
-        3000.0
+        false,
+        160.0
       ]
     },
     {
       "check": "rescaling does not recreate tactical state stage 1 role 0",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_0' (0x9d3b33d3c00) Class 'BP_TacticalGoal_C'>"
+      "actual": "None"
     },
     {
       "check": "health stage 1 role 1",
@@ -1850,17 +1850,17 @@
       ]
     },
     {
-      "check": "source tactical policy stage 1 role 1",
+      "check": "designed Alpha combat policy stage 1 role 1",
       "passed": true,
       "actual": [
-        true,
-        1800.0
+        false,
+        160.0
       ]
     },
     {
       "check": "rescaling does not recreate tactical state stage 1 role 1",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_1' (0x9d3b33d8c00) Class 'BP_TacticalGoal_C'>"
+      "actual": "None"
     },
     {
       "check": "health stage 1 role 2",
@@ -1876,7 +1876,7 @@
       ]
     },
     {
-      "check": "source tactical policy stage 1 role 2",
+      "check": "designed Alpha combat policy stage 1 role 2",
       "passed": true,
       "actual": [
         true,
@@ -1886,7 +1886,7 @@
     {
       "check": "rescaling does not recreate tactical state stage 1 role 2",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_2' (0x9d39c8ab400) Class 'BP_TacticalGoal_C'>"
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_0' (0x795b6167800) Class 'BP_TacticalGoal_C'>"
     },
     {
       "check": "shield movement stage 1",
@@ -1912,7 +1912,7 @@
       ]
     },
     {
-      "check": "source tactical policy stage 1 role 3",
+      "check": "designed Alpha combat policy stage 1 role 3",
       "passed": true,
       "actual": [
         true,
@@ -1922,7 +1922,7 @@
     {
       "check": "rescaling does not recreate tactical state stage 1 role 3",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_3' (0x9d388abfa00) Class 'BP_TacticalGoal_C'>"
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_1' (0x795b616d200) Class 'BP_TacticalGoal_C'>"
     },
     {
       "check": "health stage 5 role 0",
@@ -1938,17 +1938,17 @@
       ]
     },
     {
-      "check": "source tactical policy stage 5 role 0",
+      "check": "designed Alpha combat policy stage 5 role 0",
       "passed": true,
       "actual": [
-        true,
-        3000.0
+        false,
+        160.0
       ]
     },
     {
       "check": "rescaling does not recreate tactical state stage 5 role 0",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_4' (0x9d388ab4600) Class 'BP_TacticalGoal_C'>"
+      "actual": "None"
     },
     {
       "check": "health stage 5 role 1",
@@ -1964,17 +1964,17 @@
       ]
     },
     {
-      "check": "source tactical policy stage 5 role 1",
+      "check": "designed Alpha combat policy stage 5 role 1",
       "passed": true,
       "actual": [
-        true,
-        1800.0
+        false,
+        160.0
       ]
     },
     {
       "check": "rescaling does not recreate tactical state stage 5 role 1",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_5' (0x9d3ec8feb00) Class 'BP_TacticalGoal_C'>"
+      "actual": "None"
     },
     {
       "check": "health stage 5 role 2",
@@ -1990,7 +1990,7 @@
       ]
     },
     {
-      "check": "source tactical policy stage 5 role 2",
+      "check": "designed Alpha combat policy stage 5 role 2",
       "passed": true,
       "actual": [
         true,
@@ -2000,7 +2000,7 @@
     {
       "check": "rescaling does not recreate tactical state stage 5 role 2",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_6' (0x9d3ec8f0000) Class 'BP_TacticalGoal_C'>"
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_2' (0x7957d772300) Class 'BP_TacticalGoal_C'>"
     },
     {
       "check": "shield movement stage 5",
@@ -2026,7 +2026,7 @@
       ]
     },
     {
-      "check": "source tactical policy stage 5 role 3",
+      "check": "designed Alpha combat policy stage 5 role 3",
       "passed": true,
       "actual": [
         true,
@@ -2036,7 +2036,7 @@
     {
       "check": "rescaling does not recreate tactical state stage 5 role 3",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_7' (0x9d3ec8fbe00) Class 'BP_TacticalGoal_C'>"
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_3' (0x7957d77a500) Class 'BP_TacticalGoal_C'>"
     },
     {
       "check": "health stage 10 role 0",
@@ -2052,17 +2052,17 @@
       ]
     },
     {
-      "check": "source tactical policy stage 10 role 0",
+      "check": "designed Alpha combat policy stage 10 role 0",
       "passed": true,
       "actual": [
-        true,
-        3000.0
+        false,
+        160.0
       ]
     },
     {
       "check": "rescaling does not recreate tactical state stage 10 role 0",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_8' (0x9d3ec8f9600) Class 'BP_TacticalGoal_C'>"
+      "actual": "None"
     },
     {
       "check": "health stage 10 role 1",
@@ -2078,17 +2078,17 @@
       ]
     },
     {
-      "check": "source tactical policy stage 10 role 1",
+      "check": "designed Alpha combat policy stage 10 role 1",
       "passed": true,
       "actual": [
-        true,
-        1800.0
+        false,
+        160.0
       ]
     },
     {
       "check": "rescaling does not recreate tactical state stage 10 role 1",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_9' (0x9d3b5a8cd00) Class 'BP_TacticalGoal_C'>"
+      "actual": "None"
     },
     {
       "check": "health stage 10 role 2",
@@ -2104,7 +2104,7 @@
       ]
     },
     {
-      "check": "source tactical policy stage 10 role 2",
+      "check": "designed Alpha combat policy stage 10 role 2",
       "passed": true,
       "actual": [
         true,
@@ -2114,7 +2114,7 @@
     {
       "check": "rescaling does not recreate tactical state stage 10 role 2",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_10' (0x9d3b5a8d200) Class 'BP_TacticalGoal_C'>"
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_4' (0x7959f4cd200) Class 'BP_TacticalGoal_C'>"
     },
     {
       "check": "shield movement stage 10",
@@ -2140,7 +2140,7 @@
       ]
     },
     {
-      "check": "source tactical policy stage 10 role 3",
+      "check": "designed Alpha combat policy stage 10 role 3",
       "passed": true,
       "actual": [
         true,
@@ -2150,7 +2150,7 @@
     {
       "check": "rescaling does not recreate tactical state stage 10 role 3",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_11' (0x9d39f5fd700) Class 'BP_TacticalGoal_C'>"
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_5' (0x7959f4ccd00) Class 'BP_TacticalGoal_C'>"
     },
     {
       "check": "health stage 20 role 0",
@@ -2166,17 +2166,17 @@
       ]
     },
     {
-      "check": "source tactical policy stage 20 role 0",
+      "check": "designed Alpha combat policy stage 20 role 0",
       "passed": true,
       "actual": [
-        true,
-        3000.0
+        false,
+        160.0
       ]
     },
     {
       "check": "rescaling does not recreate tactical state stage 20 role 0",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_12' (0x9d3ec8faf00) Class 'BP_TacticalGoal_C'>"
+      "actual": "None"
     },
     {
       "check": "health stage 20 role 1",
@@ -2192,17 +2192,17 @@
       ]
     },
     {
-      "check": "source tactical policy stage 20 role 1",
+      "check": "designed Alpha combat policy stage 20 role 1",
       "passed": true,
       "actual": [
-        true,
-        1800.0
+        false,
+        160.0
       ]
     },
     {
       "check": "rescaling does not recreate tactical state stage 20 role 1",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_13' (0x9d3d10a2300) Class 'BP_TacticalGoal_C'>"
+      "actual": "None"
     },
     {
       "check": "health stage 20 role 2",
@@ -2218,7 +2218,7 @@
       ]
     },
     {
-      "check": "source tactical policy stage 20 role 2",
+      "check": "designed Alpha combat policy stage 20 role 2",
       "passed": true,
       "actual": [
         true,
@@ -2228,7 +2228,7 @@
     {
       "check": "rescaling does not recreate tactical state stage 20 role 2",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_14' (0x9d3d10a4b00) Class 'BP_TacticalGoal_C'>"
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_6' (0x795b8512300) Class 'BP_TacticalGoal_C'>"
     },
     {
       "check": "shield movement stage 20",
@@ -2254,7 +2254,7 @@
       ]
     },
     {
-      "check": "source tactical policy stage 20 role 3",
+      "check": "designed Alpha combat policy stage 20 role 3",
       "passed": true,
       "actual": [
         true,
@@ -2264,7 +2264,7 @@
     {
       "check": "rescaling does not recreate tactical state stage 20 role 3",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_15' (0x9d3d10a7800) Class 'BP_TacticalGoal_C'>"
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_7' (0x795b8e73200) Class 'BP_TacticalGoal_C'>"
     },
     {
       "check": "health stage 30 role 0",
@@ -2280,17 +2280,17 @@
       ]
     },
     {
-      "check": "source tactical policy stage 30 role 0",
+      "check": "designed Alpha combat policy stage 30 role 0",
       "passed": true,
       "actual": [
-        true,
-        3000.0
+        false,
+        160.0
       ]
     },
     {
       "check": "rescaling does not recreate tactical state stage 30 role 0",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_16' (0x9d3d10aa000) Class 'BP_TacticalGoal_C'>"
+      "actual": "None"
     },
     {
       "check": "health stage 30 role 1",
@@ -2306,17 +2306,17 @@
       ]
     },
     {
-      "check": "source tactical policy stage 30 role 1",
+      "check": "designed Alpha combat policy stage 30 role 1",
       "passed": true,
       "actual": [
-        true,
-        1800.0
+        false,
+        160.0
       ]
     },
     {
       "check": "rescaling does not recreate tactical state stage 30 role 1",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_17' (0x9d3d10ac800) Class 'BP_TacticalGoal_C'>"
+      "actual": "None"
     },
     {
       "check": "health stage 30 role 2",
@@ -2332,7 +2332,7 @@
       ]
     },
     {
-      "check": "source tactical policy stage 30 role 2",
+      "check": "designed Alpha combat policy stage 30 role 2",
       "passed": true,
       "actual": [
         true,
@@ -2342,7 +2342,7 @@
     {
       "check": "rescaling does not recreate tactical state stage 30 role 2",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_18' (0x9d3d10af000) Class 'BP_TacticalGoal_C'>"
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_8' (0x7959d19dc00) Class 'BP_TacticalGoal_C'>"
     },
     {
       "check": "shield movement stage 30",
@@ -2368,7 +2368,7 @@
       ]
     },
     {
-      "check": "source tactical policy stage 30 role 3",
+      "check": "designed Alpha combat policy stage 30 role 3",
       "passed": true,
       "actual": [
         true,
@@ -2378,7 +2378,7 @@
     {
       "check": "rescaling does not recreate tactical state stage 30 role 3",
       "passed": true,
-      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_19' (0x9d3a6f81900) Class 'BP_TacticalGoal_C'>"
+      "actual": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_TacticalGoal_C_9' (0x7959d196e00) Class 'BP_TacticalGoal_C'>"
     },
     {
       "check": "fixture cleanup does not create death rewards",
@@ -2426,14 +2426,25 @@
       ]
     },
     {
-      "check": "shop freezes thirty-second break stage 1",
+      "check": "shop preserves player-controlled break stage 1",
       "passed": true,
-      "actual": 30.0
+      "actual": [
+        2,
+        1
+      ]
     },
     {
-      "check": "closed shop resumes break stage 1",
+      "check": "open shop rejects next-stage request 1",
       "passed": true,
-      "actual": 28.0
+      "actual": 1
+    },
+    {
+      "check": "closed shop waits for confirmation beyond old deadline stage 1",
+      "passed": true,
+      "actual": [
+        2,
+        1
+      ]
     },
     {
       "check": "early next-stage request 1",
@@ -2516,14 +2527,25 @@
       ]
     },
     {
-      "check": "shop freezes thirty-second break stage 8",
+      "check": "shop preserves player-controlled break stage 8",
       "passed": true,
-      "actual": 30.0
+      "actual": [
+        2,
+        8
+      ]
     },
     {
-      "check": "closed shop resumes break stage 8",
+      "check": "open shop rejects next-stage request 8",
       "passed": true,
-      "actual": 28.0
+      "actual": 8
+    },
+    {
+      "check": "closed shop waits for confirmation beyond old deadline stage 8",
+      "passed": true,
+      "actual": [
+        2,
+        8
+      ]
     },
     {
       "check": "early next-stage request 8",
@@ -2638,14 +2660,25 @@
       ]
     },
     {
-      "check": "shop freezes thirty-second break stage 12",
+      "check": "shop preserves player-controlled break stage 12",
       "passed": true,
-      "actual": 30.0
+      "actual": [
+        2,
+        12
+      ]
     },
     {
-      "check": "closed shop resumes break stage 12",
+      "check": "open shop rejects next-stage request 12",
       "passed": true,
-      "actual": 28.0
+      "actual": 12
+    },
+    {
+      "check": "closed shop waits for confirmation beyond old deadline stage 12",
+      "passed": true,
+      "actual": [
+        2,
+        12
+      ]
     },
     {
       "check": "early next-stage request 12",

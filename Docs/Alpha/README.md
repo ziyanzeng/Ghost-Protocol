@@ -16,6 +16,7 @@ where required by the agreed gameplay loop.
 - [Blueprint ownership and maintenance guide](BLUEPRINT_MAINTENANCE.md)
 - [Machine-readable source manifest](source_manifest.json)
 - [Component weapon integration guide](COMPONENT_WEAPONS.md)
+- [Combat, input, feedback and field HUD corrections](COMBAT_UI_CORRECTIONS.md)
 
 ## Open the integrated prototype
 
@@ -26,9 +27,9 @@ where required by the agreed gameplay loop.
    controller. The original `Lvl_FirstPerson` remains a separate historical map.
 3. Press Play, then Enter at the instructions screen. Start with 500 maximum
    health, zero tokens, and the source pistol with 18 loaded / 180 reserve rounds.
-4. Clear every batch. During a stage break, approach the central circular
-   platform and press E to open the source shop. Shopping pauses the countdown.
-   Close it with E or Esc; Enter starts the next stage early.
+4. Clear every batch. During the whole-stage break, press E anywhere to open
+   the shop. Close it with E or Esc. Hold F for 1.2 seconds when ready for the
+   next stage; release cancels the hold. There is no automatic stage start.
 5. Esc pauses combat. After death, Enter creates a fresh run.
 
 No Python process, command queue or authoring plugin is needed to play or edit
@@ -39,11 +40,12 @@ startup step: they are one-time authoring records and may reject existing assets
 | --- | --- |
 | WASD / mouse | Move / look |
 | Shift / Alt / Space | Sprint / Dash / jump |
-| LMB / R | Fire / reload |
+| LMB / R | Fire / reload; fire cancels a reload only if rounds remain loaded |
 | Q / B | Switch carried weapon / change firing mode |
-| E | Open or close the supply terminal during a stage break |
+| E | Open or close the shop anywhere during a whole-stage break |
+| Hold F | Confirm the next stage after 1.2 seconds |
 | Esc | Close the shop, or pause/resume combat |
-| Enter | Start, retry, or begin the next stage early |
+| Enter | Start or retry |
 
 All authored names, comments, documentation and player-facing text are English.
 See [language and preservation rules](BLUEPRINT_MAINTENANCE.md).

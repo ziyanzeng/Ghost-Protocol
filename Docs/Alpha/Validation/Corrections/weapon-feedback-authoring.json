@@ -1,0 +1,22 @@
+{
+  "source_nodes_retained": true,
+  "normalized_reload_phases": [
+    0.16,
+    0.38,
+    0.65,
+    0.83
+  ],
+  "shot_volumes": {
+    "pistol": 0.88,
+    "rifle": 0.79
+  },
+  "reload_volume": 0.59,
+  "compilation": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase ."
+    ]
+  },
+  "runtime_acceptance": "pending"
+}

@@ -35,6 +35,8 @@ class AlphaFlowCheck:
   self.player=unreal.GameplayStatics.get_player_pawn(self.world,0);self.weapon=self.get(self.player,'Active Weapon Component')
   self.check('Enter begins one stage with five enemies',self.get(self.pc,'FlowState')==1 and self.get(self.director,'WaveIndex')==1 and len(self.get(self.director,'ActiveEnemies'))==5,[self.get(self.pc,'FlowState'),self.get(self.director,'Phase'),len(self.get(self.director,'ActiveEnemies'))])
   self.check('first run starts with pistol only and exact ammunition',len([w for w in self.get(self.player,'_Weapons').values() if unreal.SystemLibrary.is_valid(w)])==1 and self.weapon.get_class().get_name()=='BP_SKM_Pistol_C' and self.ammo()==[18,180],[self.ammo(),str(self.get(self.player,'_Weapons')),self.weapon.get_class().get_name()])
+  hud=self.get(self.pc,'AlphaHUD')
+  self.check('ported vitals and ammo panels read source values',str(self.get(hud,'AlphaFieldLoaded').get_text())=='18' and str(self.get(hud,'AlphaFieldReserve').get_text())=='180' and str(self.get(hud,'AlphaFieldHitPoints').get_text())==str(int(self.get(self.player,'Current HP'))),[str(self.get(hud,n).get_text()) for n in ['AlphaFieldLoaded','AlphaFieldReserve','AlphaFieldHitPoints']])
   self.check('starting clears movement and look suppression',not self.pc.is_move_input_ignored() and not self.pc.is_look_input_ignored())
   self.input('LeftMouseButton');yield .3;self.input('LeftMouseButton','release')
   self.check('formal source LMB fires pistol',self.ammo()[0]==17,self.ammo())
@@ -50,7 +52,7 @@ class AlphaFlowCheck:
   self.check('confirmed fixture kills earn stage-one currency and reserves',self.get(self.wallet,'Balance')==150 and self.ammo()[1]==230,[self.get(self.wallet,'Balance'),self.ammo()])
   self.check('only full stage completion opens the break',self.get(self.director,'Phase')==2 and self.get(self.director,'StageClearEvents')==1)
   yield from self.tap('E')
-  self.check('E opens preserved shop at central terminal',self.get(self.pc,'FlowState')==3 and self.get(self.pc,'AlphaShop').is_in_viewport())
+  self.check('E opens preserved shop during break',self.get(self.pc,'FlowState')==3 and self.get(self.pc,'AlphaShop').is_in_viewport())
   menu=self.get(self.pc,'AlphaShop');preview=str(self.get(menu,'NextStageText').get_text())
   self.check('shop previews actual next-stage composition','NEXT STAGE 2' in preview and '6 Basic' in preview and '2 Fast' in preview,preview)
   remaining=self.get(self.director,'BreakRemaining');ammo=self.ammo();self.input('LeftMouseButton');yield .8
@@ -65,8 +67,25 @@ class AlphaFlowCheck:
   self.check('source menu removal restores input and countdown ownership',self.get(self.pc,'FlowState')==1 and not self.get(self.director,'AlphaShopOpen') and not self.pc.is_move_input_ignored())
   yield from self.tap('E');yield from self.tap('E')
   self.check('E can reopen and close without duplicate ownership',self.get(self.pc,'FlowState')==1 and not self.get(self.director,'AlphaShopOpen'))
-  yield from self.tap('Enter');yield .8
-  self.check('Enter starts stage two early without resetting inventory',self.get(self.director,'WaveIndex')==2 and len([w for w in self.get(self.player,'_Weapons').values() if unreal.SystemLibrary.is_valid(w)])==2)
+  origin=self.player.get_actor_location();self.player.set_actor_location(origin+unreal.Vector(1100,0,0),False,True)
+  yield from self.tap('E')
+  self.check('shop opens far from the old terminal',self.get(self.pc,'FlowState')==3,self.get(self.pc,'FlowState'))
+  self.input('F');yield 1.4;self.input('F','release')
+  self.check('holding F in shop cannot start a stage',self.get(self.director,'WaveIndex')==1,self.get(self.director,'WaveIndex'))
+  yield from self.tap('E');self.player.set_actor_location(origin,False,True)
+  yield from self.tap('Enter')
+  self.check('Enter no longer bypasses ready confirmation',self.get(self.director,'WaveIndex')==1)
+  self.input('F');yield .5
+  self.check('hold progress is visible before confirmation',0<self.get(self.pc,'AlphaReadyProgress')<1,dict(progress=self.get(self.pc,'AlphaReadyProgress'),armed=self.get(self.pc,'AlphaReadyArmed'),holding=self.get(self.pc,'AlphaReadyHolding'),flow=self.get(self.pc,'FlowState'),phase=self.get(self.director,'Phase'),allowed=self.get(self.pc,'CanOpenSupply')))
+  self.input('F','release');yield .25
+  self.check('release cancels hold without starting stage',self.get(self.pc,'AlphaReadyProgress')==0 and self.get(self.director,'WaveIndex')==1)
+  self.input('F');yield .4;yield from self.tap('Escape')
+  self.check('pause cancels partial ready progress',self.get(self.pc,'AlphaReadyProgress')==0 and self.get(self.pc,'FlowState')==2)
+  yield from self.tap('Escape');yield .3
+  self.check('held F cannot carry confirmation through pause',self.get(self.director,'WaveIndex')==1 and self.get(self.pc,'AlphaReadyProgress')==0)
+  self.input('F','release');yield .25
+  self.input('F');yield 1.5;self.input('F','release');yield .8
+  self.check('full F hold starts stage two without resetting inventory',self.get(self.director,'WaveIndex')==2 and len([w for w in self.get(self.player,'_Weapons').values() if unreal.SystemLibrary.is_valid(w)])==2)
   old=self.player;controller=self.pc;self.pc.set_deprecated_input_yaw_scale(1.3)
   unreal.GameplayStatics.apply_damage(self.player,999999,None,None,None);yield .4
   self.check('death stops run and presents retry instead of automatic respawn',self.get(self.pc,'FlowState')==4 and not self.get(self.director,'Running'))
