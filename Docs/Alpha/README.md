@@ -2,6 +2,11 @@
 
 **Status: integration in progress; not a release or a submission receipt.**
 
+Tom has requested publication of a pre-adjustment development checkpoint for
+teammate review. See [the checkpoint and agreed next changes](ADJUSTMENT_CHECKPOINT.md).
+This supersedes earlier statements that all branch publication is withheld;
+the gameplay acceptance gate remains open.
+
 The `alpha-version` branch starts from the team's pushed work. Gameplay remains
 editable in Unreal Engine 5.8 Blueprints. The Alpha must preserve the team's
 weapon component system, level, HUD, shop and wallet, and extend their interfaces

@@ -1,5 +1,11 @@
 # Alpha branch integration and change record
 
+**November 20 development publication:** Tom explicitly requested a checkpoint
+push before the next corrections. See [scope, known defects and planned work](ADJUSTMENT_CHECKPOINT.md).
+Earlier statements below about withholding publication describe the previous
+gate; development sharing is now authorized, while release acceptance remains
+unmet. No new teammate merge is part of this checkpoint.
+
 ## Scope and evidence standard
 
 This document records the provenance of the team's work and the maintenance
