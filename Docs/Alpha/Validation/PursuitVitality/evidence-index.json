@@ -1,0 +1,72 @@
+{
+  "baseline": "17b58a7074825502b9cce15d593736d255384ef6",
+  "passed": true,
+  "results": [
+    {
+      "report": "pursuit-stagger-checks.json",
+      "passed": true,
+      "assertions": 63
+    },
+    {
+      "report": "recoil-vitality-checks.json",
+      "passed": true,
+      "assertions": 32
+    },
+    {
+      "report": "stage-checks.json",
+      "passed": true,
+      "assertions": 275
+    },
+    {
+      "report": "automatic-reload-checks.json",
+      "passed": true,
+      "assertions": 27
+    },
+    {
+      "report": "combat-input-feedback-checks.json",
+      "passed": true,
+      "assertions": 50
+    },
+    {
+      "report": "shop-transaction-checks.json",
+      "passed": true,
+      "assertions": 84
+    },
+    {
+      "report": "shop-widget-checks.json",
+      "passed": true,
+      "assertions": 8
+    },
+    {
+      "report": "sniper-lock-checks.json",
+      "passed": true,
+      "assertions": 10
+    },
+    {
+      "report": "damage-chain-checks.json",
+      "passed": true,
+      "assertions": 25
+    },
+    {
+      "report": "alpha-flow-checks.json",
+      "passed": true,
+      "assertions": 35
+    },
+    {
+      "report": "team-navigation-checks.json",
+      "passed": true,
+      "assertions": 45
+    },
+    {
+      "report": "blueprint-compilation.json",
+      "passed": true,
+      "assertions": 105
+    },
+    {
+      "report": "english-asset-check.json",
+      "passed": true,
+      "assertions": 0
+    }
+  ],
+  "note": "The first sequence had 31 recoil/Vitality checks. A focused rerun added explicit paused-time regeneration coverage and passed all 32; its newer report is archived here. No runtime asset changed between those runs."
+}

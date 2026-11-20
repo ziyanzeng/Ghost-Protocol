@@ -24,8 +24,14 @@ single response to Block during `InitializeAlphaRun`. Source class defaults and
 movement collision remain unchanged for historical callers.
 
 Tank shielded movement uses an editable immutable `AlphaBaseShieldSpeed` of 140
-cm/s, multiplied by the same stage speed factor with its 20% maximum. The
-existing unshielded movement and stage health/damage calculation remain intact.
+cm/s. The latest pursuit update applies a 0.90 factor to both Tank speed bases,
+then the stage speed multiplier with its 20% maximum. The resulting shielded
+base is 126 cm/s. Stage health and damage remain unchanged.
+
+Formal Alpha now bypasses cover selection. Basic/Fast/Tank pursue; Sniper
+initially approaches a reachable high point but stops for a valid attack.
+Basic/Fast positive damage adds a renewable 0.25-second hit stagger; Tank and
+Sniper are immune. Read [the current behavior and recoil guide](PURSUIT_RECOIL_VITALITY.md).
 
 ## Weapon Blueprint reading order
 

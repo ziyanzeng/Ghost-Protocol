@@ -1,0 +1,287 @@
+{
+  "original_nodes_retained": true,
+  "original_row_ids_retained": true,
+  "source_widget_graphs_unchanged": true,
+  "catalogue_rows": 52,
+  "display_categories": 10,
+  "price_growth": {
+    "Damage": "1.50",
+    "Health": "1.50",
+    "Speed": "1.50",
+    "FireRate": "1.55",
+    "Reload": "1.50",
+    "Heal": "1.55",
+    "Bounce": "1.60",
+    "Pierce": "1.55",
+    "Vitality": "1.55"
+  },
+  "prices": [
+    {
+      "item": "Damage_L01",
+      "previous": 120,
+      "current": 100
+    },
+    {
+      "item": "Damage_L02",
+      "previous": 200,
+      "current": 150
+    },
+    {
+      "item": "Damage_L03",
+      "previous": 310,
+      "current": 230
+    },
+    {
+      "item": "Damage_L04",
+      "previous": 500,
+      "current": 340
+    },
+    {
+      "item": "Damage_L05",
+      "previous": 790,
+      "current": 510
+    },
+    {
+      "item": "Damage_L06",
+      "previous": 1260,
+      "current": 760
+    },
+    {
+      "item": "Damage_L07",
+      "previous": 2020,
+      "current": 1140
+    },
+    {
+      "item": "Damage_L08",
+      "previous": 3230,
+      "current": 1710
+    },
+    {
+      "item": "Damage_L09",
+      "previous": 5160,
+      "current": 2570
+    },
+    {
+      "item": "Damage_L10",
+      "previous": 8250,
+      "current": 3850
+    },
+    {
+      "item": "Health_L01",
+      "previous": 120,
+      "current": 120
+    },
+    {
+      "item": "Health_L02",
+      "previous": 200,
+      "current": 180
+    },
+    {
+      "item": "Health_L03",
+      "previous": 330,
+      "current": 270
+    },
+    {
+      "item": "Health_L04",
+      "previous": 540,
+      "current": 410
+    },
+    {
+      "item": "Health_L05",
+      "previous": 890,
+      "current": 610
+    },
+    {
+      "item": "Health_L06",
+      "previous": 1470,
+      "current": 920
+    },
+    {
+      "item": "Speed_L01",
+      "previous": 90,
+      "current": 90
+    },
+    {
+      "item": "Speed_L02",
+      "previous": 150,
+      "current": 140
+    },
+    {
+      "item": "Speed_L03",
+      "previous": 250,
+      "current": 210
+    },
+    {
+      "item": "Speed_L04",
+      "previous": 410,
+      "current": 310
+    },
+    {
+      "item": "Speed_L05",
+      "previous": 670,
+      "current": 460
+    },
+    {
+      "item": "Speed_L06",
+      "previous": 1110,
+      "current": 690
+    },
+    {
+      "item": "FireRate_L01",
+      "previous": 90,
+      "current": 110
+    },
+    {
+      "item": "FireRate_L02",
+      "previous": 150,
+      "current": 180
+    },
+    {
+      "item": "FireRate_L03",
+      "previous": 250,
+      "current": 270
+    },
+    {
+      "item": "FireRate_L04",
+      "previous": 410,
+      "current": 410
+    },
+    {
+      "item": "FireRate_L05",
+      "previous": 670,
+      "current": 640
+    },
+    {
+      "item": "FireRate_L06",
+      "previous": 1110,
+      "current": 990
+    },
+    {
+      "item": "FireRate_L07",
+      "previous": 1820,
+      "current": 1530
+    },
+    {
+      "item": "FireRate_L08",
+      "previous": 3000,
+      "current": 2370
+    },
+    {
+      "item": "Reload_L01",
+      "previous": 70,
+      "current": 70
+    },
+    {
+      "item": "Reload_L02",
+      "previous": 120,
+      "current": 110
+    },
+    {
+      "item": "Reload_L03",
+      "previous": 200,
+      "current": 160
+    },
+    {
+      "item": "Reload_L04",
+      "previous": 320,
+      "current": 240
+    },
+    {
+      "item": "Reload_L05",
+      "previous": 520,
+      "current": 360
+    },
+    {
+      "item": "Reload_L06",
+      "previous": 860,
+      "current": 540
+    },
+    {
+      "item": "Heal_L01",
+      "previous": 300,
+      "current": 240
+    },
+    {
+      "item": "Heal_L02",
+      "previous": 500,
+      "current": 380
+    },
+    {
+      "item": "Heal_L03",
+      "previous": 820,
+      "current": 580
+    },
+    {
+      "item": "Heal_L04",
+      "previous": 1350,
+      "current": 900
+    },
+    {
+      "item": "Bounce_L01",
+      "previous": 600,
+      "current": 500
+    },
+    {
+      "item": "Bounce_L02",
+      "previous": 990,
+      "current": 800
+    },
+    {
+      "item": "Bounce_L03",
+      "previous": 1640,
+      "current": 1280
+    },
+    {
+      "item": "Pierce_L01",
+      "previous": 450,
+      "current": 360
+    },
+    {
+      "item": "Pierce_L02",
+      "previous": 750,
+      "current": 560
+    },
+    {
+      "item": "Pierce_L03",
+      "previous": 1230,
+      "current": 870
+    },
+    {
+      "item": "Vitality_L01",
+      "previous": null,
+      "current": 200
+    },
+    {
+      "item": "Vitality_L02",
+      "previous": null,
+      "current": 310
+    },
+    {
+      "item": "Vitality_L03",
+      "previous": null,
+      "current": 490
+    },
+    {
+      "item": "Vitality_L04",
+      "previous": null,
+      "current": 750
+    },
+    {
+      "item": "Vitality_L05",
+      "previous": null,
+      "current": 1160
+    }
+  ],
+  "compilation": {
+    "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    "/Game/GroupC/Core/BP_PlayerState": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    }
+  }
+}

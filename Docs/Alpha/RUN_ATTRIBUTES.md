@@ -7,7 +7,7 @@ his `BP_WeaponMaster` component children. Currency remains Matthew's
 `BP_PlayerState`, using its existing `AddCurrency` function and change event.
 All original player and director graph nodes are retained. The new
 `BP_AlphaGameMode` inherits the existing Shooter game mode and selects the Group C
-PlayerState; its menu/map/controller integration is still pending.
+PlayerState; the formal menu/map/controller integration is implemented.
 
 ## Attribute functions
 
@@ -18,9 +18,8 @@ it does not add the same bonus twice or implicitly heal the player.
 `ApplyAlphaWeaponStats` iterates the existing component inventory. A successful
 `GrantComponentWeapon` invokes it so a newly bought gun inherits current growth.
 
-The eight named level variables are DamageLevel, HealthLevel, SpeedLevel,
-FireRateLevel, ReloadLevel, HealLevel, BounceLevel and PierceLevel. The latter
-two feed the implemented [damage chain](DAMAGE_AND_TARGETING.md). Prices, caps
+The nine named level variables are DamageLevel, HealthLevel, SpeedLevel,
+FireRateLevel, ReloadLevel, HealLevel, BounceLevel, PierceLevel and VitalityLevel. Bounce and Pierce feed the implemented [damage chain](DAMAGE_AND_TARGETING.md). Prices, caps
 and purchase transactions use the [preserved shop flow](SHOP.md). Editing levels
 in a fixture remains separate from purchasing them through the wallet and UI.
 
@@ -30,6 +29,13 @@ first-pass sprint multiplier of 1.5 over that result. Damage/rate/reload use
 duration divided by their speed multipliers. Maximum health is 500 + 100 per
 health level. Health-purchase healing must be applied by the transaction once;
 recalculation itself only clamps to maximum health.
+
+`RecalculateAlphaVitality` derives recoil multiplier and HP/s from VitalityLevel.
+The player Tick calls `UpdateAlphaVitality` after recoil recovery: active living
+runs gain 1 HP/s per level, up to maximum health. Pause freezes game time;
+shopping remains an active break. This is separate from confirmed-kill healing.
+`InitializeAlphaRun` clears Vitality and recoil debt. See
+[the complete upgrade guide](PURSUIT_RECOIL_VITALITY.md).
 
 ## Single settlement path
 
@@ -55,7 +61,7 @@ reserve when its timer completes.
 
 The source player damage/death graph is retained. Alpha selects a zero-clamped
 health value after subtraction so overkill cannot display negative health;
-legacy maps keep the source value. Full death UI/retry coordination remains pending.
+legacy maps keep the source value. The formal death UI and fresh-run retry are implemented.
 
 ## Validation and boundaries
 

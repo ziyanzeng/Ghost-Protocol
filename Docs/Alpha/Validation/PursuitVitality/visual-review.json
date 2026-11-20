@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "observations": [
+    "Formal HUD and retained shop are visible in the Alpha map.",
+    "Vitality level 1/5 shows 200 tokens, 100 to 92 percent recoil and 0 to 1 HP/s.",
+    "After the fixture wallet purchase, balance is 950, feedback is Purchased Vitality_L01 (-200), and the same row advances to level 2/5 at 310 tokens.",
+    "Both effects and purchase controls remain legible within the scrollable source widget."
+  ],
+  "limitation": "Images were inspected from engine Shot SHOWUI captures; programmatic test damage, currency, scrolling and wallet calls do not prove native mouse shopping or normal economy."
+}

@@ -8,6 +8,16 @@ The November 20 [playtest follow-up](PLAYTEST_FOLLOWUP.md) follows the user's
 approximately one-hour review of published `c2757fb`. That report is separate
 from the controlled evidence below and does not assert unspecified stage clears.
 
+## Current pursuit, recoil and Vitality revision
+
+[Current evidence](Validation/PursuitVitality/README.md) supersedes the prior
+cover-policy and price checks. It contains 63 pursuit/stagger checks with 640
+movement samples, 32 actual-view recoil/Vitality checks, 84 wallet checks and
+eight widget checks. Affected stage, automatic-reload, combat/input, lock,
+damage-chain, lifecycle and multi-batch navigation regressions also pass.
+Compilation covers 105 Blueprints with zero errors and six known legacy input
+warnings. Historical results below remain evidence for their named revisions.
+
 | Area | Result | Evidence | Boundary |
 | --- | --- | --- | --- |
 | Automatic empty reload and run-end cancellation | 27 passed | [Automatic reload](Validation/PlaytestFollowup/automatic-reload-checks.json) | Explicit ammo/inventory setup; actual fire/reload timers, no physical-input claim |

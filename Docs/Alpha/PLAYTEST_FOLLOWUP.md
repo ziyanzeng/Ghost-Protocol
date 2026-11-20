@@ -1,5 +1,9 @@
 # November 20 playtest follow-up
 
+Historical checkpoint: the cover policy and price table below are superseded by
+[the pursuit, recoil and Vitality update](PURSUIT_RECOIL_VITALITY.md). Its original
+validation remains evidence of that earlier revision only.
+
 ## Published baseline and scope
 
 Before any changes in this follow-up, `alpha-version` was pushed and its remote

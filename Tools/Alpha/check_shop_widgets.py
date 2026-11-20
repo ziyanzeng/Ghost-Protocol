@@ -19,12 +19,14 @@ class ShopWidgetCheck(AlphaPIEFixture):
    self.phase=1;self.due=unreal.GameplayStatics.get_time_seconds(self.world)+.4
   elif self.phase==1:
    rows=self.rows();ids=[str(r.get_editor_property('ItemId')) for r in rows]
-   self.check('original menu displays rifle plus eight upgrade categories',len(rows)==9,ids)
+   self.check('original menu displays rifle plus nine upgrade categories',len(rows)==10,ids)
+   vitality=next(r for r in rows if str(r.get_editor_property('ItemId')).startswith('Vitality_'))
+   self.check('Vitality row shows both before-after effects and its price','100% -> 92%' in self.text(vitality,'DescText') and '0 -> 1 HP/s' in self.text(vitality,'DescText') and '200' in self.text(vitality,'CostText'),[self.text(vitality,n) for n in ['NameText','DescText','CostText']])
    self.damage=next(r for r in rows if str(r.get_editor_property('ItemId')).startswith('Damage_'))
-   self.check('first level displays before and after values with exact price','Level 1/10' in self.text(self.damage,'NameText') and '100% -> 112%' in self.text(self.damage,'DescText') and '120' in self.text(self.damage,'CostText'),[self.text(self.damage,n) for n in ['NameText','DescText','CostText']])
+   self.check('first level displays before and after values with exact price','Level 1/10' in self.text(self.damage,'NameText') and '100% -> 112%' in self.text(self.damage,'DescText') and '100' in self.text(self.damage,'CostText'),[self.text(self.damage,n) for n in ['NameText','DescText','CostText']])
    self.buy('Damage_L01')
-   self.check('purchase notification advances the same widget to the next level',str(self.damage.get_editor_property('ItemId'))=='Damage_L02' and 'Level 2/10' in self.text(self.damage,'NameText') and '200' in self.text(self.damage,'CostText') and self.rows()==rows,[self.text(self.damage,n) for n in ['NameText','DescText','CostText']])
-   self.check('source balance and feedback update from wallet delegates','9880' in self.text(self.menu,'BalanceText') and bool(self.text(self.menu,'FeedbackText')),[self.text(self.menu,'BalanceText'),self.text(self.menu,'FeedbackText')])
+   self.check('purchase notification advances the same widget to the next level',str(self.damage.get_editor_property('ItemId'))=='Damage_L02' and 'Level 2/10' in self.text(self.damage,'NameText') and '150' in self.text(self.damage,'CostText') and self.rows()==rows,[self.text(self.damage,n) for n in ['NameText','DescText','CostText']])
+   self.check('source balance and feedback update from wallet delegates','9900' in self.text(self.menu,'BalanceText') and bool(self.text(self.menu,'FeedbackText')),[self.text(self.menu,'BalanceText'),self.text(self.menu,'FeedbackText')])
    self.pierce=next(r for r in rows if str(r.get_editor_property('ItemId')).startswith('Pierce_'))
    for level in range(1,4):self.buy(f'Pierce_L{level:02}')
    self.check('maximum level keeps the category visible and disables buying',str(self.pierce.get_editor_property('ItemId'))=='Pierce_L03' and self.text(self.pierce,'BuyText')=='MAX LEVEL' and not self.pierce.get_editor_property('BuyButton').get_is_enabled(),[self.text(self.pierce,n) for n in ['NameText','BuyText','CostText']])
@@ -34,10 +36,10 @@ class ShopWidgetCheck(AlphaPIEFixture):
    self.phase=3;self.due=unreal.GameplayStatics.get_time_seconds(self.world)+.4
   elif self.phase==3:
    rows=self.rows();ids=[str(r.get_editor_property('ItemId')) for r in rows]
-   self.check('reopening rebuilds nine categories at current levels',len(rows)==9 and 'Damage_L02' in ids and 'Pierce_L03' in ids,ids)
+   self.check('reopening rebuilds ten categories at current levels',len(rows)==10 and 'Damage_L02' in ids and 'Pierce_L03' in ids,ids)
    before=self.wallet.get_editor_property('Balance');self.buy('Damage_L02')
    damage=next(r for r in rows if str(r.get_editor_property('ItemId')).startswith('Damage_'))
-   self.check('reopened shop buys once and refreshes the current row',before-self.wallet.get_editor_property('Balance')==200 and str(damage.get_editor_property('ItemId'))=='Damage_L03')
+   self.check('reopened shop buys once and refreshes the current row',before-self.wallet.get_editor_property('Balance')==150 and str(damage.get_editor_property('ItemId'))=='Damage_L03')
    self.menu.remove_from_parent()
    self.finish('Fixture currency; original shop UMG construction, row refresh and wallet delegates. Purchases call the wallet directly. Mouse click, coordinator close and final visual layout acceptance remain pending.')
 shop_widget_check=ShopWidgetCheck()

@@ -1,0 +1,84 @@
+{
+  "original_nodes_retained": true,
+  "source": "/Users/tomzeng/Course-Materials/CS415/Fab-Samples/FabAssetLab/Tools/GroupB/revise_recoil.py",
+  "source_sha256": "beaa9341dc6dc43626f7b89af5d66ecf5870729777f0814ee9adc6e444d937a0",
+  "retained_source_sha256": "beaa9341dc6dc43626f7b89af5d66ecf5870729777f0814ee9adc6e444d937a0",
+  "rifle_profiles": {
+    "Pitch": [
+      0.65,
+      0.85,
+      1.0
+    ],
+    "Yaw": [
+      0.1,
+      0.16,
+      0.2
+    ],
+    "Delay": [
+      0.12,
+      0.2,
+      0.35
+    ],
+    "Recovery": [
+      8,
+      6,
+      3
+    ],
+    "Spread": [
+      0.1,
+      0.15,
+      0.2
+    ]
+  },
+  "pistol_profiles": {
+    "Pitch": [
+      1.2,
+      1.2,
+      1.2
+    ],
+    "Yaw": [
+      0.15,
+      0.15,
+      0.15
+    ],
+    "Delay": [
+      0.18,
+      0.18,
+      0.18
+    ],
+    "Recovery": [
+      6,
+      6,
+      6
+    ],
+    "Spread": [
+      0.2,
+      0.2,
+      0.2
+    ]
+  },
+  "compilation": {
+    "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    "/Game/_Project/Props/Weapons/BP_WeaponMaster": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase ."
+      ]
+    },
+    "/Game/_Project/Props/Weapons/BP_SKM_Pistol": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    },
+    "/Game/_Project/Props/Weapons/BP_KA47_X": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": []
+    }
+  }
+}

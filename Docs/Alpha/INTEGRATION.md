@@ -216,6 +216,23 @@ The reload-import section previously reused INT-005, already assigned to shop
 integration. INT-007 is its corrected unique identifier; source commits and
 feature attribution are unchanged.
 
+## INT-010: pursuit, tested recoil and Vitality
+
+Baseline: `17b58a7074825502b9cce15d593736d255384ef6`, the published INT-009
+follow-up. Tom requested pursuit instead of cover, Basic/Fast hit stagger,
+slower Tanks, Sniper ascent with opportunistic fire, the tested camera recoil,
+and a combined recoil-control/passive-regeneration upgrade with revised prices.
+See [source hash, Blueprint joins, tuning and evidence](PURSUIT_RECOIL_VITALITY.md).
+This adapts the retained Group B recoil algorithm from the approved FabAssetLab
+experiment onto Michael's components. It extends Matthew's existing catalogue
+and transactions to 52 rows/ten displayed categories. No new upstream branch
+merge, replacement gameplay module, map edit or weapon-model import is involved.
+Original node preservation is asserted by the authoring reports. The initial
+Tank/Sniper initialization omission found by the fixture is documented and fixed.
+Tom supplied the design and prior play feedback; the automation implemented and
+checked this maintenance. Do not attribute generated integration changes to the
+original teammate commits or count controlled fixtures as human playtesting.
+
 ## Excluded work and attribution boundaries
 
 The original local `Ghost-Protocol` checkout and its unpushed experiments are

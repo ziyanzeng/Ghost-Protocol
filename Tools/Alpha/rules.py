@@ -7,15 +7,21 @@ EARLY_COUNTS = (5, 8, 11, 18, 24, 32, 40)
 BASE_HP = (100, 70, 300, 80)
 KILL_REWARDS = (30, 35, 60, 45)
 UPGRADES = (
-    ('Damage', 'DAMAGE', 120, 10, .12),
+    ('Damage', 'DAMAGE', 100, 10, .12),
     ('Health', 'MAX HEALTH', 120, 6, .20),
     ('Speed', 'MOVE SPEED', 90, 6, .05),
-    ('FireRate', 'FIRE RATE', 90, 8, .10),
+    ('FireRate', 'FIRE RATE', 110, 8, .10),
     ('Reload', 'RELOAD SPEED', 70, 6, .15),
-    ('Heal', 'HEAL ON KILL', 300, 4, .005),
-    ('Bounce', 'RICOCHET', 600, 3, 0),
-    ('Pierce', 'SHIELD PIERCE', 450, 3, 0),
+    ('Heal', 'HEAL ON KILL', 240, 4, .005),
+    ('Bounce', 'RICOCHET', 500, 3, 0),
+    ('Pierce', 'SHIELD PIERCE', 360, 3, 0),
+    ('Vitality', 'VITALITY', 200, 5, .08),
 )
+PRICE_GROWTH = {
+    'Damage': '1.50', 'Health': '1.50', 'Speed': '1.50',
+    'FireRate': '1.55', 'Reload': '1.50', 'Heal': '1.55',
+    'Bounce': '1.60', 'Pierce': '1.55', 'Vitality': '1.55',
+}
 
 def health_basis_points(stage):
     if stage < 1:
@@ -27,7 +33,7 @@ def health(kind, stage):
     return (BASE_HP[kind]*health_basis_points(stage)+5000)//10000
 
 def price(base, owned, upgrade=None):
-    growth = Decimal('1.60') if upgrade == 'Damage' else Decimal('1.65')
+    growth = Decimal(PRICE_GROWTH.get(upgrade, '1.65'))
     return int((Decimal(base)*growth**owned/10).to_integral_value(rounding=ROUND_CEILING))*10
 
 def batches(stage):

@@ -126,3 +126,12 @@ R still starts a partial reload. Loaded-magazine fire interruption and the
 empty-magazine interruption guard are unchanged. `CancelAlphaReloadAfterRun`
 clears the timer and trigger after death/run end, preventing a late transfer.
 See [follow-up evidence](PLAYTEST_FOLLOWUP.md).
+
+## Tested camera recoil and Vitality
+
+[The recoil port](PURSUIT_RECOIL_VITALITY.md) adapts the approved experiment's
+actual-view kick, accumulation, recovery and manual debt compensation to these
+same components. Each accepted shot caches pre-kick aim/spread and then applies
+recoil through the retained player. Editable per-mode arrays remain on each
+weapon child. The run-level Vitality multiplier reduces both pitch/yaw kicks;
+model, hand/reload presentation and the 0.1 mouse scale remain unchanged.

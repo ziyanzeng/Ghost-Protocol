@@ -8,6 +8,10 @@ reported approximately one hour of play and requested automatic empty reload,
 more reliable enemy movement and a modest damage-price reduction. See
 [the playtest follow-up](PLAYTEST_FOLLOWUP.md) for changes and evidence.
 
+The latest [pursuit, recoil and Vitality update](PURSUIT_RECOIL_VITALITY.md) removes
+cover selection, adds melee hit stagger, ports tested camera recoil, and introduces
+a combined recoil-control/passive-healing upgrade with revised shop prices.
+
 The `alpha-version` branch starts from the team's pushed work. Gameplay remains
 editable in Unreal Engine 5.8 Blueprints. The Alpha must preserve the team's
 weapon component system, level, HUD, shop and wallet, and extend their interfaces

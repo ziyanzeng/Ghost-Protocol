@@ -14,7 +14,7 @@ WALLET='/Game/GroupC/Core/BP_PlayerState';PLAYER='/Game/Variant_Shooter/Blueprin
 DIRECTOR='/Game/GroupB/Waves/BP_WaveDirector';MASTER='/Game/_Project/Props/Weapons/BP_WeaponMaster'
 TABLE='/Game/GroupC/Data/DT_ShopItems';ALPHA_TABLE='/Game/GroupC/Data/DT_AlphaShopItems'
 ENUM='/Game/GroupC/Data/E_PurchaseResult';PS='/Script/Engine.PlayerState';SET='/Script/Engine.BlueprintSetLibrary'
-LEVELS=['DamageLevel','HealthLevel','SpeedLevel','FireRateLevel','ReloadLevel','HealLevel','BounceLevel','PierceLevel']
+LEVELS=['DamageLevel','HealthLevel','SpeedLevel','FireRateLevel','ReloadLevel','HealLevel','BounceLevel','PierceLevel','VitalityLevel']
 def var(bp,name,typ='int',value=0,subtype='',container=''):
  run('var',bp,name=name,type=typ,default=str(value),subtype=subtype,container=container,category='Alpha | Shop')
 def both(g,a,b):return g.op('BooleanAND',a,b)
@@ -36,6 +36,7 @@ def description(index,level):
  if index==4:return f'Reload speed: {100+15*before}% -> {100+15*level}% of base.'
  if index==5:return f'Healing per confirmed kill: {before*.5:g}% -> {level*.5:g}% of maximum health.'
  if index==6:return f'Extra ricochet targets: {before} -> {level}. Each hop retains {[50,55,60][before]}% damage; 6 m range and clear sight required.'
+ if index==8:return f'Recoil: {100-8*before}% -> {100-8*level}% of base. Regeneration: {before} -> {level} HP/s.'
  return f'Shield penetration: {[0,25,40][before]}% -> {[25,40,55][before]}% of the same hit damage.'
 
 def main():

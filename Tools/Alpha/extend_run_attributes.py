@@ -13,7 +13,7 @@ P='/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter';W='/Game/_Project/Props
 D='/Game/GroupB/Waves/BP_WaveDirector';WALLET='/Game/GroupC/Core/BP_PlayerState'
 GM='/Game/Variant_Shooter/Blueprints/BP_ShooterGameMode';ALPHA_GM='/Game/Variant_Shooter/Blueprints/Alpha/BP_AlphaGameMode'
 MOVE='/Script/Engine.CharacterMovementComponent';CTRL='/Script/Engine.Controller';MAP='/Script/Engine.BlueprintMapLibrary'
-LEVELS=['DamageLevel','HealthLevel','SpeedLevel','FireRateLevel','ReloadLevel','HealLevel','BounceLevel','PierceLevel']
+LEVELS=['DamageLevel','HealthLevel','SpeedLevel','FireRateLevel','ReloadLevel','HealLevel','BounceLevel','PierceLevel','VitalityLevel']
 def var(bp,name,typ='float',value=0,subtype='',container=''):
  run('var',bp,name=name,type=typ,default=str(value),subtype=subtype,container=container,category='Alpha | Run Attributes')
 def both(g,a,b):return g.op('BooleanAND',a,b)

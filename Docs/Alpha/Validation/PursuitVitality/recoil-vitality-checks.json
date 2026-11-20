@@ -1,0 +1,185 @@
+{
+  "passed": true,
+  "fixture": "Explicit fixture funds/ammo, airborne player and controlled view/input; real component shots, camera recovery, wallet purchases and game-time HP regeneration. Not normal gameplay or subjective recoil feel.",
+  "results": [
+    {
+      "check": "Vitality starts at zero with neutral recoil multiplier",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol accepted shot moves actual view by tested single-shot pitch",
+      "passed": true,
+      "actual": [
+        1.2000000476837158,
+        1.2
+      ]
+    },
+    {
+      "check": "BP_SKM_Pistol first trace uses pre-kick aim",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x66320605d50) {x: 1.000000, y: 0.000000, z: 0.000000}>"
+    },
+    {
+      "check": "BP_SKM_Pistol spread remains within source angular cone",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol cooldown rejection cannot add recoil",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol released shot returns to original aim without overshoot",
+      "passed": true,
+      "actual": 7.003546897976776e-08
+    },
+    {
+      "check": "BP_SKM_Pistol dry trigger cannot kick view",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol recoil is independent of mouse scale",
+      "passed": true,
+      "actual": [
+        1.2000000476837158,
+        1.2000000476837158
+      ]
+    },
+    {
+      "check": "BP_KA47_X accepted shot moves actual view by tested single-shot pitch",
+      "passed": true,
+      "actual": [
+        0.6500000357627869,
+        0.65
+      ]
+    },
+    {
+      "check": "BP_KA47_X first trace uses pre-kick aim",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x66320601550) {x: 1.000000, y: 0.000000, z: 0.000000}>"
+    },
+    {
+      "check": "BP_KA47_X spread remains within source angular cone",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X cooldown rejection cannot add recoil",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X released shot returns to original aim without overshoot",
+      "passed": true,
+      "actual": 3.576278118089249e-08
+    },
+    {
+      "check": "BP_KA47_X dry trigger cannot kick view",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X recoil is independent of mouse scale",
+      "passed": true,
+      "actual": [
+        0.6500000357627869,
+        0.6500000357627869
+      ]
+    },
+    {
+      "check": "automatic fire accumulates source streak recoil",
+      "passed": true,
+      "actual": {
+        "streak": 4,
+        "pitch": 4.450000286102295,
+        "aim": "<Struct 'Vector' (0x66320601550) {x: 0.998416, y: 0.000465, z: 0.056257}>"
+      }
+    },
+    {
+      "check": "manual counter-steering removes debt without recovery overshoot",
+      "passed": true,
+      "actual": 0.0
+    },
+    {
+      "check": "Vitality buys through original wallet for 200 and does not instantly heal",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Vitality level one derives both effects once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "repeated recalculation cannot stack Vitality",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "level five caps recoil at sixty percent and regeneration at five",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "capped and unknown Vitality rows cannot debit again",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol inherits the same Vitality recoil reduction",
+      "passed": true,
+      "actual": 0.7200000286102295
+    },
+    {
+      "check": "BP_KA47_X inherits the same Vitality recoil reduction",
+      "passed": true,
+      "actual": 0.39000001549720764
+    },
+    {
+      "check": "regeneration equals rate times actual game time",
+      "passed": true,
+      "actual": {
+        "gain": 6.061309814453125,
+        "elapsed": 1.2122462913393974
+      }
+    },
+    {
+      "check": "paused game time cannot regenerate health",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "stopped run cannot regenerate",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "active shopping break still regenerates over time",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "regeneration clamps at maximum HP",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "kill healing coexists with Vitality at the unchanged amount",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "passive regeneration cannot revive death",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "retry initialization clears Vitality and recoil debt",
+      "passed": true,
+      "actual": null
+    }
+  ]
+}

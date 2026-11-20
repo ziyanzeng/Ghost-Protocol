@@ -1,0 +1,637 @@
+{
+  "passed": true,
+  "fixture": "Explicit fixture currency; real TryBuyItem spend/delivery/refund/ownership flow; no UI or normal-economy acceptance claimed",
+  "results": [
+    {
+      "check": "zero balance refuses rifle without ownership",
+      "passed": true,
+      "actual": "<E_PurchaseResult.INSUFFICIENT_FUNDS: 1>"
+    },
+    {
+      "check": "149 tokens cannot buy the 150-token rifle",
+      "passed": true,
+      "actual": "<E_PurchaseResult.INSUFFICIENT_FUNDS: 1>"
+    },
+    {
+      "check": "delivery failure refunds all 150 tokens and records no ownership",
+      "passed": true,
+      "actual": "<E_PurchaseResult.COULD_NOT_GIVE_ITEM: 3>"
+    },
+    {
+      "check": "unknown item cannot debit currency",
+      "passed": true,
+      "actual": "<E_PurchaseResult.COULD_NOT_GIVE_ITEM: 3>"
+    },
+    {
+      "check": "skipping an upgrade level is refused",
+      "passed": true,
+      "actual": "<E_PurchaseResult.COULD_NOT_GIVE_ITEM: 3>"
+    },
+    {
+      "check": "combat purchase is refused",
+      "passed": true,
+      "actual": "<E_PurchaseResult.COULD_NOT_GIVE_ITEM: 3>"
+    },
+    {
+      "check": "first damage upgrade debits exact catalogue price",
+      "passed": true,
+      "actual": "<E_PurchaseResult.SUCCESS: 0>"
+    },
+    {
+      "check": "existing pistol receives damage growth",
+      "passed": true,
+      "actual": 1.12
+    },
+    {
+      "check": "successful purchase delivers Michael component rifle and records ownership",
+      "passed": true,
+      "actual": "<E_PurchaseResult.SUCCESS: 0>"
+    },
+    {
+      "check": "newly purchased rifle inherits growth and starts with 40 plus 400",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "duplicate rifle cannot charge or replace its component",
+      "passed": true,
+      "actual": "<E_PurchaseResult.ALREADY_OWNED: 2>"
+    },
+    {
+      "check": "health purchase raises maximum and current by exactly one hundred",
+      "passed": true,
+      "actual": "<E_PurchaseResult.SUCCESS: 0>"
+    },
+    {
+      "check": "Damage_L02 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 2,
+        "cost": 150
+      }
+    },
+    {
+      "check": "Damage_L03 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 3,
+        "cost": 230
+      }
+    },
+    {
+      "check": "Damage_L04 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 4,
+        "cost": 340
+      }
+    },
+    {
+      "check": "Damage_L05 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 5,
+        "cost": 510
+      }
+    },
+    {
+      "check": "Damage_L06 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 6,
+        "cost": 760
+      }
+    },
+    {
+      "check": "Damage_L07 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 7,
+        "cost": 1140
+      }
+    },
+    {
+      "check": "Damage_L08 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 8,
+        "cost": 1710
+      }
+    },
+    {
+      "check": "Damage_L09 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 9,
+        "cost": 2570
+      }
+    },
+    {
+      "check": "Damage_L10 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 10,
+        "cost": 3850
+      }
+    },
+    {
+      "check": "Damage cap and repeat ownership prevent another charge",
+      "passed": true,
+      "actual": "<E_PurchaseResult.ALREADY_OWNED: 2>"
+    },
+    {
+      "check": "Damage direct delivery also enforces the cap",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Health_L02 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 2,
+        "cost": 180
+      }
+    },
+    {
+      "check": "Health_L03 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 3,
+        "cost": 270
+      }
+    },
+    {
+      "check": "Health_L04 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 4,
+        "cost": 410
+      }
+    },
+    {
+      "check": "Health_L05 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 5,
+        "cost": 610
+      }
+    },
+    {
+      "check": "Health_L06 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 6,
+        "cost": 920
+      }
+    },
+    {
+      "check": "Health cap and repeat ownership prevent another charge",
+      "passed": true,
+      "actual": "<E_PurchaseResult.ALREADY_OWNED: 2>"
+    },
+    {
+      "check": "Health direct delivery also enforces the cap",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Speed_L01 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 1,
+        "cost": 90
+      }
+    },
+    {
+      "check": "Speed_L02 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 2,
+        "cost": 140
+      }
+    },
+    {
+      "check": "Speed_L03 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 3,
+        "cost": 210
+      }
+    },
+    {
+      "check": "Speed_L04 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 4,
+        "cost": 310
+      }
+    },
+    {
+      "check": "Speed_L05 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 5,
+        "cost": 460
+      }
+    },
+    {
+      "check": "Speed_L06 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 6,
+        "cost": 690
+      }
+    },
+    {
+      "check": "Speed cap and repeat ownership prevent another charge",
+      "passed": true,
+      "actual": "<E_PurchaseResult.ALREADY_OWNED: 2>"
+    },
+    {
+      "check": "Speed direct delivery also enforces the cap",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "FireRate_L01 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 1,
+        "cost": 110
+      }
+    },
+    {
+      "check": "FireRate_L02 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 2,
+        "cost": 180
+      }
+    },
+    {
+      "check": "FireRate_L03 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 3,
+        "cost": 270
+      }
+    },
+    {
+      "check": "FireRate_L04 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 4,
+        "cost": 410
+      }
+    },
+    {
+      "check": "FireRate_L05 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 5,
+        "cost": 640
+      }
+    },
+    {
+      "check": "FireRate_L06 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 6,
+        "cost": 990
+      }
+    },
+    {
+      "check": "FireRate_L07 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 7,
+        "cost": 1530
+      }
+    },
+    {
+      "check": "FireRate_L08 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 8,
+        "cost": 2370
+      }
+    },
+    {
+      "check": "FireRate cap and repeat ownership prevent another charge",
+      "passed": true,
+      "actual": "<E_PurchaseResult.ALREADY_OWNED: 2>"
+    },
+    {
+      "check": "FireRate direct delivery also enforces the cap",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Reload_L01 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 1,
+        "cost": 70
+      }
+    },
+    {
+      "check": "Reload_L02 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 2,
+        "cost": 110
+      }
+    },
+    {
+      "check": "Reload_L03 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 3,
+        "cost": 160
+      }
+    },
+    {
+      "check": "Reload_L04 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 4,
+        "cost": 240
+      }
+    },
+    {
+      "check": "Reload_L05 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 5,
+        "cost": 360
+      }
+    },
+    {
+      "check": "Reload_L06 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 6,
+        "cost": 540
+      }
+    },
+    {
+      "check": "Reload cap and repeat ownership prevent another charge",
+      "passed": true,
+      "actual": "<E_PurchaseResult.ALREADY_OWNED: 2>"
+    },
+    {
+      "check": "Reload direct delivery also enforces the cap",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Heal_L01 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 1,
+        "cost": 240
+      }
+    },
+    {
+      "check": "Heal_L02 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 2,
+        "cost": 380
+      }
+    },
+    {
+      "check": "Heal_L03 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 3,
+        "cost": 580
+      }
+    },
+    {
+      "check": "Heal_L04 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 4,
+        "cost": 900
+      }
+    },
+    {
+      "check": "Heal cap and repeat ownership prevent another charge",
+      "passed": true,
+      "actual": "<E_PurchaseResult.ALREADY_OWNED: 2>"
+    },
+    {
+      "check": "Heal direct delivery also enforces the cap",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Bounce_L01 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 1,
+        "cost": 500
+      }
+    },
+    {
+      "check": "Bounce_L02 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 2,
+        "cost": 800
+      }
+    },
+    {
+      "check": "Bounce_L03 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 3,
+        "cost": 1280
+      }
+    },
+    {
+      "check": "Bounce cap and repeat ownership prevent another charge",
+      "passed": true,
+      "actual": "<E_PurchaseResult.ALREADY_OWNED: 2>"
+    },
+    {
+      "check": "Bounce direct delivery also enforces the cap",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Pierce_L01 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 1,
+        "cost": 360
+      }
+    },
+    {
+      "check": "Pierce_L02 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 2,
+        "cost": 560
+      }
+    },
+    {
+      "check": "Pierce_L03 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 3,
+        "cost": 870
+      }
+    },
+    {
+      "check": "Pierce cap and repeat ownership prevent another charge",
+      "passed": true,
+      "actual": "<E_PurchaseResult.ALREADY_OWNED: 2>"
+    },
+    {
+      "check": "Pierce direct delivery also enforces the cap",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Vitality_L01 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 1,
+        "cost": 200
+      }
+    },
+    {
+      "check": "Vitality_L02 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 2,
+        "cost": 310
+      }
+    },
+    {
+      "check": "Vitality_L03 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 3,
+        "cost": 490
+      }
+    },
+    {
+      "check": "Vitality_L04 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 4,
+        "cost": 750
+      }
+    },
+    {
+      "check": "Vitality_L05 applies once at the approved escalating price",
+      "passed": true,
+      "actual": {
+        "result": "<E_PurchaseResult.SUCCESS: 0>",
+        "level": 5,
+        "cost": 1160
+      }
+    },
+    {
+      "check": "Vitality cap and repeat ownership prevent another charge",
+      "passed": true,
+      "actual": "<E_PurchaseResult.ALREADY_OWNED: 2>"
+    },
+    {
+      "check": "Vitality direct delivery also enforces the cap",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "all nine upgrade categories coexist",
+      "passed": true,
+      "actual": [
+        10,
+        6,
+        6,
+        8,
+        6,
+        4,
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "check": "recalculation cannot compound purchased growth or refill health",
+      "passed": true,
+      "actual": [
+        950.0,
+        2.2,
+        1.8,
+        1.9
+      ]
+    },
+    {
+      "check": "stopped run cannot purchase",
+      "passed": true,
+      "actual": "<E_PurchaseResult.COULD_NOT_GIVE_ITEM: 3>"
+    },
+    {
+      "check": "dead player cannot purchase or revive",
+      "passed": true,
+      "actual": "<E_PurchaseResult.COULD_NOT_GIVE_ITEM: 3>"
+    },
+    {
+      "check": "reset clears wallet ownership and all growth",
+      "passed": true,
+      "actual": null
+    }
+  ]
+}

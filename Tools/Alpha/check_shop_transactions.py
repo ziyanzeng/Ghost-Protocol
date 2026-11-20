@@ -60,9 +60,9 @@ class ShopTransactionCheck:
    self.d.set_editor_property('Phase',1);result=self.buy('Rifle')
    self.check('combat purchase is refused',self.balance()==150 and not self.owned(),result)
    self.d.set_editor_property('Phase',2)
-   result=self.buy('Damage_L01');self.check('first damage upgrade debits exact catalogue price',self.balance()==30 and self.level(0)==1 and self.owned()=={'Damage_L01'},result)
+   result=self.buy('Damage_L01');self.check('first damage upgrade debits exact catalogue price',self.balance()==150-price(UPGRADES[0][2],0,'Damage') and self.level(0)==1 and self.owned()=={'Damage_L01'},result)
    self.check('existing pistol receives damage growth',abs(self.pistol.get_editor_property('Damage Multiplier')-1.12)<.001,self.pistol.get_editor_property('Damage Multiplier'))
-   self.wallet.call_method('AddCurrency',(120,));result=self.buy('Rifle');self.rifle=self.p.get_editor_property('Active Weapon Component')
+   self.wallet.call_method('AddCurrency',(price(UPGRADES[0][2],0,'Damage'),));result=self.buy('Rifle');self.rifle=self.p.get_editor_property('Active Weapon Component')
    self.check('successful purchase delivers Michael component rifle and records ownership',self.balance()==0 and 'Rifle' in self.owned() and self.rifle.get_class()==rifle_class,result)
    self.check('newly purchased rifle inherits growth and starts with 40 plus 400',abs(self.rifle.get_editor_property('Damage Multiplier')-1.12)<.001 and self.rifle.get_editor_property('Magazine Ammo')==40 and self.rifle.get_editor_property('Reserve Ammo')==400)
    result=self.buy('Rifle');self.check('duplicate rifle cannot charge or replace its component',self.balance()==0 and self.p.get_editor_property('Active Weapon Component')==self.rifle,result)
@@ -79,7 +79,7 @@ class ShopTransactionCheck:
     self.check(f'{name} cap and repeat ownership prevent another charge',self.level(index)==cap and self.balance()==before,result)
     applied=self.p.call_method('ApplyAlphaUpgrade',(index,cap+1))
     self.check(f'{name} direct delivery also enforces the cap',not applied and self.level(index)==cap)
-   self.check('all eight upgrade categories coexist',list(map(self.level,range(8)))==[u[3] for u in UPGRADES],list(map(self.level,range(8))))
+   self.check('all nine upgrade categories coexist',list(map(self.level,range(len(UPGRADES))))==[u[3] for u in UPGRADES],list(map(self.level,range(len(UPGRADES)))))
    before=[self.p.get_editor_property('Current HP'),self.rifle.get_editor_property('Damage Multiplier'),self.rifle.get_editor_property('Fire Rate Multiplier'),self.rifle.get_editor_property('Reload Speed Multiplier')]
    self.p.call_method('RecalculateAlphaAttributes');self.p.call_method('RecalculateAlphaAttributes')
    after=[self.p.get_editor_property('Current HP'),self.rifle.get_editor_property('Damage Multiplier'),self.rifle.get_editor_property('Fire Rate Multiplier'),self.rifle.get_editor_property('Reload Speed Multiplier')]
@@ -89,7 +89,7 @@ class ShopTransactionCheck:
    self.d.set_editor_property('Running',True);unreal.GameplayStatics.apply_damage(self.p,999999,self.pc,self.p,None)
    result=self.buy('Rifle');self.check('dead player cannot purchase or revive',self.balance()==balance and self.p.get_editor_property('Current HP')==0,result)
    self.wallet.call_method('ResetWallet');self.p.call_method('InitializeAlphaRun')
-   self.check('reset clears wallet ownership and all growth',self.balance()==0 and not self.owned() and list(map(self.level,range(8)))==[0]*8)
+   self.check('reset clears wallet ownership and all growth',self.balance()==0 and not self.owned() and list(map(self.level,range(len(UPGRADES))))==[0]*len(UPGRADES))
    OUT.write_text(json.dumps(dict(passed=True,fixture='Explicit fixture currency; real TryBuyItem spend/delivery/refund/ownership flow; no UI or normal-economy acceptance claimed',results=self.results),indent=2));self.cleanup()
   except Exception:
    OUT.write_text(json.dumps(dict(passed=False,results=self.results,error=traceback.format_exc()),indent=2));self.cleanup()
