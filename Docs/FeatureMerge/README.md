@@ -1,5 +1,11 @@
 # Team feature merge test branch
 
+December 6 update: Matthew's [PR #5](https://github.com/ziyanzeng/Ghost-Protocol/pull/5)
+adds a 250-token, one-time **DOUBLE JUMP** purchase for the current run. It is
+locked at the start and reset on retry/new-run initialization. This supersedes
+the November 20 baseline-ability description below. See [the PR5 review](PR5_REVIEW.md)
+and [remaining design conditions](FINAL_DESIGN_GAPS_2026-12-06.zh-CN.md).
+
 This is an isolated integration test of MichaelCyrwus's `Weapons_System`
 commit `33fd007` (the source branch is now named `feature/weapon_system`; November 20, 2026) on the playable Alpha commit
 `c2fc79f0e59570a235e51059f5c6b84527c7b0a1`.
@@ -22,7 +28,7 @@ Python startup errors; project/editor plugin settings are unchanged.
 | --- | --- |
 | WASD / mouse | Move / look; existing 0.1 mouse multiplier |
 | Shift / Alt | Sprint / dash; two dash charges, two-second refill |
-| Space | Ground jump, then one airborne double jump; holding is not a second press |
+| Space | Ground jump; after buying DOUBLE JUMP, one airborne second jump; holding is not a second press |
 | LMB / R | Fire / timed reload; existing automatic empty reload |
 | 1 / 2 / Q | Select owned pistol / owned rifle / swap |
 | B | Existing single / burst / automatic modes |

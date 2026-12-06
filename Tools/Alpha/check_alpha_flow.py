@@ -1,7 +1,8 @@
 """Exercise formal lifecycle using input keys and explicit fixture damage.
 
-No currency is injected. Stage one is cleared with marked test damage to reach
-its shop, so this is flow/input acceptance, not normal combat acceptance.
+Stage one is cleared with marked test damage to reach its shop. An explicit
+250-token grant tests PR5's unlock independently of the earned rifle purchase.
+This is flow/input acceptance, not normal combat acceptance.
 """
 import json,time,traceback
 from pathlib import Path
@@ -12,7 +13,7 @@ class AlphaFlowCheck:
   self.started=time.monotonic();self.due=self.started+1;self.actions=None;self.results=[]
   self.levels=unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
   assert self.levels.load_level('/Game/FirstPerson/Lvl_AlphaPrototype')
-  self.levels.editor_request_begin_play();self.handle=unreal.register_slate_post_tick_callback(self.tick)
+  unreal.GroupBEditorLibrary.run('{"action":"play"}');self.handle=unreal.register_slate_post_tick_callback(self.tick)
  def check(self,label,ok,actual=None):
   self.results.append(dict(check=label,passed=bool(ok),actual=actual))
   if not ok:raise AssertionError(f'{label}: {actual}')
@@ -28,6 +29,7 @@ class AlphaFlowCheck:
   self.check('formal map selects source-derived Alpha controller',self.pc.get_class().get_name()=='BP_AlphaPlayerController_C',self.pc.get_class().get_path_name())
   self.check('title is ready without starting enemies',self.get(self.pc,'AlphaReady') and self.get(self.pc,'FlowState')==0 and not self.get(self.director,'Running'))
   self.check('title retains source gameplay HUD',self.get(self.pc,'AlphaHUD').get_class().get_name()=='WBP_GameplayHUD_C')
+  self.check('formal fresh pawn starts with purchased double jump locked',not self.get(self.player,'DoubleJumpUnlocked'))
   self.check('initial player health and wallet are 500 and zero',[self.get(self.player,'Current HP'),self.get(self.wallet,'Balance')]==[500,0])
   self.check('title blocks pawn firing and movement',self.pc.is_move_input_ignored() and self.pc.is_look_input_ignored())
   self.screenshot('alpha-title.png');yield .5
@@ -58,6 +60,9 @@ class AlphaFlowCheck:
   remaining=self.get(self.director,'BreakRemaining');ammo=self.ammo();self.input('LeftMouseButton');yield .8
   self.check('shopping freezes stage countdown and pawn firing',self.get(self.director,'BreakRemaining')==remaining and self.ammo()==ammo,[self.get(self.director,'BreakRemaining'),self.ammo()]);self.input('LeftMouseButton','release')
   self.screenshot('alpha-shop-flow.png');yield .3
+  self.wallet.call_method('AddCurrency',(250,))
+  result=self.wallet.call_method('TryBuyItem',(unreal.Name('DoubleJump'),));yield .1
+  self.check('formal shop unlock consumes only fixture funds leaving stage-one rifle earnings',self.get(self.player,'DoubleJumpUnlocked') and self.get(self.wallet,'Balance')==150,str(result))
   result=self.wallet.call_method('TryBuyItem',(unreal.Name('Rifle'),));yield .3
   self.check('stage-one earnings purchase source rifle',self.get(self.wallet,'Balance')==0 and len([w for w in self.get(self.player,'_Weapons').values() if unreal.SystemLibrary.is_valid(w)])==2,[str(result),self.get(self.wallet,'Balance')])
   self.check('shop purchase retains pistol reserve',self.ammo()==ammo,self.ammo())
@@ -86,6 +91,7 @@ class AlphaFlowCheck:
   self.input('F','release');yield .25
   self.input('F');yield 1.5;self.input('F','release');yield .8
   self.check('full F hold starts stage two without resetting inventory',self.get(self.director,'WaveIndex')==2 and len([w for w in self.get(self.player,'_Weapons').values() if unreal.SystemLibrary.is_valid(w)])==2)
+  self.check('next stage preserves purchased double jump',self.get(self.player,'DoubleJumpUnlocked'))
   old=self.player;controller=self.pc;self.pc.set_deprecated_input_yaw_scale(1.3)
   unreal.GameplayStatics.apply_damage(self.player,999999,None,None,None);yield .4
   self.check('death stops run and presents retry instead of automatic respawn',self.get(self.pc,'FlowState')==4 and not self.get(self.director,'Running'))
@@ -96,7 +102,8 @@ class AlphaFlowCheck:
   self.check('retry keeps controller and input sensitivity',self.pc==controller and abs(self.pc.get_deprecated_input_yaw_scale()-1.3)<1e-6,self.pc.get_deprecated_input_yaw_scale())
   self.check('retry creates a fresh source pawn with initial ammunition and 500 maximum health',self.player!=old and len([w for w in self.get(self.player,'_Weapons').values() if unreal.SystemLibrary.is_valid(w)])==1 and self.ammo()==[18,180] and self.get(self.player,'Max HP')==500 and 0<self.get(self.player,'Current HP')<=500,[self.ammo(),self.get(self.player,'Current HP')])
   self.check('retry clears old ledger currency growth and enemies',self.get(self.wallet,'Balance')==0 and self.get(self.player,'DamageLevel')==0 and self.get(self.director,'DeathNotifications')==0 and len(self.get(self.director,'ActiveEnemies'))==5 and self.get(self.director,'WaveIndex')==1)
-  OUT.write_text(json.dumps(dict(passed=True,fixture='Actual formal map and input lifecycle; marked damage clears stage one and kills player; source wallet purchase called directly; not normal combat or mouse UI acceptance',results=self.results),indent=2));self.cleanup()
+  self.check('death and Enter retry revoke purchased double jump',not self.get(self.player,'DoubleJumpUnlocked') and 'DoubleJump' not in [str(x) for x in self.get(self.wallet,'OwnedItemsIds')])
+  OUT.write_text(json.dumps(dict(passed=True,fixture='Actual formal map and input lifecycle; marked damage clears stage one and kills player; 250 fixture tokens purchase double jump; earned stage-one currency buys rifle; not normal combat or mouse UI acceptance',results=self.results),indent=2));self.cleanup()
  def cleanup(self):
   if unreal.EditorLevelLibrary.get_game_world():unreal.GameplayStatics.set_game_paused(unreal.EditorLevelLibrary.get_game_world(),False)
   self.levels.editor_request_end_play();unreal.unregister_slate_post_tick_callback(self.handle)

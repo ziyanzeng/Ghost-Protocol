@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "release_head": "c2fc79f0e59570a235e51059f5c6b84527c7b0a1",
+  "release_status": "",
+  "protected_assets": [
+    {
+      "path": "Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset",
+      "expected_lfs_sha256": "079572ed73e9d3d9f757f4650daa605f1265da1bf04279b45ba590a25da8db10",
+      "actual_sha256": "079572ed73e9d3d9f757f4650daa605f1265da1bf04279b45ba590a25da8db10",
+      "passed": true
+    },
+    {
+      "path": "Content/GroupC/Core/BP_PlayerState.uasset",
+      "expected_lfs_sha256": "47aedaa19908082ae7978544805807815a4184712e79362b116112f201e9089b",
+      "actual_sha256": "47aedaa19908082ae7978544805807815a4184712e79362b116112f201e9089b",
+      "passed": true
+    },
+    {
+      "path": "Content/GroupC/Data/DT_AlphaShopItems.uasset",
+      "expected_lfs_sha256": "8881b79e47e468654019144bfc57c66e429c8f39c8738c7e7cdd369146fd0e4c",
+      "actual_sha256": "8881b79e47e468654019144bfc57c66e429c8f39c8738c7e7cdd369146fd0e4c",
+      "passed": true
+    },
+    {
+      "path": "Content/GroupC/UI/WBP_ShopItemRow.uasset",
+      "expected_lfs_sha256": "fa9b319affdcf573f17d8ef3efccdd9505df88d2bfe911e13fe81c54bdf48f67",
+      "actual_sha256": "fa9b319affdcf573f17d8ef3efccdd9505df88d2bfe911e13fe81c54bdf48f67",
+      "passed": true
+    },
+    {
+      "path": "Content/GroupC/UI/WBP_ShopMenu.uasset",
+      "expected_lfs_sha256": "8b61b49b0c5f82646ead379a84833a1352a7984fb9d6565088df28bcec594edb",
+      "actual_sha256": "8b61b49b0c5f82646ead379a84833a1352a7984fb9d6565088df28bcec594edb",
+      "passed": true
+    },
+    {
+      "path": "Content/Variant_Shooter/Blueprints/BP_ShooterCharacter.uasset",
+      "expected_lfs_sha256": "2d59ba81af78100f0be81a85a677e19af2bef61ada969e500ab1c343ccd1e3fc",
+      "actual_sha256": "2d59ba81af78100f0be81a85a677e19af2bef61ada969e500ab1c343ccd1e3fc",
+      "passed": true
+    }
+  ],
+  "map_changes_in_test": ""
+}

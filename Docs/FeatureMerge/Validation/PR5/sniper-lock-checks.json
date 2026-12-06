@@ -1,0 +1,124 @@
+{
+  "passed": true,
+  "fixture": "Ten real sniper actors with frozen movement and controlled tracking deadlines; original range, aim and tracking-to-lock graphs execute. Normal combat readability and evasion still need playtesting.",
+  "results": [
+    {
+      "check": "ten simultaneous tracking snipers produce only four locks",
+      "passed": true,
+      "actual": {
+        "states": [
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "has_sight": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ranges": [
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0
+        ],
+        "player_location": "<Struct 'Vector' (0x43e5bbc10) {x: 0.000000, y: 0.000000, z: 5000.000000}>",
+        "capsule_visibility": "<CollisionResponseType.ECR_BLOCK: 2>",
+        "targets": [
+          "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0' (0xb1185101800) Class 'BP_ShooterCharacter_C'>",
+          "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0' (0xb1185101800) Class 'BP_ShooterCharacter_C'>",
+          "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0' (0xb1185101800) Class 'BP_ShooterCharacter_C'>",
+          "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0' (0xb1185101800) Class 'BP_ShooterCharacter_C'>",
+          "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0' (0xb1185101800) Class 'BP_ShooterCharacter_C'>",
+          "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0' (0xb1185101800) Class 'BP_ShooterCharacter_C'>",
+          "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0' (0xb1185101800) Class 'BP_ShooterCharacter_C'>",
+          "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0' (0xb1185101800) Class 'BP_ShooterCharacter_C'>",
+          "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0' (0xb1185101800) Class 'BP_ShooterCharacter_C'>",
+          "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_ShooterCharacter_C_0' (0xb1185101800) Class 'BP_ShooterCharacter_C'>"
+        ]
+      }
+    },
+    {
+      "check": "waiting snipers retain tracking with a short retry",
+      "passed": true,
+      "actual": [
+        "WAITING FOR SHOT WINDOW",
+        "WAITING FOR SHOT WINDOW",
+        "WAITING FOR SHOT WINDOW",
+        "WAITING FOR SHOT WINDOW",
+        "WAITING FOR SHOT WINDOW",
+        "WAITING FOR SHOT WINDOW"
+      ]
+    },
+    {
+      "check": "admitted snipers retain the original warning duration",
+      "passed": true,
+      "actual": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "check": "locked shot direction stays fixed while player moves",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0xb11007fce48) {x: -0.998724, y: -0.016202, z: -0.047837}>"
+    },
+    {
+      "check": "recovery releases one slot for a waiting sniper",
+      "passed": true,
+      "actual": [
+        "BP_AlphaEnemySniper_C_1",
+        "BP_AlphaEnemySniper_C_2",
+        "BP_AlphaEnemySniper_C_3",
+        "BP_AlphaEnemySniper_C_4"
+      ]
+    },
+    {
+      "check": "death releases a lock without a stale reservation",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "stopping an enemy releases its lock",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "other enemy roles do not use the sniper quota",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "historical robot snipers retain their original transition",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "stopping the run leaves no active lock slots",
+      "passed": true,
+      "actual": 0
+    }
+  ]
+}

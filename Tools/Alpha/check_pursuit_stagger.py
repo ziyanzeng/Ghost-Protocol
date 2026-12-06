@@ -14,7 +14,7 @@ class PursuitStaggerCheck:
   self.started=time.monotonic();self.due=1;self.actions=None;self.results=[];self.samples=[]
   OUT.unlink(missing_ok=True);self.levels=u.get_editor_subsystem(u.LevelEditorSubsystem)
   assert self.levels.load_level('/Game/FirstPerson/Lvl_AlphaPrototype')
-  self.levels.editor_request_begin_play();self.handle=u.register_slate_post_tick_callback(self.tick)
+  u.GroupBEditorLibrary.run('{"action":"play"}');self.handle=u.register_slate_post_tick_callback(self.tick)
  def check(self,label,ok,actual=None):
   self.results.append(dict(check=label,passed=bool(ok),actual=actual))
   if not ok:raise AssertionError(f'{label}: {actual}')

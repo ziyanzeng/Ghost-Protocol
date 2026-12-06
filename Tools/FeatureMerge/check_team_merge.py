@@ -20,6 +20,10 @@ class TeamMergeCheck(AlphaPIEFixture):
  def ammo(self,w):return [get(w,'Magazine Ammo'),get(w,'Reserve Ammo')]
  def cases(self):
   yield .7
+  self.check('double jump is locked until purchased',not get(self.player,'DoubleJumpUnlocked'))
+  self.wallet.call_method('AddCurrency',(250,))
+  self.wallet.call_method('TryBuyItem',(u.Name('DoubleJump'),))
+  self.check('movement fixture purchases double jump through wallet',get(self.player,'DoubleJumpUnlocked') and get(self.wallet,'Balance')==0)
   self.check('alpha mouse sensitivity remains 0.1',all(abs(get(self.player,'MouseSensitivity'+axis)-.1)<1e-6 for axis in ['X','Y']))
   self.check('starts grounded for jump fixture',self.player.character_movement.is_moving_on_ground(),str(self.player.get_actor_location()))
   self.button('SpaceBar');yield .12;self.button('SpaceBar','release')
@@ -78,16 +82,26 @@ class TeamMergeCheck(AlphaPIEFixture):
   shots=get(rifle,'Shots Fired')
   self.check('release input clears held trigger',not get(rifle,'Trigger Held'))
   yield .25;self.check('releasing LMB stops full automatic fire',get(rifle,'Shots Fired')==shots,[shots,get(rifle,'Shots Fired')])
+  # Capture the retained magazine after the release has reached the engine.
+  # A final scheduled shot may occur in the earlier release frame.
+  mag=get(rifle,'Magazine Ammo')
   self.button('One');yield .1;self.button('One','release')
-  self.check('1 selects retained pistol and preserves both magazines',get(self.player,'Active Weapon Component')==pistol and self.ammo(pistol)==[8,0] and get(rifle,'Magazine Ammo')==mag)
+  self.check('1 selects retained pistol and preserves both magazines',get(self.player,'Active Weapon Component')==pistol and self.ammo(pistol)==[8,0] and get(rifle,'Magazine Ammo')==mag,dict(selected=get(self.player,'Active Weapon Component').get_name(),pistol=self.ammo(pistol),rifle=get(rifle,'Magazine Ammo'),expected_rifle=mag))
   self.check('source visibility helper hides only holstered gun',pistol.is_visible() and not rifle.is_visible())
   self.button('Two');yield .1;self.button('Two','release')
   self.check('2 selects retained rifle',get(self.player,'Active Weapon Component')==rifle and rifle.is_visible() and not pistol.is_visible())
   self.button('Q');yield .1;self.button('Q','release')
   self.check('Q swap remains compatible with new enum slots',get(self.player,'Active Weapon Component')==pistol)
   self.button('Two');yield .1;self.button('Two','release')
-  # Enum API maps the teammate two-state design to Alpha's three-state cadence.
-  # Python enum conversion comes from the reflected function parameter name.
-  rifle.call_method('SetTeamFireMode',(u.get_type_from_enum(u.load_object(None,'/Game/_Project/Props/Weapons/Enum_FireMode.Enum_FireMode')).SEMI_AUTO,));self.check('Semi enum selects single fire',get(rifle,'Fire Mode')==0)
-  rifle.call_method('SetTeamFireMode',(u.get_type_from_enum(u.load_object(None,'/Game/_Project/Props/Weapons/Enum_FireMode.Enum_FireMode')).FULL_AUTO,));self.check('Full enum selects full automatic',get(rifle,'Fire Mode')==2)
+  # Fresh editors lazily generate the Python enum wrapper when this function's
+  # signature is first reflected. Rejecting None warms reflection without
+  # executing the Blueprint or changing a weapon value.
+  enum=u.load_object(None,'/Game/_Project/Props/Weapons/Enum_FireMode.Enum_FireMode')
+  mode_type=u.get_type_from_enum(enum)
+  if not hasattr(mode_type,'SEMI_AUTO'):
+   try:rifle.call_method('SetTeamFireMode',(None,))
+   except TypeError:pass
+   mode_type=u.get_type_from_enum(enum)
+  rifle.call_method('SetTeamFireMode',(mode_type.SEMI_AUTO,));self.check('Semi enum selects single fire',get(rifle,'Fire Mode')==0)
+  rifle.call_method('SetTeamFireMode',(mode_type.FULL_AUTO,));self.check('Full enum selects full automatic',get(rifle,'Fire Mode')==2)
 team_merge_check=TeamMergeCheck()

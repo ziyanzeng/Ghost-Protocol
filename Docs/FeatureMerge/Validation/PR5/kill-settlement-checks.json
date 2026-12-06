@@ -1,0 +1,252 @@
+{
+  "passed": true,
+  "fixture": "Explicit equipment/upgrade setup; actual source enemy death and wallet/ammo/heal settlement; not normal economy playthrough",
+  "results": [
+    {
+      "check": "initial health and wallet",
+      "passed": true,
+      "actual": [
+        500.0,
+        0
+      ]
+    },
+    {
+      "check": "one real Basic kill supplies pistol reserve and currency",
+      "passed": true,
+      "actual": [
+        [
+          18,
+          190
+        ],
+        30
+      ]
+    },
+    {
+      "check": "duplicate notification and corpse damage give no second reward",
+      "passed": true,
+      "actual": [
+        [
+          18,
+          190
+        ],
+        30
+      ]
+    },
+    {
+      "check": "recalculation does not compound or heal",
+      "passed": true,
+      "actual": [
+        700.0,
+        500.0,
+        1.3599999999999999
+      ]
+    },
+    {
+      "check": "new rifle has initial ammo without past kill credit",
+      "passed": true,
+      "actual": [
+        40,
+        400
+      ]
+    },
+    {
+      "check": "new rifle inherits current run attributes",
+      "passed": true,
+      "actual": [
+        1.3599999999999999,
+        1.2,
+        1.3
+      ]
+    },
+    {
+      "check": "both carried weapons receive ten reserve each",
+      "passed": true,
+      "actual": [
+        [
+          18,
+          200
+        ],
+        [
+          40,
+          410
+        ]
+      ]
+    },
+    {
+      "check": "Fast reward and heal cap",
+      "passed": true,
+      "actual": [
+        65,
+        700.0
+      ]
+    },
+    {
+      "check": "normal damage leaves player alive at six hundred",
+      "passed": true,
+      "actual": 600.0
+    },
+    {
+      "check": "reload starts before enemy death",
+      "passed": true,
+      "actual": {
+        "Reloading": true,
+        "Magazine Ammo": 39,
+        "Magazine Capacity": 40,
+        "Reserve Ammo": 410,
+        "Base Reload Seconds": 2.0,
+        "Reload Speed Multiplier": 1.3
+      }
+    },
+    {
+      "check": "Sniper death authenticated",
+      "passed": true,
+      "actual": {
+        "dead": true,
+        "health": 0.0,
+        "stopped": false,
+        "active": false,
+        "notifications": 3
+      }
+    },
+    {
+      "check": "kill during reload enters reserve only",
+      "passed": true,
+      "actual": [
+        [
+          39,
+          420
+        ],
+        true
+      ]
+    },
+    {
+      "check": "heal amount follows current max health",
+      "passed": true,
+      "actual": 614.0
+    },
+    {
+      "check": "reload uses reserve added during reload",
+      "passed": true,
+      "actual": [
+        40,
+        419
+      ]
+    },
+    {
+      "check": "actor cleanup grants no reward",
+      "passed": true,
+      "actual": [
+        110,
+        [
+          18,
+          210
+        ],
+        [
+          40,
+          419
+        ],
+        614.0
+      ]
+    },
+    {
+      "check": "stopped run grants no reward",
+      "passed": true,
+      "actual": [
+        110,
+        [
+          18,
+          210
+        ],
+        [
+          40,
+          419
+        ],
+        614.0
+      ]
+    },
+    {
+      "check": "dead player receives neither ammo nor currency nor revival",
+      "passed": true,
+      "actual": [
+        110,
+        [
+          18,
+          210
+        ],
+        [
+          40,
+          419
+        ],
+        0.0
+      ]
+    },
+    {
+      "check": "attribute reset restores immutable walking base",
+      "passed": true,
+      "actual": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "check": "attribute reset removes gun growth without refilling ammo",
+      "passed": true,
+      "actual": [
+        1.0,
+        [
+          40,
+          419
+        ]
+      ]
+    },
+    {
+      "check": "reset clears the reward ledger",
+      "passed": true,
+      "actual": [
+        0,
+        []
+      ]
+    },
+    {
+      "check": "new run records its new identity",
+      "passed": true,
+      "actual": [
+        124,
+        124
+      ]
+    },
+    {
+      "check": "old run identity cannot grant rewards",
+      "passed": true,
+      "actual": [
+        110,
+        [
+          40,
+          419
+        ]
+      ]
+    },
+    {
+      "check": "new run may reward enemy one again",
+      "passed": true,
+      "actual": [
+        140,
+        [
+          40,
+          429
+        ]
+      ]
+    },
+    {
+      "check": "unattributed death does not reward player",
+      "passed": true,
+      "actual": [
+        140,
+        [
+          40,
+          429
+        ]
+      ]
+    }
+  ]
+}

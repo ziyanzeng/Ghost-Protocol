@@ -19,7 +19,7 @@ class StageCheck:
   self.kind=unreal.load_class(None,'/Game/GroupB/Waves/BP_AlphaWaveDirector.BP_AlphaWaveDirector_C')
   self.fixture=self.actors.spawn_actor_from_class(self.kind,unreal.Vector())
   self.fixture.set_actor_label('TemporaryAlphaStageFixture')
-  self.levels.editor_request_begin_play();self.handle=unreal.register_slate_post_tick_callback(self.tick)
+  unreal.GroupBEditorLibrary.run('{"action":"play"}');self.handle=unreal.register_slate_post_tick_callback(self.tick)
  def check(self,name,ok,actual):
   self.results.append(dict(check=name,passed=bool(ok),actual=actual))
   if not ok:raise AssertionError(f'{name}: {actual}')

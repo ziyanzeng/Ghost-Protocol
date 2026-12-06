@@ -1,4 +1,8 @@
-"""Editor-only fixture lifecycle; never saved into the formal map."""
+"""Editor-only fixture lifecycle; never saved into the formal map.
+
+Uses the existing GroupBEditor floating PIE request. Embedded viewport teardown
+can assert GameViewport.IsUnique in this UE build during sequential tests.
+"""
 import json,time,traceback
 from pathlib import Path
 import unreal
@@ -13,7 +17,7 @@ class AlphaPIEFixture:
   self.settings.set_editor_property('default_game_mode',unreal.load_class(None,'/Game/Variant_Shooter/Blueprints/Alpha/Tests/BP_AlphaMechanicsTestGameMode.BP_AlphaMechanicsTestGameMode_C'))
   self.director_class=unreal.load_class(None,'/Game/GroupB/Waves/BP_AlphaWaveDirector.BP_AlphaWaveDirector_C')
   self.fixture=self.actors.spawn_actor_from_class(self.director_class,unreal.Vector());self.fixture.set_actor_label(label)
-  self.levels.editor_request_begin_play();self.handle=unreal.register_slate_post_tick_callback(self.tick)
+  unreal.GroupBEditorLibrary.run('{"action":"play"}');self.handle=unreal.register_slate_post_tick_callback(self.tick)
  def check(self,label,ok,actual=None):
   self.results.append(dict(check=label,passed=bool(ok),actual=actual))
   if not ok:raise AssertionError(f'{label}: {actual}')

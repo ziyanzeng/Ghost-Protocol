@@ -18,7 +18,7 @@ class KillSettlementCheck:
   self.settings.set_editor_property('default_game_mode',unreal.load_class(None,'/Game/Variant_Shooter/Blueprints/Alpha/Tests/BP_AlphaMechanicsTestGameMode.BP_AlphaMechanicsTestGameMode_C'))
   self.kind=unreal.load_class(None,'/Game/GroupB/Waves/BP_AlphaWaveDirector.BP_AlphaWaveDirector_C')
   self.fixture=self.actors.spawn_actor_from_class(self.kind,unreal.Vector());self.fixture.set_actor_label('TemporaryKillSettlementFixture')
-  self.levels.editor_request_begin_play();self.handle=unreal.register_slate_post_tick_callback(self.tick)
+  unreal.GroupBEditorLibrary.run('{"action":"play"}');self.handle=unreal.register_slate_post_tick_callback(self.tick)
  def check(self,label,ok,actual):
   self.results.append(dict(check=label,passed=bool(ok),actual=actual))
   if not ok:raise AssertionError(f'{label}: {actual}')

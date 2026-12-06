@@ -19,7 +19,7 @@ class ShopWidgetCheck(AlphaPIEFixture):
    self.phase=1;self.due=unreal.GameplayStatics.get_time_seconds(self.world)+.4
   elif self.phase==1:
    rows=self.rows();ids=[str(r.get_editor_property('ItemId')) for r in rows]
-   self.check('original menu displays rifle plus nine upgrade categories',len(rows)==10,ids)
+   self.check('menu displays rifle plus nine upgrade categories and purchased double jump',len(rows)==11 and ids.count('DoubleJump')==1,ids)
    vitality=next(r for r in rows if str(r.get_editor_property('ItemId')).startswith('Vitality_'))
    self.check('Vitality row shows both before-after effects and its price','100% -> 92%' in self.text(vitality,'DescText') and '0 -> 1 HP/s' in self.text(vitality,'DescText') and '200' in self.text(vitality,'CostText'),[self.text(vitality,n) for n in ['NameText','DescText','CostText']])
    self.damage=next(r for r in rows if str(r.get_editor_property('ItemId')).startswith('Damage_'))
@@ -36,7 +36,7 @@ class ShopWidgetCheck(AlphaPIEFixture):
    self.phase=3;self.due=unreal.GameplayStatics.get_time_seconds(self.world)+.4
   elif self.phase==3:
    rows=self.rows();ids=[str(r.get_editor_property('ItemId')) for r in rows]
-   self.check('reopening rebuilds ten categories at current levels',len(rows)==10 and 'Damage_L02' in ids and 'Pierce_L03' in ids,ids)
+   self.check('reopening rebuilds eleven categories at current levels',len(rows)==11 and 'DoubleJump' in ids and 'Damage_L02' in ids and 'Pierce_L03' in ids,ids)
    before=self.wallet.get_editor_property('Balance');self.buy('Damage_L02')
    damage=next(r for r in rows if str(r.get_editor_property('ItemId')).startswith('Damage_'))
    self.check('reopened shop buys once and refreshes the current row',before-self.wallet.get_editor_property('Balance')==150 and str(damage.get_editor_property('ItemId'))=='Damage_L03')

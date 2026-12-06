@@ -1,0 +1,133 @@
+{
+  "passed": true,
+  "fixture": "Fixture currency and stage state; real Space input and shop Buy callback. Tests transactions, airborne impulse and in-place run reset. Not normal-economy playthrough or subjective feel.",
+  "results": [
+    {
+      "check": "new run starts with double jump locked",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "jump fixture starts grounded",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "ground jump remains available before purchase",
+      "passed": true,
+      "actual": 176.47106170654297
+    },
+    {
+      "check": "unbought second press cannot give an airborne impulse",
+      "passed": true,
+      "actual": [
+        176.47106170654297,
+        111.79918870329857
+      ]
+    },
+    {
+      "check": "zero funds refuse purchase without unlock",
+      "passed": true,
+      "actual": "<E_PurchaseResult.INSUFFICIENT_FUNDS: 1>"
+    },
+    {
+      "check": "249 tokens refuse the 250-token unlock",
+      "passed": true,
+      "actual": "<E_PurchaseResult.INSUFFICIENT_FUNDS: 1>"
+    },
+    {
+      "check": "shop includes exactly one double jump row and ten existing categories",
+      "passed": true,
+      "actual": [
+        "Rifle",
+        "Damage_L01",
+        "Health_L01",
+        "Speed_L01",
+        "FireRate_L01",
+        "Reload_L01",
+        "Heal_L01",
+        "Bounce_L01",
+        "Pierce_L01",
+        "Vitality_L01",
+        "DoubleJump"
+      ]
+    },
+    {
+      "check": "shop disables unaffordable double jump",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "250 tokens enable the actual buy button",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "combat cannot buy unlock",
+      "passed": true,
+      "actual": "<E_PurchaseResult.COULD_NOT_GIVE_ITEM: 3>"
+    },
+    {
+      "check": "stopped run cannot buy unlock",
+      "passed": true,
+      "actual": "<E_PurchaseResult.COULD_NOT_GIVE_ITEM: 3>"
+    },
+    {
+      "check": "actual shop callback spends 250 once and unlocks player",
+      "passed": true,
+      "actual": 0
+    },
+    {
+      "check": "owned unlock disables repeat purchase in the row",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "repeat purchase with sufficient funds cannot debit again",
+      "passed": true,
+      "actual": "<E_PurchaseResult.ALREADY_OWNED: 2>"
+    },
+    {
+      "check": "purchased second press adds a real upward impulse",
+      "passed": true,
+      "actual": 537.1497041732073
+    },
+    {
+      "check": "purchase does not allow a third airborne jump",
+      "passed": true,
+      "actual": [
+        407.45560333132744,
+        336.46599665284157
+      ]
+    },
+    {
+      "check": "holding Space does not spend the second jump",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "landing permits another purchased double jump",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "combat transition retains purchased ability",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "reopened shop retains owned disabled row",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "new run reset clears unlock and wallet ownership together",
+      "passed": true,
+      "actual": {
+        "unlocked": false,
+        "owned": [],
+        "balance": 0
+      }
+    }
+  ]
+}

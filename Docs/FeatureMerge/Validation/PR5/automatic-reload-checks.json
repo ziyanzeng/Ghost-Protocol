@@ -1,0 +1,165 @@
+{
+  "passed": true,
+  "fixture": "Controlled component calls and explicit ammo/inventory setup. Actual game-time reload, firing, presentation and transfer paths; not normal economy or physical mouse acceptance.",
+  "results": [
+    {
+      "check": "BP_SKM_Pistol last accepted shot starts reload without R",
+      "passed": true,
+      "actual": [
+        0,
+        80
+      ]
+    },
+    {
+      "check": "BP_SKM_Pistol empty trigger presses neither interrupt nor restart timer",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol automatic reload transfers once",
+      "passed": true,
+      "actual": [
+        18,
+        62
+      ]
+    },
+    {
+      "check": "BP_SKM_Pistol loaded manual reload still cancels on fire",
+      "passed": true,
+      "actual": [
+        3,
+        62
+      ]
+    },
+    {
+      "check": "BP_SKM_Pistol cancelled manual reload cannot transfer later",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol no reserve produces no reload loop",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol new reserve restarts empty equipped weapon automatically",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol limited reserve transfers only available ten",
+      "passed": true,
+      "actual": [
+        10,
+        0
+      ]
+    },
+    {
+      "check": "BP_SKM_Pistol held automatic trigger survives auto reload",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol held automatic fire resumes after reload",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "check": "BP_SKM_Pistol holstered empty weapon does not auto reload",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol equipping empty weapon starts normal reload",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X last accepted shot starts reload without R",
+      "passed": true,
+      "actual": [
+        0,
+        80
+      ]
+    },
+    {
+      "check": "BP_KA47_X empty trigger presses neither interrupt nor restart timer",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X automatic reload transfers once",
+      "passed": true,
+      "actual": [
+        40,
+        40
+      ]
+    },
+    {
+      "check": "BP_KA47_X loaded manual reload still cancels on fire",
+      "passed": true,
+      "actual": [
+        3,
+        40
+      ]
+    },
+    {
+      "check": "BP_KA47_X cancelled manual reload cannot transfer later",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X no reserve produces no reload loop",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X new reserve restarts empty equipped weapon automatically",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X limited reserve transfers only available ten",
+      "passed": true,
+      "actual": [
+        10,
+        0
+      ]
+    },
+    {
+      "check": "BP_KA47_X held automatic trigger survives auto reload",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X held automatic fire resumes after reload",
+      "passed": true,
+      "actual": 5
+    },
+    {
+      "check": "BP_KA47_X holstered empty weapon does not auto reload",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X equipping empty weapon starts normal reload",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "open shop blocks automatic reload",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "closing shop permits automatic reload",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "death clears automatic reload and held trigger",
+      "passed": true,
+      "actual": null
+    }
+  ]
+}

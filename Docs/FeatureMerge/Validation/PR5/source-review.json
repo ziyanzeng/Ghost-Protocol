@@ -1,0 +1,25 @@
+{
+  "source_commit": "4824572bd7bc0ea902f1ceb3006af36e95965564",
+  "catalogue_rows": 53,
+  "double_jump": [
+    {
+      "Name": "DoubleJump",
+      "DisplayName": "NSLOCTEXT(\"DT_AlphaShopItems [C004788A812DA2FE791E53F6B87862EC]\", \"DoubleJump_DisplayName\", \"DOUBLE JUMP\")",
+      "Description": "NSLOCTEXT(\"DT_AlphaShopItems [C004788A812DA2FE791E53F6B87862EC]\", \"DoubleJump_Description\", \"Jump again in mid-air (Space while falling). One-time unlock for this run.\")",
+      "Cost": 250,
+      "Enabled": true,
+      "WeaponClass": "None"
+    }
+  ],
+  "repair": {
+    "passed": true,
+    "retained_all_source_nodes": true,
+    "compilation": {
+      "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter": {
+        "compile_errors": 0,
+        "compile_warnings": 0,
+        "messages": []
+      }
+    }
+  }
+}

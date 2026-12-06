@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "review_date": "2026-12-06 America/Chicago",
+  "teammate_commit": "4824572bd7bc0ea902f1ceb3006af36e95965564",
+  "suites": 17,
+  "runtime_assertions": 762,
+  "blueprints_compiled": 105,
+  "compile_errors": 0,
+  "compile_warnings": 6,
+  "warning_assets": [
+    {
+      "asset": "/Game/AnimStarterPack/Ue4ASP_Character",
+      "warnings": 6
+    }
+  ],
+  "double_jump_assertions": 21,
+  "formal_flow_assertions": 39,
+  "carried_forward": "Same saved assets, preceding completed PIE session",
+  "limitations": [
+    "Controlled PIE fixtures with currency/damage/position setup; not normal-economy stage clear",
+    "No human balance or audio acceptance",
+    "No new map development; all maps unmodified",
+    "Embedded-viewport teardown had an engine assertion; final regressions use floating PIE and completed normally"
+  ]
+}

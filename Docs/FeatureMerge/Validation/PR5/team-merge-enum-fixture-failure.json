@@ -1,0 +1,199 @@
+{
+  "passed": false,
+  "results": [
+    {
+      "check": "double jump is locked until purchased",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "movement fixture purchases double jump through wallet",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "alpha mouse sensitivity remains 0.1",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "starts grounded for jump fixture",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0xa6d7cdcd0) {x: -90.000000, y: -10.000000, z: 308.149998}>"
+    },
+    {
+      "check": "Space starts ground jump",
+      "passed": true,
+      "actual": 285.9944723546505
+    },
+    {
+      "check": "second Space consumes teammate double jump",
+      "passed": true,
+      "actual": [
+        true,
+        534.9638115614653
+      ]
+    },
+    {
+      "check": "third airborne press cannot add another impulse",
+      "passed": true,
+      "actual": [
+        397.77532555162907,
+        319.2772453278303
+      ]
+    },
+    {
+      "check": "lands after double jump",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0xa6d7cd7d0) {x: -90.000000, y: -10.000000, z: 308.149994}>"
+    },
+    {
+      "check": "holding Space does not consume second jump",
+      "passed": true,
+      "actual": false
+    },
+    {
+      "check": "double jump resets for the next grounded cycle",
+      "passed": true,
+      "actual": 527.7381898462772
+    },
+    {
+      "check": "Alt consumes one dash charge",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "check": "second Alt consumes second dash charge",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "check": "third dash is bounded",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "check": "dash charges recover",
+      "passed": true,
+      "actual": 0
+    },
+    {
+      "check": "source pistol enum and alpha initial ammo agree",
+      "passed": true,
+      "actual": [
+        "<Enum_WeaponClass.PISTOL: 1>",
+        [
+          18,
+          180
+        ]
+      ]
+    },
+    {
+      "check": "2 cannot grant an unowned rifle",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "held pistol remains semi automatic",
+      "passed": true,
+      "actual": [
+        17,
+        180
+      ]
+    },
+    {
+      "check": "CurrPistolAmmo mirrors the component",
+      "passed": true,
+      "actual": 17
+    },
+    {
+      "check": "ammo query cannot double debit",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "source current weapon helper resolves equipped component",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "source reload adapter starts a timer without instant refill",
+      "passed": true,
+      "actual": [
+        3,
+        5
+      ]
+    },
+    {
+      "check": "source reload respects finite reserve",
+      "passed": true,
+      "actual": [
+        [
+          8,
+          0
+        ],
+        8
+      ]
+    },
+    {
+      "check": "source rifle enum maps to a distinct inventory slot",
+      "passed": true,
+      "actual": "<Enum_WeaponClass.ASSAULT_RIFLE: 2>"
+    },
+    {
+      "check": "rifle starts full automatic",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "check": "held rifle produces multiple real shots",
+      "passed": true,
+      "actual": [
+        4,
+        36
+      ]
+    },
+    {
+      "check": "CurrArAmmo matches actual rifle ammo",
+      "passed": true,
+      "actual": [
+        36,
+        36
+      ]
+    },
+    {
+      "check": "release input clears held trigger",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "releasing LMB stops full automatic fire",
+      "passed": true,
+      "actual": [
+        4,
+        4
+      ]
+    },
+    {
+      "check": "1 selects retained pistol and preserves both magazines",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "source visibility helper hides only holstered gun",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "2 selects retained rifle",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Q swap remains compatible with new enum slots",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/Alpha/pie_fixture.py\", line 42, in tick\n    self.step()\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/FeatureMerge/check_team_merge.py\", line 16, in step\n    try:self.due=u.GameplayStatics.get_time_seconds(self.world)+next(self.actions)\n                                                                ^^^^^^^^^^^^^^^^^^\n  File \"/Users/tomzeng/Course-Materials/CS415/Ghost-Protocol-Feature-Merge/Tools/FeatureMerge/check_team_merge.py\", line 95, in cases\n    rifle.call_method('SetTeamFireMode',(u.get_type_from_enum(u.load_object(None,'/Game/_Project/Props/Weapons/Enum_FireMode.Enum_FireMode')).SEMI_AUTO,));self.check('Semi enum selects single fire',get(rifle,'Fire Mode')==0)\n                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: type object 'EnumBase' has no attribute 'SEMI_AUTO'\n"
+}

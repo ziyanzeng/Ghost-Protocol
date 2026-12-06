@@ -1,0 +1,231 @@
+{
+  "passed": true,
+  "fixture": "Frozen real enemy actors, actual visibility blockers and source damage/death callbacks above the team map. Direct damage-chain entry and explicit health/upgrade setup; not normal-input playthrough.",
+  "results": [
+    {
+      "check": "ricochet level 1 obeys hop limit and per-hop decay",
+      "passed": true,
+      "actual": {
+        "losses": [
+          10.0,
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          10.0,
+          5.0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "check": "ricochet level 1 visits each enemy once",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "check": "ricochet level 2 obeys hop limit and per-hop decay",
+      "passed": true,
+      "actual": {
+        "losses": [
+          10.0,
+          5.5,
+          3.0250000953674316,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          10.0,
+          5.5,
+          3.0250000000000004,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "check": "ricochet level 2 visits each enemy once",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "check": "ricochet level 3 obeys hop limit and per-hop decay",
+      "passed": true,
+      "actual": {
+        "losses": [
+          10.0,
+          6.0,
+          3.5999999046325684,
+          2.1600000858306885,
+          0.0
+        ],
+        "expected": [
+          10.0,
+          6.0,
+          3.5999999999999996,
+          2.1599999999999997,
+          0
+        ]
+      }
+    },
+    {
+      "check": "ricochet level 3 visits each enemy once",
+      "passed": true,
+      "actual": 4
+    },
+    {
+      "check": "initial head multiplier is not inherited by the next hit",
+      "passed": true,
+      "actual": [
+        20.0,
+        5.0,
+        2.0
+      ]
+    },
+    {
+      "check": "target beyond six meters is untouched",
+      "passed": true,
+      "actual": 100.0
+    },
+    {
+      "check": "wall blocks nearer target and next reachable target is selected",
+      "passed": true,
+      "actual": {
+        "health": [
+          90.0,
+          100.0,
+          95.0
+        ],
+        "points": [
+          "<Struct 'Vector' (0x44516d0f0) {x: 2.320931, y: -0.642615, z: 5032.273541}>",
+          "<Struct 'Vector' (0x44518d820) {x: 152.320931, y: -0.642615, z: 5032.273541}>",
+          "<Struct 'Vector' (0x44518f940) {x: 2.320931, y: 219.357385, z: 5032.273541}>"
+        ],
+        "blocker": "(<Struct 'Vector' (0x43e5bbc10) {x: 77.320931, y: -0.642615, z: 5032.273541}>, <Struct 'Vector' (0x445112db0) {x: 10.000000, y: 50.000000, z: 200.000000}>)"
+      }
+    },
+    {
+      "check": "two targets do not bounce back and forth",
+      "passed": true,
+      "actual": [
+        90.0,
+        94.0
+      ]
+    },
+    {
+      "check": "pierce level 0 conserves one damage budget",
+      "passed": true,
+      "actual": [
+        100.0,
+        0.0
+      ]
+    },
+    {
+      "check": "shield-first level 0 does not start a ricochet",
+      "passed": true,
+      "actual": 100.0
+    },
+    {
+      "check": "pierce level 1 conserves one damage budget",
+      "passed": true,
+      "actual": [
+        75.0,
+        25.0
+      ]
+    },
+    {
+      "check": "shield-first level 1 does not start a ricochet",
+      "passed": true,
+      "actual": 100.0
+    },
+    {
+      "check": "pierce level 2 conserves one damage budget",
+      "passed": true,
+      "actual": [
+        60.0,
+        40.0
+      ]
+    },
+    {
+      "check": "shield-first level 2 does not start a ricochet",
+      "passed": true,
+      "actual": 100.0
+    },
+    {
+      "check": "pierce level 3 conserves one damage budget",
+      "passed": true,
+      "actual": [
+        45.0,
+        55.0
+      ]
+    },
+    {
+      "check": "shield-first level 3 does not start a ricochet",
+      "passed": true,
+      "actual": 100.0
+    },
+    {
+      "check": "shield overflow reaches body without adding a second budget",
+      "passed": true,
+      "actual": [
+        0.0,
+        80.0
+      ]
+    },
+    {
+      "check": "secondary ricochet can strike a shield and apply penetration within the same chain",
+      "passed": true,
+      "actual": {
+        "target": "<Object '/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.BP_RiotShield_C_5' (0xb116cd84100) Class 'BP_RiotShield_C'>",
+        "shield_health": 120.0,
+        "body_loss": 20.0
+      }
+    },
+    {
+      "check": "shield secondary hit does not start a second ricochet chain",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "check": "one finite chain can kill four unique enemies",
+      "passed": true,
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "check": "ricochet multikill settles forty reserve for each carried gun",
+      "passed": true,
+      "actual": [
+        [
+          190,
+          410
+        ],
+        [
+          230,
+          450
+        ]
+      ]
+    },
+    {
+      "check": "ricochet multikill settles currency and capped healing once per enemy",
+      "passed": true,
+      "actual": [
+        120,
+        40.0
+      ]
+    },
+    {
+      "check": "repeat hit on a dead initial target cannot continue or reward",
+      "passed": true,
+      "actual": null
+    }
+  ]
+}

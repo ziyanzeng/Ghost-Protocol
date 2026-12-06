@@ -12,7 +12,7 @@ class TeamNavigationCheck:
   self.started=time.monotonic();self.results=[];self.actions=None;self.due=1
   self.levels=unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
   assert self.levels.load_level('/Game/FirstPerson/Lvl_AlphaPrototype')
-  self.levels.editor_request_begin_play();self.handle=unreal.register_slate_post_tick_callback(self.tick)
+  unreal.GroupBEditorLibrary.run('{"action":"play"}');self.handle=unreal.register_slate_post_tick_callback(self.tick)
  def check(self,label,ok,actual=None):
   self.results.append(dict(check=label,passed=bool(ok),actual=actual))
   if not ok:raise AssertionError(f'{label}: {actual}')
