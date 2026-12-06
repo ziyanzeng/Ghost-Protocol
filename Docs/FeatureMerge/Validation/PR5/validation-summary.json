@@ -20,6 +20,15 @@
     "Controlled PIE fixtures with currency/damage/position setup; not normal-economy stage clear",
     "No human balance or audio acceptance",
     "No new map development; all maps unmodified",
-    "Embedded-viewport teardown had an engine assertion; final regressions use floating PIE and completed normally"
-  ]
+    "Embedded-viewport teardown hit an engine assertion; floating PIE completed all gameplay suites, but the editor later returned 1 with a shutdown crash record. See editor-session.json.",
+    "Python navigation inspection emitted a handled class-default-object GetWorld ensure; not a clean editor-session acceptance."
+  ],
+  "cold_compile": {
+    "passed": true,
+    "process_exit_code": 0,
+    "errors": 0,
+    "warnings": 6,
+    "failed_loads": 0,
+    "report": "cold-compile.json"
+  }
 }

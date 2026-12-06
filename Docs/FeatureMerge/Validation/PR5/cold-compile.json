@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-06T22:24:29Z",
+  "process_exit_code": 0,
+  "helper_plugin_loaded": false,
+  "compile_errors": 0,
+  "compile_warnings": 6,
+  "failed_loads": 0,
+  "project_blueprints_compiled": 111,
+  "total_blueprints_including_engine_plugins": 398,
+  "warning_asset": "/Game/AnimStarterPack/Ue4ASP_Character",
+  "general_log_warning_count": 12,
+  "general_log_warning_count_note": "Same six input-mapping warnings logged during load and explicit compile.",
+  "compiler_summary": "Compiling Completed with 0 errors and 6 warnings and 0 blueprints that failed to load.",
+  "log_sha256": "493f5c29d417a0942a65c5d61c9d5faa47da057a7bd5399d1fa08c0a8a8f3423",
+  "limitations": [
+    "Cold compile only; does not establish packaged-build playability or clean interactive editor shutdown."
+  ]
+}

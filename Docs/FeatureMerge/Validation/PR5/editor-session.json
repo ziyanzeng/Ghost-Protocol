@@ -1,0 +1,16 @@
+{
+  "runtime_suites_completed": true,
+  "process_exit_code": 1,
+  "shutdown_log_completed_at": "2026-12-06T22:22:16Z",
+  "crash_type": "Crash",
+  "crash_error": "Caught signal",
+  "handled_ensure_at": "2026-12-06T22:19:37Z",
+  "handled_ensure": "false || !HasAnyFlags(RF_ClassDefaultObject)",
+  "handled_ensure_source": "Runtime/NavigationSystem/Public/NavigationSystem.h:293",
+  "handled_ensure_stack": [
+    "UNavigationSystemV1::GetWorld",
+    "UEngine::GetWorldFromContextObject",
+    "UEditorEngine::OnScriptExecutionStart"
+  ],
+  "resolution": "Unresolved interactive editor session limitations; independent helper-free cold compilation subsequently exited 0."
+}

@@ -74,6 +74,20 @@ Initial failures remain archived alongside final results. See
 `Validation/PR5/validation-summary.json` for the final measured results and
 `Validation/PR5/release-isolation.json` for Alpha checks.
 
+Post-run verification: the interactive editor completed the suites but returned
+exit code 1 after its shutdown log, with a `Caught signal` crash record. Earlier
+in that session, Python navigation inspection also emitted a handled
+`UNavigationSystemV1::GetWorld` class-default-object ensure. These are unresolved
+editor-session limitations; passing gameplay assertions do not establish a
+clean interactive-editor shutdown. See `Validation/PR5/editor-session.json`.
+
+A fresh, helper-free `CompileAllBlueprints` commandlet then loaded and compiled
+the saved assets successfully and exited **0**, with **0 errors, 0 failed loads,
+and the same 6 Blueprint warnings**. The general log summary counts the warnings
+twice (12); the Blueprint compiler summary counts six. This independent check
+is recorded in `Validation/PR5/cold-compile.json` and does not replace gameplay
+or packaged-build acceptance.
+
 ## Documentation follow-up
 
 The current cloud Summary, Vision Canvas, TDD and Collaboration Plan still say
