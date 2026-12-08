@@ -1,9 +1,13 @@
 # Alpha integration documentation
 
-Current checkout: `test/feature-merge`. See [the isolated teammate merge](../FeatureMerge/README.md).
-The unchanged playable baseline is now named `release/alpha`; historical notes below retain their original branch names.
+The current shared game is on **`main`**, incorporating `test/feature-merge`
+through `ba389da` on December 8, 2026. See the [branch guide](../../README.md)
+and [teammate integration history](../FeatureMerge/README.md).
+The actual November 20 Alpha demo used `test/feature-merge` at `bc416be`;
+`release/alpha` preserves the earlier `c2fc79f` baseline. Historical notes below
+retain their original branch names.
 
-**Status: integration in progress; not a release or a submission receipt.**
+**Status: historical implementation and validation notes; not a submission receipt.**
 
 The user-tested prototype `c2757fbdbc5b0b061d60e84d311f49920f77eefa` was
 published before the November 20 follow-up, at Tom's explicit request. He
@@ -28,7 +32,7 @@ where required by the agreed gameplay loop.
 
 ## Open the integrated prototype
 
-1. Check out `alpha-version`, run `git lfs pull`, and open
+1. Check out `main`, run `git pull --ff-only` and `git lfs pull`, and open
    `Ghost_Protocol_Game.uproject` in Unreal Engine 5.8.
 2. The editor and game default map is `/Game/FirstPerson/Lvl_AlphaPrototype`.
    Its world settings select `BP_AlphaGameMode` and the source-derived player

@@ -1,4 +1,10 @@
-# Team feature merge test branch
+# Weapon and movement integration history
+
+December 8 update: **`main` is now the shared development baseline**, incorporating
+this branch through `ba389da`. Use `main` for subsequent integrations. The actual
+November 20 Alpha demo used `test/feature-merge` at
+`bc416be7c209d8310321a1392d7e17aea9edb025`; `release/alpha` preserves the earlier
+`c2fc79f` baseline. See the [repository branch guide](../../README.md).
 
 December 6 update: Matthew's [PR #5](https://github.com/ziyanzeng/Ghost-Protocol/pull/5)
 adds a 250-token, one-time **DOUBLE JUMP** purchase for the current run. It is
@@ -6,14 +12,15 @@ locked at the start and reset on retry/new-run initialization. This supersedes
 the November 20 baseline-ability description below. See [the PR5 review](PR5_REVIEW.md)
 and [remaining design conditions](FINAL_DESIGN_GAPS_2026-12-06.zh-CN.md).
 
-This is an isolated integration test of MichaelCyrwus's `Weapons_System`
+This work began as an isolated integration test of MichaelCyrwus's `Weapons_System`
 commit `33fd007` (the source branch is now named `feature/weapon_system`; November 20, 2026) on the playable Alpha commit
 `c2fc79f0e59570a235e51059f5c6b84527c7b0a1`.
 
-- Protected demo: `release/alpha`, renamed from `alpha-version` without changing
+- Preserved baseline: `release/alpha`, renamed from `alpha-version` without changing
   its commit, content, or existing `Ghost-Protocol-Alpha` checkout.
-- Integration only: `test/feature-merge`, separate `Ghost-Protocol-Feature-Merge`
-  checkout. Do not merge this branch back into the release without playtesting.
+- Former integration/demo branch: `test/feature-merge`, with the separate
+  `Ghost-Protocol-Feature-Merge` checkout. Its integrated work now lives on `main`;
+  `release/alpha` remains unchanged.
 - This is a genuine two-parent Git merge, with reviewed binary resolutions.
   Inclusion of source history does not mean every prototype path is active.
 
