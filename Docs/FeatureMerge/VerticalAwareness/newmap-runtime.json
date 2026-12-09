@@ -1,0 +1,215 @@
+{
+  "passed": true,
+  "fixture": "NewMap real geometry and production enemies with explicit test positions/health; not a normal-economy playthrough.",
+  "results": [
+    {
+      "check": "NewMap uses the awareness HUD",
+      "passed": true,
+      "actual": "BP_TacticalAwarenessHUD_C"
+    },
+    {
+      "check": "Center ring diameter is three times the original",
+      "passed": true,
+      "actual": [
+        227.11111111111111,
+        0.6759259259259259
+      ]
+    },
+    {
+      "check": "NewMap overview is enabled on the actual NewMap",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap has a connected elevated stair route",
+      "passed": true,
+      "actual": 7
+    },
+    {
+      "check": "Enemy actually ascends the existing stair route",
+      "passed": true,
+      "actual": {
+        "start": [
+          -1273.0,
+          4103.8,
+          635.8
+        ],
+        "end": [
+          -987.5,
+          4101.3,
+          812.7
+        ],
+        "target": [
+          -846.0,
+          4100.0,
+          779.4
+        ],
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "Reachable stairs do not use unreachable fallback",
+      "passed": true,
+      "actual": 0
+    },
+    {
+      "check": "Enemy completes a collision-checked taxi-roof mantle",
+      "passed": true,
+      "actual": {
+        "start": [
+          -1518.1,
+          5352.1,
+          107.2
+        ],
+        "end": [
+          -1520.1,
+          5020.2,
+          254.8
+        ],
+        "state": "CLIMB",
+        "mode": 1
+      }
+    },
+    {
+      "check": "Mantle finishes near the actual ledge height",
+      "passed": true,
+      "actual": [
+        -1520.1,
+        5020.2,
+        254.8
+      ]
+    },
+    {
+      "check": "Enemy on the taxi roof resumes genuine melee",
+      "passed": true,
+      "actual": {
+        "before": 1100.0,
+        "after": 1080.0,
+        "position": [
+          -1520.1,
+          5020.2,
+          254.8
+        ],
+        "attack": 4
+      }
+    },
+    {
+      "check": "Second enemy starts a real mantle before interruption",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Hit stagger cancels a mantle without restoring movement early",
+      "passed": true,
+      "actual": {
+        "stagger": true,
+        "movement": "<MovementMode.MOVE_NONE: 0>",
+        "moved": 0.0
+      }
+    },
+    {
+      "check": "Interrupted enemy returns to walking after stagger expires",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Third enemy starts a real mantle before death",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Death during a mantle never revives the enemy",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Unreachable-roof fixture has multiple actual enemies",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "check": "Unreachable enemies gather and repeatedly attempt attacks",
+      "passed": true,
+      "actual": [
+        {
+          "pos": [
+            -4208.3,
+            2901.4,
+            93.1
+          ],
+          "goal": [
+            -4180.0,
+            2820.0,
+            10.0
+          ],
+          "mode": 2,
+          "swings": 2
+        },
+        {
+          "pos": [
+            -4161.4,
+            2820.6,
+            93.2
+          ],
+          "goal": [
+            -4180.0,
+            2820.0,
+            10.0
+          ],
+          "mode": 2,
+          "swings": 2
+        },
+        {
+          "pos": [
+            -4292.4,
+            2843.9,
+            93.1
+          ],
+          "goal": [
+            -4180.0,
+            2820.0,
+            10.0
+          ],
+          "mode": 2,
+          "swings": 2
+        }
+      ]
+    },
+    {
+      "check": "Attack presentation does not damage through floors",
+      "passed": true,
+      "actual": [
+        1080.0,
+        1080.0
+      ]
+    },
+    {
+      "check": "HUD markers include every living registered enemy",
+      "passed": true,
+      "actual": [
+        3,
+        3
+      ]
+    },
+    {
+      "check": "Nearest distance includes floor height separation",
+      "passed": true,
+      "actual": 16.5595444029608
+    },
+    {
+      "check": "Landing restores reachable pursuit or real melee",
+      "passed": true,
+      "actual": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "check": "Dead enemy is removed from the radar",
+      "passed": true,
+      "actual": 2
+    }
+  ],
+  "error": null
+}

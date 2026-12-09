@@ -1,0 +1,514 @@
+{
+  "passed": true,
+  "fixture": "Formal map, explicit positions/health upgrades and test damage; actual pursuit, stagger, sniper attack graph and forty-enemy navigation. Not normal economy or human play-feel acceptance.",
+  "results": [
+    {
+      "check": "role 0 pursues without selecting cover",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "role 0 applies exactly a quarter-second stun immediately",
+      "passed": true,
+      "actual": {
+        "stagger": true,
+        "mode": "<MovementMode.MOVE_NONE: 0>",
+        "remaining": 0.25
+      }
+    },
+    {
+      "check": "role 0 hit cancels attack and freezes movement",
+      "passed": true,
+      "actual": {
+        "stagger": true,
+        "state": 0,
+        "mode": "<MovementMode.MOVE_NONE: 0>",
+        "moved": 0.0,
+        "remaining": 0.12846588529646397
+      }
+    },
+    {
+      "check": "role 0 repeated hits refresh stun from latest hit",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "role 0 resumes real pursuit after hits stop",
+      "passed": true,
+      "actual": {
+        "distance": 120.48521260875215,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "role 0 dead enemy never resumes after stagger deadline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "role 1 pursues without selecting cover",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "role 1 applies exactly a quarter-second stun immediately",
+      "passed": true,
+      "actual": {
+        "stagger": true,
+        "mode": "<MovementMode.MOVE_NONE: 0>",
+        "remaining": 0.25
+      }
+    },
+    {
+      "check": "role 1 hit cancels attack and freezes movement",
+      "passed": true,
+      "actual": {
+        "stagger": true,
+        "state": 0,
+        "mode": "<MovementMode.MOVE_NONE: 0>",
+        "moved": 0.0,
+        "remaining": 0.12689186446368694
+      }
+    },
+    {
+      "check": "role 1 repeated hits refresh stun from latest hit",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "role 1 resumes real pursuit after hits stop",
+      "passed": true,
+      "actual": {
+        "distance": 166.0127267036816,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "role 1 dead enemy never resumes after stagger deadline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Tank has ten-percent slower base and shield speed",
+      "passed": true,
+      "actual": [
+        162.0,
+        126.0
+      ]
+    },
+    {
+      "check": "Tank damage never triggers hit stagger or stops pursuit",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Tank speed reduction is idempotent on recalculation",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Sniper selects a reachable high point on spawn",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x4bad5163db0) {x: -1350.000000, y: -1500.000000, z: 210.000000}>"
+    },
+    {
+      "check": "Sniper high point uses a complete navigation path",
+      "passed": true,
+      "actual": "(True, <Struct 'Vector' (0x454ed0b00) {x: -1350.000000, y: -1500.000000, z: 210.000000}>)"
+    },
+    {
+      "check": "Sniper begins ascent unless a valid attack interrupts",
+      "passed": true,
+      "actual": {
+        "moved": 161.62853962094846,
+        "state": "ASCEND HIGH POINT"
+      }
+    },
+    {
+      "check": "visible target permits a shot while high-point travel is pending",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "valid sniper attack stops movement during ascent",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "sniper retains the warned locked phase",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "sniper hit does not add melee stagger or cancel its locked ray",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "new policy runs in a real mixed forty-enemy batch",
+      "passed": true,
+      "actual": 40
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_6 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2234.7,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_7 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2183.5,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_8 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2203.0,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_9 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2317.0,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_10 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2588.9,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_11 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2412.9,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_12 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2605.7,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_13 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2376.4,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_14 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2040.4,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_15 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2407.3,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_16 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2544.5,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_17 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2539.3,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_18 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2564.4,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyBasic_C_19 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2594.7,
+        "kind": 0,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_1 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3521.1,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_2 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3642.7,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_3 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3204.0,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_4 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3318.4,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_5 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2661.8,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_6 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3079.9,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_7 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3526.9,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_8 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3515.7,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_9 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3538.8,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_10 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3104.4,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_11 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2581.6,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_12 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2587.1,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_13 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3241.7,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_14 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3592.1,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_15 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3100.5,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_16 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3286.9,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_17 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3142.8,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_18 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3325.4,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_19 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 3225.8,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyFast_C_20 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 2707.0,
+        "kind": 1,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyTank_C_1 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 1027.8,
+        "kind": 2,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyTank_C_2 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 1023.1,
+        "kind": 2,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyTank_C_3 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 1028.8,
+        "kind": 2,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemyTank_C_4 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 1136.9,
+        "kind": 2,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemySniper_C_1 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 1237.9,
+        "kind": 3,
+        "state": "CHASE"
+      }
+    },
+    {
+      "check": "BP_AlphaEnemySniper_C_2 stays on pursuit/ascent with no cover state",
+      "passed": true,
+      "actual": {
+        "distance": 1378.9,
+        "kind": 3,
+        "state": "CHASE"
+      }
+    }
+  ],
+  "error": null
+}

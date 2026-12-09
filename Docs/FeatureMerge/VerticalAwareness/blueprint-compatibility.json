@@ -1,0 +1,59 @@
+{
+  "missing_original_nodes": [],
+  "original_graphs": 64,
+  "compiles": [
+    {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'Item' is already a 'BP Tactical Cover Point', you don't need  Cast To BP_TacticalCoverPoint .",
+        "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase .",
+        "'Item' is already a 'BP Tactical Cover Point', you don't need  Cast To BP_TacticalCoverPoint .",
+        "'Item' is already a 'BP Climb Approach', you don't need  Cast To BP_ClimbApproach ."
+      ],
+      "asset": "/Game/GroupB/Enemies/BP_EnemyBase"
+    },
+    {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [],
+      "asset": "/Game/GroupB/AI/BP_ClimbApproach"
+    },
+    {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [],
+      "asset": "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemyBasic"
+    },
+    {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [],
+      "asset": "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemyFast"
+    },
+    {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [],
+      "asset": "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemyTank"
+    },
+    {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [],
+      "asset": "/Game/GroupB/Enemies/Alpha/BP_AlphaEnemySniper"
+    },
+    {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [],
+      "asset": "/Game/Alpha/UI/BP_TacticalAwarenessHUD"
+    },
+    {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [],
+      "asset": "/Game/Variant_Shooter/Blueprints/Alpha/BP_AlphaGameMode"
+    }
+  ]
+}
