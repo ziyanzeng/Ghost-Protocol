@@ -135,3 +135,64 @@ same components. Each accepted shot caches pre-kick aim/spread and then applies
 recoil through the retained player. Editable per-mode arrays remain on each
 weapon child. The run-level Vitality multiplier reduces both pitch/yaw kicks;
 model, hand/reload presentation and the 0.1 mouse scale remain unchanged.
+
+## Four-weapon inventory
+
+Press `1` for the pistol, `2` for the assault rifle, `3` for the shotgun and
+`4` for the machine gun. `Q` cycles in that order through owned weapons.
+The shotgun and machine gun are one-time purchases during stage breaks.
+The existing wallet handles ownership and refunds, and a fresh run starts
+with the pistol.
+
+| Class default | `BP_Shotgun` | `BP_MachineGun` |
+| --- | ---: | ---: |
+| Shop price | 300 tokens | 450 tokens |
+| Firing mode | Pump | Automatic |
+| Damage | 14 per pellet, eight pellets | 18 per round |
+| Magazine / starting reserve | 8 / 72 | 75 / 300 |
+| Base shot interval | 0.78 s | 0.075 s |
+| Base reload time | 2.25 s | 3.1 s |
+
+The shotgun spends one shell per shot. Its pellets spread within a 4.5-degree
+half-angle and retain 25% damage at 15 m, with falloff starting at 5 m. Each
+pellet uses the shared damage path. The pump interval uses the same fire-rate
+upgrade as the other weapons. Both new weapons use the shared timed reload.
+
+Edit the two weapon Blueprints under `/Game/_Project/Props/Weapons` to tune
+their stats. `AlphaLongGunMesh`, `AlphaLongGunLocation` and
+`AlphaLongGunRotation` control the mesh and its fit on the first-person arms.
+`AlphaLongGunCycle` supplies the moving parts animation. Edit the `Shotgun` and
+`MachineGun` rows in `DT_AlphaShopItems` to adjust prices and descriptions.
+
+`Tools/Alpha/add_shop_weapons.py` records the one-time Blueprint changes.
+`Tools/Alpha/check_shop_weapons.py` exercises the shop, inputs, ammo, pump
+timing and damage falloff in Play In Editor with fixture funds and targets.
+
+### Imported weapon art
+
+The [pump shotgun](https://3dassets.dev/assets/tactical-shooter-hill-town-pump-shotgun-5b373d89)
+and [light machine gun](https://3dassets.dev/assets/tactical-shooter-hill-town-light-machine-gun-bb8b7e43)
+are the v1 CC0 models from 3DAssets.dev’s Tactical Shooter Hill Town pack.
+The source meshes and materials were converted to rigidly skinned skeletal
+meshes. The original moving parts supply the pump and magazine animations.
+The project reuses the rifle’s first-person arms and firing audio, with a
+muzzle socket fitted to each new mesh.
+
+`Tools/Alpha/prepare_shop_weapon_meshes.py` converts the pinned GLBs, including
+the shotgun texture. After Interchange import into `RelayNine/Armory/ShopWeapons`,
+`Tools/Alpha/integrate_shop_weapon_art.py` applies the Blueprint bindings and
+skeletal material settings. These scripts run during authoring only.
+
+### Niagara weapon effects
+
+The shotgun uses [Kopo study’s Muzzle Flash](https://www.fab.com/listings/435b3bcb-d7f5-467d-99aa-2edc97a6c5fd).
+The machine gun uses the flash from [Epic’s Niagara Examples Pack](https://www.fab.com/listings/0e188eca-4e54-4fb2-a9ed-d8b8a565e600).
+Each accepted shot activates one flash on the fitted `Muzzle` socket. The
+existing hit result drives Epic’s metal impact on enemies and shields and
+the concrete impact on other blocking surfaces. The shotgun displays up to
+three pellet impacts per shell, and the machine gun displays one per round.
+
+The muzzle system, muzzle scale, and impact cap are editable in the two weapon
+Blueprints. `Tools/Alpha/integrate_shop_weapon_effects.py` records the bindings,
+and `Tools/Alpha/check_shop_weapon_effects.py` verifies them in rendered Play In
+Editor against a wall and a stationary enemy.

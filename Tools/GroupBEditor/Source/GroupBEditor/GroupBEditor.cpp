@@ -159,6 +159,26 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
   if(!B){auto P=CreatePackage(*Path);auto Parent=Cl(S(O,TEXT("parent")));if(!Parent)return Fail(TEXT("Parent missing"));bool W=Parent->IsChildOf(UUserWidget::StaticClass());B=FKismetEditorUtilities::CreateBlueprint(Parent,P,FName(FPackageName::GetLongPackageAssetName(Path)),Parent==UInterface::StaticClass()?BPTYPE_Interface:BPTYPE_Normal,W?UWidgetBlueprint::StaticClass():UBlueprint::StaticClass(),W?UWidgetBlueprintGeneratedClass::StaticClass():UBlueprintGeneratedClass::StaticClass());FAssetRegistryModule::AssetCreated(B);}
  }else if(A==TEXT("enum")){
   auto E=LoadObject<UUserDefinedEnum>(nullptr,*Path);if(!E){auto P=CreatePackage(*Path);E=Cast<UUserDefinedEnum>(FEnumEditorUtils::CreateUserDefinedEnum(P,FName(FPackageName::GetLongPackageAssetName(Path)),RF_Public|RF_Standalone));FAssetRegistryModule::AssetCreated(E);auto Names=O->GetArrayField(TEXT("names"));for(int32 I=0;I<Names.Num();I++){FEnumEditorUtils::AddNewEnumeratorForUserDefinedEnum(E);FEnumEditorUtils::SetEnumeratorDisplayName(E,I,FText::FromString(Names[I]->AsString()));}E->MarkPackageDirty();}R->SetStringField(TEXT("path"),E->GetPathName());return Out(R);
+ }else if(A==TEXT("append_enum_entries")){
+  auto Enum=LoadObject<UUserDefinedEnum>(nullptr,*Path);
+  if(!Enum)return Fail(TEXT("Enum missing: ")+Path);
+  const auto& Expected=O->GetArrayField(TEXT("expected"));
+  if(Enum->NumEnums()!=Expected.Num()+1)return Fail(TEXT("Unexpected enum length: ")+Path);
+  for(int32 Index=0;Index<Expected.Num();++Index){
+   if(Enum->GetDisplayNameTextByIndex(Index).ToString()!=Expected[Index]->AsString())
+    return Fail(TEXT("Unexpected enum entry: ")+Path);
+  }
+  Enum->Modify();
+  TArray<TSharedPtr<FJsonValue>> Entries;
+  for(const auto& Name:O->GetArrayField(TEXT("names"))){
+   const int32 Index=Enum->NumEnums()-1;
+   FEnumEditorUtils::AddNewEnumeratorForUserDefinedEnum(Enum);
+   FEnumEditorUtils::SetEnumeratorDisplayName(Enum,Index,FText::FromString(Name->AsString()));
+   Entries.Add(MakeShared<FJsonValueString>(Enum->GetNameStringByIndex(Index)));
+  }
+  Enum->MarkPackageDirty();
+  R->SetArrayField(TEXT("entries"),Entries);
+  return Out(R);
  }else if(!B)return Fail(TEXT("Blueprint missing: ")+Path);
  if(A==TEXT("var")){if(B->NewVariables.ContainsByPredicate([&](const FBPVariableDescription& V){return V.VarName==FName(S(O,TEXT("name")));}))return TEXT("{}");auto T=PT(O);auto Name=FName(S(O,TEXT("name")));if(!FBlueprintEditorUtils::AddMemberVariable(B,Name,T,S(O,TEXT("default"))))return Fail(TEXT("Cannot add variable"));FBlueprintEditorUtils::SetBlueprintOnlyEditableFlag(B,Name,false);FBlueprintEditorUtils::SetBlueprintVariableCategory(B,Name,nullptr,FText::FromString(S(O,TEXT("category"),TEXT("GroupB"))));
  }else if(A==TEXT("component")){

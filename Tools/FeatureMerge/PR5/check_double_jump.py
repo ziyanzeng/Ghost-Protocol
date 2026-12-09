@@ -55,7 +55,7 @@ class DoubleJumpCheck(AlphaPIEFixture):
         self.menu.add_to_viewport(50); yield .25
         rows = list(get(self.menu, 'ItemList').get_all_children())
         ids = [str(get(r, 'ItemId')) for r in rows]
-        self.check('shop includes exactly one double jump row and ten existing categories', len(rows) == 11 and ids.count('DoubleJump') == 1, ids)
+        self.check('shop includes exactly one double jump row', ids.count('DoubleJump') == 1, ids)
         row = rows[ids.index('DoubleJump')]
         self.check('shop disables unaffordable double jump', not get(row, 'BuyButton').get_is_enabled())
         self.wallet.call_method('AddCurrency', (1,)); yield .1

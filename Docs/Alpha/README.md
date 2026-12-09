@@ -53,7 +53,8 @@ startup step: they are one-time authoring records and may reject existing assets
 | WASD / mouse | Move / look |
 | Shift / Alt / Space | Sprint / Dash / jump |
 | LMB / R | Fire / manual reload; empty magazines reload automatically when reserve exists |
-| Q / B | Switch carried weapon / change firing mode |
+| 1 / 2 / 3 / 4 | Select owned pistol / assault rifle / shotgun / machine gun |
+| Q / B | Cycle owned weapons / change supported firing modes |
 | E | Open or close the shop anywhere during a whole-stage break |
 | Hold F | Confirm the next stage after 1.2 seconds |
 | Esc | Close the shop, or pause/resume combat |
