@@ -8,6 +8,7 @@ ROOT = Path(unreal.Paths.project_dir()).resolve()
 sys.path[:0] = [str(ROOT / 'Tools/Alpha'), str(ROOT / 'Tools/GroupB')]
 from add_shop_weapons import MASTER, MACHINE_GUN, SHOTGUN, edge, node_with, save, variable
 from blueprint_patches import inspect_graph, prefix
+from fix_shotgun_muzzle import SHOTGUN_MUZZLE, build_muzzle_asset
 from graph import ACT, GAME, MATH, Graph, Pin, cls, param, run, signature
 
 NIAGARA = '/Script/Niagara.NiagaraSystem'
@@ -17,7 +18,6 @@ ACTOR_COMPONENT = '/Script/Engine.ActorComponent'
 PRIMITIVE = '/Script/Engine.PrimitiveComponent'
 SCENE = '/Script/Engine.SceneComponent'
 VECTOR = '/Script/CoreUObject.Vector'
-KOPO_MUZZLE = '/Game/MuzzleFlash/MuzzleFlash/Niagara/NS_MuzzleFlash'
 EPIC_WEAPONS = '/Game/NiagaraExamples/FX_Weapons'
 EPIC_MUZZLE = EPIC_WEAPONS + '/MuzzleFlashes/NS_MuzzleFlash'
 CONCRETE_IMPACT = EPIC_WEAPONS + '/Impacts/NS_Impact_Concrete'
@@ -135,8 +135,9 @@ def main():
     (ROOT / 'Saved/GroupB').mkdir(parents=True, exist_ok=True)
     original = run('inspect', MASTER)
     assert not any(g['name'] == 'PlayAlphaNiagaraMuzzle' for g in original['graphs'])
+    build_muzzle_asset()
     assert all(isinstance(unreal.load_asset(path), unreal.NiagaraSystem)
-               for path in (KOPO_MUZZLE, EPIC_MUZZLE, CONCRETE_IMPACT, METAL_IMPACT))
+               for path in (SHOTGUN_MUZZLE, EPIC_MUZZLE, CONCRETE_IMPACT, METAL_IMPACT))
     for name, kind, default, subtype in (
         ('AlphaNiagaraMuzzle', 'object', 'None', NIAGARA),
         ('AlphaNiagaraMuzzleScale', 'float', 1, ''),
@@ -150,7 +151,7 @@ def main():
     build_muzzle()
     build_impact()
     for weapon, muzzle, scale, impacts in (
-        (SHOTGUN, KOPO_MUZZLE, 0.75, 3),
+        (SHOTGUN, SHOTGUN_MUZZLE, 0.75, 3),
         (MACHINE_GUN, EPIC_MUZZLE, 0.40, 1),
     ):
         run('defaults', weapon, props={

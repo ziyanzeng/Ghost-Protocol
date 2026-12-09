@@ -168,7 +168,27 @@ their stats. `AlphaLongGunMesh`, `AlphaLongGunLocation` and
 `Tools/Alpha/check_shop_weapons.py` exercises the shop, inputs, ammo, pump
 timing and damage falloff in Play In Editor with fixture funds and targets.
 
-### Imported weapon art
+### Ghost Protocol armory
+
+The default Alpha run equips these skeletal meshes from
+`/Game/Alpha/Weapons/Armory`. The inventory and shop still use the class names
+shown above.
+
+| Slot | Mesh | Art direction |
+| --- | --- | --- |
+| 1 | `SK_Wisp` | Compact ceramic sidearm with a teal magazine plate |
+| 2 | `SK_Relay` | Tapered rifle with an angular teal fore-end |
+| 3 | `SK_Breach` | Shotgun with a ribbed amber pump and oversized front collar |
+| 4 | `SK_Bastion` | Heavy machine gun with a low oxide-red box magazine |
+
+`Tools/Alpha/build_armory.py` generates and equips the meshes in Unreal using
+the authoring plugin and GLTFExporter. `Tools/Alpha/armory_geometry.py` contains
+the original geometry and finish definitions. The import reuses the reference
+skeletons and copies their mesh sockets so the existing animation clips and
+effects follow the new models. `Tools/Alpha/check_armory.py` exercises the
+equipped meshes in Play In Editor.
+
+### Earlier imported weapon art
 
 The [pump shotgun](https://3dassets.dev/assets/tactical-shooter-hill-town-pump-shotgun-5b373d89)
 and [light machine gun](https://3dassets.dev/assets/tactical-shooter-hill-town-light-machine-gun-bb8b7e43)
@@ -187,12 +207,16 @@ skeletal material settings. These scripts run during authoring only.
 
 The shotgun uses [Kopo study’s Muzzle Flash](https://www.fab.com/listings/435b3bcb-d7f5-467d-99aa-2edc97a6c5fd).
 The machine gun uses the flash from [Epic’s Niagara Examples Pack](https://www.fab.com/listings/0e188eca-4e54-4fb2-a9ed-d8b8a565e600).
+The shotgun's project copy, `NS_AlphaShotgunMuzzle`, runs the system and its
+emitters once per shot. Particles finish their authored lifetimes before the
+component returns to the Niagara pool. The Fab preview asset loops continuously.
 Each accepted shot activates one flash on the fitted `Muzzle` socket. The
 existing hit result drives Epic’s metal impact on enemies and shields and
 the concrete impact on other blocking surfaces. The shotgun displays up to
 three pellet impacts per shell, and the machine gun displays one per round.
 
 The muzzle system, muzzle scale, and impact cap are editable in the two weapon
-Blueprints. `Tools/Alpha/integrate_shop_weapon_effects.py` records the bindings,
-and `Tools/Alpha/check_shop_weapon_effects.py` verifies them in rendered Play In
-Editor against a wall and a stationary enemy.
+Blueprints. `Tools/Alpha/integrate_shop_weapon_effects.py` records the bindings.
+`Tools/Alpha/fix_shotgun_muzzle.py` builds the shotgun variant with the
+NiagaraToolsets editor plugin. `Tools/Alpha/check_shop_weapon_effects.py` verifies
+the shot bursts, idle cleanup and impacts in rendered Play In Editor.
