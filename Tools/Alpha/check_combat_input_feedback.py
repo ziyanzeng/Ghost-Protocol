@@ -26,7 +26,7 @@ class CorrectionCheck(AlphaPIEFixture):
   actor.set_actor_location(u.Vector(*xyz),False,True)
  def steps(self):
   self.place(self.player,(0,0,5000))
-  self.check('both mouse axes default to tested 0.1 multiplier',all(abs(get(self.player,'MouseSensitivity'+a)-.1)<1e-6 for a in ['X','Y']))
+  self.check('both mouse axes default to tuned 0.15 multiplier',all(abs(get(self.player,'MouseSensitivity'+a)-.15)<1e-6 for a in ['X','Y']))
   for axis,field in [('X','yaw'),('Y','pitch')]:
    samples=[]
    for sensitivity in [1.,.1]:
