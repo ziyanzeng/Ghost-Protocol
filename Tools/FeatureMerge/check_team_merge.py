@@ -24,7 +24,7 @@ class TeamMergeCheck(AlphaPIEFixture):
   self.wallet.call_method('AddCurrency',(250,))
   self.wallet.call_method('TryBuyItem',(u.Name('DoubleJump'),))
   self.check('movement fixture purchases double jump through wallet',get(self.player,'DoubleJumpUnlocked') and get(self.wallet,'Balance')==0)
-  self.check('alpha mouse sensitivity remains 0.1',all(abs(get(self.player,'MouseSensitivity'+axis)-.1)<1e-6 for axis in ['X','Y']))
+  self.check('alpha mouse sensitivity is tuned 0.15',all(abs(get(self.player,'MouseSensitivity'+axis)-.15)<1e-6 for axis in ['X','Y']))
   self.check('starts grounded for jump fixture',self.player.character_movement.is_moving_on_ground(),str(self.player.get_actor_location()))
   self.button('SpaceBar');yield .12;self.button('SpaceBar','release')
   first=self.player.get_velocity().z
