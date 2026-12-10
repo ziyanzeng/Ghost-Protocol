@@ -1,8 +1,7 @@
 # Alpha integration documentation
 
-The current shared game is on **`main`**, incorporating `test/feature-merge`
-through `ba389da` on December 8, 2026. See the [branch guide](../../README.md)
-and [teammate integration history](../FeatureMerge/README.md).
+**Historical Alpha guide.** For the final six-map campaign, use the [current README](../../README.md) and [documentation index](../README.md). The controls and default map described below belong to the archived prototype.
+
 The actual November 20 Alpha demo used `test/feature-merge` at `bc416be`;
 `release/alpha` preserves the earlier `c2fc79f` baseline. Historical notes below
 retain their original branch names.
@@ -30,11 +29,11 @@ where required by the agreed gameplay loop.
 - [Component weapon integration guide](COMPONENT_WEAPONS.md)
 - [Combat, input, feedback and field HUD corrections](COMBAT_UI_CORRECTIONS.md)
 
-## Open the integrated prototype
+## Open the historical Alpha prototype
 
-1. Check out `main`, run `git pull --ff-only` and `git lfs pull`, and open
+1. In an isolated checkout of the historical Alpha revision, run `git lfs pull` and open
    `Ghost_Protocol_Game.uproject` in Unreal Engine 5.8.
-2. The editor and game default map is `/Game/FirstPerson/Lvl_AlphaPrototype`.
+2. Open `/Game/FirstPerson/Lvl_AlphaPrototype` explicitly; the current main default is NewMap.
    Its world settings select `BP_AlphaGameMode` and the source-derived player
    controller. The original `Lvl_FirstPerson` remains a separate historical map.
 3. Press Play, then Enter at the instructions screen. Start with 500 maximum

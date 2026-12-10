@@ -1,5 +1,7 @@
 # Progression, story clues and game UI (NewMap)
 
+> Historical implementation record. Final startup, controls and campaign behavior are in the [current README](../../README.md). E-to-open supply, area purchases and death/retry flows described here have been superseded.
+
 ## Buy-to-open barriers
 `/Game/GroupD/Progression/BP_ProgressionBarrier` is one purchasable gate. Stand within its
 radius and press **E** during a run to buy it (`BP_AlphaPlayerController.TryAlphaBarrierPurchase`,

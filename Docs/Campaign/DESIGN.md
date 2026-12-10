@@ -1,6 +1,6 @@
 # Six-environment campaign
 
-Implementation in progress. Current integration base: main 92fe79a; Claude's five map asset folders copied from its handoff checkout without modifying that checkout.
+Implemented on `main` in gameplay integration `c300757` (December 9, 2026). Claude's five-map handoff was integrated with the existing street map, then exercised in actual PIE campaign travel. See [validation](VALIDATION.md) for evidence and limits.
 
 12 rounds, exactly two per environment: NewMap, Factory, SkyscraperStreet, Shipyard, Field, MilitaryBase. The exact one-batch rosters live in Tools/Campaign/campaign_data.py; stage 1 and 2 are basic-only; 11 and 12 contain no basic enemies. Total enemies cap at 40 because the retained atomic spawn reservation has 40 map anchors. Existing global-stage health/damage scaling and sniper engagement limits remain.
 
@@ -14,6 +14,6 @@ Weather is selected independently for each round from six presets: day clear, da
 
 Native SaveGame storage keeps stage checkpoints and immutable historical test records. A continue action resumes the current checkpoint; starting another record is explicitly separate, labelled `Start next round of battle testing...`. History is visible from the start/results interface. Death immediately opens the statistics debrief, permanently marks the current file TERMINATED, invalidates its checkpoint, and only allows a new test from the first environment. Historical records remain readable. Mid-round exit resumes the latest pre-battle checkpoint, not a half-restored encounter.
 
-Architecture: BP_CampaignState (GameInstance), native SaveGame Blueprint, PC campaign functions around the existing Alpha flow, transition/archive UMG widgets, per-map HUD lookup. Preserve teammate menu/barrier logic, restore the required minimap flag, and move/replace premature lore reveal with final-clear disclosure. No Python runtime dependency. Existing purchases and damage callbacks remain authoritative.
+Architecture: BP_CampaignState (GameInstance), native SaveGame Blueprint, PC campaign functions around the existing Alpha flow, transition/archive UMG widgets, per-map HUD lookup. Teammate menu foundations are retained and extended by native v2 UI. Purchasable area barriers are retired; their spawn points are permanently available. All six minimaps are enabled. Premature lore disclosure is replaced by the final-clear reveal. No Python runtime dependency. Existing purchases and damage callbacks remain authoritative.
 
-Verification required: compile; snapshots/real travel; exact rosters/actual spawns in all six maps; fresh F hold/cancel; L gate on new run; persistence across editor/game restart; damage/headshot fixtures; win/history/new-run path; per-map minimap alignment; reachable climb routes; native visual checks of dissolve, terminal, shop and results. Claude's original checks are editor navigation checks, not PIE acceptance.
+Recorded verification covers actual twelve-round travel and rosters, fresh F hold/cancel, the L opening gate, save reload, damage metrics, final/death archives, per-map minimaps, pursuit and native UI composition. See [VALIDATION.md](VALIDATION.md) and its JSON reports. Controlled fixtures do not establish normal-budget balance, ordinary mouse acceptance or platform-wide readiness; those remain human/recording-machine checks.

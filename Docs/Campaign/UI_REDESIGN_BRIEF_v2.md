@@ -1,5 +1,7 @@
 # GHOST PROTOCOL - Production UI Redesign Brief v2
 
+> Archived design brief. The requested v2 UI is now integrated; see [implementation](UI_INTEGRATION_v2.md) and [runtime validation](VALIDATION.md). The prototype shortcomings below describe the pre-redesign state.
+
 ## Assignment
 
 Act as a senior game UI/UX designer delivering a production-ready interface package for an Unreal Engine 5.8 first-person shooter. Redesign the campaign shell: start menu, loading and transfer screens, victory and death debriefs, and the persistent test-record archive.

@@ -1,5 +1,7 @@
 # Alpha course handoff
 
+> Historical implementation record. Final startup, controls and campaign behavior are in the [current README](../../README.md). E-to-open supply, area purchases and death/retry flows described here have been superseded.
+
 **Status: preparation draft. Gameplay acceptance, publication and submission are
 not complete.** This document is an evidence map, not a grading prediction or
 submission receipt.

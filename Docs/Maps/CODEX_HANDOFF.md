@@ -1,5 +1,7 @@
 # Levels 2-6: handoff for the round/level flow and tactical HUD
 
+> Original map handoff, retained for provenance. Per-level HUD lookup, campaign flow, climb approaches, lighting repairs and PIE checks were subsequently integrated; see [campaign validation](../Campaign/VALIDATION.md).
+
 Five standalone levels follow NewMap (level 1). Each one loads on its own with the
 Alpha game mode, navigation for both enemy sizes, a wave director, 40 spawn points,
 tactical cover points and a top-down tactical-map texture. Round flow, shop

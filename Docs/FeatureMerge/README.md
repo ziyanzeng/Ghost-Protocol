@@ -1,5 +1,7 @@
 # Weapon and movement integration history
 
+> Historical implementation record. Final startup, controls and campaign behavior are in the [current README](../../README.md). E-to-open supply, area purchases and death/retry flows described here have been superseded.
+
 December 8 update: **`main` is now the shared development baseline**, incorporating
 this branch through `ba389da`. Use `main` for subsequent integrations. The actual
 November 20 Alpha demo used `test/feature-merge` at
