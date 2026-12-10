@@ -83,7 +83,7 @@
       "check": "No camera translation through eight PST/AR wheel switches",
       "passed": true,
       "actual": {
-        "samples": 292,
+        "samples": 296,
         "max_component_cm": 0,
         "max_view_cm": 0
       }

@@ -8,6 +8,11 @@
       "actual": null
     },
     {
+      "check": "Initial communications address the operator",
+      "passed": true,
+      "actual": null
+    },
+    {
       "check": "Host legacy panel is collapsed",
       "passed": true,
       "actual": null

@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "fixture": "Merged NewMap native UMG feed; actual story strings and live visibility/layout. Story triggers are test-only; typing and expiry use real game time.",
+  "results": [
+    {
+      "check": "Empty lore feed is invisible",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Nonempty lore feed is visible",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Native body shows actual typed story text",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Header addresses the operator through Mission Control",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Header uses explicit regular Roboto",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Body uses explicit regular Roboto",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Shop suppresses lore overlay",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Long reveal text wraps within its bounded panel",
+      "passed": true,
+      "actual": {
+        "width": 789.3048095703125,
+        "height": 44.42616271972656
+      }
+    },
+    {
+      "check": "Expired lore returns to invisible state",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": null
+}

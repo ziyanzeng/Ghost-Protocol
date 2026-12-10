@@ -1,7 +1,7 @@
 """Open NewMap supply terminal with explicitly labelled fixture currency."""
 import unreal as u,time,json,traceback
 from pathlib import Path
-ROOT=Path(u.Paths.project_dir()).resolve();OUT=ROOT/'Saved/Presentation'
+ROOT=Path(u.Paths.project_dir()).resolve();OUT=ROOT/'Saved/Presentation';OUT.mkdir(parents=True,exist_ok=True)
 def get(o,n):return o.get_editor_property(n)
 def put(o,n,v):o.set_editor_property(n,v,u.PropertyAccessChangeNotifyMode.NEVER)
 class SupplyPreview:
@@ -16,6 +16,7 @@ class SupplyPreview:
    if u.SystemLibrary.is_valid(e):e.call_method('StopEnemy');e.destroy_actor()
   put(self.d,'ActiveEnemies',[]);put(self.d,'Phase',2);put(self.d,'PendingSpawns',0);self.w.call_method('AddCurrency',(10000,));self.pc.call_method('OpenAlphaShop');yield .7
   self.host=get(self.pc,'AlphaShop');self.ui=get(self.host,'SupplyV2');self.check('New native shop is hosted by existing controller contract',u.SystemLibrary.is_valid(self.ui))
+  self.check('Initial communications address the operator',str(get(self.ui,'Message').get_text())=='Mission Control: Supply link is open. Refit and report ready.')
   self.check('Host legacy panel is collapsed',get(self.host,'Panel').get_visibility()==u.SlateVisibility.COLLAPSED)
   starter=get(self.p,'Active Weapon Component')
   for i,name in enumerate(['Rifle','Shotgun','MachineGun'],1):

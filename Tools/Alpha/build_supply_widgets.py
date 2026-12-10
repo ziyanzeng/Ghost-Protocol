@@ -11,6 +11,7 @@ for bp in [CARD,UP,SLOT]:
 for bp in [CARD,SLOT]:var(bp,'Weapon','object','None',cls(W))
 for bp in [CARD,UP]:var(bp,'ItemId','name','None');var(bp,'Price','int',0);var(bp,'Available');var(bp,'MaxLevel')
 var(SLOT,'DropSucceeded');var(SHOP,'StatusMessage','string','Mission Control: Supply link is open. Refit and report ready.')
+run('defaults',SHOP,props={'StatusMessage':'Mission Control: Supply link is open. Refit and report ready.'})
 var(GHOST,'Weapon','object','None',cls(W))
 for bp in [SHOP,GHOST,CARD,UP,SLOT]:defaults(bp,bIsFocusable='True')
 for bp in [CARD,UP,SLOT]:signature(bp,'Setup',[param('OwnerTerminal','object',cls(SHOP)),param('ItemIndex','int')]);signature(bp,'Refresh')

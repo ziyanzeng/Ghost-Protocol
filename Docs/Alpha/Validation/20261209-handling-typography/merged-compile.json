@@ -1,0 +1,14 @@
+{
+  "/Game/Alpha/UI/BP_TacticalAwarenessHUD": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'Item' is already a 'BP Lore Director', you don't need  Cast To BP_LoreDirector ."
+    ]
+  },
+  "/Game/Alpha/ShopV2/WBP_SupplyTerminal": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  }
+}

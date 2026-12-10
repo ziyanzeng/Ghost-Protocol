@@ -1497,6 +1497,11 @@
       ]
     },
     {
+      "check": "Style isolation fixture restores every original size",
+      "passed": true,
+      "actual": null
+    },
+    {
       "check": "Vitals telemetry has six independent rows with actual current values",
       "passed": true,
       "actual": null

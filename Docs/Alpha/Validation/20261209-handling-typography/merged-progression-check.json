@@ -1,0 +1,70 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "name": "run started",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "pawn zone locked at start",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tokens spent",
+   "ok": true,
+   "detail": "4500"
+  },
+  {
+   "name": "whole pawn zone opened",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "other zones still locked",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "zone spawn points created",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "name": "shop did not open",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "run ended on death",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "name": "lore director present",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "death lore line shown",
+   "ok": true,
+   "detail": "Rolling back to last stable checkpoint..."
+  },
+  {
+   "name": "retry started",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "barriers re-locked on retry",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "zone spawn points removed on retry",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

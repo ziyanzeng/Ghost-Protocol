@@ -1,7 +1,7 @@
 """Sample real camera positions every frame while wheel-switching PST/AR."""
 import unreal as u,json,time,traceback
 from pathlib import Path
-ROOT=Path(u.Paths.project_dir()).resolve();OUT=ROOT/'Saved/Presentation'
+ROOT=Path(u.Paths.project_dir()).resolve();OUT=ROOT/'Saved/Presentation';OUT.mkdir(parents=True,exist_ok=True)
 def get(o,n):return o.get_editor_property(n)
 def put(o,n,v):o.set_editor_property(n,v,u.PropertyAccessChangeNotifyMode.NEVER)
 def key(k,on):return u.GroupBEditorLibrary.run(json.dumps(dict(action='test_input',key=k,event='press' if on else 'release')))
