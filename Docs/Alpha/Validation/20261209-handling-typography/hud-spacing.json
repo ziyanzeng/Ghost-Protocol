@@ -1,0 +1,670 @@
+{
+  "passed": true,
+  "fixture": "Live Slate measurement of the same 48pt HUD font, with nonzero-size guard, at four target layouts; native screenshots verify Canvas rendering separately.",
+  "results": [
+    {
+      "check": "1280x720 health fits: VITALS / HP",
+      "passed": true,
+      "bounds": [
+        290.6666666666667,
+        304.0,
+        88.80925750732422,
+        19.10143280029297
+      ]
+    },
+    {
+      "check": "1280x720 health fits: 9999",
+      "passed": true,
+      "bounds": [
+        290.6666666666667,
+        332.0,
+        76.07232632446289,
+        39.578168762207035
+      ]
+    },
+    {
+      "check": "1280x720 health fits: / 9999 MAX",
+      "passed": true,
+      "bounds": [
+        290.6666666666667,
+        374.0,
+        85.83241271972656,
+        19.10143280029297
+      ]
+    },
+    {
+      "check": "1280x720 health fits: LIFE SUPPORT",
+      "passed": true,
+      "bounds": [
+        290.6666666666667,
+        401.3333333333333,
+        106.4222640991211,
+        19.10143280029297
+      ]
+    },
+    {
+      "check": "1280x720 health: VITALS / HP / 9999 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1280x720 health: 9999 / / 9999 MAX do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1280x720 health: / 9999 MAX / LIFE SUPPORT do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1280x720 ammo fits: MG",
+      "passed": true,
+      "bounds": [
+        907.3333333333334,
+        304.0,
+        24.80705451965332,
+        19.10143280029297
+      ]
+    },
+    {
+      "check": "1280x720 ammo fits: 75",
+      "passed": true,
+      "bounds": [
+        907.3333333333334,
+        332.0,
+        38.036163162231446,
+        39.578168762207035
+      ]
+    },
+    {
+      "check": "1280x720 ammo fits: / 75",
+      "passed": true,
+      "bounds": [
+        966.0,
+        347.3333333333333,
+        29.256447875976562,
+        19.254244262695313
+      ]
+    },
+    {
+      "check": "1280x720 ammo fits: 9999 RESERVE",
+      "passed": true,
+      "bounds": [
+        907.3333333333334,
+        377.3333333333333,
+        107.6626205444336,
+        19.10143280029297
+      ]
+    },
+    {
+      "check": "1280x720 ammo fits: 2-RD BURST",
+      "passed": true,
+      "bounds": [
+        907.3333333333334,
+        404.6666666666667,
+        92.2822494506836,
+        19.10143280029297
+      ]
+    },
+    {
+      "check": "1280x720 ammo: MG / 75 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1280x720 ammo: 75 / / 75 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1280x720 ammo: / 75 / 9999 RESERVE do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1280x720 ammo: 9999 RESERVE / 2-RD BURST do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1280x720 comms fits: Mission Control: Soldier? Respond. Signal lost. Attempting to re-establish contact.",
+      "passed": true,
+      "bounds": [
+        334.4159625,
+        656.0,
+        611.168075,
+        19.682116357421876
+      ]
+    },
+    {
+      "check": "1280x720 comms fits: INTERFACE  /  [Enter] Re-establish link  |  Sector 999  |  Confirmed kills 9999  |  Tokens 99999",
+      "passed": true,
+      "bounds": [
+        307.58544921875,
+        681.3333333333334,
+        664.8291015625,
+        19.10143280029297
+      ]
+    },
+    {
+      "check": "1280x720 comms: Mission Control: Soldier? Respond. Signal lost. Attempting to re-establish contact. / INTERFACE  /  [Enter] Re-establish link  |  Sector 999  |  Confirmed kills 9999  |  Tokens 99999 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1280x720 status fits: STAGE 999  |  BATCH 99/99",
+      "passed": true,
+      "bounds": [
+        540.8958129882812,
+        86.66666666666667,
+        198.2083740234375,
+        19.10143280029297
+      ]
+    },
+    {
+      "check": "1280x720 status fits: ENEMIES 40   /   99999 tokens",
+      "passed": true,
+      "bounds": [
+        531.0970306396484,
+        112.0,
+        217.80593872070312,
+        19.10143280029297
+      ]
+    },
+    {
+      "check": "1280x720 status: STAGE 999  |  BATCH 99/99 / ENEMIES 40   /   99999 tokens do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1600x900 health fits: VITALS / HP",
+      "passed": true,
+      "bounds": [
+        363.3333333333333,
+        380.0,
+        96.97970919799805,
+        20.858764617919924
+      ]
+    },
+    {
+      "check": "1600x900 health fits: 9999",
+      "passed": true,
+      "bounds": [
+        363.3333333333333,
+        415.0,
+        95.0904079055786,
+        49.47271095275879
+      ]
+    },
+    {
+      "check": "1600x900 health fits: / 9999 MAX",
+      "passed": true,
+      "bounds": [
+        363.3333333333333,
+        467.5,
+        102.1405711364746,
+        22.73070503234863
+      ]
+    },
+    {
+      "check": "1600x900 health fits: LIFE SUPPORT",
+      "passed": true,
+      "bounds": [
+        363.3333333333333,
+        501.6666666666667,
+        106.4222640991211,
+        19.10143280029297
+      ]
+    },
+    {
+      "check": "1600x900 health: VITALS / HP / 9999 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1600x900 health: 9999 / / 9999 MAX do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1600x900 health: / 9999 MAX / LIFE SUPPORT do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1600x900 ammo fits: MG",
+      "passed": true,
+      "bounds": [
+        1134.1666666666667,
+        380.0,
+        29.52039487838745,
+        22.73070503234863
+      ]
+    },
+    {
+      "check": "1600x900 ammo fits: 75",
+      "passed": true,
+      "bounds": [
+        1134.1666666666667,
+        415.0,
+        47.5452039527893,
+        49.47271095275879
+      ]
+    },
+    {
+      "check": "1600x900 ammo fits: / 75",
+      "passed": true,
+      "bounds": [
+        1207.5,
+        434.1666666666667,
+        36.5705598449707,
+        24.06780532836914
+      ]
+    },
+    {
+      "check": "1600x900 ammo fits: 9999 RESERVE",
+      "passed": true,
+      "bounds": [
+        1134.1666666666667,
+        471.6666666666667,
+        120.58213500976564,
+        21.393604736328125
+      ]
+    },
+    {
+      "check": "1600x900 ammo fits: 2-RD BURST",
+      "passed": true,
+      "bounds": [
+        1134.1666666666667,
+        505.8333333333333,
+        92.2822494506836,
+        19.10143280029297
+      ]
+    },
+    {
+      "check": "1600x900 ammo: MG / 75 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1600x900 ammo: 75 / / 75 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1600x900 ammo: / 75 / 9999 RESERVE do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1600x900 ammo: 9999 RESERVE / 2-RD BURST do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1600x900 comms fits: Mission Control: Soldier? Respond. Signal lost. Attempting to re-establish contact.",
+      "passed": true,
+      "bounds": [
+        418.019953125,
+        820.0,
+        763.96009375,
+        24.602645446777345
+      ]
+    },
+    {
+      "check": "1600x900 comms fits: INTERFACE  /  [Enter] Re-establish link  |  Sector 999  |  Confirmed kills 9999  |  Tokens 99999",
+      "passed": true,
+      "bounds": [
+        464.9261328125,
+        851.6666666666666,
+        670.147734375,
+        19.254244262695313
+      ]
+    },
+    {
+      "check": "1600x900 comms: Mission Control: Soldier? Respond. Signal lost. Attempting to re-establish contact. / INTERFACE  /  [Enter] Re-establish link  |  Sector 999  |  Confirmed kills 9999  |  Tokens 99999 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1600x900 status fits: STAGE 999  |  BATCH 99/99",
+      "passed": true,
+      "bounds": [
+        680.6785588378906,
+        108.33333333333333,
+        238.64288232421873,
+        22.998125091552733
+      ]
+    },
+    {
+      "check": "1600x900 status fits: ENEMIES 40   /   99999 tokens",
+      "passed": true,
+      "bounds": [
+        681.077957458496,
+        140.0,
+        237.84408508300783,
+        20.858764617919924
+      ]
+    },
+    {
+      "check": "1600x900 status: STAGE 999  |  BATCH 99/99 / ENEMIES 40   /   99999 tokens do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1920x1080 health fits: VITALS / HP",
+      "passed": true,
+      "bounds": [
+        436.0,
+        456.0,
+        116.37565103759766,
+        25.030517541503908
+      ]
+    },
+    {
+      "check": "1920x1080 health fits: 9999",
+      "passed": true,
+      "bounds": [
+        436.0,
+        498.0,
+        114.10848948669434,
+        59.36725314331055
+      ]
+    },
+    {
+      "check": "1920x1080 health fits: / 9999 MAX",
+      "passed": true,
+      "bounds": [
+        436.0,
+        561.0,
+        122.56868536376953,
+        27.27684603881836
+      ]
+    },
+    {
+      "check": "1920x1080 health fits: LIFE SUPPORT",
+      "passed": true,
+      "bounds": [
+        436.0,
+        602.0,
+        121.57679450683595,
+        21.82147683105469
+      ]
+    },
+    {
+      "check": "1920x1080 health: VITALS / HP / 9999 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1920x1080 health: 9999 / / 9999 MAX do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1920x1080 health: / 9999 MAX / LIFE SUPPORT do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1920x1080 ammo fits: MG",
+      "passed": true,
+      "bounds": [
+        1361.0,
+        456.0,
+        35.42447385406494,
+        27.27684603881836
+      ]
+    },
+    {
+      "check": "1920x1080 ammo fits: 75",
+      "passed": true,
+      "bounds": [
+        1361.0,
+        498.0,
+        57.05424474334717,
+        59.36725314331055
+      ]
+    },
+    {
+      "check": "1920x1080 ammo fits: / 75",
+      "passed": true,
+      "bounds": [
+        1449.0,
+        521.0,
+        43.88467181396484,
+        28.88136639404297
+      ]
+    },
+    {
+      "check": "1920x1080 ammo fits: 9999 RESERVE",
+      "passed": true,
+      "bounds": [
+        1361.0,
+        566.0,
+        144.69856201171876,
+        25.67232568359375
+      ]
+    },
+    {
+      "check": "1920x1080 ammo fits: 2-RD BURST",
+      "passed": true,
+      "bounds": [
+        1361.0,
+        607.0,
+        105.42324177246094,
+        21.82147683105469
+      ]
+    },
+    {
+      "check": "1920x1080 ammo: MG / 75 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1920x1080 ammo: 75 / / 75 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1920x1080 ammo: / 75 / 9999 RESERVE do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1920x1080 ammo: 9999 RESERVE / 2-RD BURST do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1920x1080 comms fits: Mission Control: Soldier? Respond. Signal lost. Attempting to re-establish contact.",
+      "passed": true,
+      "bounds": [
+        501.62394374999997,
+        984.0,
+        916.7521125000001,
+        29.523174536132814
+      ]
+    },
+    {
+      "check": "1920x1080 comms fits: INTERFACE  /  [Enter] Re-establish link  |  Sector 999  |  Confirmed kills 9999  |  Tokens 99999",
+      "passed": true,
+      "bounds": [
+        557.9113593750001,
+        1022.0,
+        804.17728125,
+        23.105093115234375
+      ]
+    },
+    {
+      "check": "1920x1080 comms: Mission Control: Soldier? Respond. Signal lost. Attempting to re-establish contact. / INTERFACE  /  [Enter] Re-establish link  |  Sector 999  |  Confirmed kills 9999  |  Tokens 99999 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "1920x1080 status fits: STAGE 999  |  BATCH 99/99",
+      "passed": true,
+      "bounds": [
+        816.8142706054688,
+        130.0,
+        286.37145878906244,
+        27.597750109863277
+      ]
+    },
+    {
+      "check": "1920x1080 status fits: ENEMIES 40   /   99999 tokens",
+      "passed": true,
+      "bounds": [
+        817.2935489501954,
+        168.0,
+        285.41290209960937,
+        25.030517541503908
+      ]
+    },
+    {
+      "check": "1920x1080 status: STAGE 999  |  BATCH 99/99 / ENEMIES 40   /   99999 tokens do not overlap",
+      "passed": true
+    },
+    {
+      "check": "2560x1440 health fits: VITALS / HP",
+      "passed": true,
+      "bounds": [
+        581.3333333333334,
+        608.0,
+        155.1675347167969,
+        33.37402338867188
+      ]
+    },
+    {
+      "check": "2560x1440 health fits: 9999",
+      "passed": true,
+      "bounds": [
+        581.3333333333334,
+        664.0,
+        152.14465264892578,
+        79.15633752441407
+      ]
+    },
+    {
+      "check": "2560x1440 health fits: / 9999 MAX",
+      "passed": true,
+      "bounds": [
+        581.3333333333334,
+        748.0,
+        163.42491381835936,
+        36.36912805175781
+      ]
+    },
+    {
+      "check": "2560x1440 health fits: LIFE SUPPORT",
+      "passed": true,
+      "bounds": [
+        581.3333333333334,
+        802.6666666666666,
+        162.10239267578126,
+        29.09530244140625
+      ]
+    },
+    {
+      "check": "2560x1440 health: VITALS / HP / 9999 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "2560x1440 health: 9999 / / 9999 MAX do not overlap",
+      "passed": true
+    },
+    {
+      "check": "2560x1440 health: / 9999 MAX / LIFE SUPPORT do not overlap",
+      "passed": true
+    },
+    {
+      "check": "2560x1440 ammo fits: MG",
+      "passed": true,
+      "bounds": [
+        1814.6666666666667,
+        608.0,
+        47.23263180541992,
+        36.36912805175781
+      ]
+    },
+    {
+      "check": "2560x1440 ammo fits: 75",
+      "passed": true,
+      "bounds": [
+        1814.6666666666667,
+        664.0,
+        76.07232632446289,
+        79.15633752441407
+      ]
+    },
+    {
+      "check": "2560x1440 ammo fits: / 75",
+      "passed": true,
+      "bounds": [
+        1932.0,
+        694.6666666666666,
+        58.512895751953124,
+        38.508488525390625
+      ]
+    },
+    {
+      "check": "2560x1440 ammo fits: 9999 RESERVE",
+      "passed": true,
+      "bounds": [
+        1814.6666666666667,
+        754.6666666666666,
+        192.931416015625,
+        34.229767578125
+      ]
+    },
+    {
+      "check": "2560x1440 ammo fits: 2-RD BURST",
+      "passed": true,
+      "bounds": [
+        1814.6666666666667,
+        809.3333333333334,
+        140.56432236328126,
+        29.09530244140625
+      ]
+    },
+    {
+      "check": "2560x1440 ammo: MG / 75 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "2560x1440 ammo: 75 / / 75 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "2560x1440 ammo: / 75 / 9999 RESERVE do not overlap",
+      "passed": true
+    },
+    {
+      "check": "2560x1440 ammo: 9999 RESERVE / 2-RD BURST do not overlap",
+      "passed": true
+    },
+    {
+      "check": "2560x1440 comms fits: Mission Control: Soldier? Respond. Signal lost. Attempting to re-establish contact.",
+      "passed": true,
+      "bounds": [
+        668.831925,
+        1312.0,
+        1222.33615,
+        39.36423271484375
+      ]
+    },
+    {
+      "check": "2560x1440 comms fits: INTERFACE  /  [Enter] Re-establish link  |  Sector 999  |  Confirmed kills 9999  |  Tokens 99999",
+      "passed": true,
+      "bounds": [
+        743.8818125,
+        1362.6666666666667,
+        1072.236375,
+        30.806790820312496
+      ]
+    },
+    {
+      "check": "2560x1440 comms: Mission Control: Soldier? Respond. Signal lost. Attempting to re-establish contact. / INTERFACE  /  [Enter] Re-establish link  |  Sector 999  |  Confirmed kills 9999  |  Tokens 99999 do not overlap",
+      "passed": true
+    },
+    {
+      "check": "2560x1440 status fits: STAGE 999  |  BATCH 99/99",
+      "passed": true,
+      "bounds": [
+        1089.085694140625,
+        173.33333333333334,
+        381.8286117187499,
+        36.79700014648437
+      ]
+    },
+    {
+      "check": "2560x1440 status fits: ENEMIES 40   /   99999 tokens",
+      "passed": true,
+      "bounds": [
+        1089.7247319335938,
+        224.0,
+        380.5505361328125,
+        33.37402338867188
+      ]
+    },
+    {
+      "check": "2560x1440 status: STAGE 999  |  BATCH 99/99 / ENEMIES 40   /   99999 tokens do not overlap",
+      "passed": true
+    }
+  ]
+}

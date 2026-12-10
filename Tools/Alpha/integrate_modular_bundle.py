@@ -14,11 +14,11 @@ SC='/Script/Engine.SceneComponent';SK='/Script/Engine.SkeletalMeshComponent';SM=
 FOLDER='/Game/Alpha/Weapons/ModularBundle';V='/Script/CoreUObject.Vector';AN='/Script/Engine.AnimSequence'
 before={W:run('inspect',W)};first=not any(n.get('function')=='ConfigureBundleParts' for g in before[W]['graphs'] if g['name']=='ConfigureAlphaPresentation' for n in g['nodes'])
 AR='/Game/ModularGunBundle/Modular_AR_Pack';SG='/Game/ModularGunBundle/ModularShotgunPack'
-specs=[dict(bp='/Game/_Project/Props/Weapons/BP_KA47_X',name='SCAL',mesh=AR+'/Mesh/SCAL/SKM_SCAL_Receiver',mag='Tag_Mag_attach',bolt='Bolt_ChargingHandle',muzzle=(0,51.42,4.18),aim=(0,-4.6,10.3),parts=[
+specs=[dict(bp='/Game/_Project/Props/Weapons/BP_KA47_X',name='SCAL',mesh=AR+'/Mesh/SCAL/SKM_SCAL_Receiver',mag='Tag_Mag_attach',bolt='Bolt_ChargingHandle',muzzle=(0,51.42,4.18),aim=(0,-4.6,12.55),parts=[
  (AR+'/Mesh/SCAL/SKM_SCAL_Barrel_Short','Tag_Barrel_attachSocket',True),(AR+'/Mesh/SCAL/SM_SCAL_Mag','Tag_Mag_attachSocket',False),(AR+'/Mesh/Stocks/SM_Stock_SCAL','Tag_Stock_Connector_attachSocket',False),
  (AR+'/Mesh/Mags_Sights/SKM_SCAL_Sight_Rear','Tag_IronSight_RearSocket',True)]),
- dict(bp='/Game/_Project/Props/Weapons/BP_Shotgun',name='V80',mesh=SG+'/Mesh/V80/SKM_V80',mag='Tag_Mag',muzzle=(0,62.5,3.5),aim=(0,-1,6.5),parts=[(SG+'/Mesh/V80/SM_V80_Mag','Tag_Mag',False)])]
-specs.append(dict(bp='/Game/_Project/Props/Weapons/BP_MachineGun',name='A15Drum',mesh=AR+'/Mesh/A15/SKM_A15_Receiver',mag='Tag_Mag_attach',muzzle=(0,54.53,4.17),aim=(0,.3,10.3),parts=[(AR+'/Mesh/A15/SM_A15_Barrel_3','Tag_Barrel_attachSocket',False),(AR+'/Mesh/Mags_Sights/SM_Drum_Mag_A15','Tag_Mag_attachSocket',False),(AR+'/Mesh/Stocks/SM_Stock_2','Tag_Stock_attachSocket',False),(AR+'/Mesh/Mags_Sights/SKM_Sight_Rear','Tag_IronSight_RearSocket',True),(AR+'/Mesh/Mags_Sights/SKM_Sight_Front','Tag_IronSight_FrontSocket',True)]))
+ dict(bp='/Game/_Project/Props/Weapons/BP_Shotgun',name='V80',mesh=SG+'/Mesh/V80/SKM_V80',mag='Tag_Mag',muzzle=(0,62.5,3.5),aim=(0,-1,7.5),parts=[(SG+'/Mesh/V80/SM_V80_Mag','Tag_Mag',False)])]
+specs.append(dict(bp='/Game/_Project/Props/Weapons/BP_MachineGun',name='A15Drum',mesh=AR+'/Mesh/A15/SKM_A15_Receiver',mag='Tag_Mag_attach',muzzle=(0,54.53,4.17),aim=(0,.3,11.08),parts=[(AR+'/Mesh/A15/SM_A15_Barrel_3','Tag_Barrel_attachSocket',False),(AR+'/Mesh/Mags_Sights/SM_Drum_Mag_A15','Tag_Mag_attachSocket',False),(AR+'/Mesh/Stocks/SM_Stock_2','Tag_Stock_attachSocket',False),(AR+'/Mesh/Mags_Sights/SKM_Sight_Rear','Tag_IronSight_RearSocket',True),(AR+'/Mesh/Mags_Sights/SKM_Sight_Front','Tag_IronSight_FrontSocket',True)]))
 def vec(v):return '(X=%s,Y=%s,Z=%s)'%v
 def clip(spec,fire=False):
  mesh=u.load_asset(spec['mesh']);name='A_'+spec['name']+('_Cycle' if fire else '_Reload');path=FOLDER+'/'+name

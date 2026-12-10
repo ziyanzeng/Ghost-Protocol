@@ -1,0 +1,1520 @@
+{
+  "passed": true,
+  "fixture": "Live native UMG instances; one style edited in memory then restored, with all other text sizes checked for isolation.",
+  "results": [
+    {
+      "check": "All text positions refer to separate editable style assets",
+      "passed": true,
+      "actual": 114
+    },
+    {
+      "check": "Title uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 24.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Title"
+      }
+    },
+    {
+      "check": "Title uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Stage uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Stage"
+      }
+    },
+    {
+      "check": "Stage uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Balance uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 21.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Balance"
+      }
+    },
+    {
+      "check": "Balance uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "EquipmentTitle uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 17.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_EquipmentTitle"
+      }
+    },
+    {
+      "check": "EquipmentTitle uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatsTitle uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 16.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatsTitle"
+      }
+    },
+    {
+      "check": "StatsTitle uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Message uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 16.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Message"
+      }
+    },
+    {
+      "check": "Message uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Hint uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Hint"
+      }
+    },
+    {
+      "check": "Hint uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "CloseText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_CloseText"
+      }
+    },
+    {
+      "check": "CloseText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponsTabText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 16.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponsTabText"
+      }
+    },
+    {
+      "check": "WeaponsTabText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradesTabText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 16.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradesTabText"
+      }
+    },
+    {
+      "check": "UpgradesTabText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Vitals uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Vitals"
+      }
+    },
+    {
+      "check": "Vitals uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Combat uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Combat"
+      }
+    },
+    {
+      "check": "Combat uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatHealth uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatHealth"
+      }
+    },
+    {
+      "check": "StatHealth uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatWalk uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatWalk"
+      }
+    },
+    {
+      "check": "StatWalk uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatSprint uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatSprint"
+      }
+    },
+    {
+      "check": "StatSprint uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatRegen uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatRegen"
+      }
+    },
+    {
+      "check": "StatRegen uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatKillHeal uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatKillHeal"
+      }
+    },
+    {
+      "check": "StatKillHeal uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatDoubleJump uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatDoubleJump"
+      }
+    },
+    {
+      "check": "StatDoubleJump uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatDamage uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatDamage"
+      }
+    },
+    {
+      "check": "StatDamage uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatFireRate uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatFireRate"
+      }
+    },
+    {
+      "check": "StatFireRate uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatReload uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatReload"
+      }
+    },
+    {
+      "check": "StatReload uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatRecoil uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatRecoil"
+      }
+    },
+    {
+      "check": "StatRecoil uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatRicochet uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatRicochet"
+      }
+    },
+    {
+      "check": "StatRicochet uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "StatPierce uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatPierce"
+      }
+    },
+    {
+      "check": "StatPierce uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard0.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 18.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_Name"
+      }
+    },
+    {
+      "check": "WeaponCard0.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard0.Badge uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_Badge"
+      }
+    },
+    {
+      "check": "WeaponCard0.Badge uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard0.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_Description"
+      }
+    },
+    {
+      "check": "WeaponCard0.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard0.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 16.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_Cost"
+      }
+    },
+    {
+      "check": "WeaponCard0.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard0.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_BuyText"
+      }
+    },
+    {
+      "check": "WeaponCard0.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard0.Equip1Text uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_Equip1Text"
+      }
+    },
+    {
+      "check": "WeaponCard0.Equip1Text uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard0.Equip2Text uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_Equip2Text"
+      }
+    },
+    {
+      "check": "WeaponCard0.Equip2Text uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard1.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 18.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_Name"
+      }
+    },
+    {
+      "check": "WeaponCard1.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard1.Badge uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_Badge"
+      }
+    },
+    {
+      "check": "WeaponCard1.Badge uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard1.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_Description"
+      }
+    },
+    {
+      "check": "WeaponCard1.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard1.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 16.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_Cost"
+      }
+    },
+    {
+      "check": "WeaponCard1.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard1.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_BuyText"
+      }
+    },
+    {
+      "check": "WeaponCard1.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard1.Equip1Text uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_Equip1Text"
+      }
+    },
+    {
+      "check": "WeaponCard1.Equip1Text uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard1.Equip2Text uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_Equip2Text"
+      }
+    },
+    {
+      "check": "WeaponCard1.Equip2Text uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard2.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 18.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_Name"
+      }
+    },
+    {
+      "check": "WeaponCard2.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard2.Badge uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_Badge"
+      }
+    },
+    {
+      "check": "WeaponCard2.Badge uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard2.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_Description"
+      }
+    },
+    {
+      "check": "WeaponCard2.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard2.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 16.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_Cost"
+      }
+    },
+    {
+      "check": "WeaponCard2.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard2.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_BuyText"
+      }
+    },
+    {
+      "check": "WeaponCard2.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard2.Equip1Text uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_Equip1Text"
+      }
+    },
+    {
+      "check": "WeaponCard2.Equip1Text uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard2.Equip2Text uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_Equip2Text"
+      }
+    },
+    {
+      "check": "WeaponCard2.Equip2Text uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard3.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 18.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_Name"
+      }
+    },
+    {
+      "check": "WeaponCard3.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard3.Badge uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_Badge"
+      }
+    },
+    {
+      "check": "WeaponCard3.Badge uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard3.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_Description"
+      }
+    },
+    {
+      "check": "WeaponCard3.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard3.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 16.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_Cost"
+      }
+    },
+    {
+      "check": "WeaponCard3.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard3.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_BuyText"
+      }
+    },
+    {
+      "check": "WeaponCard3.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard3.Equip1Text uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_Equip1Text"
+      }
+    },
+    {
+      "check": "WeaponCard3.Equip1Text uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "WeaponCard3.Equip2Text uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_Equip2Text"
+      }
+    },
+    {
+      "check": "WeaponCard3.Equip2Text uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard0.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard0_Name"
+      }
+    },
+    {
+      "check": "UpgradeCard0.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard0.Level uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard0_Level"
+      }
+    },
+    {
+      "check": "UpgradeCard0.Level uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard0.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.5,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard0_Description"
+      }
+    },
+    {
+      "check": "UpgradeCard0.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard0.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard0_Cost"
+      }
+    },
+    {
+      "check": "UpgradeCard0.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard0.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard0_BuyText"
+      }
+    },
+    {
+      "check": "UpgradeCard0.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard1.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard1_Name"
+      }
+    },
+    {
+      "check": "UpgradeCard1.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard1.Level uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard1_Level"
+      }
+    },
+    {
+      "check": "UpgradeCard1.Level uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard1.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.5,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard1_Description"
+      }
+    },
+    {
+      "check": "UpgradeCard1.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard1.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard1_Cost"
+      }
+    },
+    {
+      "check": "UpgradeCard1.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard1.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard1_BuyText"
+      }
+    },
+    {
+      "check": "UpgradeCard1.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard2.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard2_Name"
+      }
+    },
+    {
+      "check": "UpgradeCard2.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard2.Level uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard2_Level"
+      }
+    },
+    {
+      "check": "UpgradeCard2.Level uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard2.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.5,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard2_Description"
+      }
+    },
+    {
+      "check": "UpgradeCard2.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard2.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard2_Cost"
+      }
+    },
+    {
+      "check": "UpgradeCard2.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard2.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard2_BuyText"
+      }
+    },
+    {
+      "check": "UpgradeCard2.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard3.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard3_Name"
+      }
+    },
+    {
+      "check": "UpgradeCard3.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard3.Level uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard3_Level"
+      }
+    },
+    {
+      "check": "UpgradeCard3.Level uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard3.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.5,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard3_Description"
+      }
+    },
+    {
+      "check": "UpgradeCard3.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard3.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard3_Cost"
+      }
+    },
+    {
+      "check": "UpgradeCard3.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard3.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard3_BuyText"
+      }
+    },
+    {
+      "check": "UpgradeCard3.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard4.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard4_Name"
+      }
+    },
+    {
+      "check": "UpgradeCard4.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard4.Level uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard4_Level"
+      }
+    },
+    {
+      "check": "UpgradeCard4.Level uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard4.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.5,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard4_Description"
+      }
+    },
+    {
+      "check": "UpgradeCard4.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard4.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard4_Cost"
+      }
+    },
+    {
+      "check": "UpgradeCard4.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard4.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard4_BuyText"
+      }
+    },
+    {
+      "check": "UpgradeCard4.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard5.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard5_Name"
+      }
+    },
+    {
+      "check": "UpgradeCard5.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard5.Level uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard5_Level"
+      }
+    },
+    {
+      "check": "UpgradeCard5.Level uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard5.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.5,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard5_Description"
+      }
+    },
+    {
+      "check": "UpgradeCard5.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard5.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard5_Cost"
+      }
+    },
+    {
+      "check": "UpgradeCard5.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard5.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard5_BuyText"
+      }
+    },
+    {
+      "check": "UpgradeCard5.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard6.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard6_Name"
+      }
+    },
+    {
+      "check": "UpgradeCard6.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard6.Level uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard6_Level"
+      }
+    },
+    {
+      "check": "UpgradeCard6.Level uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard6.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.5,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard6_Description"
+      }
+    },
+    {
+      "check": "UpgradeCard6.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard6.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard6_Cost"
+      }
+    },
+    {
+      "check": "UpgradeCard6.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard6.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard6_BuyText"
+      }
+    },
+    {
+      "check": "UpgradeCard6.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard7.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard7_Name"
+      }
+    },
+    {
+      "check": "UpgradeCard7.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard7.Level uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard7_Level"
+      }
+    },
+    {
+      "check": "UpgradeCard7.Level uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard7.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.5,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard7_Description"
+      }
+    },
+    {
+      "check": "UpgradeCard7.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard7.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard7_Cost"
+      }
+    },
+    {
+      "check": "UpgradeCard7.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard7.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard7_BuyText"
+      }
+    },
+    {
+      "check": "UpgradeCard7.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard8.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard8_Name"
+      }
+    },
+    {
+      "check": "UpgradeCard8.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard8.Level uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard8_Level"
+      }
+    },
+    {
+      "check": "UpgradeCard8.Level uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard8.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.5,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard8_Description"
+      }
+    },
+    {
+      "check": "UpgradeCard8.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard8.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard8_Cost"
+      }
+    },
+    {
+      "check": "UpgradeCard8.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard8.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard8_BuyText"
+      }
+    },
+    {
+      "check": "UpgradeCard8.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard9.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard9_Name"
+      }
+    },
+    {
+      "check": "UpgradeCard9.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard9.Level uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard9_Level"
+      }
+    },
+    {
+      "check": "UpgradeCard9.Level uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard9.Description uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.5,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard9_Description"
+      }
+    },
+    {
+      "check": "UpgradeCard9.Description uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard9.Cost uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard9_Cost"
+      }
+    },
+    {
+      "check": "UpgradeCard9.Cost uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "UpgradeCard9.BuyText uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard9_BuyText"
+      }
+    },
+    {
+      "check": "UpgradeCard9.BuyText uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot1.SlotLabel uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot1_SlotLabel"
+      }
+    },
+    {
+      "check": "Slot1.SlotLabel uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot1.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 18.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot1_Name"
+      }
+    },
+    {
+      "check": "Slot1.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot1.Ammo uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot1_Ammo"
+      }
+    },
+    {
+      "check": "Slot1.Ammo uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot1.Damage uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot1_Damage"
+      }
+    },
+    {
+      "check": "Slot1.Damage uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot1.Detail uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot1_Detail"
+      }
+    },
+    {
+      "check": "Slot1.Detail uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot1.DropHint uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot1_DropHint"
+      }
+    },
+    {
+      "check": "Slot1.DropHint uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot2.SlotLabel uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 14.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot2_SlotLabel"
+      }
+    },
+    {
+      "check": "Slot2.SlotLabel uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot2.Name uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 18.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot2_Name"
+      }
+    },
+    {
+      "check": "Slot2.Name uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot2.Ammo uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 15.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot2_Ammo"
+      }
+    },
+    {
+      "check": "Slot2.Ammo uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot2.Damage uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 13.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot2_Damage"
+      }
+    },
+    {
+      "check": "Slot2.Damage uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot2.Detail uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot2_Detail"
+      }
+    },
+    {
+      "check": "Slot2.Detail uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot2.DropHint uses its own configured font size",
+      "passed": true,
+      "actual": {
+        "size": 12.0,
+        "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot2_DropHint"
+      }
+    },
+    {
+      "check": "Slot2.DropHint uses regular type and no heavy outline",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Changing Title instance affects only Title",
+      "passed": true,
+      "actual": [
+        "Title"
+      ]
+    },
+    {
+      "check": "Vitals telemetry has six independent rows with actual current values",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Vitals old paragraph is collapsed",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Combat telemetry has six independent rows with actual current values",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Combat old paragraph is collapsed",
+      "passed": true,
+      "actual": null
+    }
+  ]
+}

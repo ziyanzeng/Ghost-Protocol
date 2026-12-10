@@ -1,0 +1,302 @@
+{
+  "passed": true,
+  "fixture": "NewMap actual component inventory, input-key path, reload and animation state; explicit test currency.",
+  "results": [
+    {
+      "check": "BP_SKM_Pistol completes draw with unchanged ammo",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol uses the requested model",
+      "passed": true,
+      "actual": "SK_Pistol001"
+    },
+    {
+      "check": "BP_SKM_Pistol held RMB enters ADS",
+      "passed": true,
+      "actual": {
+        "fov": 65.0,
+        "amount": 1.0,
+        "pressed": {
+          "handled": false,
+          "down": false,
+          "player_user": 0,
+          "device_user": 0,
+          "input_class": "EnhancedPlayerInput_0"
+        },
+        "flow": 1,
+        "active": true,
+        "sprint": false,
+        "reload": false,
+        "switching": false,
+        "shown": true,
+        "captured": true,
+        "hp": 500.0,
+        "held": true,
+        "allowed": true
+      }
+    },
+    {
+      "check": "BP_SKM_Pistol sight point is centered in the camera",
+      "passed": true,
+      "actual": {
+        "point": "<Struct 'Vector' (0x16a3953c0) {x: 121.698404, y: 0.000000, z: 0.000000}>",
+        "parent": "FirstPersonMesh",
+        "view": "FirstPersonMesh",
+        "hand_location": "<Struct 'Transform' (0xa5dceedf0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 10.963677, y: -0.000000, z: 10.056830}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>"
+      }
+    },
+    {
+      "check": "BP_SKM_Pistol releasing RMB restores camera FOV",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol firing consumes real ammunition",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol reload animates both hands and mechanism",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol reload rejects aiming",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol reload completes its ammo transfer",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X completes draw with unchanged ammo",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X uses the requested model",
+      "passed": true,
+      "actual": "SKM_SCAL_Receiver"
+    },
+    {
+      "check": "BP_KA47_X support hand reaches its model grip point",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x16a3967c0) {x: 2.500088, y: 19.999732, z: -1.500056}>"
+    },
+    {
+      "check": "BP_KA47_X held RMB enters ADS",
+      "passed": true,
+      "actual": {
+        "fov": 65.0,
+        "amount": 1.0,
+        "pressed": {
+          "handled": false,
+          "down": false,
+          "player_user": 0,
+          "device_user": 0,
+          "input_class": "EnhancedPlayerInput_0"
+        },
+        "flow": 1,
+        "active": true,
+        "sprint": false,
+        "reload": false,
+        "switching": false,
+        "shown": true,
+        "captured": true,
+        "hp": 500.0,
+        "held": true,
+        "allowed": true
+      }
+    },
+    {
+      "check": "BP_KA47_X sight point is centered in the camera",
+      "passed": true,
+      "actual": {
+        "point": "<Struct 'Vector' (0x16a395690) {x: 63.320852, y: -0.000027, z: -0.000020}>",
+        "parent": "AlphaRifleHands",
+        "view": "AlphaRifleHands",
+        "hand_location": "<Struct 'Transform' (0xa5dceee80) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: 33.333333, y: -28.155849, z: -531.008980}, scale3d: {x: 3.333333, y: 3.333333, z: 3.333333}}>"
+      }
+    },
+    {
+      "check": "BP_KA47_X releasing RMB restores camera FOV",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X firing consumes real ammunition",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X reload animates both hands and mechanism",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X reload rejects aiming",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X reload completes its ammo transfer",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_Shotgun completes draw with unchanged ammo",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_Shotgun uses the requested model",
+      "passed": true,
+      "actual": "SKM_V80"
+    },
+    {
+      "check": "BP_Shotgun support hand reaches its model grip point",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x16a3942e0) {x: 2.500101, y: 24.999662, z: -1.500070}>"
+    },
+    {
+      "check": "BP_Shotgun held RMB enters ADS",
+      "passed": true,
+      "actual": {
+        "fov": 65.0,
+        "amount": 1.0,
+        "pressed": {
+          "handled": false,
+          "down": false,
+          "player_user": 0,
+          "device_user": 0,
+          "input_class": "EnhancedPlayerInput_0"
+        },
+        "flow": 1,
+        "active": true,
+        "sprint": false,
+        "reload": false,
+        "switching": false,
+        "shown": true,
+        "captured": true,
+        "hp": 500.0,
+        "held": true,
+        "allowed": true
+      }
+    },
+    {
+      "check": "BP_Shotgun sight point is centered in the camera",
+      "passed": true,
+      "actual": {
+        "point": "<Struct 'Vector' (0x16a395780) {x: 75.322639, y: -0.000001, z: 0.000006}>",
+        "parent": "AlphaRifleHands",
+        "view": "AlphaRifleHands",
+        "hand_location": "<Struct 'Transform' (0xa5dceee80) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: 33.333333, y: -28.192385, z: -514.274552}, scale3d: {x: 3.333333, y: 3.333333, z: 3.333333}}>"
+      }
+    },
+    {
+      "check": "BP_Shotgun releasing RMB restores camera FOV",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_Shotgun firing consumes real ammunition",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_Shotgun reload animates both hands and mechanism",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_Shotgun reload rejects aiming",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_Shotgun reload completes its ammo transfer",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_MachineGun completes draw with unchanged ammo",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_MachineGun uses the requested model",
+      "passed": true,
+      "actual": "SKM_A15_Receiver"
+    },
+    {
+      "check": "BP_MachineGun support hand reaches its model grip point",
+      "passed": true,
+      "actual": "<Struct 'Vector' (0x16a395690) {x: 2.500094, y: 21.999699, z: -0.000062}>"
+    },
+    {
+      "check": "BP_MachineGun held RMB enters ADS",
+      "passed": true,
+      "actual": {
+        "fov": 65.0,
+        "amount": 1.0,
+        "pressed": {
+          "handled": false,
+          "down": false,
+          "player_user": 0,
+          "device_user": 0,
+          "input_class": "EnhancedPlayerInput_0"
+        },
+        "flow": 1,
+        "active": true,
+        "sprint": false,
+        "reload": false,
+        "switching": false,
+        "shown": true,
+        "captured": true,
+        "hp": 500.0,
+        "held": true,
+        "allowed": true
+      }
+    },
+    {
+      "check": "BP_MachineGun sight point is centered in the camera",
+      "passed": true,
+      "actual": {
+        "point": "<Struct 'Vector' (0x16a395e10) {x: 79.354284, y: 0.000015, z: 0.000027}>",
+        "parent": "AlphaRifleHands",
+        "view": "AlphaRifleHands",
+        "hand_location": "<Struct 'Transform' (0xa5dceee80) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: 33.333333, y: -28.482312, z: -526.624638}, scale3d: {x: 3.333333, y: 3.333333, z: 3.333333}}>"
+      }
+    },
+    {
+      "check": "BP_MachineGun releasing RMB restores camera FOV",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_MachineGun firing consumes real ammunition",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_MachineGun reload animates both hands and mechanism",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_MachineGun reload rejects aiming",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_MachineGun reload completes its ammo transfer",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": null
+}

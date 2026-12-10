@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "fixture": "NewMap, real MouseScrollUp/Down key path, camera and PlayerController view sampled each frame; fixture currency.",
+  "results": [
+    {
+      "check": "Camera follows character capsule rather than arm skeleton",
+      "passed": true,
+      "actual": "CollisionCylinder"
+    },
+    {
+      "check": "Wheel transition 1 has holster/draw and selects the other slot",
+      "passed": true,
+      "actual": {
+        "slot": 2,
+        "camera_drift": 0,
+        "view_drift": 0
+      }
+    },
+    {
+      "check": "Wheel transition 2 has holster/draw and selects the other slot",
+      "passed": true,
+      "actual": {
+        "slot": 1,
+        "camera_drift": 0,
+        "view_drift": 0
+      }
+    },
+    {
+      "check": "Wheel transition 3 has holster/draw and selects the other slot",
+      "passed": true,
+      "actual": {
+        "slot": 2,
+        "camera_drift": 0,
+        "view_drift": 0
+      }
+    },
+    {
+      "check": "Wheel transition 4 has holster/draw and selects the other slot",
+      "passed": true,
+      "actual": {
+        "slot": 1,
+        "camera_drift": 0,
+        "view_drift": 0
+      }
+    },
+    {
+      "check": "Wheel transition 5 has holster/draw and selects the other slot",
+      "passed": true,
+      "actual": {
+        "slot": 2,
+        "camera_drift": 0,
+        "view_drift": 0
+      }
+    },
+    {
+      "check": "Wheel transition 6 has holster/draw and selects the other slot",
+      "passed": true,
+      "actual": {
+        "slot": 1,
+        "camera_drift": 0,
+        "view_drift": 0
+      }
+    },
+    {
+      "check": "Wheel transition 7 has holster/draw and selects the other slot",
+      "passed": true,
+      "actual": {
+        "slot": 2,
+        "camera_drift": 0,
+        "view_drift": 0
+      }
+    },
+    {
+      "check": "Wheel transition 8 has holster/draw and selects the other slot",
+      "passed": true,
+      "actual": {
+        "slot": 1,
+        "camera_drift": 0,
+        "view_drift": 0
+      }
+    },
+    {
+      "check": "No camera translation through eight PST/AR wheel switches",
+      "passed": true,
+      "actual": {
+        "samples": 292,
+        "max_component_cm": 0,
+        "max_view_cm": 0
+      }
+    },
+    {
+      "check": "Held ADS while switching does not shift eye position",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Stable camera still follows actual character movement",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": null
+}

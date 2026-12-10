@@ -13,6 +13,8 @@ for bp,n,t,v,sub in [(P,'AlphaAimAmount','float',0,''),(P,'AlphaAiming','bool','
  run('var',bp,name=n,type=t,default=str(v),subtype=sub,category='Alpha | Hold Aim')
 for n in ['AlphaAimHeld','AlphaAimAllowed']:run('var',P,name=n,type='bool',default='false',category='Alpha | Hold Aim')
 for n in ['AlphaCameraHipPosition','AlphaAimCameraWorldPosition','AlphaAimViewWorldPosition','AlphaAimWorldOffset']:run('var',P,name=n,type='struct',default='(X=0,Y=0,Z=0)',subtype=V,category='Alpha | Hold Aim')
+for n,v in [('AlphaAimInSeconds',.24),('AlphaAimOutSeconds',.16)]:run('var',W,name=n,type='float',default=str(v),category='Alpha | Hold Aim')
+for n,v in [('AlphaAimBlendStartedAt',0),('AlphaAimBlendFrom',0),('AlphaAimBlendTarget',0)]:run('var',P,name=n,type='float',default=str(v),category='Alpha | Hold Aim')
 for fn in ['CaptureAlphaAim','UpdateAlphaAim','ResetAlphaAim']:signature(P,fn)
 def mul(g,a,b):return g.op('Multiply_DoubleDouble',a,b)
 def add(g,a,b):return g.op('Add_DoubleDouble',a,b)
@@ -20,11 +22,12 @@ def NOT(g,a):return g.pure(MATH,'Not_PreBool',A=a)
 def both(g,a,b):return g.op('BooleanAND',a,b)
 def setloc(g,obj,loc):g.do(SC,'K2_SetRelativeLocation',self=obj,NewLocation=loc,bSweep=False,bTeleport=True)
 g=Graph(P,'CaptureAlphaAim')
+if any(x['name']=='StabilizeAlphaViewCamera' for x in before[P]['graphs']):g.call('StabilizeAlphaViewCamera')
 def capture():
  g.set('AlphaAimBaseFOV',g.get('FieldOfView',g.get('FirstPersonCamera'),CAM))
  g.set('AlphaPistolHipLocation',g.get('RelativeLocation',g.get('FirstPersonMesh'),SC));g.set('AlphaCameraHipPosition',g.get('RelativeLocation',g.get('FirstPersonCamera'),SC));g.set('AlphaAimCaptured',True)
 g.if_(NOT(g,g.get('AlphaAimCaptured')),capture);g.build()
-g=Graph(P,'ResetAlphaAim');g.set('AlphaAiming',False);g.set('AlphaAimAmount',0.)
+g=Graph(P,'ResetAlphaAim');g.set('AlphaAiming',False);g.set('AlphaAimAmount',0.);g.set('AlphaAimBlendTarget',0.);g.set('AlphaAimBlendFrom',0.);g.set('AlphaAimBlendStartedAt',g.now())
 g.if_(g.get('AlphaAimCaptured'),lambda:(g.do(CAM,'SetFieldOfView',self=g.get('FirstPersonCamera'),InFieldOfView=g.get('AlphaAimBaseFOV')),setloc(g,g.get('FirstPersonMesh'),g.get('AlphaPistolHipLocation')),setloc(g,g.get('FirstPersonCamera'),g.get('AlphaCameraHipPosition'))));g.build()
 g=Graph(P,'UpdateAlphaAim');g.call('CaptureAlphaAim');gun=g.get('Active Weapon Component');camera=g.get('FirstPersonCamera')
 def update():
@@ -34,7 +37,13 @@ def update():
  allowed=both(g,allowed,NOT(g,g.get('SwitchingWeapon')))
  g.set('AlphaAimHeld',held);g.set('AlphaAimAllowed',allowed);g.set('AlphaAiming',both(g,g.get('AlphaAimAllowed'),g.get('AlphaAimHeld')))
  target=g.pure(MATH,'SelectFloat',A=1,B=0,bPickA=g.get('AlphaAiming'))
- g.set('AlphaAimAmount',g.pure(MATH,'FInterpTo',Current=g.get('AlphaAimAmount'),Target=target,DeltaTime=g.pure(GAME,'GetWorldDeltaSeconds'),InterpSpeed=16))
+ duration=g.pure(MATH,'SelectFloat',A=g.get('AlphaAimInSeconds',gun,cls(W)),B=g.get('AlphaAimOutSeconds',gun,cls(W)),bPickA=g.get('AlphaAiming'))
+ # Time-based progress is independent of key callbacks or duplicate updates in a frame.
+ g.if_(g.op('NotEqual_DoubleDouble',target,g.get('AlphaAimBlendTarget')),lambda:(g.set('AlphaAimBlendFrom',g.get('AlphaAimAmount')),g.set('AlphaAimBlendStartedAt',g.now()),g.set('AlphaAimBlendTarget',target)))
+ distance=g.pure(MATH,'Abs',A=g.op('Subtract_DoubleDouble',g.get('AlphaAimBlendTarget'),g.get('AlphaAimBlendFrom')))
+ elapsed=g.op('Subtract_DoubleDouble',g.now(),g.get('AlphaAimBlendStartedAt'))
+ progress=g.pure(MATH,'FClamp',Value=g.op('Divide_DoubleDouble',elapsed,g.pure(MATH,'FMax',A=g.op('Multiply_DoubleDouble',duration,distance),B=.0001)),Min=0,Max=1)
+ g.set('AlphaAimAmount',g.pure(MATH,'Lerp',A=g.get('AlphaAimBlendFrom'),B=g.get('AlphaAimBlendTarget'),Alpha=progress))
  def rifle():
   g.set('AlphaAimView',g.get('AlphaRifleHands'));g.set('AlphaAimHipPosition',g.get('RelativeLocation',g.get('AlphaRifleHands'),SC))
  def pistol():

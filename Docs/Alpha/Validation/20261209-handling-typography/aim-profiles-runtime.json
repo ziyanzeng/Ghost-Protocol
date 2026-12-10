@@ -1,0 +1,359 @@
+{
+  "passed": true,
+  "fixture": "NewMap fixture currency; real weapon components, accepted shots, player input, random trace directions and control rotation.",
+  "metrics": {
+    "BP_SKM_Pistol": {
+      "ads_seconds": 0.13436812907457352,
+      "spread_rms": [
+        0.5926130096710358,
+        0.12084622276175248
+      ],
+      "recoil_pitch": [
+        1.104,
+        0.8280000000000001
+      ]
+    },
+    "BP_KA47_X": {
+      "ads_seconds": 0.25004062056541443,
+      "spread_rms": [
+        1.1311813971581837,
+        0.1208462227613048
+      ],
+      "recoil_pitch": [
+        0.92,
+        0.6624
+      ]
+    },
+    "BP_Shotgun": {
+      "ads_seconds": 0.24931974709033966,
+      "spread_rms": [
+        3.499009107254261,
+        2.437741233647802
+      ],
+      "recoil_pitch": [
+        2.208,
+        1.7664000000000002
+      ]
+    },
+    "BP_MachineGun": {
+      "ads_seconds": 0.4237107075750828,
+      "spread_rms": [
+        3.824738191726171,
+        0.2537416322500903
+      ],
+      "recoil_pitch": [
+        1.2558000000000002,
+        0.48300000000000004
+      ]
+    }
+  },
+  "results": [
+    {
+      "check": "BP_SKM_Pistol full ADS follows configured duration",
+      "passed": true,
+      "actual": {
+        "elapsed": 0.13436812907457352,
+        "configured": 0.12
+      }
+    },
+    {
+      "check": "BP_SKM_Pistol hip traces vary within their intended cone",
+      "passed": true,
+      "actual": {
+        "cone": 1.0,
+        "rms": 0.5926130096710358,
+        "max": 0.9967917203901815,
+        "unique": 128
+      }
+    },
+    {
+      "check": "BP_SKM_Pistol keeps Vitality composed with hip recoil",
+      "passed": true,
+      "actual": {
+        "multiplier": 0.92,
+        "pitch": 1.104
+      }
+    },
+    {
+      "check": "BP_SKM_Pistol ADS traces vary within their intended cone",
+      "passed": true,
+      "actual": {
+        "cone": 0.2,
+        "rms": 0.12084622276175248,
+        "max": 0.19985623657440574,
+        "unique": 128
+      }
+    },
+    {
+      "check": "BP_SKM_Pistol keeps Vitality composed with ADS recoil",
+      "passed": true,
+      "actual": {
+        "multiplier": 0.6900000000000001,
+        "pitch": 0.8280000000000001
+      }
+    },
+    {
+      "check": "BP_SKM_Pistol ADS improves shot grouping and recoil",
+      "passed": true,
+      "actual": {
+        "rms": [
+          0.5926130096710358,
+          0.12084622276175248
+        ],
+        "pitch": [
+          1.104,
+          0.8280000000000001
+        ]
+      }
+    },
+    {
+      "check": "BP_SKM_Pistol hip accepted fire consumes ammo and emits feedback",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol ADS accepted fire consumes ammo and emits feedback",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X full ADS follows configured duration",
+      "passed": true,
+      "actual": {
+        "elapsed": 0.25004062056541443,
+        "configured": 0.24
+      }
+    },
+    {
+      "check": "BP_KA47_X hip traces vary within their intended cone",
+      "passed": true,
+      "actual": {
+        "cone": 2.0,
+        "rms": 1.1311813971581837,
+        "max": 1.9967916011808278,
+        "unique": 128
+      }
+    },
+    {
+      "check": "BP_KA47_X keeps Vitality composed with hip recoil",
+      "passed": true,
+      "actual": {
+        "multiplier": 0.92,
+        "pitch": 0.92
+      }
+    },
+    {
+      "check": "BP_KA47_X ADS traces vary within their intended cone",
+      "passed": true,
+      "actual": {
+        "cone": 0.2,
+        "rms": 0.1208462227613048,
+        "max": 0.1998562365762294,
+        "unique": 128
+      }
+    },
+    {
+      "check": "BP_KA47_X keeps Vitality composed with ADS recoil",
+      "passed": true,
+      "actual": {
+        "multiplier": 0.6624,
+        "pitch": 0.6624
+      }
+    },
+    {
+      "check": "BP_KA47_X ADS improves shot grouping and recoil",
+      "passed": true,
+      "actual": {
+        "rms": [
+          1.1311813971581837,
+          0.1208462227613048
+        ],
+        "pitch": [
+          0.92,
+          0.6624
+        ]
+      }
+    },
+    {
+      "check": "BP_KA47_X hip accepted fire consumes ammo and emits feedback",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X ADS accepted fire consumes ammo and emits feedback",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_Shotgun full ADS follows configured duration",
+      "passed": true,
+      "actual": {
+        "elapsed": 0.24931974709033966,
+        "configured": 0.24
+      }
+    },
+    {
+      "check": "BP_Shotgun hip traces vary within their intended cone",
+      "passed": true,
+      "actual": {
+        "cone": 6.075,
+        "rms": 3.499009107254261,
+        "max": 6.063625812530523,
+        "unique": 128
+      }
+    },
+    {
+      "check": "BP_Shotgun keeps Vitality composed with hip recoil",
+      "passed": true,
+      "actual": {
+        "multiplier": 0.92,
+        "pitch": 2.208
+      }
+    },
+    {
+      "check": "BP_Shotgun ADS traces vary within their intended cone",
+      "passed": true,
+      "actual": {
+        "cone": 4.05,
+        "rms": 2.437741233647802,
+        "max": 4.020294666290248,
+        "unique": 128
+      }
+    },
+    {
+      "check": "BP_Shotgun keeps Vitality composed with ADS recoil",
+      "passed": true,
+      "actual": {
+        "multiplier": 0.7360000000000001,
+        "pitch": 1.7664000000000002
+      }
+    },
+    {
+      "check": "BP_Shotgun ADS improves shot grouping and recoil",
+      "passed": true,
+      "actual": {
+        "rms": [
+          3.499009107254261,
+          2.437741233647802
+        ],
+        "pitch": [
+          2.208,
+          1.7664000000000002
+        ]
+      }
+    },
+    {
+      "check": "BP_Shotgun hip accepted fire consumes ammo and emits feedback",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_Shotgun ADS accepted fire consumes ammo and emits feedback",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_MachineGun full ADS follows configured duration",
+      "passed": true,
+      "actual": {
+        "elapsed": 0.4237107075750828,
+        "configured": 0.42
+      }
+    },
+    {
+      "check": "BP_MachineGun hip traces vary within their intended cone",
+      "passed": true,
+      "actual": {
+        "cone": 7.04,
+        "rms": 3.824738191726171,
+        "max": 7.029590606689363,
+        "unique": 128
+      }
+    },
+    {
+      "check": "BP_MachineGun keeps Vitality composed with hip recoil",
+      "passed": true,
+      "actual": {
+        "multiplier": 1.1960000000000002,
+        "pitch": 1.2558000000000002
+      }
+    },
+    {
+      "check": "BP_MachineGun ADS traces vary within their intended cone",
+      "passed": true,
+      "actual": {
+        "cone": 0.44799999999999957,
+        "rms": 0.2537416322500903,
+        "max": 0.4422099292275222,
+        "unique": 128
+      }
+    },
+    {
+      "check": "BP_MachineGun keeps Vitality composed with ADS recoil",
+      "passed": true,
+      "actual": {
+        "multiplier": 0.46,
+        "pitch": 0.48300000000000004
+      }
+    },
+    {
+      "check": "BP_MachineGun ADS improves shot grouping and recoil",
+      "passed": true,
+      "actual": {
+        "rms": [
+          3.824738191726171,
+          0.2537416322500903
+        ],
+        "pitch": [
+          1.2558000000000002,
+          0.48300000000000004
+        ]
+      }
+    },
+    {
+      "check": "Machine gun has a pronounced hip-fire penalty",
+      "passed": true,
+      "actual": {
+        "rms": [
+          3.824738191726171,
+          0.2537416322500903
+        ],
+        "pitch": [
+          1.2558000000000002,
+          0.48300000000000004
+        ]
+      }
+    },
+    {
+      "check": "BP_MachineGun hip accepted fire consumes ammo and emits feedback",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Machine gun sustained fire uses its real cadence",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "check": "BP_MachineGun ADS accepted fire consumes ammo and emits feedback",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Machine gun sustained fire uses its real cadence",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "check": "ADS speed ordering: pistol, equal rifle/shotgun, machine gun",
+      "passed": true,
+      "actual": [
+        0.13436812907457352,
+        0.25004062056541443,
+        0.24931974709033966,
+        0.4237107075750828
+      ]
+    }
+  ],
+  "error": null
+}

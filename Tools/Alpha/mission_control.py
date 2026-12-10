@@ -94,10 +94,10 @@ def build_mission_control(H):
   cx=mul(g,g.get('ViewWidth'),.5);cy=mul(g,g.get('ViewHeight'),.5);r=g.get('RingRadius')
   # A quiet top rail follows the circle. Everything below is actual source data.
   def combat_status():
-   y=sub(g,sub(g,cy,r),scale(g,57))
+   y=sub(g,sub(g,cy,r),scale(g,74))
    center(g,g.get('MissionStage'),y,.86)
    info=cat(g,cat(g,g.get('MissionEnemies'),'   /   '),g.get('MissionTokens'))
-   center(g,info,add(g,y,scale(g,27)),.78,DIM)
+   center(g,info,add(g,y,scale(g,38)),.78,DIM)
    old=g.get('LegacyReadoutHUD')
    def popup():
     alpha=g.get('PopupAlpha',old,cls(OLD))
@@ -115,12 +115,12 @@ def build_mission_control(H):
   g.if_(g.op('BooleanOR',eq(g,flow,0),g.op('BooleanOR',eq(g,flow,2),eq(g,flow,4))),inactive)
   g.if_(eq(g,flow,3),lambda:g.call('StyleSupplyTerminal'))
   # Bottom safe area: no center-screen gameplay prompts, even at 1280 x 720.
-  y=sub(g,g.get('ViewHeight'),scale(g,82));half=scale(g,480)
+  y=sub(g,g.get('ViewHeight'),scale(g,96));half=scale(g,480)
   line(g,sub(g,cx,half),sub(g,y,scale(g,10)),add(g,cx,half),sub(g,y,scale(g,10)),color(.1,.45,1,.1),5)
   line(g,sub(g,cx,half),sub(g,y,scale(g,10)),add(g,cx,half),sub(g,y,scale(g,10)),color(.28,.65,1,.48),.7)
   center(g,g.get('MissionLine'),y,.92,TEXT)
-  center(g,g.get('MissionDetail'),add(g,y,scale(g,27)),.72,DIM)
-  def controls():center(g,'INTERFACE  /  [WASD] Move  [Shift] Sprint  [Alt] Dash  [Space] Jump  [LMB] Fire  [RMB] Aim  [R] Reload  [Q] Switch',sub(g,y,scale(g,37)),.69,DIM)
+  center(g,g.get('MissionDetail'),add(g,y,scale(g,38)),.72,DIM)
+  def controls():center(g,'INTERFACE  /  [WASD] Move  [Shift] Sprint  [Alt] Dash  [Space] Jump  [LMB] Fire  [RMB] Aim  [R] Reload  [Q] Switch',sub(g,y,scale(g,42)),.69,DIM)
   g.if_(eq(g,flow,0),controls)
   old=g.get('LegacyReadoutHUD')
   def crosshair():

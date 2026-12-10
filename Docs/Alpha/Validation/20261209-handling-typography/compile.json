@@ -1,0 +1,62 @@
+{
+  "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'LoadoutPreviousWeapon' is already a 'BP Weapon Master', you don't need  Cast To BP_WeaponMaster .",
+      "'Active Weapon Component' is already a 'BP Weapon Master', you don't need  Cast To BP_WeaponMaster ."
+    ]
+  },
+  "/Game/_Project/Props/Weapons/BP_WeaponMaster": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase ."
+    ]
+  },
+  "/Game/_Project/Props/Weapons/BP_KA47_X": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/_Project/Props/Weapons/BP_SKM_Pistol": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/_Project/Props/Weapons/BP_Shotgun": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/_Project/Props/Weapons/BP_MachineGun": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/Alpha/Weapons/Presentation/ABP_AlphaRifleHands": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/Alpha/UI/BP_TacticalAwarenessHUD": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/Alpha/ShopV2/WBP_SupplyTerminal": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/Alpha/ShopV2/WBP_WeaponDrag": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/Alpha/ShopV2/Typography/BP_SupplyTextStyle": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  }
+}

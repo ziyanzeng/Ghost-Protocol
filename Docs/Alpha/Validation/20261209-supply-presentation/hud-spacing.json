@@ -1,5 +1,5 @@
 {
-  "passed": true,
+  "passed": false,
   "fixture": "Actual Canvas font measurement at four target layouts; visual screenshots verify native rendering separately.",
   "results": [
     {
@@ -666,5 +666,7 @@
       "check": "2560x1440 status: STAGE 999  |  BATCH 99/99 / ENEMIES 40   /   99999 tokens do not overlap",
       "passed": true
     }
-  ]
+  ],
+  "invalidated": true,
+  "reason": "Canvas.GetTextSize returned zero outside DrawHUD. Superseded by ../20261209-handling-typography/hud-spacing.json."
 }

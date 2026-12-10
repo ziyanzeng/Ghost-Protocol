@@ -57,24 +57,25 @@ def support():
 g.if_(g.valid(owner),support);g.build()
 old=inspect_graph(ABP,'EventGraph')
 if not any(n.get('function')=='UpdateSupportHand' for n in old['nodes']):append(ABP,'EventGraph',lambda g:g.call('UpdateSupportHand'))
-old=inspect_graph(ABP,'AnimGraph')
-if not any(n['node_class']=='AnimGraphNode_TwoBoneIK' for n in old['nodes']):
- root=next(n for n in old['nodes'] if n['node_class']=='AnimGraphNode_Root');source=next(e for e in root['edges'] if e['direction']=='in' and e['pin']=='Result')
- g=Graph(ABP,'AnimGraph');g.tail=[]
- cs=g.bind(g.node('anim',**{'class':'/Script/AnimGraph.AnimGraphNode_LocalToComponentSpace'}),{'LocalPose':Pin(source['node'],source['other_pin'])})
- ik=g.bind(g.node('anim',**{'class':'/Script/AnimGraph.AnimGraphNode_TwoBoneIK','props':{'Node':'(IKBone=(BoneName=hand_l),EffectorLocationSpace=BCS_BoneSpace,EffectorTarget=(BoneReference=(BoneName=hand_r)),JointTargetLocationSpace=BCS_ComponentSpace,JointTargetLocation=(X=20,Y=-65,Z=105),bMaintainEffectorRelRot=True,bAllowStretching=False)'},'expose':['Alpha','EffectorLocation']}),{'ComponentPose':cs.out('ComponentPose'),'Alpha':g.get('SupportHandAlpha'),'EffectorLocation':g.get('SupportHandTarget')})
- local=g.bind(g.node('anim',**{'class':'/Script/AnimGraph.AnimGraphNode_ComponentToLocalSpace'}),{'ComponentPose':ik.out('Pose')});g.links.append([local.node,'Pose',root['id'],'Result']);g.build(clear=False)
-else:
- root=next(n for n in old['nodes'] if n['node_class']=='AnimGraphNode_Root');local=next(n for n in old['nodes'] if n['node_class']=='AnimGraphNode_ComponentToLocalSpace');g=Graph(ABP,'AnimGraph');g.tail=[];g.links.append([local['id'],'Pose',root['id'],'Result']);g.build(clear=False)
+# Preserve the authored palm orientation while solving the arm. Maintaining the
+# hand's relative forearm rotation rolled the fingers away from the handguard.
+g=Graph(ABP,'AnimGraph');g.tail=[]
+blend=g.bind(g.node('anim',**{'class':'/Script/AnimGraph.AnimGraphNode_BlendSpacePlayer','asset':'/Game/Alpha/Weapons/Presentation/BS_AlphaRifleHands','expose':['X']}),{'X':g.get('TravelSpeed')})
+slot=g.bind(g.node('anim',**{'class':'/Script/AnimGraph.AnimGraphNode_Slot','props':{'Node':'(SlotName=DefaultSlot)'}}),{'Source':blend.out('Pose')})
+cs=g.bind(g.node('anim',**{'class':'/Script/AnimGraph.AnimGraphNode_LocalToComponentSpace'}),{'LocalPose':slot.out('Pose')})
+ik=g.bind(g.node('anim',**{'class':'/Script/AnimGraph.AnimGraphNode_TwoBoneIK','props':{'Node':'(IKBone=(BoneName=hand_l),EffectorLocationSpace=BCS_BoneSpace,EffectorTarget=(BoneReference=(BoneName=hand_r)),JointTargetLocationSpace=BCS_ComponentSpace,JointTargetLocation=(X=20,Y=-65,Z=105),bMaintainEffectorRelRot=False,bAllowStretching=False)'},'expose':['Alpha','EffectorLocation']}),{'ComponentPose':cs.out('ComponentPose'),'Alpha':g.get('SupportHandAlpha'),'EffectorLocation':g.get('SupportHandTarget')})
+local=g.bind(g.node('anim',**{'class':'/Script/AnimGraph.AnimGraphNode_ComponentToLocalSpace'}),{'ComponentPose':ik.out('Pose')})
+g.bind(g.node('anim',**{'class':'/Script/AnimGraph.AnimGraphNode_Root'}),{'Result':local.out('Pose')});g.build()
 # Reduce muzzle flashes at their source, especially the high-rate drum weapon.
 defaults(W,AlphaSupportHandPoint='(X=3.5,Y=24,Z=0.5)')
-defaults('/Game/_Project/Props/Weapons/BP_MachineGun',AlphaNiagaraMuzzleScale=.10)
-defaults('/Game/_Project/Props/Weapons/BP_Shotgun',AlphaNiagaraMuzzleScale=.22,AlphaSupportHandPoint='(X=3.5,Y=24,Z=0.5)')
+defaults('/Game/_Project/Props/Weapons/BP_KA47_X',AlphaSupportHandPoint='(X=2.5,Y=20,Z=-1.5)')
+defaults('/Game/_Project/Props/Weapons/BP_MachineGun',AlphaNiagaraMuzzleScale=.10,AlphaSupportHandPoint='(X=2.5,Y=22,Z=0)')
+defaults('/Game/_Project/Props/Weapons/BP_Shotgun',AlphaNiagaraMuzzleScale=.22,AlphaSupportHandPoint='(X=2.5,Y=25,Z=-1.5)')
 old=inspect_graph(W,'PlayAlphaShotFeedback');g=Graph(W,'PlayAlphaShotFeedback');g.tail=[]
 for n in old['nodes']:
  if n.get('function') in ['MakeTransform','SpawnEmitterAttached']:
   scale=.22 if n.get('function')=='MakeTransform' else .08
   vector=g.pure(MATH,'MakeVector',X=scale,Y=scale,Z=scale);g.links.append([vector.node,vector.name,n['id'],'Scale'])
 g.build(clear=False)
-for a in [P,W,ABP,'/Game/_Project/Props/Weapons/BP_MachineGun','/Game/_Project/Props/Weapons/BP_Shotgun']:safe_save(a)
+for a in [P,W,ABP,'/Game/_Project/Props/Weapons/BP_KA47_X','/Game/_Project/Props/Weapons/BP_MachineGun','/Game/_Project/Props/Weapons/BP_Shotgun']:safe_save(a)
 (ROOT/'Saved/Presentation/handling-authoring.json').write_text(json.dumps({a:run('compile',a) for a in [P,W,ABP]},indent=2))

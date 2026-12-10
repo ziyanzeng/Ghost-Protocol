@@ -1,0 +1,926 @@
+{
+  "style_class": "/Game/Alpha/ShopV2/Typography/BP_SupplyTextStyle",
+  "independent_instances": 115,
+  "styles": {
+    "Title": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Title",
+      "size": 24,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "Stage": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Stage",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "Balance": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Balance",
+      "size": 21,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "EquipmentTitle": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_EquipmentTitle",
+      "size": 17,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "StatsTitle": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatsTitle",
+      "size": 16,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "Message": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Message",
+      "size": 16,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "Hint": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Hint",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "CloseText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_CloseText",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponsTabText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponsTabText",
+      "size": 16,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradesTabText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradesTabText",
+      "size": 16,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "Vitals": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Vitals",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "Combat": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Combat",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "StatHealth": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatHealth",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "StatWalk": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatWalk",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "StatSprint": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatSprint",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "StatRegen": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatRegen",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "StatKillHeal": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatKillHeal",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "StatDoubleJump": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatDoubleJump",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "StatDamage": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatDamage",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "StatFireRate": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatFireRate",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "StatReload": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatReload",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "StatRecoil": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatRecoil",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "StatRicochet": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatRicochet",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "StatPierce": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_StatPierce",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "WeaponCard0.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_Name",
+      "size": 18,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard0.Badge": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_Badge",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "WeaponCard0.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_Description",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "WeaponCard0.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_Cost",
+      "size": 16,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "WeaponCard0.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_BuyText",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard0.Equip1Text": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_Equip1Text",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard0.Equip2Text": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard0_Equip2Text",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard1.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_Name",
+      "size": 18,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard1.Badge": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_Badge",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "WeaponCard1.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_Description",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "WeaponCard1.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_Cost",
+      "size": 16,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "WeaponCard1.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_BuyText",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard1.Equip1Text": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_Equip1Text",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard1.Equip2Text": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard1_Equip2Text",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard2.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_Name",
+      "size": 18,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard2.Badge": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_Badge",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "WeaponCard2.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_Description",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "WeaponCard2.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_Cost",
+      "size": 16,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "WeaponCard2.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_BuyText",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard2.Equip1Text": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_Equip1Text",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard2.Equip2Text": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard2_Equip2Text",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard3.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_Name",
+      "size": 18,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard3.Badge": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_Badge",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "WeaponCard3.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_Description",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "WeaponCard3.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_Cost",
+      "size": 16,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "WeaponCard3.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_BuyText",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard3.Equip1Text": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_Equip1Text",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "WeaponCard3.Equip2Text": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_WeaponCard3_Equip2Text",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.1,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard0.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard0_Name",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard0.Level": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard0_Level",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard0.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard0_Description",
+      "size": 12.5,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard0.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard0_Cost",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "UpgradeCard0.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard0_BuyText",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard1.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard1_Name",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard1.Level": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard1_Level",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard1.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard1_Description",
+      "size": 12.5,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard1.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard1_Cost",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "UpgradeCard1.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard1_BuyText",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard2.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard2_Name",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard2.Level": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard2_Level",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard2.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard2_Description",
+      "size": 12.5,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard2.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard2_Cost",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "UpgradeCard2.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard2_BuyText",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard3.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard3_Name",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard3.Level": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard3_Level",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard3.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard3_Description",
+      "size": 12.5,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard3.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard3_Cost",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "UpgradeCard3.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard3_BuyText",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard4.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard4_Name",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard4.Level": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard4_Level",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard4.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard4_Description",
+      "size": 12.5,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard4.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard4_Cost",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "UpgradeCard4.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard4_BuyText",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard5.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard5_Name",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard5.Level": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard5_Level",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard5.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard5_Description",
+      "size": 12.5,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard5.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard5_Cost",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "UpgradeCard5.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard5_BuyText",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard6.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard6_Name",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard6.Level": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard6_Level",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard6.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard6_Description",
+      "size": 12.5,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard6.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard6_Cost",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "UpgradeCard6.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard6_BuyText",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard7.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard7_Name",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard7.Level": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard7_Level",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard7.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard7_Description",
+      "size": 12.5,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard7.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard7_Cost",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "UpgradeCard7.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard7_BuyText",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard8.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard8_Name",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard8.Level": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard8_Level",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard8.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard8_Description",
+      "size": 12.5,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard8.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard8_Cost",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "UpgradeCard8.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard8_BuyText",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard9.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard9_Name",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "UpgradeCard9.Level": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard9_Level",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard9.Description": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard9_Description",
+      "size": 12.5,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "UpgradeCard9.Cost": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard9_Cost",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=1,G=0.56,B=0.22,A=1)"
+    },
+    "UpgradeCard9.BuyText": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_UpgradeCard9_BuyText",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "Slot1.SlotLabel": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot1_SlotLabel",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "Slot1.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot1_Name",
+      "size": 18,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "Slot1.Ammo": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot1_Ammo",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "Slot1.Damage": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot1_Damage",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "Slot1.Detail": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot1_Detail",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "Slot1.DropHint": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot1_DropHint",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "Slot2.SlotLabel": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot2_SlotLabel",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "Slot2.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot2_Name",
+      "size": 18,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "Slot2.Ammo": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot2_Ammo",
+      "size": 15,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.79,G=0.91,B=1,A=1)"
+    },
+    "Slot2.Damage": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot2_Damage",
+      "size": 13,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "Slot2.Detail": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot2_Detail",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.33,G=0.5,B=0.64,A=1)"
+    },
+    "Slot2.DropHint": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Slot2_DropHint",
+      "size": 12,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    },
+    "Drag.Name": {
+      "asset": "/Game/Alpha/ShopV2/Typography/Instances/TS_Drag_Name",
+      "size": 14,
+      "typeface": "Regular",
+      "letter_spacing": 0,
+      "line_height": 1.08,
+      "color": "(R=0.24,G=0.72,B=1,A=1)"
+    }
+  }
+}
