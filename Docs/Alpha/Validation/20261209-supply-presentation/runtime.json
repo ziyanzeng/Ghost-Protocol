@@ -1,0 +1,272 @@
+{
+  "passed": true,
+  "fixture": "NewMap explicit presentation and actual component damage-chain checks; menu, combat, shop, pause, death.",
+  "results": [
+    {
+      "check": "Title uses Mission Control bottom guidance",
+      "passed": true,
+      "actual": "Mission Control: Soldier, do you read? Link established. Awaiting your ready signal."
+    },
+    {
+      "check": "Legacy center and corner text is suppressed",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Circular status reads real stage and wallet text",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Stage-clear guidance is in Mission Control",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 0 has hidden, query-enabled hit regions",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 0 selects the correct prop",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 0 baton follows its right hand",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 0 uses melee locomotion",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 0 HeadHit still receives real traces",
+      "passed": true,
+      "actual": "<Object '/Game/map/UEDPIE_0_NewMap.NewMap:PersistentLevel.BP_AlphaEnemyBasic_C_5.HeadHit' (0xb368954d200) Class 'BoxComponent'>"
+    },
+    {
+      "check": "Role 0 HeadHit preserves damage multiplier",
+      "passed": true,
+      "actual": 10.0
+    },
+    {
+      "check": "Role 0 TorsoHit still receives real traces",
+      "passed": true,
+      "actual": "<Object '/Game/map/UEDPIE_0_NewMap.NewMap:PersistentLevel.BP_AlphaEnemyBasic_C_5.TorsoHit' (0xb3689541c00) Class 'BoxComponent'>"
+    },
+    {
+      "check": "Role 0 TorsoHit preserves damage multiplier",
+      "passed": true,
+      "actual": 5.0
+    },
+    {
+      "check": "Role 0 LegsHit still receives real traces",
+      "passed": true,
+      "actual": "<Object '/Game/map/UEDPIE_0_NewMap.NewMap:PersistentLevel.BP_AlphaEnemyBasic_C_5.LegsHit' (0xb368954ee00) Class 'BoxComponent'>"
+    },
+    {
+      "check": "Role 0 LegsHit preserves damage multiplier",
+      "passed": true,
+      "actual": 3.0
+    },
+    {
+      "check": "Role 1 has hidden, query-enabled hit regions",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 1 selects the correct prop",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 1 baton follows its right hand",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 1 uses melee locomotion",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 1 HeadHit still receives real traces",
+      "passed": true,
+      "actual": "<Object '/Game/map/UEDPIE_0_NewMap.NewMap:PersistentLevel.BP_AlphaEnemyFast_C_0.HeadHit' (0xb36c0490700) Class 'BoxComponent'>"
+    },
+    {
+      "check": "Role 1 HeadHit preserves damage multiplier",
+      "passed": true,
+      "actual": 10.0
+    },
+    {
+      "check": "Role 1 TorsoHit still receives real traces",
+      "passed": true,
+      "actual": "<Object '/Game/map/UEDPIE_0_NewMap.NewMap:PersistentLevel.BP_AlphaEnemyFast_C_0.TorsoHit' (0xb36c0490e00) Class 'BoxComponent'>"
+    },
+    {
+      "check": "Role 1 TorsoHit preserves damage multiplier",
+      "passed": true,
+      "actual": 5.0
+    },
+    {
+      "check": "Role 1 LegsHit still receives real traces",
+      "passed": true,
+      "actual": "<Object '/Game/map/UEDPIE_0_NewMap.NewMap:PersistentLevel.BP_AlphaEnemyFast_C_0.LegsHit' (0xb36c0492a00) Class 'BoxComponent'>"
+    },
+    {
+      "check": "Role 1 LegsHit preserves damage multiplier",
+      "passed": true,
+      "actual": 3.0
+    },
+    {
+      "check": "Role 2 has hidden, query-enabled hit regions",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 2 selects the correct prop",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 2 baton follows its right hand",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 2 uses melee locomotion",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 2 HeadHit still receives real traces",
+      "passed": true,
+      "actual": "<Object '/Game/map/UEDPIE_0_NewMap.NewMap:PersistentLevel.BP_AlphaEnemyTank_C_0.HeadHit' (0xb36c06da100) Class 'BoxComponent'>"
+    },
+    {
+      "check": "Role 2 HeadHit preserves damage multiplier",
+      "passed": true,
+      "actual": 10.0
+    },
+    {
+      "check": "Role 2 TorsoHit still receives real traces",
+      "passed": true,
+      "actual": "<Object '/Game/map/UEDPIE_0_NewMap.NewMap:PersistentLevel.BP_AlphaEnemyTank_C_0.TorsoHit' (0xb36c06d5400) Class 'BoxComponent'>"
+    },
+    {
+      "check": "Role 2 TorsoHit preserves damage multiplier",
+      "passed": true,
+      "actual": 5.0
+    },
+    {
+      "check": "Role 2 LegsHit still receives real traces",
+      "passed": true,
+      "actual": "<Object '/Game/map/UEDPIE_0_NewMap.NewMap:PersistentLevel.BP_AlphaEnemyTank_C_0.LegsHit' (0xb36c06d6200) Class 'BoxComponent'>"
+    },
+    {
+      "check": "Role 2 LegsHit preserves damage multiplier",
+      "passed": true,
+      "actual": 3.0
+    },
+    {
+      "check": "Role 3 has hidden, query-enabled hit regions",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 3 selects the correct prop",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 3 HeadHit still receives real traces",
+      "passed": true,
+      "actual": "<Object '/Game/map/UEDPIE_0_NewMap.NewMap:PersistentLevel.BP_AlphaEnemySniper_C_0.HeadHit' (0xb36c06d2300) Class 'BoxComponent'>"
+    },
+    {
+      "check": "Role 3 HeadHit preserves damage multiplier",
+      "passed": true,
+      "actual": 10.0
+    },
+    {
+      "check": "Role 3 TorsoHit still receives real traces",
+      "passed": true,
+      "actual": "<Object '/Game/map/UEDPIE_0_NewMap.NewMap:PersistentLevel.BP_AlphaEnemySniper_C_0.TorsoHit' (0xb36c06db600) Class 'BoxComponent'>"
+    },
+    {
+      "check": "Role 3 TorsoHit preserves damage multiplier",
+      "passed": true,
+      "actual": 5.0
+    },
+    {
+      "check": "Role 3 LegsHit still receives real traces",
+      "passed": true,
+      "actual": "<Object '/Game/map/UEDPIE_0_NewMap.NewMap:PersistentLevel.BP_AlphaEnemySniper_C_0.LegsHit' (0xb36c06d7000) Class 'BoxComponent'>"
+    },
+    {
+      "check": "Role 3 LegsHit preserves damage multiplier",
+      "passed": true,
+      "actual": 3.0
+    },
+    {
+      "check": "Tank retains its shield before break",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Real shield destruction leaves Tank in melee locomotion",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 0 plays an attack montage with baton",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 1 plays an attack montage with baton",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 2 plays an attack montage with baton",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Pause uses prefixed guidance and hides combat ring",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Shop uses prefixed bottom guidance",
+      "passed": true,
+      "actual": "Mission Control: Sector secured. Supply link is open. Refit and report ready."
+    },
+    {
+      "check": "Shop duplicate hints are hidden",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Disabling ring restores legacy UI",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Enabling ring restores unified UI",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Run end preserves results with Mission Control guidance",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": null
+}

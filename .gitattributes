@@ -3,3 +3,6 @@
 
 # Robot source meshes and locally authored animation clips
 SourceArt/Robots/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+
+# Purchased pistol source used by the local integration pipeline
+SourceArt/Pistol001/**/*.fbx filter=lfs diff=lfs merge=lfs -text

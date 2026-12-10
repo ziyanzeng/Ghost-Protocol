@@ -1,0 +1,13 @@
+{
+  "source": "Pistol_001 by xiaofeiArt",
+  "source_vertices": 687967,
+  "vertices": 55218,
+  "triangles": 107557,
+  "bones": [
+    "Root",
+    "Slide",
+    "Magazine"
+  ],
+  "texture_files_available": false,
+  "changes": "Reduced geometry; preserved silhouette and rail light; rigid slide/magazine rig; internal magazine body. Project-authored metal material."
+}

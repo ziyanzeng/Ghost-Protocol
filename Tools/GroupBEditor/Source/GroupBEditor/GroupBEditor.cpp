@@ -1,4 +1,6 @@
 #include "GroupBEditor.h"
+#include "Internationalization/StringTable.h"
+#include "Internationalization/StringTableCore.h"
 #include "AnimGraphNode_Base.h"
 #include "AnimGraphNode_AssetPlayerBase.h"
 #include "Animation/BlendSpace1D.h"
@@ -6,10 +8,13 @@
 #include "Engine/SkeletalMesh.h"
 #include "Engine/SkeletalMeshSocket.h"
 #include "K2Node_AddDelegate.h"
+#include "K2Node_GetDataTableRow.h"
+#include "K2Node_BreakStruct.h"
 #include "ContentBrowserModule.h"
 #include "IContentBrowserSingleton.h"
 
 #include "GameFramework/PlayerInput.h"
+#include "GenericPlatform/GenericPlatformInputDeviceMapper.h"
 #include "GameFramework/PlayerController.h"
 #include "BehaviorTree/BehaviorTree.h"
 #include "BehaviorTree/BTService.h"
@@ -77,6 +82,8 @@
 #include "K2Node_CallDelegate.h"
 #include "K2Node_CreateDelegate.h"
 #include "K2Node_AddDelegate.h"
+#include "K2Node_GetDataTableRow.h"
+#include "K2Node_BreakStruct.h"
 #include "K2Node_FunctionResult.h"
 #include "EdGraphNode_Comment.h"
 #include "WidgetBlueprint.h"
@@ -109,12 +116,20 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
  J O; if(!FJsonSerializer::Deserialize(TJsonReaderFactory<>::Create(Json),O))return TEXT("Invalid JSON");
  J R=MakeShared<FJsonObject>(); FString A=S(O,TEXT("action")),Path=S(O,TEXT("asset"));UBlueprint* B=LoadObject<UBlueprint>(nullptr,*Path);
  auto Fail=[&](FString M){R->SetStringField(TEXT("error"),M);return Out(R);};
- if(A==TEXT("play")){FRequestPlaySessionParams Params;GEditor->RequestPlaySession(Params);return TEXT("{}");}else if(A==TEXT("test_input")){
+ if(A==TEXT("inspect_widget")){
+  auto Widget=FindObject<UWidget>(nullptr,*S(O,TEXT("object")));if(Widget){auto Geo=Widget->GetCachedGeometry();R->SetStringField(TEXT("size"),Geo.GetLocalSize().ToString());R->SetStringField(TEXT("position"),Geo.GetAbsolutePosition().ToString());R->SetStringField(TEXT("visibility"),Widget->GetVisibility()==ESlateVisibility::Visible?TEXT("Visible"):TEXT("Other"));}
+  auto& Slate=FSlateApplication::Get();auto Cursor=Slate.GetCursorPos();R->SetStringField(TEXT("cursor"),Cursor.ToString());auto Hit=Slate.LocateWindowUnderMouse(Cursor,Slate.GetInteractiveTopLevelWindows());TArray<TSharedPtr<FJsonValue>> Trail;for(int32 I=0;I<Hit.Widgets.Num();I++){Trail.Add(MakeShared<FJsonValueString>(Hit.Widgets[I].Widget->GetTypeAsString()));}R->SetArrayField(TEXT("hit_path"),Trail);return Out(R);
+ }else if(A==TEXT("play")){FRequestPlaySessionParams Params;GEditor->RequestPlaySession(Params);return TEXT("{}");}else if(A==TEXT("test_input")){
  auto W=GEditor->PlayWorld;auto PC=W?W->GetFirstPlayerController():nullptr;if(!PC)return Fail(TEXT("No PIE player controller"));
  FKey Key(FName(S(O,TEXT("key"))));bool Handled=false;
- if(Key.IsAnalog())Handled=PC->InputKey(FInputKeyParams(Key,N(O,TEXT("value")),1.f/60.f,1));
- else Handled=PC->InputKey(FInputKeyParams(Key,S(O,TEXT("event"))==TEXT("release")?IE_Released:IE_Pressed,N(O,TEXT("value"),1),false));
- R->SetBoolField(TEXT("handled"),Handled);R->SetBoolField(TEXT("down"),PC->IsInputKeyDown(Key));return Out(R);
+ auto Device=IPlatformInputDeviceMapper::Get().GetDefaultInputDevice();
+ FInputKeyEventArgs Params(nullptr,Device,Key,S(O,TEXT("event"))==TEXT("release")?IE_Released:IE_Pressed,N(O,TEXT("value"),1),false,FPlatformTime::Cycles64());
+ if(Key.IsAnalog())Params=FInputKeyEventArgs(nullptr,Device,Key,N(O,TEXT("value")),1.f/60.f,1,FPlatformTime::Cycles64());
+ if(S(O,TEXT("event"))!=TEXT("query"))Handled=PC->InputKey(Params);
+ R->SetBoolField(TEXT("handled"),Handled);R->SetBoolField(TEXT("down"),PC->IsInputKeyDown(Key));
+ R->SetNumberField(TEXT("player_user"),PC->GetPlatformUserId().GetInternalId());R->SetNumberField(TEXT("device_user"),IPlatformInputDeviceMapper::Get().GetUserForInputDevice(Device).GetInternalId());
+ R->SetStringField(TEXT("input_class"),GetNameSafe(PC->PlayerInput));
+ return Out(R);
  }else if(A==TEXT("focus_bt")){auto T=LoadObject<UBehaviorTree>(nullptr,*Path);auto Sub=GEditor->GetEditorSubsystem<UAssetEditorSubsystem>();Sub->OpenEditorForAsset(T);if(auto Ed=Sub->FindEditorForAsset(T,false)){auto BT=static_cast<FBehaviorTreeEditor*>(Ed);if(auto GE=BT->GetFocusedGraphPtr().Pin()){GE->SetViewLocation(FVector2D(N(O,TEXT("x"),-2600),N(O,TEXT("y"),-100)),N(O,TEXT("zoom"),0.25));}}return TEXT("{}");}else if(A==TEXT("repair_bt")){auto T=LoadObject<UBehaviorTree>(nullptr,*Path);if(!T||!T->BTGraph)return Fail(TEXT("Tree graph missing"));ForEachObjectWithOuter(T->BTGraph,[](UObject* Obj){if(auto N=Cast<UAIGraphNode>(Obj))N->UpdateNodeClassData();},true);Cast<UBehaviorTreeGraph>(T->BTGraph)->UpdateAsset();T->MarkPackageDirty();return TEXT("{}");}else if(A==TEXT("behavior_tree")){
  FString BBPath=TEXT("/Game/GroupB/AI/BB_Enemy");auto BPkg=CreatePackage(*BBPath);
  auto BB=LoadObject<UBlackboardData>(nullptr,*BBPath);if(!BB){BB=NewObject<UBlackboardData>(BPkg,TEXT("BB_Enemy"),RF_Public|RF_Standalone);FAssetRegistryModule::AssetCreated(BB);}BB->Keys.Empty();
@@ -179,6 +194,12 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
   Enum->MarkPackageDirty();
   R->SetArrayField(TEXT("entries"),Entries);
   return Out(R);
+ }else if(A==TEXT("string_table")){
+  auto Table=LoadObject<UStringTable>(nullptr,*Path);
+  if(!Table){Table=NewObject<UStringTable>(CreatePackage(*Path),FName(FPackageName::GetLongPackageAssetName(Path)),RF_Public|RF_Standalone);FAssetRegistryModule::AssetCreated(Table);}
+  auto Data=Table->GetMutableStringTable();Data->SetNamespace(S(O,TEXT("namespace"),TEXT("GhostShop")));
+  for(auto Value:O->GetArrayField(TEXT("entries"))){auto Spec=Value->AsObject();Data->SetSourceString(S(Spec,TEXT("key")),S(Spec,TEXT("text")),S(Spec,TEXT("context")));}
+  Table->MarkPackageDirty();return Out(R);
  }else if(!B)return Fail(TEXT("Blueprint missing: ")+Path);
  if(A==TEXT("var")){if(B->NewVariables.ContainsByPredicate([&](const FBPVariableDescription& V){return V.VarName==FName(S(O,TEXT("name")));}))return TEXT("{}");auto T=PT(O);auto Name=FName(S(O,TEXT("name")));if(!FBlueprintEditorUtils::AddMemberVariable(B,Name,T,S(O,TEXT("default"))))return Fail(TEXT("Cannot add variable"));FBlueprintEditorUtils::SetBlueprintOnlyEditableFlag(B,Name,false);FBlueprintEditorUtils::SetBlueprintVariableCategory(B,Name,nullptr,FText::FromString(S(O,TEXT("category"),TEXT("GroupB"))));
  }else if(A==TEXT("component")){
@@ -191,8 +212,16 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
  }else if(A==TEXT("widget")){
   auto W=Cast<UWidgetBlueprint>(B);if(!W)return Fail(TEXT("Not Widget BP"));if(!W->WidgetTree)W->WidgetTree=NewObject<UWidgetTree>(W,TEXT("WidgetTree"),RF_Transactional);auto Tree=W->WidgetTree;
   auto Root=Cast<UCanvasPanel>(Tree->RootWidget);if(!Root){Root=Tree->ConstructWidget<UCanvasPanel>(UCanvasPanel::StaticClass(),TEXT("RootCanvas"));Tree->RootWidget=Root;}
-  for(auto V:O->GetArrayField(TEXT("widgets"))){auto Jj=V->AsObject();auto Name=FName(S(Jj,TEXT("name")));UWidget* X=Tree->FindWidget(Name);if(!X)X=Tree->ConstructWidget<UWidget>(Cl(S(Jj,TEXT("class"))),Name);X->bIsVariable=true;auto Slot=Root->AddChildToCanvas(X);Slot->SetPosition(FVector2D(N(Jj,TEXT("x")),N(Jj,TEXT("y"))));Slot->SetSize(FVector2D(N(Jj,TEXT("w"),300),N(Jj,TEXT("h"),40)));if(Jj->HasField(TEXT("props")))Props(X,Jj->GetObjectField(TEXT("props")));if(auto T=Cast<UTextBlock>(X)){T->SetText(FText::FromString(S(Jj,TEXT("text"))));auto Font=T->GetFont();Font.Size=N(Jj,TEXT("font"),22);T->SetFont(Font);}if(auto P=Cast<UProgressBar>(X)){P->SetPercent(1);P->SetFillColorAndOpacity(FLinearColor(.05,.8,.25));}}
-  }else if(A==TEXT("function")||A==TEXT("delegate")){
+  for(auto V:O->GetArrayField(TEXT("widgets"))){auto Jj=V->AsObject();auto Name=FName(S(Jj,TEXT("name")));UWidget* X=Tree->FindWidget(Name);if(!X)X=Tree->ConstructWidget<UWidget>(Cl(S(Jj,TEXT("class"))),Name);X->bIsVariable=true;if(!W->WidgetVariableNameToGuidMap.Contains(Name))W->OnVariableAdded(Name);UPanelWidget* Parent=Root;if(Jj->HasField(TEXT("parent"))){Parent=Cast<UPanelWidget>(Tree->FindWidget(FName(S(Jj,TEXT("parent")))));if(!Parent)return Fail(TEXT("Widget parent missing"));}auto BaseSlot=Parent->AddChild(X);if(auto Slot=Cast<UCanvasPanelSlot>(BaseSlot)){Slot->SetPosition(FVector2D(N(Jj,TEXT("x")),N(Jj,TEXT("y"))));Slot->SetSize(FVector2D(N(Jj,TEXT("w"),300),N(Jj,TEXT("h"),40)));}if(Jj->HasField(TEXT("slot_props")))Props(BaseSlot,Jj->GetObjectField(TEXT("slot_props")));if(Jj->HasField(TEXT("props")))Props(X,Jj->GetObjectField(TEXT("props")));if(auto T=Cast<UTextBlock>(X)){T->SetText(FText::FromString(S(Jj,TEXT("text"))));auto Font=T->GetFont();Font.Size=N(Jj,TEXT("font"),22);T->SetFont(Font);}if(auto P=Cast<UProgressBar>(X)){P->SetPercent(1);P->SetFillColorAndOpacity(FLinearColor(.05,.8,.25));}}
+  }else if(A==TEXT("override")){
+  const FName Name(S(O,TEXT("name")));if(!Graph(B,Name.ToString())){
+   auto Fn=B->ParentClass?B->ParentClass->FindFunctionByName(Name):nullptr;
+   if(!Fn||!Fn->HasAnyFunctionFlags(FUNC_BlueprintEvent))return Fail(TEXT("Native Blueprint event missing: ")+Name.ToString());
+   auto G=FBlueprintEditorUtils::CreateNewGraph(B,Name,UEdGraph::StaticClass(),UEdGraphSchema_K2::StaticClass());
+   FBlueprintEditorUtils::AddFunctionGraph(B,G,false,Fn->GetOuterUClass());
+   for(auto X:G->Nodes){if(Cast<UK2Node_FunctionEntry>(X))X->NodeComment=TEXT("entry");if(Cast<UK2Node_FunctionResult>(X))X->NodeComment=TEXT("result");}
+  }
+ }else if(A==TEXT("function")||A==TEXT("delegate")){
   FName Name(S(O,TEXT("name")));auto G=Graph(B,Name.ToString());
   if(!G){G=FBlueprintEditorUtils::CreateNewGraph(B,Name,UEdGraph::StaticClass(),UEdGraphSchema_K2::StaticClass());
    if(A==TEXT("delegate")){FEdGraphPinType T;T.PinCategory=UEdGraphSchema_K2::PC_MCDelegate;FBlueprintEditorUtils::AddMemberVariable(B,Name,T);G->bEditable=false;auto Schema=GetDefault<UEdGraphSchema_K2>();Schema->CreateDefaultNodesForGraph(*G);Schema->CreateFunctionGraphTerminators(*G,static_cast<UClass*>(nullptr));Schema->AddExtraFunctionFlags(G,FUNC_BlueprintCallable|FUNC_BlueprintEvent|FUNC_Public);Schema->MarkFunctionEntryAsEditable(G,true);B->DelegateSignatureGraphs.Add(G);}
@@ -220,6 +249,9 @@ FString UGroupBEditorLibrary::Run(const FString& Json){
     auto C=NewObject<UAnimGraphNode_Base>(G,Type);if(Q->HasField(TEXT("props")))Props(C,Q->GetObjectField(TEXT("props")));
     if(auto Player=Cast<UAnimGraphNode_AssetPlayerBase>(C))if(Q->HasField(TEXT("asset")))Player->SetAnimationAsset(LoadObject<UAnimationAsset>(nullptr,*S(Q,TEXT("asset"))));X=C;
    }else if(K==TEXT("macro")){auto C=NewObject<UK2Node_MacroInstance>(G);auto MB=LoadObject<UBlueprint>(nullptr,*S(Q,TEXT("asset"),TEXT("/Engine/EditorBlueprintResources/StandardMacros.StandardMacros")));UEdGraph* MG=nullptr;if(MB)for(auto M:MB->MacroGraphs)if(M->GetName()==S(Q,TEXT("name")))MG=M;if(!MG)return Fail(TEXT("Macro missing: ")+S(Q,TEXT("name")));C->SetMacroGraph(MG);X=C;
+   }else if(K==TEXT("row")){X=NewObject<UK2Node_GetDataTableRow>(G);
+   }else if(K==TEXT("break_struct")){auto C=NewObject<UK2Node_BreakStruct>(G);C->StructType=LoadObject<UScriptStruct>(nullptr,*S(Q,TEXT("struct")));if(!C->StructType)return Fail(TEXT("Struct missing"));X=C;
+   }else if(K==TEXT("drag")){auto Type=Cl(TEXT("/Script/UMGEditor.K2Node_CreateDragDropOperation"));if(!Type)return Fail(TEXT("UMG drag operation node unavailable"));X=NewObject<UEdGraphNode>(G,Type);
    }else if(K==TEXT("spawn")){X=NewObject<UK2Node_SpawnActorFromClass>(G);
    }else if(K==TEXT("add_delegate")){auto C=NewObject<UK2Node_AddDelegate>(G);auto Owner=Cl(S(Q,TEXT("class")));if(!Owner)Owner=B->SkeletonGeneratedClass;auto P=FindFProperty<FMulticastDelegateProperty>(Owner,FName(S(Q,TEXT("name"))));if(!P)return Fail(TEXT("Dispatcher missing"));C->SetFromProperty(P,Owner==B->SkeletonGeneratedClass,Owner);X=C;
    }else if(K==TEXT("delegate")){auto C=NewObject<UK2Node_CallDelegate>(G);auto Owner=Cl(S(Q,TEXT("class")));if(!Owner)Owner=B->SkeletonGeneratedClass;auto P=FindFProperty<FMulticastDelegateProperty>(Owner,FName(S(Q,TEXT("name"))));if(!P)return Fail(TEXT("Dispatcher missing"));C->SetFromProperty(P,Owner==B->SkeletonGeneratedClass,Owner);X=C;

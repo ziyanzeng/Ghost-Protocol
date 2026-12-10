@@ -1,0 +1,14 @@
+Source:  "2D Guns" by Kay Lousberg
+URL:     https://opengameart.org/content/2d-guns   (download: guns_gameassets.zip)
+License: CC0 1.0 Universal (public domain dedication)
+         https://creativecommons.org/publicdomain/zero/1.0/
+         No attribution required; credit given anyway as courtesy.
+Files copied unmodified from "PNG higher resolution (@2x)/":
+  pistol2.png       -> T_UI_Weapon_Pistol      (WISP)
+  smg2.png          -> T_UI_Weapon_Rifle       (RELAY)
+  shotgun.png       -> T_UI_Weapon_Shotgun     (BREACH)
+  (T_UI_Weapon_MachineGun is NOT from this pack: the pack has no light machine gun. It is an original
+   M249-style drawing in the pack's flat style/palette: 04_Source/svg/Weapons/T_UI_Weapon_MachineGun_M249style.svg)
+Processing (04_Source/tools/import_weapons.py): fitted to 85 % of 512x256, converted to a white
+tintable silhouette; darker shading in the source becomes partial transparency so internal detail
+survives. Retrieved 2026-12-09.

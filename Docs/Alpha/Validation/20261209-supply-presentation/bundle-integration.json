@@ -1,0 +1,72 @@
+{
+  "compilation": {
+    "/Game/_Project/Props/Weapons/BP_WeaponMaster": {
+      "compile_errors": 0,
+      "compile_warnings": 0,
+      "messages": [
+        "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase ."
+      ]
+    }
+  },
+  "models": [
+    "SCAL short-barrel assault rifle",
+    "V80 magazine-fed shotgun",
+    "A15 drum support configuration in the machine gun slot"
+  ],
+  "vendor_animation_count": 0,
+  "mechanical_clips": "Project-authored adapters using vendor bones; paired with existing owned rifle-hands reload.",
+  "dependencies": [
+    "/Game/ModularGunBundle/ModularShotgunPack/Materials/MI_V14",
+    "/Game/ModularGunBundle/ModularShotgunPack/Materials/M_Shotgun_Master",
+    "/Game/ModularGunBundle/ModularShotgunPack/Mesh/V80/PA_V80_PhysicsAsset",
+    "/Game/ModularGunBundle/ModularShotgunPack/Mesh/V80/SKM_V80",
+    "/Game/ModularGunBundle/ModularShotgunPack/Mesh/V80/SK_V80_Skeleton",
+    "/Game/ModularGunBundle/ModularShotgunPack/Mesh/V80/SM_V80_Mag",
+    "/Game/ModularGunBundle/ModularShotgunPack/Texture/A4/T_A4_Diffuse",
+    "/Game/ModularGunBundle/ModularShotgunPack/Texture/A4/T_A4_Normal",
+    "/Game/ModularGunBundle/ModularShotgunPack/Texture/A4/T_A4_ORM",
+    "/Game/ModularGunBundle/ModularShotgunPack/Texture/V80/T_V80_Diffuse",
+    "/Game/ModularGunBundle/ModularShotgunPack/Texture/V80/T_V80_Normal",
+    "/Game/ModularGunBundle/ModularShotgunPack/Texture/V80/T_V80_ORM",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Materials/MI_A15",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Materials/MI_Mags_Sights",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Materials/MI_SCAL",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Materials/MI_Stocks",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Materials/M_AR_Master",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/A15/PA_A15_Receiver_PhysicsAsset",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/A15/SKM_A15_Receiver",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/A15/SK_A15_Receiver_Skeleton",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/A15/SM_A15_Barrel_3",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/Mags_Sights/PA_SCAL_Sight_Rear_PhysicsAsset",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/Mags_Sights/PA_Sight_Front_PhysicsAsset",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/Mags_Sights/PA_Sight_Rear_PhysicsAsset",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/Mags_Sights/SKM_SCAL_Sight_Rear",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/Mags_Sights/SKM_Sight_Front",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/Mags_Sights/SKM_Sight_Rear",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/Mags_Sights/SK_SCAL_Sight_Rear_Skeleton",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/Mags_Sights/SK_Sight_Front_Skeleton",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/Mags_Sights/SK_Sight_Rear_Skeleton",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/Mags_Sights/SM_Drum_Mag_A15",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/SCAL/PA_SCAL_Barrel_Short_PhysicsAsset",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/SCAL/PA_SCAL_Receiver_PhysicsAsset",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/SCAL/SKM_SCAL_Barrel_Short",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/SCAL/SKM_SCAL_Receiver",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/SCAL/SK_SCAL_Barrel_Short_Skeleton",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/SCAL/SK_SCAL_Receiver_Skeleton",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/SCAL/SM_SCAL_Mag",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/Stocks/SM_Stock_2",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Mesh/Stocks/SM_Stock_SCAL",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Texture/A15/T_A15_Diffuse",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Texture/A15/T_A15_Normal",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Texture/A15/T_A15_ORM",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Texture/Mags_Sights/T_Mags_Sights_Diffuse",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Texture/Mags_Sights/T_Mags_Sights_Normal",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Texture/Mags_Sights/T_Mags_Sights_ORM",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Texture/SCAL/T_SCAL_Diffuse",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Texture/SCAL/T_SCAL_Normal",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Texture/SCAL/T_SCAL_ORM",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Texture/Stocks/T_Stocks_Diffuse",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Texture/Stocks/T_Stocks_Normal",
+    "/Game/ModularGunBundle/Modular_AR_Pack/Texture/Stocks/T_Stocks_ORM"
+  ]
+}

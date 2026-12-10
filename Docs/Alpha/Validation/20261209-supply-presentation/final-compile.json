@@ -1,0 +1,72 @@
+{
+  "/Game/Alpha/UI/BP_TacticalAwarenessHUD": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'LoadoutPreviousWeapon' is already a 'BP Weapon Master', you don't need  Cast To BP_WeaponMaster .",
+      "'Active Weapon Component' is already a 'BP Weapon Master', you don't need  Cast To BP_WeaponMaster ."
+    ]
+  },
+  "/Game/_Project/Props/Weapons/BP_WeaponMaster": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase ."
+    ]
+  },
+  "/Game/_Project/Props/Weapons/BP_KA47_X": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/_Project/Props/Weapons/BP_MachineGun": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/_Project/Props/Weapons/BP_Shotgun": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/_Project/Props/Weapons/BP_SKM_Pistol": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/Alpha/ShopV2/WBP_SupplyTerminal": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/Alpha/ShopV2/WBP_ArmoryCard": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/Alpha/ShopV2/WBP_UpgradeCard": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/Alpha/ShopV2/WBP_LoadoutSlot": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": []
+  },
+  "/Game/GroupB/Enemies/BP_EnemyBase": {
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "messages": [
+      "'Item' is already a 'BP Tactical Cover Point', you don't need  Cast To BP_TacticalCoverPoint .",
+      "'Item' is already a 'BP Enemy Base', you don't need  Cast To BP_EnemyBase .",
+      "'Item' is already a 'BP Tactical Cover Point', you don't need  Cast To BP_TacticalCoverPoint .",
+      "'Item' is already a 'BP Climb Approach', you don't need  Cast To BP_ClimbApproach ."
+    ]
+  }
+}

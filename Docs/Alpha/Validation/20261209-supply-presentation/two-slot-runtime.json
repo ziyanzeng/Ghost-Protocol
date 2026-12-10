@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "check": "Starting pistol occupies slot 1 only",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Shop opens during break",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Rifle purchase is stored without changing either slot",
+      "passed": true,
+      "actual": "<E_PurchaseResult.SUCCESS: 0>"
+    },
+    {
+      "check": "Rifle debits wallet once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Shotgun purchase is stored without changing either slot",
+      "passed": true,
+      "actual": "<E_PurchaseResult.SUCCESS: 0>"
+    },
+    {
+      "check": "Shotgun debits wallet once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "MachineGun purchase is stored without changing either slot",
+      "passed": true,
+      "actual": "<E_PurchaseResult.SUCCESS: 0>"
+    },
+    {
+      "check": "MachineGun debits wallet once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Assign owned rifle to slot 2",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot 2 selects rifle",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Dragging slot 2 onto slot 1 swaps both references",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Replacing slot retains displaced gun in owned inventory",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Slot change preserves rifle magazine",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Invalid slot rejected",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Closed shop cannot mutate loadout",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Switch starts by holstering",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Q source path selects only slot 2",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Q source path wraps to slot 1",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Three does not equip a backpack gun",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Four does not equip a backpack gun",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": null
+}

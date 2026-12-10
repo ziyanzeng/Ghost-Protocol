@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "fixture": "NewMap actual navigation, actual ApplyDamage and shield break; dispatch/attenuation verified, not a claim of human listening.",
+  "results": [
+    {
+      "check": "Role 0 idle emits no footsteps",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 0 actual navigation emits footsteps",
+      "passed": true,
+      "actual": {
+        "count": 4,
+        "location": "<Struct 'Vector' (0x164bfcec0) {x: -3684.029434, y: 2780.201059, z: 107.119246}>"
+      }
+    },
+    {
+      "check": "Role 0 swing emits audio",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 0 same-frame pellet hits coalesce",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "check": "Role 0 dispatches body or armor cue",
+      "passed": true,
+      "actual": 5
+    },
+    {
+      "check": "Role 0 avoids immediate same-variant repeat",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 0 stopped emits no footsteps",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 2 idle emits no footsteps",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 2 actual navigation emits footsteps",
+      "passed": true,
+      "actual": {
+        "count": 2,
+        "location": "<Struct 'Vector' (0x4672e9f50) {x: -3919.536464, y: 2786.834661, z: 93.150003}>"
+      }
+    },
+    {
+      "check": "Role 2 swing emits audio",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 2 same-frame pellet hits coalesce",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "check": "Role 2 dispatches body or armor cue",
+      "passed": true,
+      "actual": 6
+    },
+    {
+      "check": "Role 2 avoids immediate same-variant repeat",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Shield break overrides its impact in the same frame",
+      "passed": true,
+      "actual": 8
+    },
+    {
+      "check": "Role 2 stopped emits no footsteps",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Footsteps spatialize and attenuate over 25m with occlusion",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": null
+}

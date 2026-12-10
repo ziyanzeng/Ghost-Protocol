@@ -26,10 +26,14 @@ class CombatRingCheck:
   put(self.director,'ActiveEnemies',[]);put(self.director,'Phase',2);put(self.director,'PendingSpawns',0)
   self.pc.set_control_rotation(u.Rotator(yaw=0,pitch=0,roll=0))
   self.check('Combat ring is visible in the live game',get(self.hud,'CombatReadoutVisible'))
-  self.check('Only legacy health and weapon panels are suppressed',get(self.legacy,'AlphaFieldHitPoints').get_render_opacity()==0 and get(self.legacy,'AlphaFieldLoaded').get_render_opacity()==0 and get(self.legacy,'WaveText').get_render_opacity()==1)
+  self.check('Legacy panels are replaced by the unified ring and status rail',get(self.legacy,'AlphaFieldHitPoints').get_render_opacity()==0 and get(self.legacy,'AlphaFieldLoaded').get_render_opacity()==0 and get(self.legacy,'WaveText').get_render_opacity()==0 and get(self.hud,'MissionStage')==str(get(self.legacy,'WaveText').get_text()))
   for kind,name in enumerate(['BP_SKM_Pistol','BP_KA47_X','BP_Shotgun','BP_MachineGun']):
    weapon_class=u.load_class(None,f'/Game/_Project/Props/Weapons/{name}.{name}_C')
-   self.player.call_method('GrantComponentWeapon',(weapon_class,));yield .25
+   self.player.call_method('GrantComponentWeapon',(weapon_class,));yield .15
+   enum=u.get_default_object(weapon_class).get_editor_property('Weapon Class')
+   owned=self.player.call_method('Get Weapon of Type',(enum,))[0]
+   self.pc.call_method('OpenAlphaShop');yield .15
+   self.player.call_method('AssignCarriedSlot',(2,owned));self.pc.call_method('CloseAlphaShop');self.player.call_method('SelectCarriedSlot',(2,));yield .55
    weapon=get(self.player,'Active Weapon Component')
    self.check(name+' selects its own readout and icon',get(self.hud,'ReadoutWeaponKind')==kind and self.numbers(weapon),dict(kind=get(self.hud,'ReadoutWeaponKind'),label=get(self.hud,'ReadoutWeaponName'),ammo=get(self.hud,'DisplayedMagazine')))
    self.screenshot('combat-'+name);yield .15

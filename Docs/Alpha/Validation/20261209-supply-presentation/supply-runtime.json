@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "fixture": "NewMap with 10000 explicit fixture tokens. Real retained wallet and UMG entry points. Native UMG drag/drop event entry points tested with real payloads; physical pointer gestures require visual testing.",
+  "results": [
+    {
+      "check": "New native shop is hosted by existing controller contract",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Host legacy panel is collapsed",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Rifle card reflects real owned weapon",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Rifle purchase retains starter in hand",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Shotgun card reflects real owned weapon",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Shotgun purchase retains starter in hand",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "MachineGun card reflects real owned weapon",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "MachineGun purchase retains starter in hand",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Right slot 2 reads the rifle component",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Damage stat immediately reflects purchased upgrade",
+      "passed": true,
+      "actual": "DAMAGE  +12%\nFIRE RATE  +0%\nRELOAD SPEED  +0%\nRECOIL REDUCTION  0%\nRICOCHET  0 / 50% retained\nSHIELD PIERCE  0%"
+    },
+    {
+      "check": "Slot damage includes purchased modifier",
+      "passed": true,
+      "actual": "HEAD 53.8    CHEST 26.9    LEGS 16.1"
+    },
+    {
+      "check": "Upgrades tab reveals ten real categories",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Upgrade descriptions render text without serialization syntax",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Next upgrade price comes from source catalogue",
+      "passed": true,
+      "actual": 150
+    },
+    {
+      "check": "English String Table supplies labels",
+      "passed": true,
+      "actual": "DAMAGE"
+    },
+    {
+      "check": "Regeneration and recoil show actual effect",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Communications address the operator without UI tutorial text",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Native drag event carries the existing owned weapon",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Native drop event equips only the chosen slot",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Native slot-to-slot drop swaps two carried weapons",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Native cancelled drag preserves the existing loadout",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": null
+}

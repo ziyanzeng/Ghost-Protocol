@@ -1,0 +1,18 @@
+event_id,files,trigger,position,concurrency_notes
+Enemy.Footstep.Light.Concrete,SW_Enemy_Footstep_Light_Concrete_01..06,"AnimNotify on left/right foot contact of Basic/Fast/Sniper walk/run cycles; only when grounded, moving (speed > ~10 cm/s) and alive",Foot socket (foot_l / foot_r) of the enemy mesh,"Random without immediate repeat; pitch 0.95-1.05; concurrency ~6 per group, Stop Quietest; do not play while stationary, dead, ragdolled or airborne"
+Enemy.Footstep.Heavy.Concrete,SW_Enemy_Footstep_Heavy_Concrete_01..06,AnimNotify on Tank foot contact; same grounded/moving/alive rules,Tank foot socket,"Random no repeat; pitch 0.97-1.03; concurrency ~4; keep below player gunfire in the mix (set by Sound Class volume, not by re-rendering)"
+Enemy.Footstep.Light.Metal (optional),SW_Enemy_Footstep_Light_Metal_01..04,As Light.Concrete when the floor Physical Material is metal,Foot socket,Swap via Physical Surface switch; same limits as concrete
+Enemy.Footstep.Heavy.Metal (optional),SW_Enemy_Footstep_Heavy_Metal_01..04,As Heavy.Concrete when the floor Physical Material is metal,Tank foot socket,Same limits as heavy concrete
+Enemy.Attack.Swing.Light,SW_Enemy_Attack_Swing_Light_01..03,AnimNotify at the swing/release frame of Basic/Fast melee; plays whether or not the attack hits,Attacking hand/weapon socket (or chest),One per attack; pitch 0.95-1.05; concurrency ~4
+Enemy.Attack.Swing.Heavy,SW_Enemy_Attack_Swing_Heavy_01..03,AnimNotify at the Tank swing/release frame; plays on hit or miss,Tank attacking limb socket,One per attack; concurrency ~3
+Enemy.Attack.Impact,SW_Enemy_Attack_Impact_01..03,Only when the melee damage is actually applied to the player (same branch that calls ApplyDamage on the player),"Impact point on the player, or the player camera location",Never with a miss; at most 1 per attack; can be 2D/non-spatialised for the local player
+Enemy.Hit.Body,SW_Enemy_Hit_Body_01..04,Valid projectile/trace hit on an unshielded body region (after hit-zone resolution),Hit location (ImpactPoint),"Shotgun: consolidate pellets per enemy per frame (play once, optionally +2 dB) or rate-limit ~1 per 40 ms per enemy; never layer 8 sounds"
+Enemy.Hit.Armor,SW_Enemy_Hit_Armor_01..04,Valid hit on an armoured region / armoured enemy (e.g. Tank plating),Hit location,Same consolidation as Hit.Body
+Enemy.Hit.Shield,SW_Enemy_Hit_Shield_01..04,Valid hit absorbed (fully or partly) by the enemy's physical ballistic shield,Hit location on the shield,"Same consolidation; if a hit both damages the shield and the body, play Shield only"
+Enemy.Shield.Break (optional),SW_Enemy_Shield_Break_01..02,Shield health reaches 0 (existing shield-break callback),Shield centre,Once per break; suppress Hit.Shield in the same frame
+Enemy.Climb.Grab (optional),SW_Enemy_Climb_Grab_01..02,Hand contact AnimNotify when an enemy starts a climb/mantle,Hand socket,Once per climb
+Enemy.Climb.Land (optional),SW_Enemy_Climb_Land_01..02,Feet land at the top of a climb or after a drop,Root / feet,Once per landing
+UI.Select (optional),SW_UI_Select_01,"Tab change, card/slot focus",2D (UI),Throttle repeats to ~1 per 60 ms
+UI.Purchase.Success (optional),SW_UI_Purchase_Success_01,Wallet reports purchase success,2D (UI),Once per transaction
+UI.Purchase.Fail (optional),SW_UI_Purchase_Fail_01,Wallet reports failure (funds or delivery),2D (UI),Once per transaction
+UI.Equip.Drop (optional),SW_UI_Equip_Drop_01,Weapon equipped into a slot (drag drop or EQUIP button) or slots swapped,2D (UI),Not on cancelled drags

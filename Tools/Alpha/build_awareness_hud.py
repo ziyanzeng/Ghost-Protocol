@@ -5,6 +5,12 @@ import unreal as u
 ROOT=Path(u.Paths.project_dir()).resolve();sys.path[:0]=[str(ROOT/'Tools/GroupB'),str(ROOT/'Tools/Alpha')]
 from graph import Graph,run,cls,signature,param,ACT,PAWN,GAME,MATH,STR,ARRAY,defaults
 from blueprint_patches import save
+# A larger runtime font cache keeps Canvas text crisp at health/ammo sizes.
+font_path='/Game/Alpha/UI/F_HUD_RobotoRegular48'
+hud_font=u.EditorAssetLibrary.load_asset(font_path) or u.EditorAssetLibrary.duplicate_asset('/Engine/EngineFonts/Roboto',font_path)
+hud_font.set_editor_property('legacy_font_size',48)
+hud_font.set_editor_property('legacy_font_name','Regular')
+u.EditorAssetLibrary.save_loaded_asset(hud_font,False)
 H='/Game/Alpha/UI/BP_TacticalAwarenessHUD';BASE='/Script/Engine.HUD'
 C='/Game/Variant_Shooter/Blueprints/Alpha/BP_AlphaPlayerController';P='/Game/Variant_Shooter/Blueprints/BP_ShooterCharacter'
 D='/Game/GroupB/Waves/BP_WaveDirector';E='/Game/GroupB/Enemies/BP_EnemyBase';GM='/Game/Variant_Shooter/Blueprints/Alpha/BP_AlphaGameMode'
@@ -28,7 +34,9 @@ def color(r,g,b,a=1):return f'(R={r},G={g},B={b},A={a})'
 CYAN=color(.25,.65,1,.72);DIM=color(.15,.48,1,.3);WHITE=color(.65,.85,1,.9)
 def line(g,x1,y1,x2,y2,c=CYAN,t=1):g.do(BASE,'DrawLine',StartScreenX=x1,StartScreenY=y1,EndScreenX=x2,EndScreenY=y2,LineColor=c,LineThickness=scale(g,t))
 def rect(g,x,y,w,h,c):g.do(BASE,'DrawRect',RectColor=c,ScreenX=x,ScreenY=y,ScreenW=w,ScreenH=h)
-def text(g,s,x,y,c=WHITE,size=1):g.do(BASE,'DrawText',Text=s,TextColor=c,ScreenX=x,ScreenY=y,Font='/Engine/EngineFonts/RobotoDistanceField',Scale=scale(g,size*1.1),bScalePosition=False)
+def text(g,s,x,y,c=WHITE,size=1):
+ from combat_ring import text as glow_text
+ glow_text(g,s,x,y,size,c)
 
 g=Graph(H,'MapCoordinates');delta=g.op('Subtract_VectorVector',g.inp('Location'),g.get('MapWorldCenter'));v=g.pure(MATH,'BreakVector',InVec=delta)
 # North = world +X; east = world +Y. Same axes as the baked orthographic image.
@@ -64,11 +72,15 @@ g.if_(AND(g,g.get('MinimapEnabled'),g.get('MapSupported')),map_marker);g.build()
 
 from combat_ring import build_combat_ring
 build_combat_ring(H)
+from mission_control import build_mission_control
+build_mission_control(H)
 
 g=Graph(H,'DrawAwareness')
 controller=g.pure(BASE,'GetOwningPlayerController');p=g.pure(GAME,'GetPlayerPawn',PlayerIndex=0)
 def player_valid():
+ g.set('UIScale',g.pure(MATH,'FClamp',Value=div(g,g.get('ViewHeight'),1080),Min=.65,Max=1.8));g.set('RingRadius',scale(g,g.get('BaseRingRadius')))
  c=g.cast(controller,cls(C));player=g.cast(p,cls(P));g.set('RadarController',c);g.set('RadarPlayer',player);g.call('SyncLegacyCombatPanels')
+ g.if_(NOT(g,eq(g,g.get('FlowState',c,cls(C)),1)),lambda:g.call('ResetAlphaAim',player,cls(P)))
  director=g.get('AlphaDirector',c,cls(C))
  allowed=AND(g,eq(g,g.get('FlowState',c,cls(C)),1),g.valid(director))
  def draw():
@@ -110,6 +122,7 @@ def player_valid():
   g.if_(AND(g,g.get('RingEnabled'),gt(g,g.get('MarkerCount'),0)),nearest)
  g.set('CombatReadoutVisible',AND(g,allowed,g.get('RingEnabled')))
  g.if_(allowed,draw)
+ g.call('DrawMissionControl')
 g.if_(g.valid(p),player_valid);g.build()
 g=Graph(H);ev=g.event('ReceiveDrawHUD',BASE);g.set('ViewWidth',ev.out('SizeX'));g.set('ViewHeight',ev.out('SizeY'));g.call('DrawAwareness');g.build()
 defaults(GM,HUDClass=cls(H));run('compile',H)

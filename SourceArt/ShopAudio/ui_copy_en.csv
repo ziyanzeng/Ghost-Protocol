@@ -1,0 +1,120 @@
+key,text,context
+Shop.Title,SHOP,Header title
+Shop.StageBreak,STAGE {Stage} CLEARED · BREAK,Header subtitle; shop exists only during the between-stage break
+Shop.Balance.Label,TOKENS,Caption under/next to the token balance number
+Shop.Close,CLOSE,Header close button label
+Shop.Tab.Weapons,WEAPONS,Tab
+Shop.Tab.Upgrades,UPGRADES,Tab
+Shop.Panel.Equipped,EQUIPPED WEAPONS,Right panel heading above the two slots
+Shop.Panel.Stats,PLAYER STATS,Right panel heading
+Shop.Hint.Close,CLOSE,Footer hint after [E] / [Esc] key caps
+Shop.Hint.Drag,DRAG FROM BACKPACK ONTO A SLOT,Footer hint
+Shop.Hint.EquipKeys,EQUIP SELECTED TO SLOT,Footer hint after [1] / [2] key caps
+Shop.Hint.SwitchWeapon,IN COMBAT: [1] / [2] OR [Wheel] SWITCH WEAPON,Footer reminder of the in-game weapon switch (two carried slots)
+Shop.Hint.Dragging,RELEASE ON A SLOT TO EQUIP · RELEASE ELSEWHERE OR PRESS [Esc] TO CANCEL,Footer hint while a drag is active
+Shop.Hint.TabOptional,SWITCH TAB,Optional footer hint after a configurable tab key; not bound by default
+Shop.Msg.Idle,Stage break: purchases and loadout changes are available until you continue.,"Message strip, neutral"
+Shop.Msg.Purchased,{Item} PURCHASED,"Message strip, success (restrained)"
+Shop.Msg.PurchasedWeaponHint,Added to backpack. Drag it onto a slot or use EQUIP.,"Message strip, success follow-up for weapons"
+Shop.Msg.Processing,PROCESSING PURCHASE: {Item}…,Message strip while waiting for the wallet result
+Shop.Msg.FailFunds,PURCHASE FAILED: NOT ENOUGH TOKENS. {Item} needs {Missing} more.,"Message strip, error"
+Shop.Msg.FailDelivery,PURCHASE FAILED: {Item} could not be delivered.,"Message strip, error (refund path)"
+Shop.Msg.Unchanged,No tokens spent. Loadout unchanged.,Appended to every failure message
+Shop.Msg.Equipped,{Weapon} EQUIPPED TO SLOT {Slot},Message strip after equip
+Shop.Msg.Swapped,SLOTS SWAPPED,Message strip after slot swap
+Shop.Msg.Replaced,{Old} RETURNED TO BACKPACK,Message strip after a replace
+Shop.Msg.DragCancelled,Drag cancelled. Loadout unchanged.,Message strip after cancel
+Shop.Msg.BuyToEquip,Buy this weapon before equipping it.,Message strip when trying to drag an unowned weapon
+Weapon.Pistol.Name,PISTOL,Category name (stable ID Pistol)
+Weapon.Rifle.Name,RIFLE,Category name (stable ID Rifle)
+Weapon.Shotgun.Name,SHOTGUN,Category name (stable ID Shotgun)
+Weapon.MachineGun.Name,MACHINE GUN,Category name (stable ID MachineGun)
+Weapon.Pistol.Flavor,WISP,Optional secondary flavor name; never replaces the category name
+Weapon.Rifle.Flavor,RELAY,Optional flavor name
+Weapon.Shotgun.Flavor,BREACH,Optional flavor name
+Weapon.MachineGun.Flavor,BASTION,Optional flavor name
+Weapon.Pistol.Desc,Starting sidearm. Accurate single shots and quick handling.,Card role description
+Weapon.Rifle.Desc,Versatile automatic rifle for mid-range fights.,Card role description
+Weapon.Shotgun.Desc,Pump-action spread. Highest damage at close range.,Card role description
+Weapon.MachineGun.Desc,Sustained automatic fire with a large magazine.,Card role description
+Weapon.State.Owned,IN BACKPACK,Badge: owned but not carried in a slot
+Weapon.State.Starter,STARTER,Optional tag for the starting pistol (not shown by default)
+Shop.Backpack.Count,BACKPACK {Owned} / {Total},Weapons tab: how many weapons are owned this run
+Weapon.State.InSlot,SLOT {Slot},Badge: equipped in slot
+Weapon.State.NotEnough,NOT ENOUGH TOKENS,Insufficient funds label (with warning icon)
+Weapon.State.Processing,PROCESSING…,BUY button label while purchase is pending
+Weapon.State.Failed,PURCHASE FAILED,Card inline error label (with warning icon)
+Weapon.State.BuyToEquip,BUY TO EQUIP,Lock hint on unowned card when drag is attempted
+Weapon.Button.Buy,BUY,Button
+Weapon.Button.Equip1,EQUIP TO SLOT 1,Button
+Weapon.Button.Equip2,EQUIP TO SLOT 2,Button
+Weapon.Button.InSlot1,IN SLOT 1,Disabled button when already in slot 1
+Weapon.Button.InSlot2,IN SLOT 2,Disabled button when already in slot 2
+Slot.Label,SLOT {Slot},Slot badge
+Slot.InHand,IN HAND,Chip on the slot whose weapon is active after closing (Q)
+Slot.Empty,EMPTY,Empty slot title
+Slot.EmptyHint,Drag a weapon from your backpack here or use EQUIP TO SLOT {Slot}.,Empty slot hint
+Slot.AmmoLabel,MAG / RESERVE,Caption for ammo numbers
+Slot.Ammo,{Mag} / {Reserve},Ammo value
+Slot.Dmg.Head,HEAD,Damage zone label
+Slot.Dmg.Chest,CHEST,Damage zone label
+Slot.Dmg.Legs,LEGS,Damage zone label
+Slot.Dmg.Caption,REF. DAMAGE · UNSHIELDED · {Range},Caption under damage numbers
+Slot.Dmg.PelletSuffix,×{Pellets},Small suffix after per-pellet numbers
+Slot.Dmg.ShotgunMax,CHEST {Per} × {Pellets} = {Total} MAX (CLOSE RANGE),Shotgun theoretical total line
+Slot.Dmg.ShotgunDetail,SPREAD {Spread} · FULL DAMAGE TO {Start} · FALLS TO {MinPct} AT {End},Tooltip/detail for shotgun falloff
+Slot.Dmg.Tooltip,"Reference values against an unshielded target, including current upgrades. Shields, ricochet and armour change actual damage.",Info tooltip
+Slot.Drop.Equip,DROP TO EQUIP,Valid target label
+Slot.Drop.Replace,{New} REPLACES {Old},"Valid target, occupied slot, line 1"
+Slot.Drop.ReplaceReturn,{Old} RETURNS TO BACKPACK,"Valid target, occupied slot, line 2"
+Slot.Drop.Swap,SWAP WITH SLOT {Slot},Valid target when dragging from the other slot
+Slot.Drop.Same,ALREADY HERE,Hovering the source slot itself (no-op)
+Drag.Invalid,NOT A DROP TARGET,Ghost badge over invalid area
+Drag.ReleaseCancel,RELEASE TO CANCEL,Ghost badge second line
+Upgrade.Damage.Name,DAMAGE,
+Upgrade.MaxHealth.Name,MAX HEALTH,
+Upgrade.MoveSpeed.Name,MOVE SPEED,
+Upgrade.FireRate.Name,FIRE RATE,
+Upgrade.ReloadSpeed.Name,RELOAD SPEED,
+Upgrade.HealOnKill.Name,HEAL ON KILL,
+Upgrade.Ricochet.Name,RICOCHET,
+Upgrade.ShieldPierce.Name,SHIELD PIERCE,
+Upgrade.Vitality.Name,VITALITY,
+Upgrade.DoubleJump.Name,DOUBLE JUMP,
+Upgrade.Level,LV {Level} / {Cap},Level / cap
+Upgrade.Arrow,{Current} → {Next},Current effect → next-level effect
+Upgrade.Vitality.Regen,REGEN {Current} → {Next},Vitality line 1
+Upgrade.Vitality.Recoil,RECOIL {Current} → {Next},Vitality line 2
+Upgrade.Max,MAX,Fully upgraded
+Upgrade.Locked,LOCKED,Double Jump state
+Upgrade.Unlocked,UNLOCKED,Double Jump state
+Upgrade.DoubleJump.Effect,One-time unlock for this run,Double Jump description
+Upgrade.NotEnough,NOT ENOUGH TOKENS,Unaffordable
+Upgrade.Purchased,PURCHASED,Brief success flash on the card
+Upgrade.Button.Buy,BUY,Button
+Stats.Col.Stat,STAT,Column header
+Stats.Col.Current,CURRENT,Column header
+Stats.Col.Next,NEXT,Column header; values in this column are previews only
+Stats.PreviewTag,PREVIEW,Chip next to NEXT header while a preview is shown
+Stats.Health,HEALTH,
+Stats.WalkSpeed,WALK SPEED,
+Stats.SprintSpeed,SPRINT SPEED,
+Stats.HealthRegen,HEALTH REGEN,
+Stats.HealOnKill,HEAL ON KILL,
+Stats.DamageBonus,DAMAGE BONUS,
+Stats.FireRateBonus,FIRE RATE BONUS,
+Stats.ReloadSpeedBonus,RELOAD SPEED BONUS,"Speed bonus, not reload duration"
+Stats.RecoilReduction,RECOIL REDUCTION,
+Stats.Ricochet,RICOCHET,
+Stats.ShieldPierce,SHIELD PIERCE,
+Stats.DoubleJump,DOUBLE JUMP,
+Stats.Fmt.Health,{Current} / {Max} HP,
+Stats.Fmt.Speed,{Value} m/s,"Convert from cm/s: value / 100, one decimal"
+Stats.Fmt.Regen,{Value} HP/s,
+Stats.Fmt.HealOnKill,{Pct}% · {Hp} HP,Percent of max HP and its HP amount
+Stats.Fmt.Percent,+{Value}%,
+Stats.Fmt.Off,OFF,
+Stats.Fmt.Ricochet,{Targets} × {Pct}%,Extra targets × damage kept per hop
+Stats.ScrollHint,SCROLL FOR MORE,Shown at the bottom of Stats while more rows are below
+Shop.ClosedPrototype,SHOP CLOSED. PRESS [E] TO REOPEN.,Prototype only: shown after closing
+Sample.Tag,PROTOTYPE · SAMPLE DATA ONLY,Prototype/preview watermark; not for the game

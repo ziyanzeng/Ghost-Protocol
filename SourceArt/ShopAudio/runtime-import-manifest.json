@@ -1,0 +1,401 @@
+{
+  "assets": [
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Backpack",
+      "source": "02_UI/Common/T_UI_Icon_Backpack.png",
+      "sha256": "5a3d7490625d99fc3af067ba0096576fa8ece4a61a3749291958ed4e7a118e4b"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Check",
+      "source": "02_UI/Common/T_UI_Icon_Check.png",
+      "sha256": "745fbb14aab71e065c8b2d30a1cf455438688228c0e6cf189bee036622c25827"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Chest",
+      "source": "02_UI/Common/T_UI_Icon_Chest.png",
+      "sha256": "9277ccb27ebc1da6dd0cbedafcb6455cc865380a5f5c5e5f2774b819aea4aa24"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Close",
+      "source": "02_UI/Common/T_UI_Icon_Close.png",
+      "sha256": "748c547e4926b6d3d427aa40b636437e0b88cb40739544289c180cb491c49698"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Drag",
+      "source": "02_UI/Common/T_UI_Icon_Drag.png",
+      "sha256": "857e06f36cfb7e950df09d37b6ecf563157ae21e7dac8e90059c152690838fce"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_FrameCorner",
+      "source": "02_UI/Common/T_UI_Icon_FrameCorner.png",
+      "sha256": "ff2795fb18ae968490df09f93fe0fc3be5fead535170a5cd9641b44064009a09"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Head",
+      "source": "02_UI/Common/T_UI_Icon_Head.png",
+      "sha256": "d96ae3779b313ec7887769ecb0538abac68a6d7c668adac0581c5ad1352b1d16"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Info",
+      "source": "02_UI/Common/T_UI_Icon_Info.png",
+      "sha256": "c23fa541b794cee1a701231b25c076c48b9bdb49b689e8b1f4fa22744a6cef6a"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Legs",
+      "source": "02_UI/Common/T_UI_Icon_Legs.png",
+      "sha256": "eb9652c7c33539348a9a5760708467104c6c1d625ac805f959d3cb040dcfc824"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Lock",
+      "source": "02_UI/Common/T_UI_Icon_Lock.png",
+      "sha256": "1f0fd5c266136c3b25cd53698fbaf37c17893b41e41e723d93bcfa109ce1143c"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Swap",
+      "source": "02_UI/Common/T_UI_Icon_Swap.png",
+      "sha256": "0f5631378e481b4a79d038759b6717d097463bd6fa45d558f4f84f102687083e"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Token",
+      "source": "02_UI/Common/T_UI_Icon_Token.png",
+      "sha256": "7579755d7c4bf013b1e99ed9e4de90020d21932c589f9e14b909ba27793a90fc"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Unlock",
+      "source": "02_UI/Common/T_UI_Icon_Unlock.png",
+      "sha256": "d8acc5a48d180a119f86eff63dbdeba377888fb217f60a3967f6be0b6448dc17"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Common/T_UI_Icon_Warning",
+      "source": "02_UI/Common/T_UI_Icon_Warning.png",
+      "sha256": "832be0e547c7c6399f89549095fd9d14772a097b38f98f4063ccd8a2df26a53b"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Upgrades/T_UI_Upgrade_Damage",
+      "source": "02_UI/Upgrades/T_UI_Upgrade_Damage.png",
+      "sha256": "d5873d178b2b034524c04e71621242b0183be80046abbf7c4782a538353ecd20"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Upgrades/T_UI_Upgrade_DoubleJump",
+      "source": "02_UI/Upgrades/T_UI_Upgrade_DoubleJump.png",
+      "sha256": "6c753a355b87aef8b62c59a235f10c49ce02e522dc34d30bf5b3a96ae712fc70"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Upgrades/T_UI_Upgrade_FireRate",
+      "source": "02_UI/Upgrades/T_UI_Upgrade_FireRate.png",
+      "sha256": "938e8f66e818a43b288641adb80b72d4d48a0d8aab3625a4a31e430dec39b9ce"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Upgrades/T_UI_Upgrade_HealOnKill",
+      "source": "02_UI/Upgrades/T_UI_Upgrade_HealOnKill.png",
+      "sha256": "35714c19e18e9828dcc4bc18bed8e2b5db7b6aa34211853f2e618e70fd015f04"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Upgrades/T_UI_Upgrade_MaxHealth",
+      "source": "02_UI/Upgrades/T_UI_Upgrade_MaxHealth.png",
+      "sha256": "934d57587c1973a71423f7ffe287c71191c2b7059ae73a06625a1cd757e18eed"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Upgrades/T_UI_Upgrade_MoveSpeed",
+      "source": "02_UI/Upgrades/T_UI_Upgrade_MoveSpeed.png",
+      "sha256": "96fa8012590f9934673934c19b9eb199c52d581f7cff89ad43a51395996bcff3"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Upgrades/T_UI_Upgrade_ReloadSpeed",
+      "source": "02_UI/Upgrades/T_UI_Upgrade_ReloadSpeed.png",
+      "sha256": "2e4872c427d4a2ed6271be8860543232c29c0e5ed5ce944edf3126788f83b735"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Upgrades/T_UI_Upgrade_Ricochet",
+      "source": "02_UI/Upgrades/T_UI_Upgrade_Ricochet.png",
+      "sha256": "63677022a7ec732fb9f9b9fe2f509bd230a623274d6c1ca3362921702374a86d"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Upgrades/T_UI_Upgrade_ShieldPierce",
+      "source": "02_UI/Upgrades/T_UI_Upgrade_ShieldPierce.png",
+      "sha256": "5bd95d42a02023a0cc79dbd483e45191097e8e419dc3ee29cb1351da12ba9c75"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Upgrades/T_UI_Upgrade_Vitality",
+      "source": "02_UI/Upgrades/T_UI_Upgrade_Vitality.png",
+      "sha256": "a7046d4bf8de87cbfb8bc33473a0179666f1250537410232b400d4d830a02bb7"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Weapons/T_UI_Weapon_MachineGun",
+      "source": "02_UI/Weapons/T_UI_Weapon_MachineGun.png",
+      "sha256": "ea5fba146e8cd0f1b0e1a8636f2379b80a894f46fc755cbfb7a815c5f65371d5"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Weapons/T_UI_Weapon_Pistol",
+      "source": "02_UI/Weapons/T_UI_Weapon_Pistol.png",
+      "sha256": "cd59402b5b67916faf4ebb70e3abe6f891532b78793798a6ef005655f05d0db4"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Weapons/T_UI_Weapon_Rifle",
+      "source": "02_UI/Weapons/T_UI_Weapon_Rifle.png",
+      "sha256": "b1a2a3c05accafa1fd0bf5ae9a734ac9e89dbcbce43bce1063560564ff4a63f5"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/UI/Weapons/T_UI_Weapon_Shotgun",
+      "source": "02_UI/Weapons/T_UI_Weapon_Shotgun.png",
+      "sha256": "ea957b795afc0bf218b6137c8d70413581fa944fdc131c202a90a4c929a77cb5"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Attack_Impact_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Attack_Impact_01.wav",
+      "sha256": "99280aecb2e37976afdbc06ff417279f5c10cf00cf24bde459e784ef096b5157"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Attack_Impact_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Attack_Impact_02.wav",
+      "sha256": "f5edbc3b6dc652b3faf0ba32cfb4bd80cf9ccd766d00cb06df1757a2d5828f13"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Attack_Impact_03",
+      "source": "03_Audio/Enemies/SW_Enemy_Attack_Impact_03.wav",
+      "sha256": "94e56cf8099d460593ee40a4832b1bf767b0e231c76ccdb0deab266eb1436f72"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Attack_Swing_Heavy_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Attack_Swing_Heavy_01.wav",
+      "sha256": "ab0db941f603f5c0c9c5a20633f15f0372bafb246cbc7c39d7ba9e2268d38714"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Attack_Swing_Heavy_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Attack_Swing_Heavy_02.wav",
+      "sha256": "e60a8091ab0aac45f2b15a4ab096d703ebbe8324afea420b81c48c5a16e80afc"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Attack_Swing_Heavy_03",
+      "source": "03_Audio/Enemies/SW_Enemy_Attack_Swing_Heavy_03.wav",
+      "sha256": "0a51fe9e60343c84f5e12f267b62dfd9790ce722b9c2af8e6060a740ae5b11f6"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Attack_Swing_Light_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Attack_Swing_Light_01.wav",
+      "sha256": "051927c65b9d1a51c264d222317b7fac7f07e91ac0f8ca1b45d0b59d990925df"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Attack_Swing_Light_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Attack_Swing_Light_02.wav",
+      "sha256": "af0dc094b039802ff11d9a30f06529f12c4b6346203e393b3921152dc7f87295"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Attack_Swing_Light_03",
+      "source": "03_Audio/Enemies/SW_Enemy_Attack_Swing_Light_03.wav",
+      "sha256": "1a44baf1ed08bc42989c70f2f456b521764ed18c46395dc98bf772ee0d1d3285"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Climb_Grab_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Climb_Grab_01.wav",
+      "sha256": "c9c6b0137b43933ef05c50e73063a14d10eadfa5b6174e66081e705e0b6bd254"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Climb_Grab_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Climb_Grab_02.wav",
+      "sha256": "ff0436316ef233c702b397770420b5a6f98f81562607530f56e9184fa67c0ae8"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Climb_Land_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Climb_Land_01.wav",
+      "sha256": "0ffc595c976d8cdaa2681ae135f4417252020f8e5caaa117f81e55a261afa33b"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Climb_Land_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Climb_Land_02.wav",
+      "sha256": "c5cd4e8cdf644c315f921a57dda7b5fc368efa06ad84a3fa7533249129b20977"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_01.wav",
+      "sha256": "2758af7b4bff41ea618bb8498278f6cb43921bcf93971facde2e17787e912db1"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_02.wav",
+      "sha256": "58af85b2f68e84ec2d0a255d8c64ca93902e761b3fa2e86c7450403413834411"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_03",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_03.wav",
+      "sha256": "058a511160128789d03208c7b824e008421182a32732093e7855b0f0b7f3fa69"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_04",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_04.wav",
+      "sha256": "4e4a4b236116075dcbb47539268512483362cd1bd705042dc0b987e39153ddba"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_05",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_05.wav",
+      "sha256": "58795cb75b020551b260b65bddbb3085223e6ddb908b73c719849f4289b09ac3"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_06",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_06.wav",
+      "sha256": "bead03e7c60278f8974c0319b3950aa07655318405f65f1803d9afa33fc23111"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Heavy_Metal_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Heavy_Metal_01.wav",
+      "sha256": "38f84cd78527c8f177d159653a135940f85feb7b1906e31da52c312bc99d24bd"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Heavy_Metal_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Heavy_Metal_02.wav",
+      "sha256": "9b3ded998c0a71a66c011766ff95735eac35ee5dc37e1664a961fd82bacb539c"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Heavy_Metal_03",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Heavy_Metal_03.wav",
+      "sha256": "d67a85f8696a9133ddcd28d31f313dda002c68986f7dfa2c8a685e9bfee9df68"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Heavy_Metal_04",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Heavy_Metal_04.wav",
+      "sha256": "397978e093752b2b75cb050a9e68fe0f0c9642e78587abff757f2ddcad6d8f9c"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_01.wav",
+      "sha256": "f34d56ee8f68617a26eb5b24c44bb2354e2b9e8ab561dad707f80b20a85bb2ff"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_02.wav",
+      "sha256": "88747c58b28ada16bb36db11d38242a78bdb21dbb7193dfb282498a5bdb9705f"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_03",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_03.wav",
+      "sha256": "0a1c22ece38b3827c65f5811865705d839dfbb62795892e23745cb92d904d8ce"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_04",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_04.wav",
+      "sha256": "778231da69a766613eba7ca2ba6432427a1fb52b9655b12bda5525ae4469c71d"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_05",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_05.wav",
+      "sha256": "c77f5bd9f24e5a48a2d3afa8f841347687aa7b01f2b701d51ed31d372e58d873"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_06",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_06.wav",
+      "sha256": "2040beb1422555e37c5a4f3bc72c182012fb96d793891398b55e9dc6f36a8849"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Metal_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Light_Metal_01.wav",
+      "sha256": "33ea94e0d66ce383beb9b10ee18f826aee9b01c65287b4ba445037d120e0f574"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Metal_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Light_Metal_02.wav",
+      "sha256": "50ca2180af8fa24b27c71fd360cd17d0d0c0b3a90a3f7ee7679bcaf315857ae4"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Metal_03",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Light_Metal_03.wav",
+      "sha256": "4a30851bf8b0e75241b613c35debae0d1d7cdcfd0a0a8c7267473f77a7bae801"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Metal_04",
+      "source": "03_Audio/Enemies/SW_Enemy_Footstep_Light_Metal_04.wav",
+      "sha256": "c2364c05055b7acc39f25cf57cf7d1039eaa5ba90e5161ab5e446605ad999530"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Hit_Armor_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Hit_Armor_01.wav",
+      "sha256": "1bbadcdb74bcbaec747374154d750e158ef3c9db52a5a556d7184c898ef7937b"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Hit_Armor_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Hit_Armor_02.wav",
+      "sha256": "6a98a45614c69056a82930518263dc2bbe1a78b389b324d696a9ac09a7217e31"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Hit_Armor_03",
+      "source": "03_Audio/Enemies/SW_Enemy_Hit_Armor_03.wav",
+      "sha256": "a4c9124e8d965f64141bdf47c4f4cf0c2e96ac94cd81ba7a88ad0a983016b815"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Hit_Armor_04",
+      "source": "03_Audio/Enemies/SW_Enemy_Hit_Armor_04.wav",
+      "sha256": "1263bbdbe2683cce10778155990e24324d8acbf7b8793b2225ed74c5e9ff68df"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Hit_Body_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Hit_Body_01.wav",
+      "sha256": "75b0835b9100ac42a51e2edd8e2e211338c76e5e83d9af76648aed39a7c35b61"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Hit_Body_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Hit_Body_02.wav",
+      "sha256": "bc81410e5f464f5d0391b701a37ac3ebb5f40382ae153ab5c483a53ce2d1a118"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Hit_Body_03",
+      "source": "03_Audio/Enemies/SW_Enemy_Hit_Body_03.wav",
+      "sha256": "ed70dc7fec231ee3d26bfdcac7fc980761c8db43cd0ee8ea183c357afbaa2ffd"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Hit_Body_04",
+      "source": "03_Audio/Enemies/SW_Enemy_Hit_Body_04.wav",
+      "sha256": "f14a79cea9b733687d94c70593f6f3059f9682667206ff4debf8180339468d4b"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Hit_Shield_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Hit_Shield_01.wav",
+      "sha256": "f951a18430e64f95018f62d0fe16fa5c489624dcf757a5d317f427dbfe14019c"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Hit_Shield_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Hit_Shield_02.wav",
+      "sha256": "59b08c78d48e6f1cbb6cb0c5b37673745dacb80cd08baf2f5e8521ec873d7c55"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Hit_Shield_03",
+      "source": "03_Audio/Enemies/SW_Enemy_Hit_Shield_03.wav",
+      "sha256": "2cc5abe829f0d12bce0b541d5bce9624b66f47ea57184d9311784147a693ced6"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Hit_Shield_04",
+      "source": "03_Audio/Enemies/SW_Enemy_Hit_Shield_04.wav",
+      "sha256": "382a70d659d12b34359aab03d3dadc5e351d62ae9484cff5806cf3a4cbbdef66"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Shield_Break_01",
+      "source": "03_Audio/Enemies/SW_Enemy_Shield_Break_01.wav",
+      "sha256": "748c1307c82387ad01653d1c6706af8737cf00836bc463c4bca58aa29505c3c7"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Shield_Break_02",
+      "source": "03_Audio/Enemies/SW_Enemy_Shield_Break_02.wav",
+      "sha256": "08b3dfa1a446a65ef798536f8fbafee0e47a6e9b72765f516141be9c88f4ea8d"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/UI/SW_UI_Equip_Drop_01",
+      "source": "03_Audio/UI/SW_UI_Equip_Drop_01.wav",
+      "sha256": "aee158f2a1b7421f8ac7e45c624bb12d580a38f2b5bc4af5f2af205c40c88820"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/UI/SW_UI_Purchase_Fail_01",
+      "source": "03_Audio/UI/SW_UI_Purchase_Fail_01.wav",
+      "sha256": "d5641f8f500524a53820c9e4b7c0c19eee8d86f668d61709c824c7f8c1461dc7"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/UI/SW_UI_Purchase_Success_01",
+      "source": "03_Audio/UI/SW_UI_Purchase_Success_01.wav",
+      "sha256": "dd17a2ee5ac1e87e4e15bf42adc0d514e5884ef26a3429b70822fb4c31bcc717"
+    },
+    {
+      "package": "/Game/Alpha/ShopV2/Audio/UI/SW_UI_Select_01",
+      "source": "03_Audio/UI/SW_UI_Select_01.wav",
+      "sha256": "fbe1525cf24c9a0271a20f04a718417b47ae9d4a8899736548c4fc1c68187837"
+    }
+  ],
+  "string_table_keys": 119,
+  "excluded": "Preview images and preview_bg_placeholder.svg are reference only."
+}

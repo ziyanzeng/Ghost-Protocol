@@ -1,0 +1,188 @@
+{
+  "passed": true,
+  "fixture": "NewMap with explicitly granted weapons and low-health/empty-ammo edge values; real firing, reload timers, damage, upgrade and flow functions.",
+  "results": [
+    {
+      "check": "Combat ring is visible in the live game",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Legacy panels are replaced by the unified ring and status rail",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol selects its own readout and icon",
+      "passed": true,
+      "actual": {
+        "kind": 0,
+        "label": "PST",
+        "ammo": 18
+      }
+    },
+    {
+      "check": "BP_SKM_Pistol firing updates the magazine arc and number",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol real reload drives the progress arc",
+      "passed": true,
+      "actual": "RELOADING 21%"
+    },
+    {
+      "check": "BP_SKM_Pistol completed reload matches actual reserve transfer",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_SKM_Pistol empty/no-reserve display stays bounded",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X selects its own readout and icon",
+      "passed": true,
+      "actual": {
+        "kind": 1,
+        "label": "AR",
+        "ammo": 40
+      }
+    },
+    {
+      "check": "BP_KA47_X firing updates the magazine arc and number",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X real reload drives the progress arc",
+      "passed": true,
+      "actual": "RELOADING 16%"
+    },
+    {
+      "check": "BP_KA47_X completed reload matches actual reserve transfer",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_KA47_X empty/no-reserve display stays bounded",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_Shotgun selects its own readout and icon",
+      "passed": true,
+      "actual": {
+        "kind": 2,
+        "label": "SG",
+        "ammo": 8
+      }
+    },
+    {
+      "check": "BP_Shotgun firing updates the magazine arc and number",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_Shotgun real reload drives the progress arc",
+      "passed": true,
+      "actual": "RELOADING 14%"
+    },
+    {
+      "check": "BP_Shotgun completed reload matches actual reserve transfer",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_Shotgun empty/no-reserve display stays bounded",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_MachineGun selects its own readout and icon",
+      "passed": true,
+      "actual": {
+        "kind": 3,
+        "label": "MG",
+        "ammo": 75
+      }
+    },
+    {
+      "check": "BP_MachineGun firing updates the magazine arc and number",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_MachineGun real reload drives the progress arc",
+      "passed": true,
+      "actual": "RELOADING 10%"
+    },
+    {
+      "check": "BP_MachineGun completed reload matches actual reserve transfer",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "BP_MachineGun empty/no-reserve display stays bounded",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Unbounded reserve is displayed as an honest count",
+      "passed": true,
+      "actual": 12345
+    },
+    {
+      "check": "Real player damage updates health arc and value",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Health upgrades update the actual maximum",
+      "passed": true,
+      "actual": 600.0
+    },
+    {
+      "check": "Low health uses the actual health fraction",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Disabling the ring restores original readout panels",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Reenabling the ring suppresses duplicate panels",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Pause hides the combat ring",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Resume restores the combat ring",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Shop keeps combat arcs out of its layout",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Closing the shop restores the readout",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Run end hides combat readouts",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": null
+}
