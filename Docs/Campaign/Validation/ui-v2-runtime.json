@@ -1,0 +1,156 @@
+{
+  "passed": true,
+  "viewport": [
+    1280.0,
+    720.0
+  ],
+  "fixture": "Native UMG in PIE. Long telemetry is synthetic and never persisted; overview references are real maps.",
+  "results": [
+    {
+      "check": "Archive is native and shows real record count",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Gallery native text bounds",
+      "passed": true,
+      "actual": {
+        "count": 13,
+        "overflow": []
+      }
+    },
+    {
+      "check": "Folder has no white default backdrop",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Folder native text bounds",
+      "passed": true,
+      "actual": {
+        "count": 12,
+        "overflow": []
+      }
+    },
+    {
+      "check": "NewMap dossier uses exact tactical overview",
+      "passed": true,
+      "actual": "/Game/Alpha/UI/T_NewMapOverview.T_NewMapOverview"
+    },
+    {
+      "check": "NewMap folder uses exact tactical overview",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory dossier uses exact tactical overview",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L2_Factory_Overview.T_L2_Factory_Overview"
+    },
+    {
+      "check": "L2_Factory folder uses exact tactical overview",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet dossier uses exact tactical overview",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L3_SkyscraperStreet_Overview.T_L3_SkyscraperStreet_Overview"
+    },
+    {
+      "check": "L3_SkyscraperStreet folder uses exact tactical overview",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard dossier uses exact tactical overview",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L4_Shipyard_Overview.T_L4_Shipyard_Overview"
+    },
+    {
+      "check": "L4_Shipyard folder uses exact tactical overview",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field dossier uses exact tactical overview",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L5_Field_Overview.T_L5_Field_Overview"
+    },
+    {
+      "check": "L5_Field folder uses exact tactical overview",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase dossier uses exact tactical overview",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L6_MilitaryBase_Overview.T_L6_MilitaryBase_Overview"
+    },
+    {
+      "check": "L6_MilitaryBase folder uses exact tactical overview",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Active dossier Continue remains pointer-interactive",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Long duration retains hours",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Dossier long fixture native text bounds",
+      "passed": true,
+      "actual": {
+        "count": 35,
+        "overflow": []
+      }
+    },
+    {
+      "check": "Correct death state",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Death native text bounds",
+      "passed": true,
+      "actual": {
+        "count": 46,
+        "overflow": []
+      }
+    },
+    {
+      "check": "Correct completion state",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Completion native text bounds",
+      "passed": true,
+      "actual": {
+        "count": 50,
+        "overflow": []
+      }
+    },
+    {
+      "check": "Read-only dossier never offers Continue",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Legacy original telemetry is accessible",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Returning from archive restores menu keyboard focus",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": null
+}

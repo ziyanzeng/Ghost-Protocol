@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2580" height="1080" viewBox="0 0 2580 1080">
+<defs><radialGradient id="g0" cx="1290.0" cy="-80" r="1805.9999999999998" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0F2B42"/><stop offset="0.6" stop-color="#071524"/><stop offset="1" stop-color="#050A10"/></radialGradient>
+<pattern id="scan" width="8" height="4" patternUnits="userSpaceOnUse"><rect width="8" height="1" fill="#74D9FF" opacity="0.025"/></pattern></defs>
+<rect id="layer-base" width="2580" height="1080" fill="url(#g0)"/>
+<rect id="layer-scan" width="2580" height="1080" fill="url(#scan)"/>
+<g id="layer-rings" fill="none" stroke="#2D8FE8"><circle cx="1290.0" cy="-260" r="760" opacity="0.10"/><circle cx="1290.0" cy="-260" r="900" opacity="0.06"/><circle cx="1290.0" cy="-260" r="1080" opacity="0.04" stroke-dasharray="2 10"/></g>
+<defs><radialGradient id="vig" cx="1290.0" cy="380" r="1935.0" gradientUnits="userSpaceOnUse"><stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.75"/></radialGradient></defs><rect id="layer-vignette" width="2580" height="1080" fill="url(#vig)"/>
+</svg>

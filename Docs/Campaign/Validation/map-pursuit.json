@@ -1,0 +1,255 @@
+{
+  "passed": true,
+  "fixture": "Real five-map PIE navigation with production Basic and Tank enemies; fixture positions/invulnerability only.",
+  "results": [
+    {
+      "check": "L2_Factory StandardNav has a genuine connected elevated route",
+      "passed": true,
+      "actual": 120
+    },
+    {
+      "check": "Fixture spawns melee actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory StandardNav enemy reaches the elevated player",
+      "passed": true,
+      "actual": {
+        "target": "L2_Factory_Cover_07",
+        "start": "<Struct 'Vector' (0x1651c1280) {x: -1729.000000, y: 2907.000000, z: 92.150003}>",
+        "end": "<Struct 'Vector' (0x164ae9780) {x: -2694.622807, y: 2973.091722, z: 502.055507}>",
+        "goal": "<Struct 'Vector' (0x164ae9fa0) {x: -2800.000000, y: 3000.000000, z: 420.000000}>",
+        "mode": 0
+      }
+    },
+    {
+      "check": "L2_Factory TankNav has a genuine connected elevated route",
+      "passed": true,
+      "actual": 120
+    },
+    {
+      "check": "Fixture spawns melee actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory TankNav enemy reaches the elevated player",
+      "passed": true,
+      "actual": {
+        "target": "L2_Factory_Cover_07",
+        "start": "<Struct 'Vector' (0x1651c3a30) {x: -1729.000000, y: 2888.000000, z: 92.150000}>",
+        "end": "<Struct 'Vector' (0x1651c1280) {x: -2655.357706, y: 2956.093899, z: 501.951919}>",
+        "goal": "<Struct 'Vector' (0x164ae8f60) {x: -2800.000000, y: 3000.000000, z: 420.000000}>",
+        "mode": 0
+      }
+    },
+    {
+      "check": "Perch has a ground approach",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Perch fixture uses a collision-clear spawn",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory unreachable perch causes repeated attack attempts below player",
+      "passed": true,
+      "actual": {
+        "swings": 2,
+        "mode": 2,
+        "position": "<Struct 'Vector' (0x164ae9be0) {x: 1000.000000, y: 2200.000000, z: 92.150003}>"
+      }
+    },
+    {
+      "check": "L3_SkyscraperStreet StandardNav has a genuine connected elevated route",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "check": "Fixture spawns melee actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet StandardNav enemy reaches the elevated player",
+      "passed": true,
+      "actual": {
+        "target": "L3_SkyscraperStreet_Cover_01",
+        "start": "<Struct 'Vector' (0x165263c60) {x: -620.593789, y: -1429.909144, z: 92.150005}>",
+        "end": "<Struct 'Vector' (0x164ae9cd0) {x: -1908.841316, y: -2063.042710, z: 792.150025}>",
+        "goal": "<Struct 'Vector' (0x165235be0) {x: -1800.000000, y: -2200.000000, z: 710.000000}>",
+        "mode": 0
+      }
+    },
+    {
+      "check": "L3_SkyscraperStreet TankNav has a genuine connected elevated route",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "check": "Fixture spawns melee actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet TankNav enemy reaches the elevated player",
+      "passed": true,
+      "actual": {
+        "target": "L3_SkyscraperStreet_Cover_01",
+        "start": "<Struct 'Vector' (0x165261690) {x: -620.593789, y: -1429.909144, z: 92.150006}>",
+        "end": "<Struct 'Vector' (0x165263620) {x: -1870.417601, y: -2059.590575, z: 792.374672}>",
+        "goal": "<Struct 'Vector' (0x165235640) {x: -1800.000000, y: -2200.000000, z: 710.000000}>",
+        "mode": 0
+      }
+    },
+    {
+      "check": "L4_Shipyard StandardNav has a genuine connected elevated route",
+      "passed": true,
+      "actual": 280
+    },
+    {
+      "check": "Fixture spawns melee actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard StandardNav enemy reaches the elevated player",
+      "passed": true,
+      "actual": {
+        "target": "L4_Shipyard_Cover_12",
+        "start": "<Struct 'Vector' (0x463d8dc30) {x: -4474.762611, y: 4841.729695, z: 92.150003}>",
+        "end": "<Struct 'Vector' (0x165261690) {x: -5840.216862, y: 4957.985831, z: 502.068338}>",
+        "goal": "<Struct 'Vector' (0x1651d73f0) {x: -6000.000000, y: 5000.000000, z: 420.000000}>",
+        "mode": 0
+      }
+    },
+    {
+      "check": "L4_Shipyard TankNav has a genuine connected elevated route",
+      "passed": true,
+      "actual": 280
+    },
+    {
+      "check": "Fixture spawns melee actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard TankNav enemy reaches the elevated player",
+      "passed": true,
+      "actual": {
+        "target": "L4_Shipyard_Cover_12",
+        "start": "<Struct 'Vector' (0x1652636c0) {x: -4940.000000, y: 4864.000000, z: 92.150000}>",
+        "end": "<Struct 'Vector' (0x463d8dc30) {x: -5845.822621, y: 4952.229298, z: 502.126989}>",
+        "goal": "<Struct 'Vector' (0x1651d78a0) {x: -6000.000000, y: 5000.000000, z: 420.000000}>",
+        "mode": 0
+      }
+    },
+    {
+      "check": "L5_Field StandardNav has a genuine connected elevated route",
+      "passed": true,
+      "actual": 120
+    },
+    {
+      "check": "Fixture spawns melee actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field StandardNav enemy reaches the elevated player",
+      "passed": true,
+      "actual": {
+        "target": "L5_Field_Cover_01",
+        "start": "<Struct 'Vector' (0x465593df0) {x: 3458.000000, y: -3116.000000, z: 110.257486}>",
+        "end": "<Struct 'Vector' (0x463d0f620) {x: 3852.175057, y: -3116.000000, z: 372.089602}>",
+        "goal": "<Struct 'Vector' (0x1651c3300) {x: 4000.000000, y: -3200.000000, z: 290.000000}>",
+        "mode": 0
+      }
+    },
+    {
+      "check": "L5_Field TankNav has a genuine connected elevated route",
+      "passed": true,
+      "actual": 80
+    },
+    {
+      "check": "Fixture spawns melee actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field TankNav enemy reaches the elevated player",
+      "passed": true,
+      "actual": {
+        "target": "L5_Field_Cover_02",
+        "start": "<Struct 'Vector' (0x165235c30) {x: 2301.322955, y: 1665.678914, z: 141.612083}>",
+        "end": "<Struct 'Vector' (0x465592b30) {x: 2403.994279, y: 2732.953149, z: 392.109180}>",
+        "goal": "<Struct 'Vector' (0x165237580) {x: 2400.000000, y: 2900.000000, z: 304.210526}>",
+        "mode": 0
+      }
+    },
+    {
+      "check": "L6_MilitaryBase StandardNav has a genuine connected elevated route",
+      "passed": true,
+      "actual": 320
+    },
+    {
+      "check": "Fixture spawns melee actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase StandardNav enemy reaches the elevated player",
+      "passed": true,
+      "actual": {
+        "target": "L6_MilitaryBase_Cover_15",
+        "start": "<Struct 'Vector' (0x1651d5190) {x: 5947.000000, y: 6479.000000, z: 93.150003}>",
+        "end": "<Struct 'Vector' (0x465592cc0) {x: 5820.893817, y: 5504.902687, z: 502.150004}>",
+        "goal": "<Struct 'Vector' (0x1651d5370) {x: 5800.000000, y: 5400.000000, z: 420.000000}>",
+        "mode": 0
+      }
+    },
+    {
+      "check": "L6_MilitaryBase TankNav has a genuine connected elevated route",
+      "passed": true,
+      "actual": 160
+    },
+    {
+      "check": "Fixture spawns melee actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase TankNav enemy reaches the elevated player",
+      "passed": true,
+      "actual": {
+        "target": "L6_MilitaryBase_Cover_15",
+        "start": "<Struct 'Vector' (0x165261050) {x: 5928.000000, y: 6479.000000, z: 93.150003}>",
+        "end": "<Struct 'Vector' (0x463d8e310) {x: 5849.538705, y: 5571.789885, z: 502.147030}>",
+        "goal": "<Struct 'Vector' (0x165263fd0) {x: 5800.000000, y: 5400.000000, z: 420.000000}>",
+        "mode": 0
+      }
+    },
+    {
+      "check": "Perch has a ground approach",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Perch fixture uses a collision-clear spawn",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase unreachable perch causes repeated attack attempts below player",
+      "passed": true,
+      "actual": {
+        "swings": 2,
+        "mode": 2,
+        "position": "<Struct 'Vector' (0x164aeb7b0) {x: 250.720214, y: -2417.115110, z: 93.150002}>"
+      }
+    }
+  ],
+  "error": null
+}

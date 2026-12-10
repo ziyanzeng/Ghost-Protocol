@@ -1,0 +1,94 @@
+{
+  "passed": true,
+  "fixture": "Four production enemy classes, actual navigation, isolated foreground mixer WAV output. Recording must be inspected separately; dispatch alone does not establish audibility.",
+  "results": [
+    {
+      "check": "Role 0 idle stays silent",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 0 real navigation triggers supplied footsteps",
+      "passed": true,
+      "actual": {
+        "count": 5,
+        "sound": "<Object '/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_01.SW_Enemy_Footstep_Light_Concrete_01' (0x8b900ed0000) Class 'SoundWave'>"
+      }
+    },
+    {
+      "check": "Role 0 stops footsteps when stationary",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 1 idle stays silent",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 1 real navigation triggers supplied footsteps",
+      "passed": true,
+      "actual": {
+        "count": 5,
+        "sound": "<Object '/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_03.SW_Enemy_Footstep_Light_Concrete_03' (0x8b900ed1400) Class 'SoundWave'>"
+      }
+    },
+    {
+      "check": "Role 1 stops footsteps when stationary",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 2 idle stays silent",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 2 real navigation triggers supplied footsteps",
+      "passed": true,
+      "actual": {
+        "count": 2,
+        "sound": "<Object '/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Heavy_Concrete_05.SW_Enemy_Footstep_Heavy_Concrete_05' (0x8b900eae600) Class 'SoundWave'>"
+      }
+    },
+    {
+      "check": "Role 2 stops footsteps when stationary",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 3 idle stays silent",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Role 3 real navigation triggers supplied footsteps",
+      "passed": true,
+      "actual": {
+        "count": 5,
+        "sound": "<Object '/Game/Alpha/ShopV2/Audio/Enemies/SW_Enemy_Footstep_Light_Concrete_01.SW_Enemy_Footstep_Light_Concrete_01' (0x8b900ed0000) Class 'SoundWave'>"
+      }
+    },
+    {
+      "check": "Role 3 stops footsteps when stationary",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Footstep class gain is 1.0 (+6.02 dB from 0.5)",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Spatialization and 25m total range retained",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Occlusion remains audible at 0.65 gain",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": null
+}

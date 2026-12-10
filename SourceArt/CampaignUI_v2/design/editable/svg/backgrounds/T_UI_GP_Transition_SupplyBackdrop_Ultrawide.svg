@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2580" height="1080" viewBox="0 0 2580 1080">
+<defs><pattern id="tile" width="30" height="30" patternUnits="userSpaceOnUse"><rect x="0.5" y="0.5" width="29" height="29" fill="none" stroke="#2D8FE8" stroke-width="1" opacity="0.035"/></pattern></defs>
+<rect id="layer-base" width="2580" height="1080" fill="#03070B"/>
+<rect id="layer-tile-echo" width="2580" height="1080" fill="url(#tile)"/>
+<defs><radialGradient id="vig" cx="1290.0" cy="540.0" r="1935.0" gradientUnits="userSpaceOnUse"><stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.9"/></radialGradient></defs><rect id="layer-vignette" width="2580" height="1080" fill="url(#vig)"/>
+</svg>

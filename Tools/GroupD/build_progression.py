@@ -14,6 +14,9 @@ retrying a run calls ResetProgression.
 
 Run in the editor: py "<project>/Tools/GroupD/build_progression.py"
 """
+if not globals().get('ENABLE_LEGACY_AREA_UNLOCK', False):
+    raise RuntimeError('Area unlock is retired for the six-map campaign. Set ENABLE_LEGACY_AREA_UNLOCK explicitly only when restoring the legacy feature.')
+
 import sys
 from pathlib import Path
 import unreal

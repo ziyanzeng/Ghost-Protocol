@@ -17,6 +17,18 @@ D='/Game/GroupB/Waves/BP_WaveDirector';E='/Game/GroupB/Enemies/BP_EnemyBase';GM=
 run('create',H,parent=BASE)
 for name,t,val,sub in [('ViewWidth','float',1920,''),('ViewHeight','float',1080,''),('UIScale','float',1,''),('RingRadius','float',336,''),('BaseRingRadius','float',336,''),('MapSupported','bool','true',''),('CombatReadoutVisible','bool','false',''),('NearestEnemyMeters','float',0,''),('MarkerCount','int',0,''),('RadarPlayer','object','None',cls(P)),('RadarController','object','None',cls(C)),('MapWorldCenter','struct','(X=0,Y=400,Z=0)','/Script/CoreUObject.Vector'),('MapWorldSpan','float',14000,''),('MapSize','float',260,''),('RingEnabled','bool','true',''),('MinimapEnabled','bool','true','')]:
  run('var',H,name=name,type=t,default=str(val),subtype=sub,category='Awareness HUD')
+# Campaign overview lookup keeps texture, north-up coordinates and scale together.
+sys.path.insert(0,str(ROOT/'Tools/Campaign'))
+from campaign_data import MAPS
+for name,t,val,subtype in [('MapTexture','object','/Game/Alpha/UI/T_NewMapOverview','/Script/Engine.Texture2D'),('MapDisplayName','string','STATION STREET','')]:
+ run('var',H,name=name,type=t,default=val,subtype=subtype,category='Awareness HUD | Map Profile')
+signature(H,'ResolveMapProfile')
+g=Graph(H,'ResolveMapProfile');g.set('MapSupported',False);level=g.do(GAME,'GetCurrentLevelName',bRemovePrefixString=True)
+for spec in MAPS:
+ def apply(spec=spec):
+  x,y,z=spec['center'];g.set('MapSupported',True);g.set('MapWorldCenter',f'(X={x},Y={y},Z={z})');g.set('MapWorldSpan',spec['span']);g.set('MapTexture',spec['texture']);g.set('MapDisplayName',spec['title'])
+ g.if_(g.pure(STR,'EqualEqual_StrStr',A=level,B=spec['name']),apply)
+g.build()
 signature(H,'DrawAwareness')
 signature(H,'DrawEnemyMarker',[param('Enemy','object',cls(E))])
 signature(H,'MapCoordinates',[param('Location','struct','/Script/CoreUObject.Vector')],[param('X','float'),param('Y','float')])
@@ -84,7 +96,7 @@ def player_valid():
  director=g.get('AlphaDirector',c,cls(C))
  allowed=AND(g,eq(g,g.get('FlowState',c,cls(C)),1),g.valid(director))
  def draw():
-  g.set('MapSupported',g.pure(STR,'EqualEqual_StrStr',A=g.do(GAME,'GetCurrentLevelName',bRemovePrefixString=True),B='NewMap'))
+  g.call('ResolveMapProfile')
   g.set('UIScale',g.pure(MATH,'FClamp',Value=div(g,g.get('ViewHeight'),1080),Min=.65,Max=1.8))
   g.set('RingRadius',scale(g,g.get('BaseRingRadius')));g.set('MapSize',scale(g,260));g.set('MarkerCount',0);g.set('NearestEnemyMeters',100000)
   g.call('RefreshCombatReadout')
@@ -100,9 +112,9 @@ def player_valid():
    x=scale(g,36);y=scale(g,58);size=g.get('MapSize')
    rect(g,scale(g,30),scale(g,30),add(g,size,scale(g,12)),add(g,size,scale(g,62)),color(.012,.025,.035,.88))
    text(g,'TACTICAL MAP  /  N',x,scale(g,35),CYAN,.85)
-   g.do(BASE,'DrawTexture',Texture='/Game/Alpha/UI/T_NewMapOverview',ScreenX=x,ScreenY=y,ScreenW=size,ScreenH=size,TextureU=0,TextureV=0,TextureUWidth=1,TextureVHeight=1,TintColor=color(.65,.8,.82,.95),BlendMode='BLEND_Opaque',Scale=1,bScalePosition=False)
+   g.do(BASE,'DrawTexture',Texture=g.get('MapTexture'),ScreenX=x,ScreenY=y,ScreenW=size,ScreenH=size,TextureU=0,TextureV=0,TextureUWidth=1,TextureVHeight=1,TintColor=color(.65,.8,.82,.95),BlendMode='BLEND_Opaque',Scale=1,bScalePosition=False)
    line(g,x,y,add(g,x,size),y);line(g,x,y,x,add(g,y,size));line(g,add(g,x,size),y,add(g,x,size),add(g,y,size));line(g,x,add(g,y,size),add(g,x,size),add(g,y,size))
-   text(g,'^ ABOVE   v BELOW  |  140 m',x,add(g,y,add(g,size,scale(g,6))),WHITE,.65)
+   text(g,g.pure(STR,'BuildString_Int',AppendTo='',Prefix='^ ABOVE   v BELOW  |  ',InInt=g.pure(MATH,'Round',A=div(g,g.get('MapWorldSpan'),100)),Suffix=' m'),x,add(g,y,add(g,size,scale(g,6))),WHITE,.65)
   g.if_(AND(g,g.get('MinimapEnabled'),g.get('MapSupported')),minimap)
   def enemy(a,i):
    def valid():

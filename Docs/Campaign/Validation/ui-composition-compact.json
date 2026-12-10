@@ -1,0 +1,164 @@
+{
+  "passed": true,
+  "viewport": [
+    1280.0,
+    720.0
+  ],
+  "fixture": "Native PIE UMG state previews. No synthetic result is saved.",
+  "results": [
+    {
+      "check": "start-empty-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_GameMenu",
+        "texts": 15,
+        "issues": []
+      }
+    },
+    {
+      "check": "controls-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_GameMenu",
+        "texts": 28,
+        "issues": []
+      }
+    },
+    {
+      "check": "new-confirm-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_GameMenu",
+        "texts": 4,
+        "issues": []
+      }
+    },
+    {
+      "check": "pause-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_GameMenu",
+        "texts": 6,
+        "issues": []
+      }
+    },
+    {
+      "check": "initialization-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_CampaignScreen",
+        "texts": 17,
+        "issues": []
+      }
+    },
+    {
+      "check": "logout-denied-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_CampaignScreen",
+        "texts": 6,
+        "issues": []
+      }
+    },
+    {
+      "check": "transfer-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_CampaignScreen",
+        "texts": 16,
+        "issues": []
+      }
+    },
+    {
+      "check": "gallery-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_TestRecords",
+        "texts": 13,
+        "issues": []
+      }
+    },
+    {
+      "check": "card0-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_ArchiveFolder",
+        "texts": 12,
+        "issues": []
+      }
+    },
+    {
+      "check": "card1-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_ArchiveFolder",
+        "texts": 13,
+        "issues": []
+      }
+    },
+    {
+      "check": "card2-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_ArchiveFolder",
+        "texts": 13,
+        "issues": []
+      }
+    },
+    {
+      "check": "card3-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_ArchiveFolder",
+        "texts": 13,
+        "issues": []
+      }
+    },
+    {
+      "check": "dossier-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_TestRecords",
+        "texts": 35,
+        "issues": []
+      }
+    },
+    {
+      "check": "reveal-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_TestRecords",
+        "texts": 7,
+        "issues": []
+      }
+    },
+    {
+      "check": "complete-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_TestRecords",
+        "texts": 45,
+        "issues": []
+      }
+    },
+    {
+      "check": "death-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_TestRecords",
+        "texts": 46,
+        "issues": []
+      }
+    },
+    {
+      "check": "help-compact",
+      "passed": true,
+      "actual": {
+        "widget": "WBP_TestRecords",
+        "texts": 5,
+        "issues": []
+      }
+    }
+  ],
+  "error": null
+}

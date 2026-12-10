@@ -1,0 +1,191 @@
+{
+  "passed": true,
+  "fixture": "Controlled damage, ammunition and checkpoint fixture; separate GameInstance disk reload and real map travel.",
+  "results": [
+    {
+      "check": "Received damage uses actual health loss",
+      "passed": true,
+      "actual": [
+        13.0,
+        487.0
+      ]
+    },
+    {
+      "check": "PST tracks its own effective damage",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "AR tracks its own effective damage",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "SG tracks its own effective damage",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "MG tracks its own effective damage",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Accepted shots increment statistic once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Empty trigger adds no shot statistic",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Fixture has real tank shield",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Shield damage contributes once to weapon total",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Shield hits excluded from head hit denominator",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Checkpoint save succeeds",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "New GameInstance loads checkpoint stage from disk",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "check": "Weather is unchanged when continuing",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "History survives a fresh session",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Continue loads correct map",
+      "passed": true,
+      "actual": "L2_Factory"
+    },
+    {
+      "check": "Continue restores health and exact balance",
+      "passed": true,
+      "actual": [
+        333.0,
+        777
+      ]
+    },
+    {
+      "check": "BP_SKM_Pistol preserves exact ammunition",
+      "passed": true,
+      "actual": [
+        7,
+        44
+      ]
+    },
+    {
+      "check": "BP_KA47_X preserves exact ammunition",
+      "passed": true,
+      "actual": [
+        11,
+        88
+      ]
+    },
+    {
+      "check": "Continue restores chosen carried slot",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "check": "Continue actually equips the selected rifle",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "RunSeconds retained across disk load",
+      "passed": true,
+      "actual": [
+        1.10906570404768,
+        1.392205536365509
+      ]
+    },
+    {
+      "check": "DamageTaken retained across disk load",
+      "passed": true,
+      "actual": [
+        167.0,
+        167.0
+      ]
+    },
+    {
+      "check": "ShotsFired retained across disk load",
+      "passed": true,
+      "actual": [
+        1,
+        1
+      ]
+    },
+    {
+      "check": "BodyDamage retained across disk load",
+      "passed": true,
+      "actual": [
+        20.0,
+        20.0
+      ]
+    },
+    {
+      "check": "ShieldDamage retained across disk load",
+      "passed": true,
+      "actual": [
+        30.0,
+        30.0
+      ]
+    },
+    {
+      "check": "DamagePST retained across disk load",
+      "passed": true,
+      "actual": [
+        35.0,
+        35.0
+      ]
+    },
+    {
+      "check": "DamageAR retained across disk load",
+      "passed": true,
+      "actual": [
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "check": "DamageSG retained across disk load",
+      "passed": true,
+      "actual": [
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "check": "DamageMG retained across disk load",
+      "passed": true,
+      "actual": [
+        5.0,
+        5.0
+      ]
+    }
+  ],
+  "error": null
+}

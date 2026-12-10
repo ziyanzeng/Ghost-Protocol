@@ -9,8 +9,8 @@ Roboto, translucent navy panels, one blue accent, amber for tokens, red for loss
   * WBP_GameHUD     - crosshair + bottom-centre barrier purchase prompt.
   * BP_GameUI       - placed once in NewMap; creates both widgets, follows FlowState,
                       owns cursor/input mode for menus, hides the legacy "+" crosshair.
-  * The minimap of BP_TacticalAwarenessHUD (Zi's locked asset) is switched off at runtime
-    through its MinimapEnabled flag; no teammate asset is edited.
+  * The minimap of BP_TacticalAwarenessHUD remains enabled at runtime
+    through its MinimapEnabled flag for all six campaign maps.
 
 Run in the editor: py "<project>/Tools/GroupD/build_game_ui.py"
 """
@@ -92,7 +92,7 @@ k.add(wb, unreal.Spacer, 'ControlsGap', 'ControlsStack', size=unreal.Vector2D(1,
 NL = chr(10)
 CONTROLS = [('WASD', 'Move'), ('MOUSE', 'Look'), ('SHIFT', 'Sprint'), ('ALT', 'Dash'), ('SPACE', 'Jump'),
             ('LMB', 'Fire'), ('RMB', 'Aim'), ('R', 'Reload'), ('1  2  Q', 'Switch weapon'), ('B', 'Fire mode'),
-            ('E', 'Open barrier / supply'), ('HOLD F', 'Next stage'), ('ESC', 'Pause')]
+             ('HOLD F', 'Next stage'), ('ESC', 'Pause')]
 old = k.widgets(wb).get('ControlsBody')
 if old:
     k.umg('RemoveWidget', wb, old.get_editor_property('widget'))
@@ -221,22 +221,11 @@ k.write(k.function(bp, 'ApplyFlow', inputs=[('Controller', PC_CLASS), ('Flow', '
         (Class|PlayerController|SetShowMouseCursor :self Controller :bShowMouseCursor false)))))
 ''')
 
-k.write(k.function(bp, 'UpdatePrompt', inputs=[('Controller', PC_CLASS)]), f'''
+k.write(k.function(bp, 'UpdatePrompt', inputs=[('Controller', PC_CLASS)]), """
 (fn UpdatePrompt (Controller)
-  (bind player (Class|BPAlphaPlayerController|GetAlphaPlayer Controller))
-  (if (!= (Class|BPAlphaPlayerController|GetFlowState Controller) 1)
-    (Class|WBPGameHUD|SetPrompt :self (Variables|Default|GetHud) :Show false :Label "" :Cost 0 :Affordable false)
-    (return))
-  (bind origin (Transformation|GetActorLocation player))
   (Variables|Default|SetPromptFound false)
-  (for barrier (Actor|GetAllActorsOfClass "{BARRIER}")
-    (if (and (not (Variables|Default|GetPromptFound)) (and (Class|BPProgressionBarrier|GetLocked barrier) (and (< (Math|Vector|Distance2D(Vector) origin (Transformation|GetActorLocation barrier)) (Class|BPProgressionBarrier|GetInteractRadius barrier)) (< (Math|Float|Absolute(Float) (- (.z origin) (.z (Transformation|GetActorLocation barrier)))) 300.0))))
-      (Variables|Default|SetPromptFound true)
-      (bind cost (Class|BPProgressionBarrier|GetCost barrier))
-      (Class|WBPGameHUD|SetPrompt :self (Variables|Default|GetHud) :Show true :Label (Class|BPProgressionBarrier|GetZoneLabel barrier) :Cost cost :Affordable (Class|BPPlayerState|CanAfford :self (Class|BPAlphaPlayerController|GetAlphaWallet Controller) :Cost cost))))
-  (if (not (Variables|Default|GetPromptFound))
-    (Class|WBPGameHUD|SetPrompt :self (Variables|Default|GetHud) :Show false :Label "" :Cost 0 :Affordable false)))
-''')
+  (Class|WBPGameHUD|SetPrompt :self (Variables|Default|GetHud) :Show false :Label "" :Cost 0 :Affordable false))
+""")
 
 k.write(k.function(bp, 'HideLegacyCrosshair', inputs=[('Controller', PC_CLASS)]), '''
 (fn HideLegacyCrosshair (Controller)
@@ -249,7 +238,7 @@ k.write(k.function(bp, 'DisableMinimap', inputs=[('Controller', PC_CLASS)]), '''
 (fn DisableMinimap (Controller)
   (bind tactical (Utilities|Casting|CastToBP_TacticalAwarenessHUD (HUD|GetHUD :self Controller))
     (:then
-      (Class|BPTacticalAwarenessHUD|SetMinimapEnabled :self tactical :MinimapEnabled false))
+      (Class|BPTacticalAwarenessHUD|SetMinimapEnabled :self tactical :MinimapEnabled true))
     (:CastFailed)))
 ''')
 k.write(k.function(bp, 'PromptIfAlive', inputs=[('Controller', PC_CLASS)]), '''

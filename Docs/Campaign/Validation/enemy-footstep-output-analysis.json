@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "method": "Actual Unreal main-mix recordings of isolated production enemy navigation. Confirms sound output and no clipping, not subjective listening approval.",
+  "recordings": [
+    {
+      "file": "enemy-footsteps-after-role0.wav",
+      "peak_dBFS": -31.74,
+      "rms_dBFS": -49.89,
+      "nonzero_samples": 83158,
+      "clipped_samples": 0
+    },
+    {
+      "file": "enemy-footsteps-after-role1.wav",
+      "peak_dBFS": -31.68,
+      "rms_dBFS": -48.92,
+      "nonzero_samples": 84295,
+      "clipped_samples": 0
+    },
+    {
+      "file": "enemy-footsteps-after-role2.wav",
+      "peak_dBFS": -28.89,
+      "rms_dBFS": -44.19,
+      "nonzero_samples": 68275,
+      "clipped_samples": 0
+    },
+    {
+      "file": "enemy-footsteps-after-role3.wav",
+      "peak_dBFS": -31.02,
+      "rms_dBFS": -49.2,
+      "nonzero_samples": 81918,
+      "clipped_samples": 0
+    }
+  ]
+}

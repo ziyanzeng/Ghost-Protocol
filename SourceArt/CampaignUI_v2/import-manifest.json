@@ -1,0 +1,871 @@
+{
+  "assets": [
+    {
+      "name": "T_UI_GP_Start_Backdrop",
+      "package": "/Game/Alpha/Campaign/UI/Art/backgrounds/T_UI_GP_Start_Backdrop",
+      "source": "runtime/backgrounds/T_UI_GP_Start_Backdrop.png",
+      "sha256": "fdf508caf0abef41f90fcd281d5cfcb05dc8dc15f557dfa574f32d238852c073",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Start_Backdrop_Ultrawide",
+      "package": "/Game/Alpha/Campaign/UI/Art/backgrounds/T_UI_GP_Start_Backdrop_Ultrawide",
+      "source": "runtime/backgrounds/T_UI_GP_Start_Backdrop_Ultrawide.png",
+      "sha256": "4215e7157b1fcafa4a4da9b5e55591ddb0c0c929ee852dd11ee897006cbaaa5a",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Loading_Backdrop",
+      "package": "/Game/Alpha/Campaign/UI/Art/backgrounds/T_UI_GP_Loading_Backdrop",
+      "source": "runtime/backgrounds/T_UI_GP_Loading_Backdrop.png",
+      "sha256": "6fb3d1e5b80c93bd1d24ec3dde0e68637dee8750c78eb388c9f5ce4d555dc179",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Loading_Backdrop_Ultrawide",
+      "package": "/Game/Alpha/Campaign/UI/Art/backgrounds/T_UI_GP_Loading_Backdrop_Ultrawide",
+      "source": "runtime/backgrounds/T_UI_GP_Loading_Backdrop_Ultrawide.png",
+      "sha256": "029fb940d1cb1cb6c71727271572b2ac498eedecb1faeeebb331016798c60d3e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Debrief_Backdrop",
+      "package": "/Game/Alpha/Campaign/UI/Art/backgrounds/T_UI_GP_Debrief_Backdrop",
+      "source": "runtime/backgrounds/T_UI_GP_Debrief_Backdrop.png",
+      "sha256": "04bdf21a2855e54382288af6e14839e6d600df652a0e5ddcd94c46137ebc87a7",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Debrief_Backdrop_Ultrawide",
+      "package": "/Game/Alpha/Campaign/UI/Art/backgrounds/T_UI_GP_Debrief_Backdrop_Ultrawide",
+      "source": "runtime/backgrounds/T_UI_GP_Debrief_Backdrop_Ultrawide.png",
+      "sha256": "7dd25ff4baaa88381c098d6681c7562ec5c146c57430c0e80a66a6f62eee608e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_Backdrop",
+      "package": "/Game/Alpha/Campaign/UI/Art/backgrounds/T_UI_GP_Archive_Backdrop",
+      "source": "runtime/backgrounds/T_UI_GP_Archive_Backdrop.png",
+      "sha256": "0ee739d07714ff8e6f42d447de18e8fccb487a3f811fc168a9e642d7a0dddf99",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_Backdrop_Ultrawide",
+      "package": "/Game/Alpha/Campaign/UI/Art/backgrounds/T_UI_GP_Archive_Backdrop_Ultrawide",
+      "source": "runtime/backgrounds/T_UI_GP_Archive_Backdrop_Ultrawide.png",
+      "sha256": "9531ac927573809405bd19d42d9b1daba5a0839b4810ab98b366c55058ec7ba1",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Transition_SupplyBackdrop",
+      "package": "/Game/Alpha/Campaign/UI/Art/backgrounds/T_UI_GP_Transition_SupplyBackdrop",
+      "source": "runtime/backgrounds/T_UI_GP_Transition_SupplyBackdrop.png",
+      "sha256": "87e5a058dad3907a663ca35c2b9e77939019aeb225f723c7a3b8ffe8066e27c6",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Transition_SupplyBackdrop_Ultrawide",
+      "package": "/Game/Alpha/Campaign/UI/Art/backgrounds/T_UI_GP_Transition_SupplyBackdrop_Ultrawide",
+      "source": "runtime/backgrounds/T_UI_GP_Transition_SupplyBackdrop_Ultrawide.png",
+      "sha256": "c817a6adcc211683e9c1f455f2bf68859e8cde89c650abe1bd292709dd773ec0",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Start_OrbitHero",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Start_OrbitHero",
+      "source": "runtime/overlays/T_UI_GP_Start_OrbitHero.png",
+      "sha256": "f8ea3075756ef71f0efefb0d1b298db184a5b1e735ed11528891328cd6591d29",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Orbit_RingOuter",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Orbit_RingOuter",
+      "source": "runtime/overlays/T_UI_GP_Orbit_RingOuter.png",
+      "sha256": "69ace769f5ae5662d2bf2a42889d7a760dbf77d801dc5b304a7a4f60e0220513",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Orbit_RingTicks",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Orbit_RingTicks",
+      "source": "runtime/overlays/T_UI_GP_Orbit_RingTicks.png",
+      "sha256": "c9f2c2e3dc90a16947acf92f3acdf6e24e51f240664271645b5cab7d41c3c83f",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Orbit_RingInner",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Orbit_RingInner",
+      "source": "runtime/overlays/T_UI_GP_Orbit_RingInner.png",
+      "sha256": "1a7037a0a9fff21f52f021caaf744e309aa43447709bcdf8c88b38ebd98b1c8c",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Orbit_TransmissionTrace",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Orbit_TransmissionTrace",
+      "source": "runtime/overlays/T_UI_GP_Orbit_TransmissionTrace.png",
+      "sha256": "9039adaac3274a3ed576d47b16714bef6e692afa785b438b55be87fadc6978c7",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Loading_OrbitOverlay",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Loading_OrbitOverlay",
+      "source": "runtime/overlays/T_UI_GP_Loading_OrbitOverlay.png",
+      "sha256": "64a0a03c95423c0c25e5be69286af19efe3cbf04cfeb60407c314d08aad91a81",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Loading_SpinnerArc",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Loading_SpinnerArc",
+      "source": "runtime/overlays/T_UI_GP_Loading_SpinnerArc.png",
+      "sha256": "e995db112d4ec39c45ae43b3d391581fdc6d42c1792c35e6d1369d200a5d278e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Logout_SignalBreak",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Logout_SignalBreak",
+      "source": "runtime/overlays/T_UI_GP_Logout_SignalBreak.png",
+      "sha256": "b7127970e555308487820a4a661635f9f1e775b1cdaaf110312cf1bc289d72c9",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Death_FlatlineTrace",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Death_FlatlineTrace",
+      "source": "runtime/overlays/T_UI_GP_Death_FlatlineTrace.png",
+      "sha256": "6110b2bde7dc8ba07ffc90f4e21699150d0eabcd26a09a964f3b1c4c152ef1df",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Debrief_SubjectGlyph",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Debrief_SubjectGlyph",
+      "source": "runtime/overlays/T_UI_GP_Debrief_SubjectGlyph.png",
+      "sha256": "cf2e9218f8c70a7f117b14e7aa3a27245a5dd2bd070809e9c2e1452001e7d53e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Overlay_Vignette",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Overlay_Vignette",
+      "source": "runtime/overlays/T_UI_GP_Overlay_Vignette.png",
+      "sha256": "4df4b82069951f1ade32979ecd93e06178fd1122f46bbfaa3f391a4d938305fb",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Mask_Scanlines",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Mask_Scanlines",
+      "source": "runtime/overlays/T_UI_GP_Mask_Scanlines.png",
+      "sha256": "cb2a35448cbb7a8cd6e6181ef19c0de33c560fb507fad24a6a85d4caef8cabdb",
+      "mask": true
+    },
+    {
+      "name": "T_UI_GP_Thumbnail_Mask",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Thumbnail_Mask",
+      "source": "runtime/overlays/T_UI_GP_Thumbnail_Mask.png",
+      "sha256": "c67361c13c77ac3a690de28b38b2675b2a909e91e61d98cbbf0adefc46063d00",
+      "mask": true
+    },
+    {
+      "name": "T_UI_GP_Thumbnail_ScanOverlay",
+      "package": "/Game/Alpha/Campaign/UI/Art/overlays/T_UI_GP_Thumbnail_ScanOverlay",
+      "source": "runtime/overlays/T_UI_GP_Thumbnail_ScanOverlay.png",
+      "sha256": "2c5ea4725c3c2893f945e62543d622f8a7c1ed0082b73069fb5c8a5c77b2975e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Frame_Panel_Fill",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Frame_Panel_Fill",
+      "source": "runtime/frames/T_UI_GP_Frame_Panel_Fill.png",
+      "sha256": "8b0b856da77fd280112bfad109102af70a99c1bddffc11635bf1b9baa3c19e14",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Frame_Panel_Border",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Frame_Panel_Border",
+      "source": "runtime/frames/T_UI_GP_Frame_Panel_Border.png",
+      "sha256": "1072d233b2a87aba25920716396d4095c5adfc2d746a517d5eb43168871ab3ad",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Frame_Panel_Corners",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Frame_Panel_Corners",
+      "source": "runtime/frames/T_UI_GP_Frame_Panel_Corners.png",
+      "sha256": "b96058da90ace9ee288c531f18f2e967d0f92a105a6cc51edc13c5f46fc4372d",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Frame_Button_Fill",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Frame_Button_Fill",
+      "source": "runtime/frames/T_UI_GP_Frame_Button_Fill.png",
+      "sha256": "9dadabd15f70e67a603d15e0bef971e5b0d45cda50235ecd859718a28d2bd70c",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Frame_Button_Border",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Frame_Button_Border",
+      "source": "runtime/frames/T_UI_GP_Frame_Button_Border.png",
+      "sha256": "93296e266e11d81cd86213c9519239360507e5addb7fe4ce0891a35a1ed1a476",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Frame_Button_Marker",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Frame_Button_Marker",
+      "source": "runtime/frames/T_UI_GP_Frame_Button_Marker.png",
+      "sha256": "d2ec0110e317cc694056f20f03e7982c8df41e4c32932cebdfd66e5ae67aeea3",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Frame_FocusBrackets",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Frame_FocusBrackets",
+      "source": "runtime/frames/T_UI_GP_Frame_FocusBrackets.png",
+      "sha256": "d710f680c8ca21af8c29401d90b9038e9284da079a80637356da492761a03cac",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Keycap",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Keycap",
+      "source": "runtime/frames/T_UI_GP_Keycap.png",
+      "sha256": "45072efd7d7f652cd043951d78a2f113c7d8630ccb678d0ee0f52a2beca1fae2",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Keycap_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Keycap_128",
+      "source": "runtime/frames/T_UI_GP_Keycap_128.png",
+      "sha256": "a180194bea19422989d68c97755e7fd96c8c0804a656bd13179bc723e880198e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_HoldRing_Track",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_HoldRing_Track",
+      "source": "runtime/frames/T_UI_GP_HoldRing_Track.png",
+      "sha256": "33682c68ccae13f96de195147f95b20127b24b77e07a7fb2f7847b03e4a6b7d1",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_HoldRing_Fill",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_HoldRing_Fill",
+      "source": "runtime/frames/T_UI_GP_HoldRing_Fill.png",
+      "sha256": "2fca2d0dba69808720e626a8061d69efee68ee8c4d9a69d47994fd599f4dfb19",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_HoldRing_AngleMask",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_HoldRing_AngleMask",
+      "source": "runtime/frames/T_UI_GP_HoldRing_AngleMask.png",
+      "sha256": "532f7eee3b3aa38e12037af43da77d286139c2e46b4fccc39f597fdb2713b890",
+      "mask": true
+    },
+    {
+      "name": "T_UI_GP_Badge_Fill",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Badge_Fill",
+      "source": "runtime/frames/T_UI_GP_Badge_Fill.png",
+      "sha256": "692822518d0a2675d6f0be6608f250d6b7555c593b66c75f4ee4e2a1e6477c65",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Badge_Border",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Badge_Border",
+      "source": "runtime/frames/T_UI_GP_Badge_Border.png",
+      "sha256": "3dfd8dc7467b3d03493447b2833ced6a422b26cbd108e7fe67f52fd0e44456ca",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Progress_Segment",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Progress_Segment",
+      "source": "runtime/frames/T_UI_GP_Progress_Segment.png",
+      "sha256": "754f12dd56089ffc966b6c2d90aa1c36021094ff81bcf64cfcedd50b0c84aedf",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Divider_Arc",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Divider_Arc",
+      "source": "runtime/frames/T_UI_GP_Divider_Arc.png",
+      "sha256": "a95c5d8a087e1ab18148ecd02b69e92fee06ef282cc18aad77cc702adde43594",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Debrief_IdentityFrame",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Debrief_IdentityFrame",
+      "source": "runtime/frames/T_UI_GP_Debrief_IdentityFrame.png",
+      "sha256": "164222d8d4eb0ebe4057586422ef8f2f16a1a33f6df7e20b95323ed0458aa542",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Debrief_Seal",
+      "package": "/Game/Alpha/Campaign/UI/Art/frames/T_UI_GP_Debrief_Seal",
+      "source": "runtime/frames/T_UI_GP_Debrief_Seal.png",
+      "sha256": "83b9581fca4367a06887b83867686a783e049dcb99008adf2ca29af56cd003d0",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderFrame_Idle",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderFrame_Idle",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderFrame_Idle.png",
+      "sha256": "56ec4e0cefda7d260f70940fca1afc25246cfe4e29cde16e32b8073838e0613b",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderFrame_Idle_2x",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderFrame_Idle_2x",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderFrame_Idle@2x.png",
+      "sha256": "1729a18a92550e6d7c600214e7b1a5396285f9bfcdf4ddadbfb279072c6f1f27",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderFrame_Hover",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderFrame_Hover",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderFrame_Hover.png",
+      "sha256": "6b24aac57e7b3f36b5a229746a26c1090d86e25b2408a64a01f952f9834e4b79",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderFrame_Hover_2x",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderFrame_Hover_2x",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderFrame_Hover@2x.png",
+      "sha256": "266620db49417acc541e47117e306df229c77e1750477f4dd3cb03672937dc4e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderFrame_Focus",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderFrame_Focus",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderFrame_Focus.png",
+      "sha256": "71e9e109a04bd50bc4917186dd310412b823f7f960248b8549659456015d6d5b",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderFrame_Focus_2x",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderFrame_Focus_2x",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderFrame_Focus@2x.png",
+      "sha256": "db347021bd64c52e28b28fd6ea4eb1a7fa82386a3045715096f112bba6f850ef",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderFrame_Selected",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderFrame_Selected",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderFrame_Selected.png",
+      "sha256": "f37be2825991e18c3973e66ca52f6080f03f00861f53068d05a4266d87f0a073",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderFrame_Selected_2x",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderFrame_Selected_2x",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderFrame_Selected@2x.png",
+      "sha256": "dc572c1b46ed511f78b7c17e56f7a57e7f4d690723b734d8f92c73f7b040eb2b",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderFrame_Disabled",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderFrame_Disabled",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderFrame_Disabled.png",
+      "sha256": "e04eb49fd628fdbce99dc83edcc91399c7c095358ecaec74125a6cd894df0015",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderFrame_Disabled_2x",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderFrame_Disabled_2x",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderFrame_Disabled@2x.png",
+      "sha256": "109fb0a3aa491bae3fc5b546177bab8018bc2cb40511934563cbace234e11f0c",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderTab_Active",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderTab_Active",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderTab_Active.png",
+      "sha256": "72bc8e608aace6a4e1ef90d07f3fe12aef6b733ff2557a4d770e549273b517ee",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderTab_Active_2x",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderTab_Active_2x",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderTab_Active@2x.png",
+      "sha256": "064db078cd76e9220c3969dcb6cf399ef6d70313e21b3d2024e8832396db19f4",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderTab_Completed",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderTab_Completed",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderTab_Completed.png",
+      "sha256": "88620558799bf0a3da26a3204a8ae6e20f3501a47f8e26135a8c051f792b8e25",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderTab_Completed_2x",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderTab_Completed_2x",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderTab_Completed@2x.png",
+      "sha256": "26bc4db1599b533a9c9d89a88375456af0a42e5d5b2d4f001eb1055fa5e50b2e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderTab_Terminated",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderTab_Terminated",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderTab_Terminated.png",
+      "sha256": "db0e3a2f278668e287207da4b48c06b5b9b9820f584ca6bbf9e5a9c6246b6211",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderTab_Terminated_2x",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderTab_Terminated_2x",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderTab_Terminated@2x.png",
+      "sha256": "3ed443d9f96a7c755aa9832a183f65580523160bb95fae5bc09b697a10e70459",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderTab_Archived",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderTab_Archived",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderTab_Archived.png",
+      "sha256": "78b37a6a6044c53fe1d5d0f03ff9e62a30771ba35c1bdbe71843782c735cf76a",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderTab_Archived_2x",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderTab_Archived_2x",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderTab_Archived@2x.png",
+      "sha256": "0019dc8742f96da2c21db2efb0b2ca6a77be09b41488a0593792d4165a97b860",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_FolderSelectedGlow",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_FolderSelectedGlow",
+      "source": "runtime/folders/T_UI_GP_Archive_FolderSelectedGlow.png",
+      "sha256": "0d6671e3c4634c7d5f211e034334b42097a31b5781eecb1ca7a4750c02572dbd",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_NewTile_Idle",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_NewTile_Idle",
+      "source": "runtime/folders/T_UI_GP_Archive_NewTile_Idle.png",
+      "sha256": "6ef882fef31af7a8610643caa8013625b091413ec54d1638123689fd99118ecf",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_NewTile_Hover",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_NewTile_Hover",
+      "source": "runtime/folders/T_UI_GP_Archive_NewTile_Hover.png",
+      "sha256": "99bd5c5628f2e806a004d9b5487cc1c269ff1910bbbfa453cd2cf2d463a24e85",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_TerminatedHatch",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_TerminatedHatch",
+      "source": "runtime/folders/T_UI_GP_Archive_TerminatedHatch.png",
+      "sha256": "56026c8855e4f307a1351faae9048f6ca1666f7463d53f6d1a21255310fd4e5a",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Archive_DossierSheet",
+      "package": "/Game/Alpha/Campaign/UI/Art/folders/T_UI_GP_Archive_DossierSheet",
+      "source": "runtime/folders/T_UI_GP_Archive_DossierSheet.png",
+      "sha256": "997b583befc84ac114bf6e1bf5ba13ed728217fdff60458abf951f069f46154e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Weather_DayClear_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/weather/T_UI_GP_Weather_DayClear_64",
+      "source": "runtime/icons/weather/T_UI_GP_Weather_DayClear_64.png",
+      "sha256": "0d36e0b8139665a956170ff55a2a7636b9eba97a004b1a06c5f05909361cbeea",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Weather_DayClear_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/weather/T_UI_GP_Weather_DayClear_128",
+      "source": "runtime/icons/weather/T_UI_GP_Weather_DayClear_128.png",
+      "sha256": "8cf5611c63b3a334799be89280a584a2b89d35d7e31366d8ae050ba72663fb9e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Weather_DayOvercast_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/weather/T_UI_GP_Weather_DayOvercast_64",
+      "source": "runtime/icons/weather/T_UI_GP_Weather_DayOvercast_64.png",
+      "sha256": "370786ed5ddc7672f238148f728c237a3c6e2c1130bdcc4972e8b988012d3853",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Weather_DayOvercast_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/weather/T_UI_GP_Weather_DayOvercast_128",
+      "source": "runtime/icons/weather/T_UI_GP_Weather_DayOvercast_128.png",
+      "sha256": "9eac107cab8ea9ac5f042bd5e97261a8d9db97af7feeb7724c2924c09c2a825f",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Weather_DayRain_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/weather/T_UI_GP_Weather_DayRain_64",
+      "source": "runtime/icons/weather/T_UI_GP_Weather_DayRain_64.png",
+      "sha256": "e977ca0a742f05fea232a504121d2b9b1887ec6dda9f170d1b32be2befb74c6c",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Weather_DayRain_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/weather/T_UI_GP_Weather_DayRain_128",
+      "source": "runtime/icons/weather/T_UI_GP_Weather_DayRain_128.png",
+      "sha256": "acfc206994afb8c5da5fa9d6bffbacb4ec95c6a9f326a38533c728150abf2f0b",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Weather_NightClear_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/weather/T_UI_GP_Weather_NightClear_64",
+      "source": "runtime/icons/weather/T_UI_GP_Weather_NightClear_64.png",
+      "sha256": "fc6ac826af42ebaf96ea20a5a99bfb00af35385f1a3107ecce047190c56a157d",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Weather_NightClear_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/weather/T_UI_GP_Weather_NightClear_128",
+      "source": "runtime/icons/weather/T_UI_GP_Weather_NightClear_128.png",
+      "sha256": "e7cb9700ad3f44c32d42dca920a6c8b42204386882e0885da2fb430e8af27dbb",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Weather_NightOvercast_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/weather/T_UI_GP_Weather_NightOvercast_64",
+      "source": "runtime/icons/weather/T_UI_GP_Weather_NightOvercast_64.png",
+      "sha256": "869994b68b646bd49206d0537c51ed7946342bc21dc1617599ed30b6cf710fb7",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Weather_NightOvercast_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/weather/T_UI_GP_Weather_NightOvercast_128",
+      "source": "runtime/icons/weather/T_UI_GP_Weather_NightOvercast_128.png",
+      "sha256": "5f72a31802d91b2d2686c8641a6a46b8288557e412b56541ad2b8e1ce65250ea",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Weather_NightRain_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/weather/T_UI_GP_Weather_NightRain_64",
+      "source": "runtime/icons/weather/T_UI_GP_Weather_NightRain_64.png",
+      "sha256": "746f8627d60fd555d747584d685cf5f5b9b750dcb362216bca4ff4fbd3cb90b1",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Weather_NightRain_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/weather/T_UI_GP_Weather_NightRain_128",
+      "source": "runtime/icons/weather/T_UI_GP_Weather_NightRain_128.png",
+      "sha256": "d95af5749db32d82d5215e29031272f7687a6714b2104c626d618b1c88d6c097",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Status_Active_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/status/T_UI_GP_Status_Active_64",
+      "source": "runtime/icons/status/T_UI_GP_Status_Active_64.png",
+      "sha256": "2f55a79838abbb106a29f4038b7be54115e312f0c0ed731d2ca1ea34e3fe2e27",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Status_Active_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/status/T_UI_GP_Status_Active_128",
+      "source": "runtime/icons/status/T_UI_GP_Status_Active_128.png",
+      "sha256": "2accd14795fa2dec1b42a4cedb7e4627d512eb759f1d6211c3aa6465eec826b6",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Status_Completed_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/status/T_UI_GP_Status_Completed_64",
+      "source": "runtime/icons/status/T_UI_GP_Status_Completed_64.png",
+      "sha256": "b55caa3b702d370aa639c9f89f637abaab7b40b8872843d5c4cb5c214a065454",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Status_Completed_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/status/T_UI_GP_Status_Completed_128",
+      "source": "runtime/icons/status/T_UI_GP_Status_Completed_128.png",
+      "sha256": "45b1524a0cb59cca2740f7de2ab43ff6d8b83ce5574390ea27f1630515bbdd79",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Status_Terminated_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/status/T_UI_GP_Status_Terminated_64",
+      "source": "runtime/icons/status/T_UI_GP_Status_Terminated_64.png",
+      "sha256": "8d1ac1c5be5a0b80130847b2e9f1f38b4862f4262e60b825cc36afbed6d6da53",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Status_Terminated_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/status/T_UI_GP_Status_Terminated_128",
+      "source": "runtime/icons/status/T_UI_GP_Status_Terminated_128.png",
+      "sha256": "ffeb357527db2a2ff61ba191259fb502ae8442c6f0fa003c1b95f9ce1beb323a",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Status_Archived_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/status/T_UI_GP_Status_Archived_64",
+      "source": "runtime/icons/status/T_UI_GP_Status_Archived_64.png",
+      "sha256": "00883314794fa7fceb8e0957e1f477b3f6d3eeaf26f0615db1e5d76384cd3a9d",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Status_Archived_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/status/T_UI_GP_Status_Archived_128",
+      "source": "runtime/icons/status/T_UI_GP_Status_Archived_128.png",
+      "sha256": "746cb942009339ce8613ca7b33e27b4ff6eb82c8b797fe87299d0bd07b0ddb9c",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Status_Lock_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/status/T_UI_GP_Status_Lock_64",
+      "source": "runtime/icons/status/T_UI_GP_Status_Lock_64.png",
+      "sha256": "7c61561180b6b66608375052e79fe1b88d947a5c9d5999f6580ec200a62cd024",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Status_Lock_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/status/T_UI_GP_Status_Lock_128",
+      "source": "runtime/icons/status/T_UI_GP_Status_Lock_128.png",
+      "sha256": "348fcd6ccf56aef7854b096f2f8f700aee889d7414d129e8d854f67414344d35",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Archive_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Archive_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Archive_64.png",
+      "sha256": "a63bdaa2cc8e58c3214c6ce16e0dfb6db709d61362a44b27b5a08022a574d649",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Archive_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Archive_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Archive_128.png",
+      "sha256": "d0d8f6890b23154f7c91a97c1a5f7f43ffc96a6ba1d2c620b54bad9367af4cc9",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_FolderOpen_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_FolderOpen_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_FolderOpen_64.png",
+      "sha256": "c2b1cd87fce3afe3eeceb8f27cd13462d0e6f00b5daf231621bbd7eb6ae9f27e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_FolderOpen_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_FolderOpen_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_FolderOpen_128.png",
+      "sha256": "baea86536c76c2fe26a444995a86d7eb5fdd5223a745a35c7f36be1307c86d6c",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_NewFile_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_NewFile_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_NewFile_64.png",
+      "sha256": "e06b354352935c265c16f7a4d2e332878e0e384d14802fca3174bcf27e720841",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_NewFile_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_NewFile_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_NewFile_128.png",
+      "sha256": "d18821c7079f520afed77429b6989d395875723e5718da2bf21c8ad99b703402",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Continue_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Continue_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Continue_64.png",
+      "sha256": "9d11bc71f78eeb7330290f0108156ce013d3c7b307bb2ba6d0ecd1e591f61e2e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Continue_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Continue_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Continue_128.png",
+      "sha256": "e6849c5b03d5b497752ae7ea41e993235bdb807cf4d268720b4148d01aca8fdc",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Exit_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Exit_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Exit_64.png",
+      "sha256": "da8e9f1b742a70b696ed377a28439b022aa4829c97c95edbf8108ae84c4d5f14",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Exit_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Exit_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Exit_128.png",
+      "sha256": "f208d3d540d7cd2f7c7afd3535e2b7ff2cf1ef73e27629b4c97a31ce382f5697",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Back_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Back_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Back_64.png",
+      "sha256": "872e28a6e8e147cfc5f3b0824aa4039cd4fcc2aa2d62f3f28d15d8df6968c506",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Back_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Back_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Back_128.png",
+      "sha256": "fe1b7df79673cd4c13d3bd945001446af6d1d09b65a92581b5bc00b3af6b3bad",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Controls_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Controls_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Controls_64.png",
+      "sha256": "4a622c6b4280176fc74a370d4d4b4174c462e4595b00e0921c9fe18aa0f3cf50",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Controls_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Controls_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Controls_128.png",
+      "sha256": "6d9144c473922967b1816b72e66e418714ea68845ba12d2ca2a838fc3c54b3d0",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Info_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Info_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Info_64.png",
+      "sha256": "3a9538cce18f9c514366f83d479c4a4709619239dc1a721d33ff86ab179bb42a",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Info_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Info_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Info_128.png",
+      "sha256": "9caec31357c38dde3fc4a0dd94eeb442ee733587200124dbb0fec9f27ef58761",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Timer_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Timer_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Timer_64.png",
+      "sha256": "54739afde497bc4ed69ea2eacbb17eb673d9445e1532eb9cd524b581863231c4",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Timer_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Timer_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Timer_128.png",
+      "sha256": "4c199424abb92d6f69269ab8fdf490b1e076e353d52419f722f160e227107745",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Kills_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Kills_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Kills_64.png",
+      "sha256": "4fd0cd7a786c91fe7cfa5be2764b0d62b6ab04e34d5cec2f7da64f9f5d17e45d",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Kills_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Kills_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Kills_128.png",
+      "sha256": "6119aae67c683bd9bc52823a1737de583207a72b58715354352ec83e8df25940",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_HeadHit_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_HeadHit_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_HeadHit_64.png",
+      "sha256": "e937833318365adbec7554f2f901d263c540479fc0f216f6c9500ab295d12d69",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_HeadHit_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_HeadHit_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_HeadHit_128.png",
+      "sha256": "5e33498b423507dbd0b2a2af7511743f1a0185be06f9a877febc87d33eb8a51b",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Shield_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Shield_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Shield_64.png",
+      "sha256": "939413f818b52e19c3a9f8f6707f01c392bc29cd15361c3ad86b669d57695979",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Shield_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Shield_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Shield_128.png",
+      "sha256": "05d82adfd3ea7d0a2ad7962dc1e7ae45a4f2caeccb84ece7df797b4629b53058",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Damage_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Damage_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Damage_64.png",
+      "sha256": "3eb4eed373852d6eebf1354a08ddcaa7a639921b043cb4a454b75884dc429dc1",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Damage_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Damage_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Damage_128.png",
+      "sha256": "4c86f27d6919c4f508a7188b1596ebc3753ef97ec6b24796d680795f3b2bebe4",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_DamageReceived_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_DamageReceived_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_DamageReceived_64.png",
+      "sha256": "6bbe82ec238a83a7978a2cc938040ec5c771c0f5597a9effc2eb9867f8bfcadf",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_DamageReceived_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_DamageReceived_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_DamageReceived_128.png",
+      "sha256": "b71d3303de935e2bc89bf32bde4d417ea609a6ef881f8834736cb36b7200ffab",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Link_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Link_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Link_64.png",
+      "sha256": "a3f38853d2b6401d2d5f023deba48cbbf0d4e72880413aec54a86e36c0a81201",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Link_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Link_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Link_128.png",
+      "sha256": "c071400e911e3379a12e39fb30dcad3c988637c4d7ddd977d53e9c38ea59dab3",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_LinkDenied_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_LinkDenied_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_LinkDenied_64.png",
+      "sha256": "12941d1a04bab437d12ed48e568f1ac1efeeba360142396ab9c1a1cc763c8d2e",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_LinkDenied_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_LinkDenied_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_LinkDenied_128.png",
+      "sha256": "8c697d21218edc14e8f32d394377e9bb8ac930d173d47a322246959d10d26e4a",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Check_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Check_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Check_64.png",
+      "sha256": "ccb5390aa75ae0d37c243aa0ce5e706d5c4887aa465722cd8f19db193312b7df",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Check_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Check_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Check_128.png",
+      "sha256": "3d9ace893ed28bfd30aedf42667b6118c4ae4da9deb768760614bb849defa639",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Route_64",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Route_64",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Route_64.png",
+      "sha256": "063cfc7114940d6312d7d7c83da77ec57687623486f136f8f30a66ac83c95da3",
+      "mask": false
+    },
+    {
+      "name": "T_UI_GP_Icon_Route_128",
+      "package": "/Game/Alpha/Campaign/UI/Art/icons/utility/T_UI_GP_Icon_Route_128",
+      "source": "runtime/icons/utility/T_UI_GP_Icon_Route_128.png",
+      "sha256": "2d5270b4eeaa831b2e9946d9c819247beffd45ca8324aee11749d65ff2feb669",
+      "mask": false
+    }
+  ],
+  "text_entries": 321,
+  "excluded": [
+    "design/screens",
+    "design/prototype",
+    "reference_only"
+  ]
+}

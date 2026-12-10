@@ -1,0 +1,30 @@
+{
+  "City": {
+    "source": "https://polyhaven.com/a/overcast_soil_puresky",
+    "license": "CC0-1.0",
+    "authors": [
+      "Sergej Majboroda (original)",
+      "Jarod Guest (sky edits)"
+    ],
+    "original_md5": "8c05e24908d99a6c4c5c1a63d753df3f",
+    "sky_median": 0.29,
+    "ibl_radiance_cap": 1.305,
+    "azimuth": -22.0,
+    "elevation": 34.673,
+    "sky_rotation_pixels": 910
+  },
+  "Harbor": {
+    "source": "https://polyhaven.com/a/wasteland_clouds_puresky",
+    "license": "CC0-1.0",
+    "authors": [
+      "Sergej Majboroda (original)",
+      "Jarod Guest (sky edits)"
+    ],
+    "original_md5": "cabbc907e709f4d7ec85934876acc37f",
+    "sky_median": 0.57,
+    "ibl_radiance_cap": 2.565,
+    "azimuth": 38.0,
+    "elevation": 7.69,
+    "sky_rotation_pixels": 1048
+  }
+}

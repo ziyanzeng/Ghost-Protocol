@@ -1,0 +1,892 @@
+[
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_Ground_AlleyAsphalt.M_Ground_AlleyAsphalt",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Ground_AlleyAsphalt_7f225be.MI_Weather_Ground_AlleyAsphalt_7f225be",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_Ground_Asphalt.M_Ground_Asphalt",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Ground_Asphalt_9e9cf13.MI_Weather_Ground_Asphalt_9e9cf13",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_Ground_IntChecker.M_Ground_IntChecker",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Ground_IntChecker_48e4766.MI_Weather_Ground_IntChecker_48e4766",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_Ground_IntWood.M_Ground_IntWood",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Ground_IntWood_d164172.MI_Weather_Ground_IntWood_d164172",
+    "absorption": 0.85
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_Ground_Pavers.M_Ground_Pavers",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Ground_Pavers_003f5d8.MI_Weather_Ground_Pavers_003f5d8",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_Ground_Plaster.M_Ground_Plaster",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Ground_Plaster_7ba0e28.MI_Weather_Ground_Plaster_7ba0e28",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_Ground_RoofTar.M_Ground_RoofTar",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Ground_RoofTar_56650f8.MI_Weather_Ground_RoofTar_56650f8",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_Ground_Rubble.M_Ground_Rubble",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Ground_Rubble_f4ee8bf.MI_Weather_Ground_Rubble_f4ee8bf",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_Ground_Sidewalk.M_Ground_Sidewalk",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Ground_Sidewalk_fb7793a.MI_Weather_Ground_Sidewalk_fb7793a",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Ashlar_Blank_A.M_SM_Arch_Ashlar_Blank_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Ashlar_Blank_A_cfd011f.MI_Weather_SM_Arch_Ashlar_Blank_A_cfd011f",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Ashlar_Corner_A_001.M_SM_Arch_Ashlar_Corner_A_001",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Ashlar_Corner_A_001_eea6e91.MI_Weather_SM_Arch_Ashlar_Corner_A_001_eea6e91",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Ashlar_Cornice_A.M_SM_Arch_Ashlar_Cornice_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Ashlar_Cornice_A_3817dee.MI_Weather_SM_Arch_Ashlar_Cornice_A_3817dee",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Ashlar_CorniceCorner_A.M_SM_Arch_Ashlar_CorniceCorner_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Ashlar_CorniceCorner_A_cd886b3.MI_Weather_SM_Arch_Ashlar_CorniceCorner_A_cd886b3",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Ashlar_DoorOpen_A.M_SM_Arch_Ashlar_DoorOpen_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Ashlar_DoorOpen_A_555e5a9.MI_Weather_SM_Arch_Ashlar_DoorOpen_A_555e5a9",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Ashlar_WindowArched_A.M_SM_Arch_Ashlar_WindowArched_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Ashlar_WindowArched_A_4abdf4c.MI_Weather_SM_Arch_Ashlar_WindowArched_A_4abdf4c",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Ashlar_WindowBay_A.M_SM_Arch_Ashlar_WindowBay_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Ashlar_WindowBay_A_83d7019.MI_Weather_SM_Arch_Ashlar_WindowBay_A_83d7019",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Ashlar_WindowBay_Boarded_A.M_SM_Arch_Ashlar_WindowBay_Boarded_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Ashlar_WindowBay_Boarded_A_2ef3679.MI_Weather_SM_Arch_Ashlar_WindowBay_Boarded_A_2ef3679",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Awning_A.M_SM_Arch_Awning_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Awning_A_c9dc0c8.MI_Weather_SM_Arch_Awning_A_c9dc0c8",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Awning_B.M_SM_Arch_Awning_B",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Awning_B_f095b49.MI_Weather_SM_Arch_Awning_B_f095b49",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Awning_C.M_SM_Arch_Awning_C",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Awning_C_8bcd7d8.MI_Weather_SM_Arch_Awning_C_8bcd7d8",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Awning_D.M_SM_Arch_Awning_D",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Awning_D_3d9aee3.MI_Weather_SM_Arch_Awning_D_3d9aee3",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_BoardedDoorway_A.M_SM_Arch_BoardedDoorway_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_BoardedDoorway_A_07eda7f.MI_Weather_SM_Arch_BoardedDoorway_A_07eda7f",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Brownstone_Blank_A.M_SM_Arch_Brownstone_Blank_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Brownstone_Blank_A_62fb85d.MI_Weather_SM_Arch_Brownstone_Blank_A_62fb85d",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Brownstone_Corner_A_001.M_SM_Arch_Brownstone_Corner_A_001",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Brownstone_Corner_A_001_1920ae6.MI_Weather_SM_Arch_Brownstone_Corner_A_001_1920ae6",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Brownstone_Cornice_A.M_SM_Arch_Brownstone_Cornice_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Brownstone_Cornice_A_57a3748.MI_Weather_SM_Arch_Brownstone_Cornice_A_57a3748",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Brownstone_CorniceCorner_A.M_SM_Arch_Brownstone_CorniceCorner_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Brownstone_CorniceCorner_A_732eed4.MI_Weather_SM_Arch_Brownstone_CorniceCorner_A_732eed4",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Brownstone_DoorOpen_A.M_SM_Arch_Brownstone_DoorOpen_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Brownstone_DoorOpen_A_eb37ab0.MI_Weather_SM_Arch_Brownstone_DoorOpen_A_eb37ab0",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Brownstone_WindowBay_A.M_SM_Arch_Brownstone_WindowBay_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Brownstone_WindowBay_A_1df4583.MI_Weather_SM_Arch_Brownstone_WindowBay_A_1df4583",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Brownstone_WindowBay_Boarded_A.M_SM_Arch_Brownstone_WindowBay_Boarded_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Brownstone_WindowBay_Boarded_A_4be1c38.MI_Weather_SM_Arch_Brownstone_WindowBay_Boarded_A_4be1c38",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Brownstone_WindowDouble_A.M_SM_Arch_Brownstone_WindowDouble_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Brownstone_WindowDouble_A_0e8d0ff.MI_Weather_SM_Arch_Brownstone_WindowDouble_A_0e8d0ff",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Chimney_A.M_SM_Arch_Chimney_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Chimney_A_1fd8654.MI_Weather_SM_Arch_Chimney_A_1fd8654",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Column_Classic_A.M_SM_Arch_Column_Classic_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Column_Classic_A_e0487fa.MI_Weather_SM_Arch_Column_Classic_A_e0487fa",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_DarkBrick_Blank_A.M_SM_Arch_DarkBrick_Blank_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_DarkBrick_Blank_A_af355b9.MI_Weather_SM_Arch_DarkBrick_Blank_A_af355b9",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_DarkBrick_Corner_A_001.M_SM_Arch_DarkBrick_Corner_A_001",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_DarkBrick_Corner_A_001_ca287b3.MI_Weather_SM_Arch_DarkBrick_Corner_A_001_ca287b3",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_DarkBrick_Cornice_A.M_SM_Arch_DarkBrick_Cornice_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_DarkBrick_Cornice_A_9c89c1b.MI_Weather_SM_Arch_DarkBrick_Cornice_A_9c89c1b",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_DarkBrick_CorniceCorner_A.M_SM_Arch_DarkBrick_CorniceCorner_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_DarkBrick_CorniceCorner_A_f757e48.MI_Weather_SM_Arch_DarkBrick_CorniceCorner_A_f757e48",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_DarkBrick_DoorBay_A.M_SM_Arch_DarkBrick_DoorBay_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_DarkBrick_DoorBay_A_bb3b269.MI_Weather_SM_Arch_DarkBrick_DoorBay_A_bb3b269",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_DarkBrick_DoorOpen_A.M_SM_Arch_DarkBrick_DoorOpen_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_DarkBrick_DoorOpen_A_f5e2da6.MI_Weather_SM_Arch_DarkBrick_DoorOpen_A_f5e2da6",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_DarkBrick_WindowBay_A.M_SM_Arch_DarkBrick_WindowBay_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_DarkBrick_WindowBay_A_e1e7c3b.MI_Weather_SM_Arch_DarkBrick_WindowBay_A_e1e7c3b",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_DarkBrick_WindowBay_Boarded_A.M_SM_Arch_DarkBrick_WindowBay_Boarded_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_DarkBrick_WindowBay_Boarded_A_1c2cdb9.MI_Weather_SM_Arch_DarkBrick_WindowBay_Boarded_A_1c2cdb9",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_DarkBrick_WindowDouble_A.M_SM_Arch_DarkBrick_WindowDouble_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_DarkBrick_WindowDouble_A_d26b5d4.MI_Weather_SM_Arch_DarkBrick_WindowDouble_A_d26b5d4",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Entablature_4m_A.M_SM_Arch_Entablature_4m_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Entablature_4m_A_8b53f35.MI_Weather_SM_Arch_Entablature_4m_A_8b53f35",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_FireEscape_Ladder_A.M_SM_Arch_FireEscape_Ladder_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_FireEscape_Ladder_A_53edc92.MI_Weather_SM_Arch_FireEscape_Ladder_A_53edc92",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_FireEscape_Platform_A.M_SM_Arch_FireEscape_Platform_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_FireEscape_Platform_A_25598c4.MI_Weather_SM_Arch_FireEscape_Platform_A_25598c4",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_FireEscape_Stair_A.M_SM_Arch_FireEscape_Stair_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_FireEscape_Stair_A_a5ec33b.MI_Weather_SM_Arch_FireEscape_Stair_A_a5ec33b",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_PaintedBrick_Blank_A.M_SM_Arch_PaintedBrick_Blank_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_PaintedBrick_Blank_A_e74f913.MI_Weather_SM_Arch_PaintedBrick_Blank_A_e74f913",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_PaintedBrick_Corner_A_001.M_SM_Arch_PaintedBrick_Corner_A_001",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_PaintedBrick_Corner_A_001_e3dc1df.MI_Weather_SM_Arch_PaintedBrick_Corner_A_001_e3dc1df",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_PaintedBrick_Cornice_A.M_SM_Arch_PaintedBrick_Cornice_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_PaintedBrick_Cornice_A_6727ea4.MI_Weather_SM_Arch_PaintedBrick_Cornice_A_6727ea4",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_PaintedBrick_CorniceCorner_A.M_SM_Arch_PaintedBrick_CorniceCorner_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_PaintedBrick_CorniceCorner_A_33ecb6f.MI_Weather_SM_Arch_PaintedBrick_CorniceCorner_A_33ecb6f",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_PaintedBrick_DoorBay_A.M_SM_Arch_PaintedBrick_DoorBay_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_PaintedBrick_DoorBay_A_c4de8db.MI_Weather_SM_Arch_PaintedBrick_DoorBay_A_c4de8db",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_PaintedBrick_DoorOpen_A.M_SM_Arch_PaintedBrick_DoorOpen_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_PaintedBrick_DoorOpen_A_fdb3c89.MI_Weather_SM_Arch_PaintedBrick_DoorOpen_A_fdb3c89",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_PaintedBrick_WindowArched_A.M_SM_Arch_PaintedBrick_WindowArched_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_PaintedBrick_WindowArched_A_87a160b.MI_Weather_SM_Arch_PaintedBrick_WindowArched_A_87a160b",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_PaintedBrick_WindowBay_A.M_SM_Arch_PaintedBrick_WindowBay_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_PaintedBrick_WindowBay_A_a9828d9.MI_Weather_SM_Arch_PaintedBrick_WindowBay_A_a9828d9",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_PaintedBrick_WindowBay_Boarded_A.M_SM_Arch_PaintedBrick_WindowBay_Boarded_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_PaintedBrick_WindowBay_Boarded_A_506f84e.MI_Weather_SM_Arch_PaintedBrick_WindowBay_Boarded_A_506f84e",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_PlankBridge_6m_A.M_SM_Arch_PlankBridge_6m_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_PlankBridge_6m_A_d8d7468.MI_Weather_SM_Arch_PlankBridge_6m_A_d8d7468",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Roof_4m_A.M_SM_Arch_Roof_4m_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Roof_4m_A_e75dc6b.MI_Weather_SM_Arch_Roof_4m_A_e75dc6b",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Storefront_Door_B.M_SM_Arch_Storefront_Door_B",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Storefront_Door_B_121ff4e.MI_Weather_SM_Arch_Storefront_Door_B_121ff4e",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Storefront_Door_C.M_SM_Arch_Storefront_Door_C",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Storefront_Door_C_533d629.MI_Weather_SM_Arch_Storefront_Door_C_533d629",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Storefront_Entry_A.M_SM_Arch_Storefront_Entry_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Storefront_Entry_A_0769a92.MI_Weather_SM_Arch_Storefront_Entry_A_0769a92",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Storefront_Entry_B.M_SM_Arch_Storefront_Entry_B",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Storefront_Entry_B_7c6d8a1.MI_Weather_SM_Arch_Storefront_Entry_B_7c6d8a1",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Storefront_Entry_C.M_SM_Arch_Storefront_Entry_C",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Storefront_Entry_C_ff253bc.MI_Weather_SM_Arch_Storefront_Entry_C_ff253bc",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Storefront_Window_A.M_SM_Arch_Storefront_Window_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Storefront_Window_A_892085a.MI_Weather_SM_Arch_Storefront_Window_A_892085a",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Storefront_Window_B.M_SM_Arch_Storefront_Window_B",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Storefront_Window_B_ed8e301.MI_Weather_SM_Arch_Storefront_Window_B_ed8e301",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Storefront_Window_C.M_SM_Arch_Storefront_Window_C",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Storefront_Window_C_8bc5451.MI_Weather_SM_Arch_Storefront_Window_C_8bc5451",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Stucco_Blank_A.M_SM_Arch_Stucco_Blank_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Stucco_Blank_A_9ffbbaf.MI_Weather_SM_Arch_Stucco_Blank_A_9ffbbaf",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Stucco_Corner_A_001.M_SM_Arch_Stucco_Corner_A_001",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Stucco_Corner_A_001_3108582.MI_Weather_SM_Arch_Stucco_Corner_A_001_3108582",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Stucco_CornerRound_A.M_SM_Arch_Stucco_CornerRound_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Stucco_CornerRound_A_2a0314b.MI_Weather_SM_Arch_Stucco_CornerRound_A_2a0314b",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Stucco_Cornice_A.M_SM_Arch_Stucco_Cornice_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Stucco_Cornice_A_af46c4b.MI_Weather_SM_Arch_Stucco_Cornice_A_af46c4b",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Stucco_CorniceCorner_A.M_SM_Arch_Stucco_CorniceCorner_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Stucco_CorniceCorner_A_07f370e.MI_Weather_SM_Arch_Stucco_CorniceCorner_A_07f370e",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Stucco_CorniceRound_A.M_SM_Arch_Stucco_CorniceRound_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Stucco_CorniceRound_A_b2a347a.MI_Weather_SM_Arch_Stucco_CorniceRound_A_b2a347a",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Stucco_DoorBay_A.M_SM_Arch_Stucco_DoorBay_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Stucco_DoorBay_A_ccdd1f3.MI_Weather_SM_Arch_Stucco_DoorBay_A_ccdd1f3",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Stucco_DoorOpen_A.M_SM_Arch_Stucco_DoorOpen_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Stucco_DoorOpen_A_a85f6f9.MI_Weather_SM_Arch_Stucco_DoorOpen_A_a85f6f9",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Stucco_WindowBay_A.M_SM_Arch_Stucco_WindowBay_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Stucco_WindowBay_A_510fdc4.MI_Weather_SM_Arch_Stucco_WindowBay_A_510fdc4",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Stucco_WindowBay_Boarded_A.M_SM_Arch_Stucco_WindowBay_Boarded_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Stucco_WindowBay_Boarded_A_4dc271e.MI_Weather_SM_Arch_Stucco_WindowBay_Boarded_A_4dc271e",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_Stucco_WindowDouble_A.M_SM_Arch_Stucco_WindowDouble_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_Stucco_WindowDouble_A_3020aab.MI_Weather_SM_Arch_Stucco_WindowDouble_A_3020aab",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_TanBrick_Blank_A.M_SM_Arch_TanBrick_Blank_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_TanBrick_Blank_A_ec1b925.MI_Weather_SM_Arch_TanBrick_Blank_A_ec1b925",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_TanBrick_Corner_A_001.M_SM_Arch_TanBrick_Corner_A_001",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_TanBrick_Corner_A_001_e9f410d.MI_Weather_SM_Arch_TanBrick_Corner_A_001_e9f410d",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_TanBrick_Cornice_A.M_SM_Arch_TanBrick_Cornice_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_TanBrick_Cornice_A_3602b9b.MI_Weather_SM_Arch_TanBrick_Cornice_A_3602b9b",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_TanBrick_CorniceCorner_A.M_SM_Arch_TanBrick_CorniceCorner_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_TanBrick_CorniceCorner_A_5df7ca5.MI_Weather_SM_Arch_TanBrick_CorniceCorner_A_5df7ca5",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_TanBrick_DoorOpen_A.M_SM_Arch_TanBrick_DoorOpen_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_TanBrick_DoorOpen_A_6c7be80.MI_Weather_SM_Arch_TanBrick_DoorOpen_A_6c7be80",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_TanBrick_WindowArched_A.M_SM_Arch_TanBrick_WindowArched_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_TanBrick_WindowArched_A_25a6ff4.MI_Weather_SM_Arch_TanBrick_WindowArched_A_25a6ff4",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_TanBrick_WindowBay_A.M_SM_Arch_TanBrick_WindowBay_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_TanBrick_WindowBay_A_ba5c6a6.MI_Weather_SM_Arch_TanBrick_WindowBay_A_ba5c6a6",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Arch_TanBrick_WindowBay_Boarded_A.M_SM_Arch_TanBrick_WindowBay_Boarded_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Arch_TanBrick_WindowBay_Boarded_A_a24cf23.MI_Weather_SM_Arch_TanBrick_WindowBay_Boarded_A_a24cf23",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_Ceiling_4m_A.M_SM_Int_Ceiling_4m_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_Ceiling_4m_A_bc501ed.MI_Weather_SM_Int_Ceiling_4m_A_bc501ed",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_Chair_A.M_SM_Int_Chair_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_Chair_A_62d6974.MI_Weather_SM_Int_Chair_A_62d6974",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_Counter_A.M_SM_Int_Counter_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_Counter_A_91a83fd.MI_Weather_SM_Int_Counter_A_91a83fd",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_Desk_A.M_SM_Int_Desk_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_Desk_A_0397268.MI_Weather_SM_Int_Desk_A_0397268",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_DinerBooth_A.M_SM_Int_DinerBooth_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_DinerBooth_A_6d16b9f.MI_Weather_SM_Int_DinerBooth_A_6d16b9f",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_DisplayCase_A.M_SM_Int_DisplayCase_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_DisplayCase_A_f2e6d4a.MI_Weather_SM_Int_DisplayCase_A_f2e6d4a",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_FilingCabinet_A.M_SM_Int_FilingCabinet_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_FilingCabinet_A_1acfec8.MI_Weather_SM_Int_FilingCabinet_A_1acfec8",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_PendantLamp_A.M_SM_Int_PendantLamp_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_PendantLamp_A_db38596.MI_Weather_SM_Int_PendantLamp_A_db38596",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_Shelves_A.M_SM_Int_Shelves_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_Shelves_A_fb8a24b.MI_Weather_SM_Int_Shelves_A_fb8a24b",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_Stairs_A.M_SM_Int_Stairs_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_Stairs_A_4a8ed46.MI_Weather_SM_Int_Stairs_A_4a8ed46",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_Stool_A.M_SM_Int_Stool_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_Stool_A_4ad6963.MI_Weather_SM_Int_Stool_A_4ad6963",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_Table_A.M_SM_Int_Table_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_Table_A_90c0fb8.MI_Weather_SM_Int_Table_A_90c0fb8",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Int_Wall_CellBars_4m_A.M_SM_Int_Wall_CellBars_4m_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Int_Wall_CellBars_4m_A_76f91a7.MI_Weather_SM_Int_Wall_CellBars_4m_A_76f91a7",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Occult_Altar_A.M_SM_Occult_Altar_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Occult_Altar_A_b68dfc8.MI_Weather_SM_Occult_Altar_A_b68dfc8",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Occult_Effigy_A.M_SM_Occult_Effigy_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Occult_Effigy_A_8477076.MI_Weather_SM_Occult_Effigy_A_8477076",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Occult_Growth_A.M_SM_Occult_Growth_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Occult_Growth_A_3db9b04.MI_Weather_SM_Occult_Growth_A_3db9b04",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Occult_Ooze_A.M_SM_Occult_Ooze_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Occult_Ooze_A_a2f1fff.MI_Weather_SM_Occult_Ooze_A_a2f1fff",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Occult_Shrine_A.M_SM_Occult_Shrine_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Occult_Shrine_A_773d5da.MI_Weather_SM_Occult_Shrine_A_773d5da",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Occult_Totem_A.M_SM_Occult_Totem_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Occult_Totem_A_facc381.MI_Weather_SM_Occult_Totem_A_facc381",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_Barrel_A.M_SM_Prop_Barrel_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_Barrel_A_308415d.MI_Weather_SM_Prop_Barrel_A_308415d",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_Barricade_A.M_SM_Prop_Barricade_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_Barricade_A_e9ee8f7.MI_Weather_SM_Prop_Barricade_A_e9ee8f7",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_Bench_A.M_SM_Prop_Bench_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_Bench_A_dd55df4.MI_Weather_SM_Prop_Bench_A_dd55df4",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_Crate_A.M_SM_Prop_Crate_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_Crate_A_15c3bf0.MI_Weather_SM_Prop_Crate_A_15c3bf0",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_DebrisBlocker_A.M_SM_Prop_DebrisBlocker_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_DebrisBlocker_A_607d956.MI_Weather_SM_Prop_DebrisBlocker_A_607d956",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_DebrisPile_A.M_SM_Prop_DebrisPile_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_DebrisPile_A_fb3c1d0.MI_Weather_SM_Prop_DebrisPile_A_fb3c1d0",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_Dumpster_A.M_SM_Prop_Dumpster_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_Dumpster_A_d67f736.MI_Weather_SM_Prop_Dumpster_A_d67f736",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_FireHydrant_A.M_SM_Prop_FireHydrant_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_FireHydrant_A_c375693.MI_Weather_SM_Prop_FireHydrant_A_c375693",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_Mailbox_A.M_SM_Prop_Mailbox_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_Mailbox_A_6a9dbe7.MI_Weather_SM_Prop_Mailbox_A_6a9dbe7",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_Newsstand_A.M_SM_Prop_Newsstand_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_Newsstand_A_16c63a5.MI_Weather_SM_Prop_Newsstand_A_16c63a5",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_PhoneBooth_A.M_SM_Prop_PhoneBooth_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_PhoneBooth_A_4ee649b.MI_Weather_SM_Prop_PhoneBooth_A_4ee649b",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_RitualCandles_A.M_SM_Prop_RitualCandles_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_RitualCandles_A_10425e4.MI_Weather_SM_Prop_RitualCandles_A_10425e4",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_RoofVent_A.M_SM_Prop_RoofVent_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_RoofVent_A_563a199.MI_Weather_SM_Prop_RoofVent_A_563a199",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_StreetLamp_A.M_SM_Prop_StreetLamp_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_StreetLamp_A_1d46324.MI_Weather_SM_Prop_StreetLamp_A_1d46324",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_StreetSign_A.M_SM_Prop_StreetSign_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_StreetSign_A_fe53e6f.MI_Weather_SM_Prop_StreetSign_A_fe53e6f",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_TrafficCone_A.M_SM_Prop_TrafficCone_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_TrafficCone_A_f64c649.MI_Weather_SM_Prop_TrafficCone_A_f64c649",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_TrafficLight_A.M_SM_Prop_TrafficLight_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_TrafficLight_A_bb57e81.MI_Weather_SM_Prop_TrafficLight_A_bb57e81",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_TrashBags_A.M_SM_Prop_TrashBags_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_TrashBags_A_d5c600f.MI_Weather_SM_Prop_TrashBags_A_d5c600f",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Prop_TrashCan_A.M_SM_Prop_TrashCan_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Prop_TrashCan_A_0507adb.MI_Weather_SM_Prop_TrashCan_A_0507adb",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Street_Curb_2m_A.M_SM_Street_Curb_2m_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Street_Curb_2m_A_4c524ff.MI_Weather_SM_Street_Curb_2m_A_4c524ff",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Street_El_BufferStop_A.M_SM_Street_El_BufferStop_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Street_El_BufferStop_A_e1ca92b.MI_Weather_SM_Street_El_BufferStop_A_e1ca92b",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Street_El_Canopy_4m_A.M_SM_Street_El_Canopy_4m_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Street_El_Canopy_4m_A_d2d7da4.MI_Weather_SM_Street_El_Canopy_4m_A_d2d7da4",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Street_El_Column_A_001.M_SM_Street_El_Column_A_001",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Street_El_Column_A_001_8f137bb.MI_Weather_SM_Street_El_Column_A_001_8f137bb",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Street_El_Girder_8m_A_001.M_SM_Street_El_Girder_8m_A_001",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Street_El_Girder_8m_A_001_6708673.MI_Weather_SM_Street_El_Girder_8m_A_001_6708673",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Street_El_Girder_Collapsed_A_001.M_SM_Street_El_Girder_Collapsed_A_001",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Street_El_Girder_Collapsed_A_001_cf1aa4e.MI_Weather_SM_Street_El_Girder_Collapsed_A_001_cf1aa4e",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Street_El_Platform_4m_A.M_SM_Street_El_Platform_4m_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Street_El_Platform_4m_A_981c6ac.MI_Weather_SM_Street_El_Platform_4m_A_981c6ac",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Street_El_Stair_A.M_SM_Street_El_Stair_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Street_El_Stair_A_5f0ee32.MI_Weather_SM_Street_El_Stair_A_5f0ee32",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Street_El_Stair_Broken_A.M_SM_Street_El_Stair_Broken_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Street_El_Stair_Broken_A_3204aa0.MI_Weather_SM_Street_El_Stair_Broken_A_3204aa0",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Street_Hoarding_4m_A.M_SM_Street_Hoarding_4m_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Street_Hoarding_4m_A_f1eb06f.MI_Weather_SM_Street_Hoarding_4m_A_f1eb06f",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Street_Railing_2m_A.M_SM_Street_Railing_2m_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Street_Railing_2m_A_dadf4a6.MI_Weather_SM_Street_Railing_2m_A_dadf4a6",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Street_Railing_4m_A.M_SM_Street_Railing_4m_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Street_Railing_4m_A_a6cf5ef.MI_Weather_SM_Street_Railing_4m_A_a6cf5ef",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Vehicle_DeliveryTruck_A.M_SM_Vehicle_DeliveryTruck_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Vehicle_DeliveryTruck_A_f9d5324.MI_Weather_SM_Vehicle_DeliveryTruck_A_f9d5324",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/ghostprotocolmap/Materials/M_SM_Vehicle_Taxi_A.M_SM_Vehicle_Taxi_A",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SM_Vehicle_Taxi_A_507aebb.MI_Weather_SM_Vehicle_Taxi_A_507aebb",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Asphalt.M_Asphalt",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Asphalt_1663699.MI_Weather_Asphalt_1663699",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Bark.M_Bark",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Bark_cae118e.MI_Weather_Bark_cae118e",
+    "absorption": 0.85
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Brick.M_Brick",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Brick_90fcd93.MI_Weather_Brick_90fcd93",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Camo.M_Camo",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Camo_366515a.MI_Weather_Camo_366515a",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Canvas.M_Canvas",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Canvas_70264f9.MI_Weather_Canvas_70264f9",
+    "absorption": 0.85
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Concrete.M_Concrete",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Concrete_ac9f68c.MI_Weather_Concrete_ac9f68c",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_ConcreteDark.M_ConcreteDark",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_ConcreteDark_594d650.MI_Weather_ConcreteDark_594d650",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_ConcreteFloor.M_ConcreteFloor",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_ConcreteFloor_38f2a42.MI_Weather_ConcreteFloor_38f2a42",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_ContainerBlue.M_ContainerBlue",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_ContainerBlue_d12e249.MI_Weather_ContainerBlue_d12e249",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_ContainerGreen.M_ContainerGreen",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_ContainerGreen_fa6a0a7.MI_Weather_ContainerGreen_fa6a0a7",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_ContainerGrey.M_ContainerGrey",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_ContainerGrey_70a3eb0.MI_Weather_ContainerGrey_70a3eb0",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_ContainerOrange.M_ContainerOrange",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_ContainerOrange_efccf39.MI_Weather_ContainerOrange_efccf39",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_ContainerRed.M_ContainerRed",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_ContainerRed_2fc4b0b.MI_Weather_ContainerRed_2fc4b0b",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_ContainerTeal.M_ContainerTeal",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_ContainerTeal_390a7d0.MI_Weather_ContainerTeal_390a7d0",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Dirt.M_Dirt",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Dirt_12253f3.MI_Weather_Dirt_12253f3",
+    "absorption": 0.85
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_FactoryFacade.M_FactoryFacade",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_FactoryFacade_02c92b9.MI_Weather_FactoryFacade_02c92b9",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_GlassDark.M_GlassDark",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_GlassDark_5604112.MI_Weather_GlassDark_5604112",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Grass.M_Grass",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Grass_b0f29e3.MI_Weather_Grass_b0f29e3",
+    "absorption": 0.85
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Grating.M_Grating",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Grating_bd1ac80.MI_Weather_Grating_bd1ac80",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Hay.M_Hay",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Hay_1f7fb51.MI_Weather_Hay_1f7fb51",
+    "absorption": 0.85
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Hazard.M_Hazard",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Hazard_800f001.MI_Weather_Hazard_800f001",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Helipad.M_Helipad",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Helipad_8df58e9.MI_Weather_Helipad_8df58e9",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Hesco.M_Hesco",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Hesco_a14c0f4.MI_Weather_Hesco_a14c0f4",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_MarkWhite.M_MarkWhite",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_MarkWhite_f6bc041.MI_Weather_MarkWhite_f6bc041",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_MarkYellow.M_MarkYellow",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_MarkYellow_43e466e.MI_Weather_MarkYellow_43e466e",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_PaintBlue.M_PaintBlue",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_PaintBlue_3ac414f.MI_Weather_PaintBlue_3ac414f",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_PaintGreen.M_PaintGreen",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_PaintGreen_f8b6596.MI_Weather_PaintGreen_f8b6596",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_PaintGrey.M_PaintGrey",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_PaintGrey_32776d0.MI_Weather_PaintGrey_32776d0",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_PaintOlive.M_PaintOlive",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_PaintOlive_5052057.MI_Weather_PaintOlive_5052057",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_PaintOrange.M_PaintOrange",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_PaintOrange_5de6799.MI_Weather_PaintOrange_5de6799",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_PaintRed.M_PaintRed",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_PaintRed_8ad82ec.MI_Weather_PaintRed_8ad82ec",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_PaintWhite.M_PaintWhite",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_PaintWhite_15a72a3.MI_Weather_PaintWhite_15a72a3",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_PaintYellow.M_PaintYellow",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_PaintYellow_f984fc8.MI_Weather_PaintYellow_f984fc8",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Pavers.M_Pavers",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Pavers_834c7d5.MI_Weather_Pavers_834c7d5",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Rock.M_Rock",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Rock_1e4b335.MI_Weather_Rock_1e4b335",
+    "absorption": 0.25
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_RoofMetal.M_RoofMetal",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_RoofMetal_88f0928.MI_Weather_RoofMetal_88f0928",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Rubber.M_Rubber",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Rubber_5654fc3.MI_Weather_Rubber_5654fc3",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Rust.M_Rust",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Rust_70e89f3.MI_Weather_Rust_70e89f3",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Sandbag.M_Sandbag",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Sandbag_9f4d90e.MI_Weather_Sandbag_9f4d90e",
+    "absorption": 0.85
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Siding.M_Siding",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Siding_e440577.MI_Weather_Siding_e440577",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_SteelDark.M_SteelDark",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_SteelDark_28a35cb.MI_Weather_SteelDark_28a35cb",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_TowerGlass.M_TowerGlass",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_TowerGlass_7cf39ef.MI_Weather_TowerGlass_7cf39ef",
+    "absorption": 0.0
+  },
+  {
+    "original": "/Game/map/LevelKit/GP_LevelKit/Materials/M_Wood.M_Wood",
+    "replacement": "/Game/Alpha/Campaign/Weather/MI_Weather_Wood_a05f2c6.MI_Weather_Wood_a05f2c6",
+    "absorption": 0.85
+  }
+]

@@ -1,0 +1,574 @@
+{
+ "L2_Factory": {
+  "ok": true,
+  "nav_step_cm": [
+   45,
+   45
+  ],
+  "game_mode": "BP_AlphaGameMode_C",
+  "nav_agent_radii": [
+   34,
+   44
+  ],
+  "start_on_std": true,
+  "start_on_tank": true,
+  "directors": 1,
+  "director_navs_bound": true,
+  "spawn_points": 40,
+  "unreachable_spawns": [],
+  "cover_points": [
+   {
+    "label": "L2_Factory_Cover_01",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 440,
+    "reachable": true
+   },
+   {
+    "label": "L2_Factory_Cover_02",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 440,
+    "reachable": true
+   },
+   {
+    "label": "L2_Factory_Cover_03",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L2_Factory_Cover_04",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L2_Factory_Cover_05",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L2_Factory_Cover_06",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L2_Factory_Cover_07",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 440,
+    "reachable": true
+   },
+   {
+    "label": "L2_Factory_Cover_08",
+    "high": true,
+    "jump": true,
+    "on_nav": true,
+    "z_cm": 540,
+    "reachable": false
+   },
+   {
+    "label": "L2_Factory_Cover_09",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L2_Factory_Cover_10",
+    "high": true,
+    "jump": true,
+    "on_nav": true,
+    "z_cm": 540,
+    "reachable": false
+   },
+   {
+    "label": "L2_Factory_Cover_11",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   }
+  ],
+  "high_points": 5,
+  "unreachable_covers": [],
+  "jump_perches": [
+   "L2_Factory_Cover_08",
+   "L2_Factory_Cover_10"
+  ],
+  "overview_texture": true,
+  "static_mesh_actors": 438,
+  "point_lights": 11,
+  "total_actors": 512
+ },
+ "L3_SkyscraperStreet": {
+  "ok": true,
+  "nav_step_cm": [
+   45,
+   45
+  ],
+  "game_mode": "BP_AlphaGameMode_C",
+  "nav_agent_radii": [
+   34,
+   44
+  ],
+  "start_on_std": true,
+  "start_on_tank": true,
+  "directors": 1,
+  "director_navs_bound": true,
+  "spawn_points": 40,
+  "unreachable_spawns": [],
+  "cover_points": [
+   {
+    "label": "L3_SkyscraperStreet_Cover_01",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 730,
+    "reachable": true
+   },
+   {
+    "label": "L3_SkyscraperStreet_Cover_02",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 730,
+    "reachable": true
+   },
+   {
+    "label": "L3_SkyscraperStreet_Cover_03",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 730,
+    "reachable": true
+   },
+   {
+    "label": "L3_SkyscraperStreet_Cover_04",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 730,
+    "reachable": true
+   },
+   {
+    "label": "L3_SkyscraperStreet_Cover_05",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 730,
+    "reachable": true
+   },
+   {
+    "label": "L3_SkyscraperStreet_Cover_06",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L3_SkyscraperStreet_Cover_07",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L3_SkyscraperStreet_Cover_08",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L3_SkyscraperStreet_Cover_09",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 40,
+    "reachable": true
+   }
+  ],
+  "high_points": 5,
+  "unreachable_covers": [],
+  "jump_perches": [],
+  "overview_texture": true,
+  "static_mesh_actors": 477,
+  "point_lights": 8,
+  "total_actors": 546
+ },
+ "L4_Shipyard": {
+  "ok": true,
+  "nav_step_cm": [
+   45,
+   45
+  ],
+  "game_mode": "BP_AlphaGameMode_C",
+  "nav_agent_radii": [
+   34,
+   44
+  ],
+  "start_on_std": true,
+  "start_on_tank": true,
+  "directors": 1,
+  "director_navs_bound": true,
+  "spawn_points": 40,
+  "unreachable_spawns": [],
+  "cover_points": [
+   {
+    "label": "L4_Shipyard_Cover_01",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 1000,
+    "reachable": true
+   },
+   {
+    "label": "L4_Shipyard_Cover_02",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 590,
+    "reachable": true
+   },
+   {
+    "label": "L4_Shipyard_Cover_03",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L4_Shipyard_Cover_04",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 542,
+    "reachable": true
+   },
+   {
+    "label": "L4_Shipyard_Cover_05",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 540,
+    "reachable": true
+   },
+   {
+    "label": "L4_Shipyard_Cover_06",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 540,
+    "reachable": true
+   },
+   {
+    "label": "L4_Shipyard_Cover_07",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 540,
+    "reachable": true
+   },
+   {
+    "label": "L4_Shipyard_Cover_08",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L4_Shipyard_Cover_09",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L4_Shipyard_Cover_10",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L4_Shipyard_Cover_11",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L4_Shipyard_Cover_12",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 440,
+    "reachable": true
+   }
+  ],
+  "high_points": 7,
+  "unreachable_covers": [],
+  "jump_perches": [],
+  "overview_texture": true,
+  "static_mesh_actors": 396,
+  "point_lights": 11,
+  "total_actors": 471
+ },
+ "L5_Field": {
+  "ok": true,
+  "nav_step_cm": [
+   45,
+   45
+  ],
+  "game_mode": "BP_AlphaGameMode_C",
+  "nav_agent_radii": [
+   34,
+   44
+  ],
+  "start_on_std": true,
+  "start_on_tank": true,
+  "directors": 1,
+  "director_navs_bound": true,
+  "spawn_points": 40,
+  "unreachable_spawns": [],
+  "cover_points": [
+   {
+    "label": "L5_Field_Cover_01",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 310,
+    "reachable": true
+   },
+   {
+    "label": "L5_Field_Cover_02",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 324,
+    "reachable": true
+   },
+   {
+    "label": "L5_Field_Cover_03",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 318,
+    "reachable": true
+   },
+   {
+    "label": "L5_Field_Cover_04",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L5_Field_Cover_05",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L5_Field_Cover_06",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L5_Field_Cover_07",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 126,
+    "reachable": true
+   }
+  ],
+  "high_points": 3,
+  "unreachable_covers": [],
+  "jump_perches": [],
+  "overview_texture": true,
+  "static_mesh_actors": 492,
+  "point_lights": 3,
+  "total_actors": 554
+ },
+ "L6_MilitaryBase": {
+  "ok": true,
+  "nav_step_cm": [
+   45,
+   45
+  ],
+  "game_mode": "BP_AlphaGameMode_C",
+  "nav_agent_radii": [
+   34,
+   44
+  ],
+  "start_on_std": true,
+  "start_on_tank": true,
+  "directors": 1,
+  "director_navs_bound": true,
+  "spawn_points": 40,
+  "unreachable_spawns": [],
+  "cover_points": [
+   {
+    "label": "L6_MilitaryBase_Cover_01",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_02",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 630,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_03",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 630,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_04",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 630,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_05",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 630,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_06",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 430,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_07",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 430,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_08",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 430,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_09",
+    "high": true,
+    "jump": true,
+    "on_nav": true,
+    "z_cm": 190,
+    "reachable": false
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_10",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_11",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_12",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_13",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_14",
+    "high": false,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 30,
+    "reachable": true
+   },
+   {
+    "label": "L6_MilitaryBase_Cover_15",
+    "high": true,
+    "jump": false,
+    "on_nav": true,
+    "z_cm": 440,
+    "reachable": true
+   }
+  ],
+  "high_points": 9,
+  "unreachable_covers": [],
+  "jump_perches": [
+   "L6_MilitaryBase_Cover_09"
+  ],
+  "overview_texture": true,
+  "static_mesh_actors": 419,
+  "point_lights": 11,
+  "total_actors": 497
+ }
+}

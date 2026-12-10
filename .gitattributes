@@ -6,3 +6,11 @@ SourceArt/Robots/**/*.fbx filter=lfs diff=lfs merge=lfs -text
 
 # Purchased pistol source used by the local integration pipeline
 SourceArt/Pistol001/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+
+# Reproducible campaign map source kit and overview images
+SourceArt/Maps/**/*.glb filter=lfs diff=lfs merge=lfs -text
+SourceArt/Maps/**/*.png filter=lfs diff=lfs merge=lfs -text
+
+SourceArt/Weather/*.wav filter=lfs diff=lfs merge=lfs -text
+
+SourceArt/CampaignUI_v2/**/*.png filter=lfs diff=lfs merge=lfs -text

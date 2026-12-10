@@ -1,0 +1,187 @@
+{
+  "count" : 36,
+  "frames" : [
+    {
+      "file" : "weather-saltline-1-0-NewMap00000.png",
+      "mean_channel" : 70.19037485065715,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-1-1-NewMap00000.png",
+      "mean_channel" : 73.957623954599768,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-1-2-NewMap00000.png",
+      "mean_channel" : 75.79162933094365,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-1-3-NewMap00000.png",
+      "mean_channel" : 65.500373357228298,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-1-4-NewMap00000.png",
+      "mean_channel" : 61.880002986858067,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-1-5-NewMap00000.png",
+      "mean_channel" : 63.833408004779088,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-2-0-L2_Factory00000.png",
+      "mean_channel" : 125.06137992831533,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-2-1-L2_Factory00000.png",
+      "mean_channel" : 121.00149342891275,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-2-2-L2_Factory00000.png",
+      "mean_channel" : 117.17562724014375,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-2-3-L2_Factory00000.png",
+      "mean_channel" : 94.016427718040063,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-2-4-L2_Factory00000.png",
+      "mean_channel" : 88.884669952210174,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-2-5-L2_Factory00000.png",
+      "mean_channel" : 88.836656212664266,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-3-0-L3_SkyscraperStreet00000.png",
+      "mean_channel" : 75.441009557944739,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-3-1-L3_SkyscraperStreet00000.png",
+      "mean_channel" : 71.529084528076368,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-3-2-L3_SkyscraperStreet00000.png",
+      "mean_channel" : 66.395198626045286,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-3-3-L3_SkyscraperStreet00000.png",
+      "mean_channel" : 69.166442652330176,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-3-4-L3_SkyscraperStreet00000.png",
+      "mean_channel" : 67.043869474312629,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-3-5-L3_SkyscraperStreet00000.png",
+      "mean_channel" : 60.809625149342793,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-4-0-L4_Shipyard00000.png",
+      "mean_channel" : 117.7716547192351,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-4-1-L4_Shipyard00000.png",
+      "mean_channel" : 104.59998506571101,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-4-2-L4_Shipyard00000.png",
+      "mean_channel" : 90.441270908004512,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-4-3-L4_Shipyard00000.png",
+      "mean_channel" : 95.12178912783726,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-4-4-L4_Shipyard00000.png",
+      "mean_channel" : 79.613201911588646,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-4-5-L4_Shipyard00000.png",
+      "mean_channel" : 70.017659796893753,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-5-0-L5_Field00000.png",
+      "mean_channel" : 116.06552419354851,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-5-1-L5_Field00000.png",
+      "mean_channel" : 110.37499999999999,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-5-2-L5_Field00000.png",
+      "mean_channel" : 115.27143070489855,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-5-3-L5_Field00000.png",
+      "mean_channel" : 91.297640382318463,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-5-4-L5_Field00000.png",
+      "mean_channel" : 77.829002389486504,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-5-5-L5_Field00000.png",
+      "mean_channel" : 84.117346176821897,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-6-0-L6_MilitaryBase00000.png",
+      "mean_channel" : 131.95411439665446,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-6-1-L6_MilitaryBase00000.png",
+      "mean_channel" : 118.88571535245002,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-6-2-L6_MilitaryBase00000.png",
+      "mean_channel" : 110.88242980884108,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-6-3-L6_MilitaryBase00000.png",
+      "mean_channel" : 94.141166367981157,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-6-4-L6_MilitaryBase00000.png",
+      "mean_channel" : 86.472968936678129,
+      "nonblack_fraction" : 1
+    },
+    {
+      "file" : "weather-saltline-6-5-L6_MilitaryBase00000.png",
+      "mean_channel" : 88.053352747908988,
+      "nonblack_fraction" : 1
+    }
+  ],
+  "method" : "Scene-only screen patch excludes HUD\/minimap; black-screen regression, not art quality grading.",
+  "passed" : true
+}

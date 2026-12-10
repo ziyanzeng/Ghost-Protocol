@@ -1,0 +1,225 @@
+{
+ "meta": {
+  "color_space": "sRGB hex; in UMG enter as Hex sRGB (FLinearColor::FromSRGBColor). Alpha separate 0-1.",
+  "status_map": {
+   "ACTIVE": "cyan",
+   "COMPLETED": "release",
+   "TERMINATED": "term",
+   "ARCHIVED": "archived"
+  }
+ },
+ "colors": {
+  "bg0": {
+   "hex": "#050A10",
+   "alpha": 1.0,
+   "use": "Deepest background / letterbox"
+  },
+  "bg1": {
+   "hex": "#071321",
+   "alpha": 1.0,
+   "use": "Background gradient top"
+  },
+  "panel": {
+   "hex": "#0B2030",
+   "alpha": 0.78,
+   "use": "Default smoked-glass panel fill (alpha varies per use: 0.55-0.92)"
+  },
+  "panel_raised": {
+   "hex": "#0F2B40",
+   "alpha": 0.86,
+   "use": "Raised module / hovered card fill"
+  },
+  "panel_deep": {
+   "hex": "#06121D",
+   "alpha": 0.92,
+   "use": "Dossier sheet / modal fill"
+  },
+  "line": {
+   "hex": "#1E4A66",
+   "alpha": 1.0,
+   "use": "Default 1-1.5 px frame line"
+  },
+  "line_strong": {
+   "hex": "#3F7FA6",
+   "alpha": 1.0,
+   "use": "Hover frame line / dividers"
+  },
+  "cyan": {
+   "hex": "#74D9FF",
+   "alpha": 1.0,
+   "use": "Primary identity: selection, focus, active values, key glyphs"
+  },
+  "arc": {
+   "hex": "#2D8FE8",
+   "alpha": 1.0,
+   "use": "Arc accent: rings, progress fills, horizon lines"
+  },
+  "text": {
+   "hex": "#D8EDF5",
+   "alpha": 1.0,
+   "use": "Primary text (15.6:1 on bg0)"
+  },
+  "text2": {
+   "hex": "#8EAEBE",
+   "alpha": 1.0,
+   "use": "Secondary text / labels (7.9:1 on bg0, 5.6:1 on panel)"
+  },
+  "text3": {
+   "hex": "#6C8C9D",
+   "alpha": 1.0,
+   "use": "Tertiary, non-essential microcopy only (>= 16 px)"
+  },
+  "caution": {
+   "hex": "#E9B86D",
+   "alpha": 1.0,
+   "use": "Caution / denial (logout failure)"
+  },
+  "caution_fill": {
+   "hex": "#E9B86D",
+   "alpha": 0.14,
+   "use": "Caution module fill"
+  },
+  "term": {
+   "hex": "#D97878",
+   "alpha": 1.0,
+   "use": "Terminated status accent (muted red)"
+  },
+  "term_fill": {
+   "hex": "#D97878",
+   "alpha": 0.12,
+   "use": "Terminated badge/tab fill"
+  },
+  "release": {
+   "hex": "#BFE9FF",
+   "alpha": 1.0,
+   "use": "Completed / released accent (authorized ice-white, not green)"
+  },
+  "release_fill": {
+   "hex": "#BFE9FF",
+   "alpha": 0.12,
+   "use": "Completed badge fill"
+  },
+  "archived": {
+   "hex": "#7E95A4",
+   "alpha": 1.0,
+   "use": "Archived status (neutral steel)"
+  },
+  "archived_fill": {
+   "hex": "#7E95A4",
+   "alpha": 0.12,
+   "use": "Archived badge fill"
+  },
+  "active_fill": {
+   "hex": "#74D9FF",
+   "alpha": 0.14,
+   "use": "Active badge fill / selection tint"
+  },
+  "disabled": {
+   "hex": "#4E6676",
+   "alpha": 1.0,
+   "use": "Disabled label text (paired with reason text in text2)"
+  },
+  "scrim": {
+   "hex": "#02050A",
+   "alpha": 0.72,
+   "use": "Modal scrim over gameplay or gallery"
+  },
+  "tile": {
+   "hex": "#000000",
+   "alpha": 1.0,
+   "use": "Transition tile colour"
+  },
+  "tile_edge": {
+   "hex": "#2D8FE8",
+   "alpha": 0.35,
+   "use": "Transition advancing-edge tint (fades to tile colour)"
+  }
+ },
+ "state_tints": {
+  "button": {
+   "idle": {
+    "fill": [
+     "panel",
+     0.55
+    ],
+    "border": [
+     "line",
+     1
+    ],
+    "label": "text"
+   },
+   "hover": {
+    "fill": [
+     "panel_raised",
+     0.8
+    ],
+    "border": [
+     "line_strong",
+     1
+    ],
+    "label": "text",
+    "marker": "cyan"
+   },
+   "focus": {
+    "fill": [
+     "panel_raised",
+     0.8
+    ],
+    "border": [
+     "cyan",
+     1
+    ],
+    "label": "text",
+    "brackets": "cyan",
+    "marker": "cyan"
+   },
+   "pressed": {
+    "fill": [
+     "active_fill",
+     0.24
+    ],
+    "border": [
+     "cyan",
+     1
+    ],
+    "label": "cyan"
+   },
+   "disabled": {
+    "fill": [
+     "panel",
+     0.3
+    ],
+    "border": [
+     "line",
+     0.5
+    ],
+    "label": "disabled",
+    "reason": "text2"
+   },
+   "primary_idle": {
+    "fill": [
+     "active_fill",
+     0.14
+    ],
+    "border": [
+     "cyan",
+     0.7
+    ],
+    "label": "text",
+    "marker": "cyan"
+   }
+  },
+  "folder_card": {
+   "idle": "T_UI_GP_Archive_FolderFrame_Idle",
+   "hover": "T_UI_GP_Archive_FolderFrame_Hover",
+   "focus": "T_UI_GP_Archive_FolderFrame_Focus",
+   "selected": "T_UI_GP_Archive_FolderFrame_Selected (+ SelectedGlow @ 0.6)",
+   "tab_by_status": {
+    "ACTIVE": "T_UI_GP_Archive_FolderTab_Active",
+    "COMPLETED": "T_UI_GP_Archive_FolderTab_Completed",
+    "TERMINATED": "T_UI_GP_Archive_FolderTab_Terminated",
+    "ARCHIVED": "T_UI_GP_Archive_FolderTab_Archived"
+   }
+  }
+ }
+}

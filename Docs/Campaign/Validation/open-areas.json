@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "check": "No area barriers exist in actual PIE world",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "All original and formerly gated spawns exist at round one",
+      "passed": true,
+      "actual": 72
+    },
+    {
+      "check": "39 locked-area spawn points migrated exactly once",
+      "passed": true,
+      "actual": 39
+    },
+    {
+      "check": "StandardNav reaches all formerly gated spawn points",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "check": "TankNav reaches all formerly gated spawn points",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "check": "Legacy reset/purchase/E neither spends nor recreates barriers",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Legacy calls cannot duplicate spawn points",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round clear automatically opens supply",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Obsolete close button is hidden",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Supply statistics use independent live grid cells",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "E/Esc/legacy close cannot return to the cleared field",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Discarded actions do not spend currency",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Supply hint contains F and no E/close instruction",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Released short hold stays in supply with zero progress",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Completed hold loads round two, no E required",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Map stays fully open after advancing",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": null
+}

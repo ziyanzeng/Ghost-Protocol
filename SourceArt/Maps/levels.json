@@ -1,0 +1,486 @@
+{
+ "L2_Factory": {
+  "level": 2,
+  "title": "Production Factory",
+  "map": "/Game/map/Levels/L2_Factory",
+  "overview_texture": "/Game/map/Levels/Minimap/T_L2_Factory_Overview",
+  "map_world_center_cm": [
+   0,
+   0,
+   0
+  ],
+  "map_world_span_cm": 11000,
+  "north": "+X",
+  "east": "+Y",
+  "player_start_cm": [
+   -4400.0,
+   0.0
+  ],
+  "play_half_size_cm": 5000,
+  "outline_cm": [
+   [
+    -5000,
+    -1400
+   ],
+   [
+    -4600,
+    -4400
+   ],
+   [
+    -3000,
+    -4800
+   ],
+   [
+    -1200,
+    -4400
+   ],
+   [
+    -400,
+    -5000
+   ],
+   [
+    3000,
+    -5000
+   ],
+   [
+    5000,
+    -4200
+   ],
+   [
+    5000,
+    -600
+   ],
+   [
+    4400,
+    1000
+   ],
+   [
+    5000,
+    1800
+   ],
+   [
+    5000,
+    4800
+   ],
+   [
+    3000,
+    5000
+   ],
+   [
+    1000,
+    4600
+   ],
+   [
+    -600,
+    5000
+   ],
+   [
+    -3000,
+    4600
+   ],
+   [
+    -4000,
+    3800
+   ],
+   [
+    -5000,
+    2000
+   ]
+  ],
+  "spawn_points": 40,
+  "high_points": 5,
+  "low_points": 6,
+  "notes": [
+   "Mezzanines (4.1 m) are the only high ground; each has a stair and can be dropped from anywhere.",
+   "Conveyors (0.75 m) and jersey barriers (0.8 m) are single-jump; lathes (1.1-1.6 m) are double-jump."
+  ]
+ },
+ "L3_SkyscraperStreet": {
+  "level": 3,
+  "title": "Skyscraper Street",
+  "map": "/Game/map/Levels/L3_SkyscraperStreet",
+  "overview_texture": "/Game/map/Levels/Minimap/T_L3_SkyscraperStreet_Overview",
+  "map_world_center_cm": [
+   0,
+   0,
+   0
+  ],
+  "map_world_span_cm": 13000,
+  "north": "+X",
+  "east": "+Y",
+  "player_start_cm": [
+   -5500.0,
+   0.0
+  ],
+  "play_half_size_cm": 6000,
+  "outline_cm": [
+   [
+    -6000,
+    -1200
+   ],
+   [
+    -6000,
+    1200
+   ],
+   [
+    -4900,
+    1400
+   ],
+   [
+    -4900,
+    4800
+   ],
+   [
+    -2400,
+    5200
+   ],
+   [
+    -1000,
+    5200
+   ],
+   [
+    -800,
+    6000
+   ],
+   [
+    800,
+    6000
+   ],
+   [
+    1200,
+    5300
+   ],
+   [
+    2600,
+    5000
+   ],
+   [
+    5000,
+    5000
+   ],
+   [
+    5000,
+    2600
+   ],
+   [
+    5200,
+    1300
+   ],
+   [
+    6000,
+    1100
+   ],
+   [
+    6000,
+    -1200
+   ],
+   [
+    5300,
+    -1400
+   ],
+   [
+    5400,
+    -4600
+   ],
+   [
+    2400,
+    -5000
+   ],
+   [
+    1200,
+    -5200
+   ],
+   [
+    800,
+    -6000
+   ],
+   [
+    -800,
+    -6000
+   ],
+   [
+    -1200,
+    -5200
+   ],
+   [
+    -3000,
+    -5000
+   ],
+   [
+    -5000,
+    -5000
+   ],
+   [
+    -5000,
+    -2000
+   ]
+  ],
+  "spawn_points": 40,
+  "high_points": 5,
+  "low_points": 4,
+  "notes": [
+   "Skywalk: SW roof -> bridge (E-W street) -> NW roof -> bridge (avenue) -> NE roof, all at 7 m.",
+   "Stairs reach SW, NW and SE roofs; NE roof only via the skywalk. 7 m drops are the fast way down."
+  ]
+ },
+ "L4_Shipyard": {
+  "level": 4,
+  "title": "Shipyard",
+  "map": "/Game/map/Levels/L4_Shipyard",
+  "overview_texture": "/Game/map/Levels/Minimap/T_L4_Shipyard_Overview",
+  "map_world_center_cm": [
+   0,
+   0,
+   0
+  ],
+  "map_world_span_cm": 15000,
+  "north": "+X",
+  "east": "+Y",
+  "player_start_cm": [
+   -6400.0,
+   0.0
+  ],
+  "play_half_size_cm": 7000,
+  "outline_cm": [
+   [
+    -7050,
+    -7050
+   ],
+   [
+    7050,
+    -7050
+   ],
+   [
+    7050,
+    7050
+   ],
+   [
+    -7050,
+    7050
+   ]
+  ],
+  "spawn_points": 40,
+  "high_points": 7,
+  "low_points": 5,
+  "notes": [
+   "Ship deck 5.6 m (gangways), bridge wing 9.6 m (stair from deck). Container tops 2.59 / 5.18 / 7.77 m.",
+   "Climb routes: stairs at the SW, centre, NE and apron-side blocks; double jump reaches any 1-high top from a pallet stack (1.3 m)."
+  ]
+ },
+ "L5_Field": {
+  "level": 5,
+  "title": "Field",
+  "map": "/Game/map/Levels/L5_Field",
+  "overview_texture": "/Game/map/Levels/Minimap/T_L5_Field_Overview",
+  "map_world_center_cm": [
+   0,
+   0,
+   0
+  ],
+  "map_world_span_cm": 19000,
+  "north": "+X",
+  "east": "+Y",
+  "player_start_cm": [
+   -6800.0,
+   0.0
+  ],
+  "play_half_size_cm": 9200,
+  "outline_cm": [
+   [
+    7200,
+    0
+   ],
+   [
+    7220,
+    1930
+   ],
+   [
+    7450,
+    4300
+   ],
+   [
+    6410,
+    6410
+   ],
+   [
+    4500,
+    7790
+   ],
+   [
+    2000,
+    7460
+   ],
+   [
+    0,
+    7200
+   ],
+   [
+    -2020,
+    7530
+   ],
+   [
+    -4100,
+    7100
+   ],
+   [
+    -6200,
+    6200
+   ],
+   [
+    -7790,
+    4500
+   ],
+   [
+    -8110,
+    2170
+   ],
+   [
+    -7600,
+    0
+   ],
+   [
+    -7860,
+    -2110
+   ],
+   [
+    -7970,
+    -4600
+   ],
+   [
+    -6070,
+    -6070
+   ],
+   [
+    -4200,
+    -7270
+   ],
+   [
+    -2060,
+    -7710
+   ],
+   [
+    0,
+    -7400
+   ],
+   [
+    2190,
+    -8180
+   ],
+   [
+    4500,
+    -7790
+   ],
+   [
+    6240,
+    -6240
+   ],
+   [
+    7450,
+    -4300
+   ],
+   [
+    7570,
+    -2030
+   ]
+  ],
+  "spawn_points": 40,
+  "high_points": 3,
+  "low_points": 4,
+  "notes": [
+   "Only knolls (3 m) and the barn loft (2.8 m) are high. Walls, berms and hay are 0.9-1.6 m.",
+   "Bushes / tall grass block AI sight and hitscan traces only; pawns walk through them."
+  ]
+ },
+ "L6_MilitaryBase": {
+  "level": 6,
+  "title": "Military Base",
+  "map": "/Game/map/Levels/L6_MilitaryBase",
+  "overview_texture": "/Game/map/Levels/Minimap/T_L6_MilitaryBase_Overview",
+  "map_world_center_cm": [
+   0,
+   0,
+   0
+  ],
+  "map_world_span_cm": 16000,
+  "north": "+X",
+  "east": "+Y",
+  "player_start_cm": [
+   -6600.0,
+   0.0
+  ],
+  "play_half_size_cm": 7400,
+  "outline_cm": [
+   [
+    -7200,
+    -1400
+   ],
+   [
+    -7000,
+    -5000
+   ],
+   [
+    -5800,
+    -7000
+   ],
+   [
+    -2000,
+    -7200
+   ],
+   [
+    -1000,
+    -6200
+   ],
+   [
+    3000,
+    -6400
+   ],
+   [
+    6600,
+    -7000
+   ],
+   [
+    7200,
+    -3600
+   ],
+   [
+    6800,
+    0
+   ],
+   [
+    7200,
+    3400
+   ],
+   [
+    6200,
+    6800
+   ],
+   [
+    2000,
+    7200
+   ],
+   [
+    -800,
+    6600
+   ],
+   [
+    -4000,
+    7000
+   ],
+   [
+    -6600,
+    5600
+   ],
+   [
+    -7200,
+    1400
+   ]
+  ],
+  "spawn_points": 40,
+  "high_points": 9,
+  "low_points": 6,
+  "notes": [
+   "Watchtowers 6 m (4), barracks roofs 4.05 m (3), bunker roof 1.6/2.6 m, comms office 4.1 m.",
+   "Helipad and parade ground are deliberately open: cross them with sprint/dash between HESCO islands."
+  ]
+ }
+}

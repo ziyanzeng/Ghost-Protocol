@@ -34,3 +34,5 @@ Verified against the team Summary and Vision Canvas on December 9, 2026: the app
 Mission Control addresses the soldier with terse operational communications: contacts, vital signs, requisitions and readiness. UI controls use a separate INTERFACE line; dialogue never tells the player to press a key or describes game stats updating. Death refers to lost telemetry and reconnecting without exposing the AI reveal. No named organization or character backstory is invented.
 
 Validation reports and native-render captures: [December 9 validation](Validation/20261209-supply-presentation/README.md).
+
+Footstep mix update (2026-12-09): SoundClass gain 0.5 -> 1.0, full-volume radius 2 m, total range 25 m, occlusion gain 0.45 -> 0.65. Four real enemy navigation recordings verify nonzero mixer output. See `Docs/Campaign/VALIDATION.md`.

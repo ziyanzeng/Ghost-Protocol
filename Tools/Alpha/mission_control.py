@@ -44,7 +44,7 @@ def build_mission_control(H):
    g.if_(eq(g,g.get('Phase',d,cls(D)),4),lambda:g.set('MissionLine','More contacts inbound. Hold your position.'))
    def clear():
     g.set('MissionLine','Sector secured. Supply link is open. Refit and report ready.')
-    g.set('MissionDetail','[E] Supplies   [Hold F] Report ready')
+    g.set('MissionDetail','Supply link opens automatically   [Hold F] Load next round')
    g.if_(eq(g,g.get('Phase',d,cls(D)),2),clear)
   g.if_(g.valid(d),phase)
  g.if_(eq(g,flow,1),combat)
@@ -55,7 +55,7 @@ def build_mission_control(H):
  g.if_(eq(g,flow,2),lambda:(g.set('MissionLine','Holding the link. Standing by for your signal.'),g.set('MissionDetail','[Esc] Resume')))
  def shop():
   g.set('MissionLine','Supply link established. Refit before you re-enter the sector.')
-  g.set('MissionDetail','[E / Esc] Return to field')
+  g.set('MissionDetail','[Hold F] Load next round')
   s=g.get('AlphaShop',pc,cls(C))
   def feedback():
    msg=widget_string(g,'FeedbackText',s,SHOP)

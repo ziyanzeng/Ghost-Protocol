@@ -1,0 +1,19 @@
+# Six-environment campaign
+
+Implementation in progress. Current integration base: main 92fe79a; Claude's five map asset folders copied from its handoff checkout without modifying that checkout.
+
+12 rounds, exactly two per environment: NewMap, Factory, SkyscraperStreet, Shipyard, Field, MilitaryBase. The exact one-batch rosters live in Tools/Campaign/campaign_data.py; stage 1 and 2 are basic-only; 11 and 12 contain no basic enemies. Total enemies cap at 40 because the retained atomic spawn reservation has 40 map anchors. Existing global-stage health/damage scaling and sniper engagement limits remain.
+
+A new run first presents `Battle simulation starting...`, then lets the operator enter the environment before combat. The bottom HUD says `Press L to log out of battle simulation.` L produces `Log out failed`, starts a terminal loading sequence, and only then deploys round 1. No identity reveal before the final round is cleared.
+
+Every cleared round locks combat input and dissolves the entire screen into black square tiles, spreading from the center with staggered noise. The supply terminal opens over the black background. A fresh 1.2-second F hold in the terminal confirms departure; releasing cancels. Command lines animate through readiness checks. Second round of the same map retains its world; every other round changes maps. Owned weapons, two carried slots, active slot, ammo/fire modes, actual health, upgrades, wallet ownership and currency persist through travel.
+
+Final victory presents the restricted subject record: the supposed trapped soldier is the AI control system of a riot-suppression robot. Results include active run time, total received damage, confirmed hits/head hits, fired rounds, kills and damage by weapon. Effective damage excludes overkill; health and shield damage are recorded separately, with their sum shown for each weapon. Head hit rate is direct head hits / confirmed direct body-region hits, including individual shotgun pellets; ricochets and shields do not inflate its denominator. Time counts combat and supply decisions, excluding paused/loading/prologue time.
+
+Weather is selected independently for each round from six presets: day clear, day overcast, day rain, night clear, night overcast, and night rain. For each map, the first round samples all six equally; its second round samples the other five equally, guaranteeing different conditions. Different maps can repeat conditions. The selected values are saved and restored without rerolling when continuing a checkpoint.
+
+Native SaveGame storage keeps stage checkpoints and immutable historical test records. A continue action resumes the current checkpoint; starting another record is explicitly separate, labelled `Start next round of battle testing...`. History is visible from the start/results interface. Death immediately opens the statistics debrief, permanently marks the current file TERMINATED, invalidates its checkpoint, and only allows a new test from the first environment. Historical records remain readable. Mid-round exit resumes the latest pre-battle checkpoint, not a half-restored encounter.
+
+Architecture: BP_CampaignState (GameInstance), native SaveGame Blueprint, PC campaign functions around the existing Alpha flow, transition/archive UMG widgets, per-map HUD lookup. Preserve teammate menu/barrier logic, restore the required minimap flag, and move/replace premature lore reveal with final-clear disclosure. No Python runtime dependency. Existing purchases and damage callbacks remain authoritative.
+
+Verification required: compile; snapshots/real travel; exact rosters/actual spawns in all six maps; fresh F hold/cancel; L gate on new run; persistence across editor/game restart; damage/headshot fixtures; win/history/new-run path; per-map minimap alignment; reachable climb routes; native visual checks of dissolve, terminal, shop and results. Claude's original checks are editor navigation checks, not PIE acceptance.

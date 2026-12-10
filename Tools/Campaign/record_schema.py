@@ -1,0 +1,3 @@
+"""Version 2 archive columns. Native arrays preserve full precision and old text records."""
+# Historical column, type, current live field (None for derived status).
+RECORD_FIELDS=[('RecordIds','int','ActiveRecordId'),('RecordResults','string',None),('RecordStages','int','Stage'),('RecordCleared','int','RoundsCleared'),('RecordSeconds','float','RunSeconds'),('RecordKills','int','TotalKills'),('RecordShots','int','ShotsFired'),('RecordHits','int','ConfirmedHits'),('RecordHeads','int','HeadHits'),('RecordTaken','float','DamageTaken'),('RecordBody','float','BodyDamage'),('RecordShield','float','ShieldDamage'),('RecordPST','float','DamagePST'),('RecordAR','float','DamageAR'),('RecordSG','float','DamageSG'),('RecordMG','float','DamageMG'),('RecordLegacy','bool',None)]

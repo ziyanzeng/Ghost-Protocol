@@ -12,6 +12,9 @@ Re-running replaces only GP_Barrier_* actors and is idempotent for spawn points.
 Run in the editor with NewMap open: py "<project>/Tools/GroupD/place_progression.py"
 Result: Saved/GroupD/progression-placement.json
 """
+if not globals().get('ENABLE_LEGACY_AREA_UNLOCK', False):
+    raise RuntimeError('Area unlock is retired for the six-map campaign. Set ENABLE_LEGACY_AREA_UNLOCK explicitly only when restoring the legacy feature.')
+
 import json, math, random, time
 from pathlib import Path
 import unreal

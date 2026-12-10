@@ -1,0 +1,357 @@
+{
+ "_about": "Timings in milliseconds unless noted. Easing names map to EASE. All loops are slow (>= 1 s period) and low-contrast; nothing flashes faster than 3 Hz.",
+ "easing": {
+  "out_quick": "cubic-bezier(0.2, 0.7, 0.2, 1)  (UMG: Ease Out, exp ~2.5)",
+  "in_out": "cubic-bezier(0.65, 0, 0.35, 1)  (UMG: Ease In Out, exp 2)",
+  "linear": "linear",
+  "out_cubic": "1 - (1 - p)^3"
+ },
+ "buttons": {
+  "states": [
+   "Idle",
+   "Hover",
+   "Focus",
+   "Pressed",
+   "Disabled"
+  ],
+  "hover_in": {
+   "ms": 140,
+   "ease": "out_quick",
+   "props": {
+    "fill_opacity": [
+     0.55,
+     0.8
+    ],
+    "marker_width": [
+     0,
+     4
+    ],
+    "border": "line -> cyan"
+   }
+  },
+  "focus_in": {
+   "ms": 140,
+   "ease": "out_quick",
+   "props": {
+    "focus_brackets_opacity": [
+     0,
+     1
+    ],
+    "focus_brackets_offset": [
+     10,
+     6
+    ]
+   }
+  },
+  "pressed": {
+   "ms": 80,
+   "props": {
+    "translate_y": 1,
+    "fill": "cyan 22%"
+   }
+  },
+  "disabled": {
+   "props": {
+    "text": "disabled #4E6676",
+    "icon": "T_UI_GP_Status_Lock"
+   },
+   "note": "No hover/press response; still focusable to read the reason line."
+  }
+ },
+ "folder_cards": {
+  "hover": {
+   "ms": 160,
+   "ease": "out_quick",
+   "props": {
+    "translate_y": -4,
+    "frame": "Idle -> Hover",
+    "open_hint_opacity": [
+     0,
+     1
+    ]
+   }
+  },
+  "focus": {
+   "ms": 120,
+   "props": {
+    "brackets_opacity": [
+     0,
+     1
+    ]
+   }
+  },
+  "selected": {
+   "ms": 160,
+   "props": {
+    "frame": "Selected",
+    "glow_opacity": [
+     0,
+     0.85
+    ],
+    "glow_blend": "additive"
+   }
+  },
+  "open_record": {
+   "ms": 240,
+   "ease": "out_quick",
+   "sequence": [
+    "selected card scales 1 -> 1.03 and fades 1 -> 0 (120)",
+    "dossier sheet fades in + translate_y 16 -> 0 (240, starts at 60)"
+   ],
+   "sound": "SW_UI_Select_01"
+  },
+  "close_record": {
+   "ms": 200,
+   "ease": "out_quick",
+   "note": "Return focus to the card that was opened (selected_index preserved, same page)."
+  },
+  "page_change": {
+   "ms": 180,
+   "props": {
+    "grid_opacity": [
+     0,
+     1
+    ],
+    "translate_x": [
+     "+-24",
+     0
+    ]
+   }
+  }
+ },
+ "loading": {
+  "phases": {
+   "entering": {
+    "ms": 300,
+    "props": {
+     "backdrop_opacity": [
+      0,
+      1
+     ],
+     "orbit_scale": [
+      0.96,
+      1
+     ]
+    }
+   },
+   "command_change": {
+    "ms": 220,
+    "ease": "out_quick",
+    "note": "New command line types in at ~45 chars/s (cap 600 ms); previous line dims to text3 and gets a check."
+   },
+   "min_command_dwell_ms": 650,
+   "hold_for_engine_ready": "Final command waits for the engine-ready event. Spinner + caret keep running; never fake completion on a timer.",
+   "ready": {
+    "ms": 240,
+    "props": {
+     "ready_line_opacity": [
+      0,
+      1
+     ]
+    }
+   },
+   "exiting": {
+    "ms": 300,
+    "props": {
+     "opacity": [
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "init_sequence": [
+   "Cmd1 link",
+   "Cmd2 telemetry",
+   "Cmd3 environment",
+   "Cmd4 parameters",
+   "Cmd5 \"Model injected memory status: STABLE\" (narrative hint, same weight)",
+   "Cmd6 link established -> wait for engine ready"
+  ],
+  "loops": {
+   "spinner_period_s": 1.1,
+   "caret_blink_s": 1.06,
+   "orbit_rotation_s": 160
+  }
+ },
+ "logout_denial": {
+  "request": {
+   "ms": 600,
+   "note": "\"Requesting external session release...\" types in"
+  },
+  "denial": {
+   "in_ms": 180,
+   "stable_read_min_ms": 3200,
+   "signal_break": "amber SignalBreak overlay fades in 180 ms on the HUD ring, holds, fades 400 ms"
+  },
+  "battle_prep": {
+   "in_ms": 240,
+   "note": "Mission Control line replaces the denial; control returns immediately (no input lock beyond the read time)."
+  },
+  "sound": "SW_UI_Purchase_Fail_01 at denial"
+ },
+ "tile_transition": {
+  "material": "M_CenterTileDissolve (UI domain, translucent)",
+  "params": {
+   "TileRows": 36,
+   "TileSize": "ViewportHeight / 36 (square)",
+   "Spread": 0.78,
+   "Jitter": 0.06,
+   "Grow_s": 0.16,
+   "GrowEase": "out_cubic",
+   "Cover_s": 1.0,
+   "Hold_s": 0.05,
+   "ShopEnter_s": 0.2,
+   "Interactive_s": 1.25,
+   "EdgeTint": "rgba(45,143,232) at the growing edge, lerps to black as the tile completes; alpha 0.55 -> 1"
+  },
+  "formula": "d = |tileCentre - screenCentre| / halfDiagonal; delay = Spread*min(d,1) + (hash(i,j)-0.5)*2*Jitter; p = saturate((t - delay)/Grow); size = TileSize*out_cubic(p); at t >= Cover force full black",
+  "shop_entrance": {
+   "starts_s": 1.05,
+   "ms": 200,
+   "props": {
+    "opacity": [
+     0,
+     1
+    ],
+    "translate_y": [
+     12,
+     0
+    ]
+   }
+  },
+  "reduced_motion": "250 ms fade to black, 50 ms hold, 200 ms fade into the shop."
+ },
+ "hold_f": {
+  "duration_s": 1.2,
+  "states": {
+   "idle": {
+    "progress": 0,
+    "ring": "track only"
+   },
+   "accumulating": {
+    "progress": "(0.067, 1)",
+    "note": "Status line \"AUTHORIZING TRANSFER\" only after 80 ms of holding (progress > 0.067) so taps do not flicker."
+   },
+   "released": {
+    "drain_s": 0.25,
+    "ease": "linear",
+    "label": "AUTHORIZATION CANCELLED",
+    "label_hold_ms": 900
+   },
+   "confirmed": {
+    "progress": 1,
+    "ring_fill": "release #BFE9FF",
+    "keycap_fill": "cyan",
+    "label": "TRANSFER AUTHORIZED",
+    "then_ms": 500,
+    "sound": "SW_UI_Purchase_Success_01"
+   }
+  },
+  "material": "Radial fill: HoldRing_Fill masked by HoldRing_AngleMask (linear, sRGB off): visible where mask <= hold_progress.",
+  "input": "Progress is time-held, not frame-count. Releasing at any point drains; re-press resumes from the drained value."
+ },
+ "completion_reveal": {
+  "sealed": {
+   "ms": 900,
+   "note": "Identity frame with seal, glyph 8% opacity"
+  },
+  "line_unseal": {
+   "interval_ms": 1100,
+   "bar_wipe_ms": 420,
+   "ease": "in_out",
+   "order": [
+    "Reveal.Title \"Battle simulation completed...\"",
+    "Reveal.Status",
+    "Reveal.Card.Designation (instance_label)",
+    "Reveal.Card.Greeting",
+    "Reveal.Card.Archived"
+   ]
+  },
+  "glyph": {
+   "opacity": [
+    0.08,
+    0.55,
+    1.0
+   ]
+  },
+  "skippable": "Any key reveals all lines instantly; Enter then continues to stats.",
+  "to_stats": {
+   "ms": 300,
+   "props": {
+    "reveal_opacity": [
+     1,
+     0
+    ],
+    "stats_translate_y": [
+     16,
+     0
+    ]
+   }
+  }
+ },
+ "debrief": {
+  "entering": {
+   "ms": 300,
+   "stagger_ms": 60,
+   "note": "Columns fade+rise in order A->D"
+  },
+  "stats_readable_by_ms": 600,
+  "primary_action_focus": "Archive button focused when entering; Enter = primary",
+  "death": {
+   "signal_loss": {
+    "ms": 1200,
+    "note": "Flatline trace draws left->right, then stats enter"
+   },
+   "no_retry": true
+  }
+ },
+ "authorizing_line": {
+  "rail_period_s": 1.4,
+  "note": "Shown while the next level/menu loads after an action; button shows Pressed."
+ },
+ "reduced_motion": {
+  "toggle": "Game setting \"Reduce UI motion\" (proposal); default off.",
+  "rules": [
+   "Replace translate/scale with opacity-only fades of <= 200 ms.",
+   "Stop orbit rotation, dialogue bars and pulse loops (static at mid value).",
+   "Tile transition -> 250 ms fade (see tile_transition.reduced_motion).",
+   "Reveal lines appear together, no wipe; still requires Enter to continue.",
+   "Hold-F timing unchanged (1.2 s) - it is an input rule, not decoration.",
+   "No element blinks; caret stays solid."
+  ]
+ },
+ "audio": {
+  "reuse_existing": {
+   "_source": "GhostProtocol_ShopAudio_v1/03_Audio/UI (already approved; not copied into this package)",
+   "focus_move / card select": "SW_UI_Select_01",
+   "confirm / transfer authorized / file open": "SW_UI_Purchase_Success_01",
+   "denied / disabled press / logout denied": "SW_UI_Purchase_Fail_01",
+   "close / back": "SW_UI_Equip_Drop_01 (-6 dB)"
+  },
+  "proposed_new_not_delivered": [
+   {
+    "name": "SW_UI_GP_HoldCharge_01",
+    "trigger": "hold-F accumulating",
+    "duration_s": 1.2,
+    "note": "rising tone, stops on release"
+   },
+   {
+    "name": "SW_UI_GP_Reveal_Line_01",
+    "trigger": "each reveal line unseals",
+    "duration_s": 0.3
+   },
+   {
+    "name": "SW_UI_GP_Flatline_01",
+    "trigger": "death signal loss",
+    "duration_s": 1.2
+   },
+   {
+    "name": "SW_UI_GP_TileSweep_01",
+    "trigger": "tile transition start",
+    "duration_s": 1.0
+   }
+  ],
+  "note": "runtime/audio/ is intentionally empty: no new audio files were produced."
+ }
+}

@@ -1,0 +1,719 @@
+{
+  "passed": true,
+  "fixture": "PIE; fixture currency and lethal real ApplyAlphaHit damage accelerate progression. Not a normal-economy or human difficulty playthrough.",
+  "results": [
+    {
+      "check": "Round 1 exact roster and one batch",
+      "passed": true,
+      "actual": [
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "check": "Round 1 correct map",
+      "passed": true,
+      "actual": "NewMap"
+    },
+    {
+      "check": "Round 1 matching minimap",
+      "passed": true,
+      "actual": "/Game/Alpha/UI/T_NewMapOverview.T_NewMapOverview"
+    },
+    {
+      "check": "Round 1 applies its saved weather",
+      "passed": true,
+      "actual": [
+        3,
+        3
+      ]
+    },
+    {
+      "check": "Round 1 overkill clamps to target health",
+      "passed": true,
+      "actual": [
+        0.0,
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "check": "Round 1 confirmed head hit increments once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 1 opens supply only after clear",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Short F hold does not depart 1",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 2 exact roster and one batch",
+      "passed": true,
+      "actual": [
+        10,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "check": "Round 2 correct map",
+      "passed": true,
+      "actual": "NewMap"
+    },
+    {
+      "check": "Round 2 matching minimap",
+      "passed": true,
+      "actual": "/Game/Alpha/UI/T_NewMapOverview.T_NewMapOverview"
+    },
+    {
+      "check": "Round 2 applies its saved weather",
+      "passed": true,
+      "actual": [
+        2,
+        2
+      ]
+    },
+    {
+      "check": "Map 1 second round has different weather",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 2 overkill clamps to target health",
+      "passed": true,
+      "actual": [
+        600.0,
+        711.0,
+        111.0
+      ]
+    },
+    {
+      "check": "Round 2 confirmed head hit increments once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 2 opens supply only after clear",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Short F hold does not depart 2",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 3 exact roster and one batch",
+      "passed": true,
+      "actual": [
+        12,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "check": "Round 3 correct map",
+      "passed": true,
+      "actual": "L2_Factory"
+    },
+    {
+      "check": "Round 3 matching minimap",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L2_Factory_Overview.T_L2_Factory_Overview"
+    },
+    {
+      "check": "Round 3 retained rifle and both carried slots",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 3 retained damage upgrade",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "check": "Round 3 applies its saved weather",
+      "passed": true,
+      "actual": [
+        4,
+        4
+      ]
+    },
+    {
+      "check": "Round 3 overkill clamps to target health",
+      "passed": true,
+      "actual": [
+        1710.0,
+        1832.0,
+        122.0
+      ]
+    },
+    {
+      "check": "Round 3 confirmed head hit increments once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 3 opens supply only after clear",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Short F hold does not depart 3",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 4 exact roster and one batch",
+      "passed": true,
+      "actual": [
+        14,
+        6,
+        2,
+        0
+      ]
+    },
+    {
+      "check": "Round 4 correct map",
+      "passed": true,
+      "actual": "L2_Factory"
+    },
+    {
+      "check": "Round 4 matching minimap",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L2_Factory_Overview.T_L2_Factory_Overview"
+    },
+    {
+      "check": "Round 4 applies its saved weather",
+      "passed": true,
+      "actual": [
+        5,
+        5
+      ]
+    },
+    {
+      "check": "Map 2 second round has different weather",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 4 overkill clamps to target health",
+      "passed": true,
+      "actual": [
+        3514.0,
+        3649.0,
+        135.0
+      ]
+    },
+    {
+      "check": "Round 4 confirmed head hit increments once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 4 opens supply only after clear",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Short F hold does not depart 4",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 5 exact roster and one batch",
+      "passed": true,
+      "actual": [
+        12,
+        8,
+        0,
+        4
+      ]
+    },
+    {
+      "check": "Round 5 correct map",
+      "passed": true,
+      "actual": "L3_SkyscraperStreet"
+    },
+    {
+      "check": "Round 5 matching minimap",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L3_SkyscraperStreet_Overview.T_L3_SkyscraperStreet_Overview"
+    },
+    {
+      "check": "Round 5 retained rifle and both carried slots",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 5 retained damage upgrade",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "check": "Round 5 applies its saved weather",
+      "passed": true,
+      "actual": [
+        0,
+        0
+      ]
+    },
+    {
+      "check": "Round 5 overkill clamps to target health",
+      "passed": true,
+      "actual": [
+        6776.0,
+        6924.0,
+        148.0
+      ]
+    },
+    {
+      "check": "Round 5 confirmed head hit increments once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 5 opens supply only after clear",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Short F hold does not depart 5",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 6 exact roster and one batch",
+      "passed": true,
+      "actual": [
+        10,
+        10,
+        2,
+        6
+      ]
+    },
+    {
+      "check": "Round 6 correct map",
+      "passed": true,
+      "actual": "L3_SkyscraperStreet"
+    },
+    {
+      "check": "Round 6 matching minimap",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L3_SkyscraperStreet_Overview.T_L3_SkyscraperStreet_Overview"
+    },
+    {
+      "check": "Round 6 applies its saved weather",
+      "passed": true,
+      "actual": [
+        3,
+        3
+      ]
+    },
+    {
+      "check": "Map 3 second round has different weather",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 6 overkill clamps to target health",
+      "passed": true,
+      "actual": [
+        9856.0,
+        10019.0,
+        163.0
+      ]
+    },
+    {
+      "check": "Round 6 confirmed head hit increments once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 6 opens supply only after clear",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Short F hold does not depart 6",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 7 exact roster and one batch",
+      "passed": true,
+      "actual": [
+        10,
+        14,
+        5,
+        3
+      ]
+    },
+    {
+      "check": "Round 7 correct map",
+      "passed": true,
+      "actual": "L4_Shipyard"
+    },
+    {
+      "check": "Round 7 matching minimap",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L4_Shipyard_Overview.T_L4_Shipyard_Overview"
+    },
+    {
+      "check": "Round 7 retained rifle and both carried slots",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 7 retained damage upgrade",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "check": "Round 7 applies its saved weather",
+      "passed": true,
+      "actual": [
+        4,
+        4
+      ]
+    },
+    {
+      "check": "Round 7 overkill clamps to target health",
+      "passed": true,
+      "actual": [
+        14382.0,
+        14560.0,
+        178.0
+      ]
+    },
+    {
+      "check": "Round 7 confirmed head hit increments once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 7 opens supply only after clear",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Short F hold does not depart 7",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 8 exact roster and one batch",
+      "passed": true,
+      "actual": [
+        8,
+        16,
+        8,
+        4
+      ]
+    },
+    {
+      "check": "Round 8 correct map",
+      "passed": true,
+      "actual": "L4_Shipyard"
+    },
+    {
+      "check": "Round 8 matching minimap",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L4_Shipyard_Overview.T_L4_Shipyard_Overview"
+    },
+    {
+      "check": "Round 8 applies its saved weather",
+      "passed": true,
+      "actual": [
+        3,
+        3
+      ]
+    },
+    {
+      "check": "Map 4 second round has different weather",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 8 overkill clamps to target health",
+      "passed": true,
+      "actual": [
+        21008.0,
+        21203.0,
+        195.0
+      ]
+    },
+    {
+      "check": "Round 8 confirmed head hit increments once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 8 opens supply only after clear",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Short F hold does not depart 8",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 9 exact roster and one batch",
+      "passed": true,
+      "actual": [
+        6,
+        20,
+        6,
+        6
+      ]
+    },
+    {
+      "check": "Round 9 correct map",
+      "passed": true,
+      "actual": "L5_Field"
+    },
+    {
+      "check": "Round 9 matching minimap",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L5_Field_Overview.T_L5_Field_Overview"
+    },
+    {
+      "check": "Round 9 retained rifle and both carried slots",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 9 retained damage upgrade",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "check": "Round 9 applies its saved weather",
+      "passed": true,
+      "actual": [
+        3,
+        3
+      ]
+    },
+    {
+      "check": "Round 9 overkill clamps to target health",
+      "passed": true,
+      "actual": [
+        30040.0,
+        30252.0,
+        212.0
+      ]
+    },
+    {
+      "check": "Round 9 confirmed head hit increments once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 9 opens supply only after clear",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Short F hold does not depart 9",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 10 exact roster and one batch",
+      "passed": true,
+      "actual": [
+        4,
+        22,
+        6,
+        8
+      ]
+    },
+    {
+      "check": "Round 10 correct map",
+      "passed": true,
+      "actual": "L5_Field"
+    },
+    {
+      "check": "Round 10 matching minimap",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L5_Field_Overview.T_L5_Field_Overview"
+    },
+    {
+      "check": "Round 10 applies its saved weather",
+      "passed": true,
+      "actual": [
+        2,
+        2
+      ]
+    },
+    {
+      "check": "Map 5 second round has different weather",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 10 overkill clamps to target health",
+      "passed": true,
+      "actual": [
+        39108.0,
+        39339.0,
+        231.0
+      ]
+    },
+    {
+      "check": "Round 10 confirmed head hit increments once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 10 opens supply only after clear",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Short F hold does not depart 10",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 11 exact roster and one batch",
+      "passed": true,
+      "actual": [
+        0,
+        22,
+        9,
+        9
+      ]
+    },
+    {
+      "check": "Round 11 correct map",
+      "passed": true,
+      "actual": "L6_MilitaryBase"
+    },
+    {
+      "check": "Round 11 matching minimap",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L6_MilitaryBase_Overview.T_L6_MilitaryBase_Overview"
+    },
+    {
+      "check": "Round 11 retained rifle and both carried slots",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 11 retained damage upgrade",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "check": "Round 11 applies its saved weather",
+      "passed": true,
+      "actual": [
+        3,
+        3
+      ]
+    },
+    {
+      "check": "Round 11 overkill clamps to target health",
+      "passed": true,
+      "actual": [
+        49198.0,
+        49371.0,
+        173.0
+      ]
+    },
+    {
+      "check": "Round 11 confirmed head hit increments once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 11 opens supply only after clear",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Short F hold does not depart 11",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 12 exact roster and one batch",
+      "passed": true,
+      "actual": [
+        0,
+        18,
+        10,
+        12
+      ]
+    },
+    {
+      "check": "Round 12 correct map",
+      "passed": true,
+      "actual": "L6_MilitaryBase"
+    },
+    {
+      "check": "Round 12 matching minimap",
+      "passed": true,
+      "actual": "/Game/map/Levels/Minimap/T_L6_MilitaryBase_Overview.T_L6_MilitaryBase_Overview"
+    },
+    {
+      "check": "Round 12 applies its saved weather",
+      "passed": true,
+      "actual": [
+        0,
+        0
+      ]
+    },
+    {
+      "check": "Map 6 second round has different weather",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Round 12 overkill clamps to target health",
+      "passed": true,
+      "actual": [
+        61437.0,
+        61621.0,
+        184.0
+      ]
+    },
+    {
+      "check": "Round 12 confirmed head hit increments once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Twelve rounds finish and archive exactly once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "All confirmed kills survive travel",
+      "passed": true,
+      "actual": [
+        332,
+        332
+      ]
+    },
+    {
+      "check": "Final result persisted successfully",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "error": null
+}

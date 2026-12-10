@@ -37,7 +37,7 @@ class EnemyAudioCheck:
     self.check('Shield break overrides its impact in the same frame',get(e,'AudioHitCount')==before+1 and get(e,'AudioLastEvent')==8,get(e,'AudioLastEvent'))
    e.call_method('StopEnemy');c=get(e,'AudioFootstepCount');yield .3;self.check(f'Role {kind} stopped emits no footsteps',get(e,'AudioFootstepCount')==c);e.destroy_actor()
   att=u.load_asset('/Game/Alpha/ShopV2/Audio/ATT_Footsteps').get_editor_property('attenuation')
-  self.check('Footsteps spatialize and attenuate over 25m with occlusion',att.get_editor_property('attenuate') and att.get_editor_property('spatialize') and att.get_editor_property('enable_occlusion') and att.get_editor_property('falloff_distance')==2400)
+  self.check('Footsteps spatialize and attenuate over 25m with occlusion',att.get_editor_property('attenuate') and att.get_editor_property('spatialize') and att.get_editor_property('enable_occlusion') and att.get_editor_property('attenuation_shape_extents').x+att.get_editor_property('falloff_distance')==2500)
   self.finish(True)
  def finish(self,ok,error=None):
   (OUT/'enemy-audio-runtime.json').write_text(json.dumps(dict(passed=ok,fixture='NewMap actual navigation, actual ApplyDamage and shield break; dispatch/attenuation verified, not a claim of human listening.',results=self.results,error=error),indent=2));u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play();u.unregister_slate_post_tick_callback(self.handle)

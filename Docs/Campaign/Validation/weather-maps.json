@@ -1,0 +1,1015 @@
+{
+  "passed": true,
+  "fixture": "Six actual PIE worlds; six lighting/weather states each. State assertions plus captured frames require visual review.",
+  "results": [
+    {
+      "check": "NewMap real PIE world and environment actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Weather pair differs for NewMap",
+      "passed": true,
+      "actual": [
+        1,
+        2
+      ]
+    },
+    {
+      "check": "NewMap Lumen GI and reflections override is active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap DAY / CLEAR lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap DAY / CLEAR rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap DAY / CLEAR rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "NewMap DAY / CLEAR key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8ba5c7edf98) {pitch: -7.690000, yaw: -142.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "NewMap weather materials installed",
+      "passed": true,
+      "actual": 2018
+    },
+    {
+      "check": "NewMap DAY / OVERCAST lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap DAY / OVERCAST rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap DAY / OVERCAST rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "NewMap DAY / OVERCAST key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8ba5c7edf98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "NewMap weather materials installed",
+      "passed": true,
+      "actual": 2018
+    },
+    {
+      "check": "NewMap DAY / RAIN lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap DAY / RAIN rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap DAY / RAIN rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "NewMap DAY / RAIN key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8ba5c7edf98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "NewMap weather materials installed",
+      "passed": true,
+      "actual": 2018
+    },
+    {
+      "check": "NewMap NIGHT / CLEAR lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap NIGHT / CLEAR rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap NIGHT / CLEAR rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "NewMap NIGHT / CLEAR key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8ba5c7edf98) {pitch: -7.690000, yaw: -142.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "NewMap weather materials installed",
+      "passed": true,
+      "actual": 2018
+    },
+    {
+      "check": "NewMap NIGHT / OVERCAST lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap NIGHT / OVERCAST rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap NIGHT / OVERCAST rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "NewMap NIGHT / OVERCAST key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8ba5c7edf98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "NewMap weather materials installed",
+      "passed": true,
+      "actual": 2018
+    },
+    {
+      "check": "NewMap NIGHT / RAIN lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap NIGHT / RAIN rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "NewMap NIGHT / RAIN rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "NewMap NIGHT / RAIN key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8ba5c7edf98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "NewMap weather materials installed",
+      "passed": true,
+      "actual": 2018
+    },
+    {
+      "check": "L2_Factory real PIE world and environment actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Weather pair differs for L2_Factory",
+      "passed": true,
+      "actual": [
+        2,
+        1
+      ]
+    },
+    {
+      "check": "L2_Factory Lumen GI and reflections override is active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory DAY / CLEAR lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory DAY / CLEAR rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory DAY / CLEAR rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L2_Factory DAY / CLEAR key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b921538b98) {pitch: -7.690000, yaw: -142.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L2_Factory weather materials installed",
+      "passed": true,
+      "actual": 798
+    },
+    {
+      "check": "L2_Factory DAY / OVERCAST lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory DAY / OVERCAST rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory DAY / OVERCAST rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L2_Factory DAY / OVERCAST key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b921538b98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L2_Factory weather materials installed",
+      "passed": true,
+      "actual": 798
+    },
+    {
+      "check": "L2_Factory DAY / RAIN lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory DAY / RAIN rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory DAY / RAIN rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L2_Factory DAY / RAIN key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b921538b98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L2_Factory weather materials installed",
+      "passed": true,
+      "actual": 798
+    },
+    {
+      "check": "L2_Factory NIGHT / CLEAR lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory NIGHT / CLEAR rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory NIGHT / CLEAR rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L2_Factory NIGHT / CLEAR key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b921538b98) {pitch: -7.690000, yaw: -142.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L2_Factory weather materials installed",
+      "passed": true,
+      "actual": 798
+    },
+    {
+      "check": "L2_Factory NIGHT / OVERCAST lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory NIGHT / OVERCAST rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory NIGHT / OVERCAST rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L2_Factory NIGHT / OVERCAST key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b921538b98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L2_Factory weather materials installed",
+      "passed": true,
+      "actual": 798
+    },
+    {
+      "check": "L2_Factory NIGHT / RAIN lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory NIGHT / RAIN rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L2_Factory NIGHT / RAIN rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L2_Factory NIGHT / RAIN key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b921538b98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L2_Factory weather materials installed",
+      "passed": true,
+      "actual": 798
+    },
+    {
+      "check": "L3_SkyscraperStreet real PIE world and environment actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Weather pair differs for L3_SkyscraperStreet",
+      "passed": true,
+      "actual": [
+        2,
+        1
+      ]
+    },
+    {
+      "check": "L3_SkyscraperStreet Lumen GI and reflections override is active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet DAY / CLEAR lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet DAY / CLEAR rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet DAY / CLEAR rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L3_SkyscraperStreet DAY / CLEAR key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91af8c798) {pitch: -7.690000, yaw: -142.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L3_SkyscraperStreet weather materials installed",
+      "passed": true,
+      "actual": 597
+    },
+    {
+      "check": "L3_SkyscraperStreet DAY / OVERCAST lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet DAY / OVERCAST rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet DAY / OVERCAST rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L3_SkyscraperStreet DAY / OVERCAST key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91af8c798) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L3_SkyscraperStreet weather materials installed",
+      "passed": true,
+      "actual": 597
+    },
+    {
+      "check": "L3_SkyscraperStreet DAY / RAIN lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet DAY / RAIN rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet DAY / RAIN rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L3_SkyscraperStreet DAY / RAIN key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91af8c798) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L3_SkyscraperStreet weather materials installed",
+      "passed": true,
+      "actual": 597
+    },
+    {
+      "check": "L3_SkyscraperStreet NIGHT / CLEAR lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet NIGHT / CLEAR rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet NIGHT / CLEAR rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L3_SkyscraperStreet NIGHT / CLEAR key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91af8c798) {pitch: -7.690000, yaw: -142.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L3_SkyscraperStreet weather materials installed",
+      "passed": true,
+      "actual": 597
+    },
+    {
+      "check": "L3_SkyscraperStreet NIGHT / OVERCAST lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet NIGHT / OVERCAST rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet NIGHT / OVERCAST rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L3_SkyscraperStreet NIGHT / OVERCAST key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91af8c798) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L3_SkyscraperStreet weather materials installed",
+      "passed": true,
+      "actual": 597
+    },
+    {
+      "check": "L3_SkyscraperStreet NIGHT / RAIN lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet NIGHT / RAIN rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L3_SkyscraperStreet NIGHT / RAIN rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L3_SkyscraperStreet NIGHT / RAIN key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91af8c798) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L3_SkyscraperStreet weather materials installed",
+      "passed": true,
+      "actual": 597
+    },
+    {
+      "check": "L4_Shipyard real PIE world and environment actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Weather pair differs for L4_Shipyard",
+      "passed": true,
+      "actual": [
+        5,
+        0
+      ]
+    },
+    {
+      "check": "L4_Shipyard Lumen GI and reflections override is active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard DAY / CLEAR lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard DAY / CLEAR rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard DAY / CLEAR rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L4_Shipyard DAY / CLEAR key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91dba6d98) {pitch: -7.690000, yaw: -142.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L4_Shipyard weather materials installed",
+      "passed": true,
+      "actual": 824
+    },
+    {
+      "check": "L4_Shipyard DAY / OVERCAST lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard DAY / OVERCAST rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard DAY / OVERCAST rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L4_Shipyard DAY / OVERCAST key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91dba6d98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L4_Shipyard weather materials installed",
+      "passed": true,
+      "actual": 824
+    },
+    {
+      "check": "L4_Shipyard DAY / RAIN lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard DAY / RAIN rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard DAY / RAIN rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L4_Shipyard DAY / RAIN key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91dba6d98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L4_Shipyard weather materials installed",
+      "passed": true,
+      "actual": 824
+    },
+    {
+      "check": "L4_Shipyard NIGHT / CLEAR lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard NIGHT / CLEAR rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard NIGHT / CLEAR rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L4_Shipyard NIGHT / CLEAR key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91dba6d98) {pitch: -7.690000, yaw: -142.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L4_Shipyard weather materials installed",
+      "passed": true,
+      "actual": 824
+    },
+    {
+      "check": "L4_Shipyard NIGHT / OVERCAST lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard NIGHT / OVERCAST rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard NIGHT / OVERCAST rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L4_Shipyard NIGHT / OVERCAST key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91dba6d98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L4_Shipyard weather materials installed",
+      "passed": true,
+      "actual": 824
+    },
+    {
+      "check": "L4_Shipyard NIGHT / RAIN lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard NIGHT / RAIN rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L4_Shipyard NIGHT / RAIN rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L4_Shipyard NIGHT / RAIN key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91dba6d98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L4_Shipyard weather materials installed",
+      "passed": true,
+      "actual": 824
+    },
+    {
+      "check": "L5_Field real PIE world and environment actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Weather pair differs for L5_Field",
+      "passed": true,
+      "actual": [
+        1,
+        0
+      ]
+    },
+    {
+      "check": "L5_Field Lumen GI and reflections override is active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field DAY / CLEAR lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field DAY / CLEAR rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field DAY / CLEAR rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L5_Field DAY / CLEAR key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8ba5f9aa998) {pitch: -7.690000, yaw: -142.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L5_Field weather materials installed",
+      "passed": true,
+      "actual": 464
+    },
+    {
+      "check": "L5_Field DAY / OVERCAST lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field DAY / OVERCAST rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field DAY / OVERCAST rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L5_Field DAY / OVERCAST key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8ba5f9aa998) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L5_Field weather materials installed",
+      "passed": true,
+      "actual": 464
+    },
+    {
+      "check": "L5_Field DAY / RAIN lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field DAY / RAIN rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field DAY / RAIN rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L5_Field DAY / RAIN key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8ba5f9aa998) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L5_Field weather materials installed",
+      "passed": true,
+      "actual": 464
+    },
+    {
+      "check": "L5_Field NIGHT / CLEAR lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field NIGHT / CLEAR rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field NIGHT / CLEAR rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L5_Field NIGHT / CLEAR key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8ba5f9aa998) {pitch: -7.690000, yaw: -142.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L5_Field weather materials installed",
+      "passed": true,
+      "actual": 464
+    },
+    {
+      "check": "L5_Field NIGHT / OVERCAST lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field NIGHT / OVERCAST rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field NIGHT / OVERCAST rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L5_Field NIGHT / OVERCAST key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8ba5f9aa998) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L5_Field weather materials installed",
+      "passed": true,
+      "actual": 464
+    },
+    {
+      "check": "L5_Field NIGHT / RAIN lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field NIGHT / RAIN rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L5_Field NIGHT / RAIN rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L5_Field NIGHT / RAIN key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8ba5f9aa998) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L5_Field weather materials installed",
+      "passed": true,
+      "actual": 464
+    },
+    {
+      "check": "L6_MilitaryBase real PIE world and environment actor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "Weather pair differs for L6_MilitaryBase",
+      "passed": true,
+      "actual": [
+        4,
+        0
+      ]
+    },
+    {
+      "check": "L6_MilitaryBase Lumen GI and reflections override is active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase DAY / CLEAR lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase DAY / CLEAR rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase DAY / CLEAR rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L6_MilitaryBase DAY / CLEAR key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91bbf7f98) {pitch: -7.690000, yaw: -142.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L6_MilitaryBase weather materials installed",
+      "passed": true,
+      "actual": 760
+    },
+    {
+      "check": "L6_MilitaryBase DAY / OVERCAST lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase DAY / OVERCAST rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase DAY / OVERCAST rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L6_MilitaryBase DAY / OVERCAST key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91bbf7f98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L6_MilitaryBase weather materials installed",
+      "passed": true,
+      "actual": 760
+    },
+    {
+      "check": "L6_MilitaryBase DAY / RAIN lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase DAY / RAIN rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase DAY / RAIN rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L6_MilitaryBase DAY / RAIN key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91bbf7f98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L6_MilitaryBase weather materials installed",
+      "passed": true,
+      "actual": 760
+    },
+    {
+      "check": "L6_MilitaryBase NIGHT / CLEAR lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase NIGHT / CLEAR rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase NIGHT / CLEAR rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L6_MilitaryBase NIGHT / CLEAR key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91bbf7f98) {pitch: -7.690000, yaw: -142.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L6_MilitaryBase weather materials installed",
+      "passed": true,
+      "actual": 760
+    },
+    {
+      "check": "L6_MilitaryBase NIGHT / OVERCAST lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase NIGHT / OVERCAST rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase NIGHT / OVERCAST rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L6_MilitaryBase NIGHT / OVERCAST key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91bbf7f98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L6_MilitaryBase weather materials installed",
+      "passed": true,
+      "actual": 760
+    },
+    {
+      "check": "L6_MilitaryBase NIGHT / RAIN lighting active",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase NIGHT / RAIN rain state matches",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "check": "L6_MilitaryBase NIGHT / RAIN rain gain halved",
+      "passed": true,
+      "actual": 0.10000000149011612
+    },
+    {
+      "check": "L6_MilitaryBase NIGHT / RAIN key matches photographed sun or moon direction",
+      "passed": true,
+      "actual": "<Struct 'Rotator' (0x8b91bbf7f98) {pitch: -34.673000, yaw: 158.000000, roll: 0.000000}>"
+    },
+    {
+      "check": "L6_MilitaryBase weather materials installed",
+      "passed": true,
+      "actual": 760
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,2623 @@
+{
+ "units": "cm, Blender local axes (X fwd, Y left, Z up) before UE import",
+ "meshes": {
+  "K_IndWall_4x8": {
+   "pivot": "min",
+   "role": "wall",
+   "collision": "complex",
+   "minimap": true,
+   "note": "4 m x 8 m siding wall, x 0..4, y 0..0.25",
+   "min": [
+    0.0,
+    -5.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    30.0,
+    800.0
+   ],
+   "materials": [
+    "Siding",
+    "ConcreteDark"
+   ],
+   "tris": 24
+  },
+  "K_IndWall_Window_4x8": {
+   "pivot": "min",
+   "role": "wall",
+   "collision": "complex",
+   "minimap": true,
+   "note": "",
+   "min": [
+    0.0,
+    -5.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    30.0,
+    800.0
+   ],
+   "materials": [
+    "Siding",
+    "SteelDark",
+    "GlassDark",
+    "ConcreteDark"
+   ],
+   "tris": 96
+  },
+  "K_IndWall_Door_4x8": {
+   "pivot": "min",
+   "role": "wall",
+   "collision": "complex",
+   "minimap": true,
+   "note": "open roller door, 3.6 x 5 m clear",
+   "min": [
+    0.0,
+    -30.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    35.0,
+    800.0
+   ],
+   "materials": [
+    "Siding",
+    "PaintYellow",
+    "SteelDark",
+    "Hazard"
+   ],
+   "tris": 60
+  },
+  "K_IndRoof_8x8": {
+   "pivot": "min",
+   "role": "roof",
+   "collision": "complex",
+   "minimap": false,
+   "note": "roof panel, hidden in tactical map bake",
+   "min": [
+    0.0,
+    0.0,
+    -60.0
+   ],
+   "max": [
+    800.0,
+    800.0,
+    25.0
+   ],
+   "materials": [
+    "RoofMetal",
+    "SteelDark"
+   ],
+   "tris": 36
+  },
+  "K_SteelColumn_8": {
+   "pivot": "center",
+   "role": "column",
+   "collision": "complex",
+   "minimap": true,
+   "note": "",
+   "min": [
+    -30.0,
+    -30.0,
+    0.0
+   ],
+   "max": [
+    30.0,
+    30.0,
+    800.0
+   ],
+   "materials": [
+    "PaintBlue",
+    "SteelDark"
+   ],
+   "tris": 24
+  },
+  "K_Catwalk_4": {
+   "pivot": "min",
+   "role": "walkway",
+   "collision": "complex",
+   "minimap": true,
+   "note": "4 x 2.5 grating deck, top at z=0, rails on both long sides",
+   "min": [
+    -3.0,
+    0.0,
+    -40.0
+   ],
+   "max": [
+    403.0,
+    250.0,
+    105.0
+   ],
+   "materials": [
+    "Grating",
+    "PaintYellow"
+   ],
+   "tris": 156
+  },
+  "K_Catwalk_4_Open": {
+   "pivot": "min",
+   "role": "walkway",
+   "collision": "complex",
+   "minimap": true,
+   "note": "4 x 2.5 grating deck, no rails (wall side / joins)",
+   "min": [
+    0.0,
+    0.0,
+    -40.0
+   ],
+   "max": [
+    400.0,
+    250.0,
+    0.0
+   ],
+   "materials": [
+    "Grating",
+    "PaintYellow"
+   ],
+   "tris": 36
+  },
+  "K_Catwalk_4_Rail1": {
+   "pivot": "min",
+   "role": "walkway",
+   "collision": "complex",
+   "minimap": true,
+   "note": "rail on +Y side only",
+   "min": [
+    -3.0,
+    0.0,
+    -40.0
+   ],
+   "max": [
+    403.0,
+    250.0,
+    105.0
+   ],
+   "materials": [
+    "Grating",
+    "PaintYellow"
+   ],
+   "tris": 96
+  },
+  "K_CatwalkLeg_4": {
+   "pivot": "center",
+   "role": "column",
+   "collision": "complex",
+   "minimap": true,
+   "note": "",
+   "min": [
+    -10.0,
+    -10.0,
+    0.0
+   ],
+   "max": [
+    10.0,
+    10.0,
+    400.0
+   ],
+   "materials": [
+    "PaintYellow"
+   ],
+   "tris": 12
+  },
+  "K_StairSteel_4": {
+   "pivot": "min",
+   "role": "stair",
+   "collision": "complex",
+   "minimap": true,
+   "note": "rise 4 m over 6.4 m run along +X, 1.6 m wide (y 0..1.6)",
+   "min": [
+    -3.0,
+    -6.0,
+    -12.0
+   ],
+   "max": [
+    643.0,
+    166.0,
+    500.0
+   ],
+   "materials": [
+    "Grating",
+    "SteelDark",
+    "PaintYellow"
+   ],
+   "tris": 390
+  },
+  "K_StairSteel_4W": {
+   "pivot": "min",
+   "role": "stair",
+   "collision": "complex",
+   "minimap": true,
+   "note": "wide: rise 4 m over 6.4 m run along +X, 2.2 m wide (y 0..2.2); use where the 1.6 m stair leaves too narrow a navmesh strip",
+   "min": [
+    -3.0,
+    -6.0,
+    -12.0
+   ],
+   "max": [
+    643.0,
+    226.0,
+    500.0
+   ],
+   "materials": [
+    "Grating",
+    "SteelDark",
+    "PaintYellow"
+   ],
+   "tris": 414
+  },
+  "K_StairSteel_2p6": {
+   "pivot": "min",
+   "role": "stair",
+   "collision": "complex",
+   "minimap": true,
+   "note": "rise 2.6 m (one container) over 4.2 m run along +X, 2.0 m wide",
+   "min": [
+    -3.0,
+    -6.0,
+    -12.0
+   ],
+   "max": [
+    423.0,
+    206.0,
+    360.0
+   ],
+   "materials": [
+    "Grating",
+    "SteelDark",
+    "PaintYellow"
+   ],
+   "tris": 282
+  },
+  "K_StairConcrete_3": {
+   "pivot": "min",
+   "role": "stair",
+   "collision": "complex",
+   "minimap": true,
+   "note": "solid concrete stair, rise 3.5 m over 6 m, 3 m wide",
+   "min": [
+    0.0,
+    -6.0,
+    0.0
+   ],
+   "max": [
+    600.0,
+    306.0,
+    375.0
+   ],
+   "materials": [
+    "Concrete",
+    "ConcreteDark"
+   ],
+   "tris": 224
+  },
+  "K_Conveyor_4": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "4 x 1.2 m, top 0.75 m: jump-on low cover",
+   "min": [
+    -200.0,
+    -65.0,
+    0.0
+   ],
+   "max": [
+    200.0,
+    65.0,
+    80.0
+   ],
+   "materials": [
+    "Rubber",
+    "PaintYellow",
+    "SteelDark"
+   ],
+   "tris": 96
+  },
+  "K_Machine_Press": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "3 x 3 m footprint, 4.5 m tall: full cover",
+   "min": [
+    -150.0,
+    -150.0,
+    0.0
+   ],
+   "max": [
+    160.0,
+    150.0,
+    490.0
+   ],
+   "materials": [
+    "ConcreteDark",
+    "PaintGreen",
+    "SteelDark",
+    "PaintYellow"
+   ],
+   "tris": 104
+  },
+  "K_Machine_Lathe": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "4 x 1.6 m, 1.1 m tall: shoot-over cover, double-jump on",
+   "min": [
+    -200.0,
+    -80.0,
+    0.0
+   ],
+   "max": [
+    200.0,
+    80.0,
+    160.0
+   ],
+   "materials": [
+    "PaintGrey",
+    "SteelDark",
+    "PaintOrange"
+   ],
+   "tris": 48
+  },
+  "K_Machine_Generator": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "2.5 x 1.5 x 1.8",
+   "min": [
+    -125.0,
+    -75.0,
+    0.0
+   ],
+   "max": [
+    125.0,
+    75.0,
+    180.0
+   ],
+   "materials": [
+    "SteelDark",
+    "PaintOrange"
+   ],
+   "tris": 60
+  },
+  "K_Tank_Vertical": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "3 m diameter, 6.2 m tall chemical tank on legs",
+   "min": [
+    -155.0,
+    -155.0,
+    0.0
+   ],
+   "max": [
+    155.0,
+    155.0,
+    620.0
+   ],
+   "materials": [
+    "SteelDark",
+    "PaintWhite",
+    "PaintBlue"
+   ],
+   "tris": 214
+  },
+  "K_Tank_Horizontal": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "7 m long, 2.4 m diameter fuel tank on saddles, top 3 m",
+   "min": [
+    -350.0,
+    -125.0,
+    0.0
+   ],
+   "max": [
+    350.0,
+    125.0,
+    305.0
+   ],
+   "materials": [
+    "ConcreteDark",
+    "PaintWhite",
+    "PaintRed"
+   ],
+   "tris": 148
+  },
+  "K_PipeRack_8": {
+   "pivot": "center",
+   "role": "overhead",
+   "collision": "complex",
+   "minimap": true,
+   "note": "8 m pipe rack, deck at 4 m, walk under",
+   "min": [
+    -400.0,
+    -125.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    125.0,
+    498.3
+   ],
+   "materials": [
+    "PaintBlue",
+    "PaintGrey",
+    "PaintYellow",
+    "Rust",
+    "PaintRed"
+   ],
+   "tris": 240
+  },
+  "K_Rack_8": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "8 x 1.4 x 5 m storage rack with goods: full cover",
+   "min": [
+    -406.0,
+    -70.0,
+    0.0
+   ],
+   "max": [
+    406.0,
+    70.0,
+    500.0
+   ],
+   "materials": [
+    "PaintOrange",
+    "PaintBlue",
+    "Wood",
+    "PaintGrey"
+   ],
+   "tris": 348
+  },
+  "K_PalletStack": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "1.2 x 1.0 x 1.3 boxed pallet",
+   "min": [
+    -60.0,
+    -50.0,
+    0.0
+   ],
+   "max": [
+    60.0,
+    50.0,
+    131.0
+   ],
+   "materials": [
+    "Wood",
+    "PaintBlue"
+   ],
+   "tris": 36
+  },
+  "K_Pallet": {
+   "pivot": "center",
+   "role": "decal",
+   "collision": "complex",
+   "minimap": true,
+   "note": "1.2 x 1.0 x 0.15",
+   "min": [
+    -60.0,
+    -50.0,
+    0.0
+   ],
+   "max": [
+    60.0,
+    50.0,
+    15.0
+   ],
+   "materials": [
+    "Wood"
+   ],
+   "tris": 12
+  },
+  "K_Forklift": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "2.8 x 1.2 x 2.2 (cab); forks +X",
+   "min": [
+    -140.0,
+    -70.0,
+    0.0
+   ],
+   "max": [
+    190.0,
+    70.0,
+    230.0
+   ],
+   "materials": [
+    "PaintYellow",
+    "SteelDark",
+    "Rubber"
+   ],
+   "tris": 168
+  },
+  "K_JerseyBarrier": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "2 x 0.6 x 0.8 m: jump-on low cover",
+   "min": [
+    -100.0,
+    -31.0,
+    0.0
+   ],
+   "max": [
+    100.0,
+    31.0,
+    80.0
+   ],
+   "materials": [
+    "Concrete",
+    "Hazard"
+   ],
+   "tris": 34
+  },
+  "K_ConcreteWall_4": {
+   "pivot": "min",
+   "role": "wall",
+   "collision": "complex",
+   "minimap": true,
+   "note": "perimeter wall 4 x 0.4 x 3.5, x 0..4",
+   "min": [
+    0.0,
+    -5.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    45.0,
+    370.0
+   ],
+   "materials": [
+    "Concrete",
+    "ConcreteDark"
+   ],
+   "tris": 24
+  },
+  "K_ChainFence_4": {
+   "pivot": "min",
+   "role": "fence",
+   "collision": "pawn_only",
+   "minimap": true,
+   "note": "chain-link fence 4 x 3 m: blocks movement, not sight or bullets",
+   "min": [
+    0.0,
+    -4.3,
+    0.0
+   ],
+   "max": [
+    400.0,
+    4.3,
+    310.0
+   ],
+   "materials": [
+    "PaintGrey",
+    "ChainLink"
+   ],
+   "tris": 62
+  },
+  "K_LoadingDock_8": {
+   "pivot": "min",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "8 x 4 m dock, top 1.2 m (double-jump or ramp)",
+   "min": [
+    0.0,
+    -25.0,
+    0.0
+   ],
+   "max": [
+    800.0,
+    400.0,
+    125.0
+   ],
+   "materials": [
+    "Concrete",
+    "Hazard",
+    "Rubber"
+   ],
+   "tris": 60
+  },
+  "K_DockRamp": {
+   "pivot": "min",
+   "role": "ramp",
+   "collision": "complex",
+   "minimap": true,
+   "note": "ramp 6 m long x 3 m wide rising 1.2 m along +X",
+   "min": [
+    0.0,
+    0.0,
+    -120.0
+   ],
+   "max": [
+    600.0,
+    300.0,
+    120.0
+   ],
+   "materials": [
+    "Concrete"
+   ],
+   "tris": 10
+  },
+  "K_Smokestack": {
+   "pivot": "center",
+   "role": "backdrop",
+   "collision": "complex",
+   "minimap": true,
+   "note": "3 m diameter, 32 m tall",
+   "min": [
+    -180.0,
+    -175.5,
+    0.0
+   ],
+   "max": [
+    180.0,
+    175.5,
+    3200.0
+   ],
+   "materials": [
+    "Brick",
+    "PaintRed"
+   ],
+   "tris": 156
+  },
+  "K_BackdropFactory": {
+   "pivot": "center",
+   "role": "backdrop",
+   "collision": "complex",
+   "minimap": true,
+   "note": "40 x 20 x 14 m factory block with sawtooth roof",
+   "min": [
+    -2000.0,
+    -1000.0,
+    0.0
+   ],
+   "max": [
+    2000.0,
+    1000.0,
+    1450.0
+   ],
+   "materials": [
+    "FactoryFacade",
+    "RoofMetal",
+    "GlassDark"
+   ],
+   "tris": 129
+  },
+  "K_BackdropTower": {
+   "pivot": "center",
+   "role": "backdrop",
+   "collision": "complex",
+   "minimap": true,
+   "note": "24 x 24 x 90 m glass tower (far backdrop)",
+   "min": [
+    -1230.0,
+    -1230.0,
+    0.0
+   ],
+   "max": [
+    1230.0,
+    1230.0,
+    9500.0
+   ],
+   "materials": [
+    "TowerGlass",
+    "ConcreteDark",
+    "SteelDark"
+   ],
+   "tris": 36
+  },
+  "K_LightMast": {
+   "pivot": "center",
+   "role": "decor",
+   "collision": "complex",
+   "minimap": true,
+   "note": "12 m floodlight mast",
+   "min": [
+    -120.0,
+    -30.0,
+    0.0
+   ],
+   "max": [
+    120.0,
+    50.0,
+    1240.0
+   ],
+   "materials": [
+    "PaintGrey",
+    "SteelDark",
+    "PaintWhite"
+   ],
+   "tris": 76
+  },
+  "K_Office_8x12": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "8 x 12 x 4 m site office; roof walkable at 4.1 m, railing on 3 sides, +X edge open",
+   "min": [
+    -410.0,
+    -610.0,
+    0.0
+   ],
+   "max": [
+    410.0,
+    610.0,
+    515.0
+   ],
+   "materials": [
+    "PaintWhite",
+    "ConcreteDark",
+    "GlassDark",
+    "PaintBlue",
+    "PaintYellow"
+   ],
+   "tris": 336
+  },
+  "K_Container20_Red": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "6.06 x 2.44 x 2.59 m ISO container; stack every 2.59 m",
+   "min": [
+    -305.0,
+    -124.0,
+    0.0
+   ],
+   "max": [
+    308.0,
+    124.0,
+    261.0
+   ],
+   "materials": [
+    "ContainerRed",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_Container40_Red": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "12.19 x 2.44 x 2.59 m ISO container; stack every 2.59 m",
+   "min": [
+    -611.5,
+    -124.0,
+    0.0
+   ],
+   "max": [
+    614.5,
+    124.0,
+    261.0
+   ],
+   "materials": [
+    "ContainerRed",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_Container20_Blue": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "6.06 x 2.44 x 2.59 m ISO container; stack every 2.59 m",
+   "min": [
+    -305.0,
+    -124.0,
+    0.0
+   ],
+   "max": [
+    308.0,
+    124.0,
+    261.0
+   ],
+   "materials": [
+    "ContainerBlue",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_Container40_Blue": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "12.19 x 2.44 x 2.59 m ISO container; stack every 2.59 m",
+   "min": [
+    -611.5,
+    -124.0,
+    0.0
+   ],
+   "max": [
+    614.5,
+    124.0,
+    261.0
+   ],
+   "materials": [
+    "ContainerBlue",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_Container20_Green": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "6.06 x 2.44 x 2.59 m ISO container; stack every 2.59 m",
+   "min": [
+    -305.0,
+    -124.0,
+    0.0
+   ],
+   "max": [
+    308.0,
+    124.0,
+    261.0
+   ],
+   "materials": [
+    "ContainerGreen",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_Container40_Green": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "12.19 x 2.44 x 2.59 m ISO container; stack every 2.59 m",
+   "min": [
+    -611.5,
+    -124.0,
+    0.0
+   ],
+   "max": [
+    614.5,
+    124.0,
+    261.0
+   ],
+   "materials": [
+    "ContainerGreen",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_Container20_Orange": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "6.06 x 2.44 x 2.59 m ISO container; stack every 2.59 m",
+   "min": [
+    -305.0,
+    -124.0,
+    0.0
+   ],
+   "max": [
+    308.0,
+    124.0,
+    261.0
+   ],
+   "materials": [
+    "ContainerOrange",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_Container40_Orange": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "12.19 x 2.44 x 2.59 m ISO container; stack every 2.59 m",
+   "min": [
+    -611.5,
+    -124.0,
+    0.0
+   ],
+   "max": [
+    614.5,
+    124.0,
+    261.0
+   ],
+   "materials": [
+    "ContainerOrange",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_Container20_Grey": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "6.06 x 2.44 x 2.59 m ISO container; stack every 2.59 m",
+   "min": [
+    -305.0,
+    -124.0,
+    0.0
+   ],
+   "max": [
+    308.0,
+    124.0,
+    261.0
+   ],
+   "materials": [
+    "ContainerGrey",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_Container40_Grey": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "12.19 x 2.44 x 2.59 m ISO container; stack every 2.59 m",
+   "min": [
+    -611.5,
+    -124.0,
+    0.0
+   ],
+   "max": [
+    614.5,
+    124.0,
+    261.0
+   ],
+   "materials": [
+    "ContainerGrey",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_Container20_Teal": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "6.06 x 2.44 x 2.59 m ISO container; stack every 2.59 m",
+   "min": [
+    -305.0,
+    -124.0,
+    0.0
+   ],
+   "max": [
+    308.0,
+    124.0,
+    261.0
+   ],
+   "materials": [
+    "ContainerTeal",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_Container40_Teal": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "12.19 x 2.44 x 2.59 m ISO container; stack every 2.59 m",
+   "min": [
+    -611.5,
+    -124.0,
+    0.0
+   ],
+   "max": [
+    614.5,
+    124.0,
+    261.0
+   ],
+   "materials": [
+    "ContainerTeal",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_GantryCrane": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "ship-to-shore crane: legs 16 m (X) x 14 m (Y) apart, boom to +Y; 34 m tall",
+   "min": [
+    -870.0,
+    -3000.0,
+    0.0
+   ],
+   "max": [
+    870.0,
+    4000.0,
+    3400.0
+   ],
+   "materials": [
+    "Rubber",
+    "PaintOrange",
+    "PaintWhite"
+   ],
+   "tris": 180
+  },
+  "K_Bollard": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "mooring bollard 0.8 m",
+   "min": [
+    -40.0,
+    -38.0,
+    0.0
+   ],
+   "max": [
+    40.0,
+    38.0,
+    80.0
+   ],
+   "materials": [
+    "SteelDark"
+   ],
+   "tris": 72
+  },
+  "K_QuayEdge_8": {
+   "pivot": "min",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "8 m quay edge kerb + fender, top 0.4 m",
+   "min": [
+    0.0,
+    0.0,
+    -300.0
+   ],
+   "max": [
+    800.0,
+    160.0,
+    40.0
+   ],
+   "materials": [
+    "ConcreteDark",
+    "Concrete",
+    "Rubber"
+   ],
+   "tris": 60
+  },
+  "K_ShipHull": {
+   "pivot": "center",
+   "role": "structure",
+   "collision": "complex",
+   "minimap": true,
+   "note": "cargo ship hull 65 x 18 m, deck 5.6 m; bow +X; railing gaps at local x -6..-2 and 14..18",
+   "min": [
+    -3206.4,
+    -901.8,
+    -600.0
+   ],
+   "max": [
+    3306.6,
+    901.8,
+    655.0
+   ],
+   "materials": [
+    "PaintRed",
+    "SteelDark",
+    "PaintWhite",
+    "Grating"
+   ],
+   "tris": 972
+  },
+  "K_ShipBridge": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "bridge superstructure 10 x 16 x 10 m; wing deck at +4 m (stairs in layout)",
+   "min": [
+    -505.0,
+    -803.0,
+    0.0
+   ],
+   "max": [
+    505.0,
+    803.0,
+    1400.0
+   ],
+   "materials": [
+    "PaintWhite",
+    "GlassDark",
+    "SteelDark",
+    "PaintRed"
+   ],
+   "tris": 276
+  },
+  "K_Gangway": {
+   "pivot": "min",
+   "role": "ramp",
+   "collision": "complex",
+   "minimap": true,
+   "note": "gangway ramp 14 m x 2 m rising 5.5 m along +X",
+   "min": [
+    -3.0,
+    0.0,
+    -30.0
+   ],
+   "max": [
+    1403.0,
+    200.0,
+    650.0
+   ],
+   "materials": [
+    "Grating",
+    "PaintWhite"
+   ],
+   "tris": 210
+  },
+  "K_Water_120": {
+   "pivot": "center",
+   "role": "water",
+   "collision": "none",
+   "minimap": true,
+   "note": "120 x 120 m water surface at z=-1.5 m",
+   "min": [
+    -6000.0,
+    -6000.0,
+    -150.0
+   ],
+   "max": [
+    6000.0,
+    6000.0,
+    -150.0
+   ],
+   "materials": [
+    "Water"
+   ],
+   "tris": 2
+  },
+  "K_StraddleCarrier": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "straddle carrier 9 x 5 x 14 m frame (walk under, legs = cover)",
+   "min": [
+    -455.0,
+    -270.0,
+    0.0
+   ],
+   "max": [
+    460.0,
+    270.0,
+    1520.0
+   ],
+   "materials": [
+    "Rubber",
+    "PaintYellow",
+    "PaintWhite"
+   ],
+   "tris": 156
+  },
+  "K_Tower_A": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "24 x 24 x 80 m glass tower; storefront podium is built from NewMap facades",
+   "min": [
+    -1240.0,
+    -1240.0,
+    0.0
+   ],
+   "max": [
+    1240.0,
+    1240.0,
+    8150.0
+   ],
+   "materials": [
+    "TowerGlass",
+    "ConcreteDark"
+   ],
+   "tris": 96
+  },
+  "K_Tower_B": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "20 x 32 x 64 m tower with setback crown",
+   "min": [
+    -1030.0,
+    -1630.0,
+    0.0
+   ],
+   "max": [
+    1030.0,
+    1630.0,
+    7000.0
+   ],
+   "materials": [
+    "TowerGlass",
+    "ConcreteDark",
+    "SteelDark"
+   ],
+   "tris": 60
+  },
+  "K_Podium_12x12": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "12 x 12 x 7 m podium block; flat roof walkable at 7 m (parapets per level)",
+   "min": [
+    -610.0,
+    -610.0,
+    0.0
+   ],
+   "max": [
+    610.0,
+    610.0,
+    700.0
+   ],
+   "materials": [
+    "Concrete",
+    "GlassDark",
+    "ConcreteDark"
+   ],
+   "tris": 72
+  },
+  "K_Skybridge_24": {
+   "pivot": "center",
+   "role": "walkway",
+   "collision": "complex",
+   "minimap": true,
+   "note": "24 x 4 m pedestrian bridge along X, deck at z=0 (place at +7 m), parapets 1.1 m",
+   "min": [
+    -1200.0,
+    -220.0,
+    -120.0
+   ],
+   "max": [
+    1200.0,
+    220.0,
+    320.0
+   ],
+   "materials": [
+    "Concrete",
+    "ConcreteDark",
+    "SteelDark",
+    "GlassDark"
+   ],
+   "tris": 180
+  },
+  "K_Bus": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "12 x 2.6 x 3.2 m city bus",
+   "min": [
+    -600.0,
+    -132.0,
+    0.0
+   ],
+   "max": [
+    602.0,
+    132.0,
+    325.0
+   ],
+   "materials": [
+    "PaintBlue",
+    "GlassDark",
+    "PaintWhite",
+    "Rubber"
+   ],
+   "tris": 94
+  },
+  "K_Car_Sedan": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "4.6 x 1.9 x 1.45 m sedan: double-jump on",
+   "min": [
+    -230.0,
+    -100.0,
+    0.0
+   ],
+   "max": [
+    230.0,
+    100.0,
+    145.0
+   ],
+   "materials": [
+    "PaintGrey",
+    "GlassDark",
+    "Rubber"
+   ],
+   "tris": 72
+  },
+  "K_Car_Wreck": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "burnt sedan wreck 4.6 x 1.9 x 1.2",
+   "min": [
+    -230.0,
+    -95.0,
+    15.0
+   ],
+   "max": [
+    230.0,
+    95.0,
+    120.0
+   ],
+   "materials": [
+    "Rust",
+    "SteelDark"
+   ],
+   "tris": 24
+  },
+  "K_Planter": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "2.4 x 2.4 x 0.7 m planter with shrubs: jump-on",
+   "min": [
+    -120.0,
+    -120.0,
+    0.0
+   ],
+   "max": [
+    120.0,
+    120.0,
+    170.0
+   ],
+   "materials": [
+    "Concrete",
+    "Dirt",
+    "Foliage"
+   ],
+   "tris": 30
+  },
+  "K_Scaffold_4": {
+   "pivot": "min",
+   "role": "walkway",
+   "collision": "complex",
+   "minimap": true,
+   "note": "scaffold bay 4 x 1.6 m, plank deck at 3 m: stack for 6 m",
+   "min": [
+    -3.0,
+    -1.0,
+    0.0
+   ],
+   "max": [
+    403.0,
+    161.0,
+    405.0
+   ],
+   "materials": [
+    "PaintGrey",
+    "Wood"
+   ],
+   "tris": 224
+  },
+  "K_SubwayEntrance": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "4 x 8 m subway entrance kiosk 3 m tall (cover block)",
+   "min": [
+    -220.0,
+    -425.0,
+    0.0
+   ],
+   "max": [
+    220.0,
+    420.0,
+    300.0
+   ],
+   "materials": [
+    "ConcreteDark",
+    "SteelDark",
+    "PaintGreen",
+    "PaintWhite"
+   ],
+   "tris": 60
+  },
+  "K_BusShelter": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "4 x 1.5 x 2.6 m shelter",
+   "min": [
+    -210.0,
+    -70.0,
+    0.0
+   ],
+   "max": [
+    210.0,
+    80.0,
+    265.0
+   ],
+   "materials": [
+    "GlassDark",
+    "SteelDark",
+    "Wood"
+   ],
+   "tris": 36
+  },
+  "K_Fountain": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "8 m fountain: rim 0.7 m (jump-on), centre plinth 2 m",
+   "min": [
+    -400.0,
+    -400.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    400.0,
+    320.0
+   ],
+   "materials": [
+    "Concrete",
+    "Water",
+    "ConcreteDark",
+    "PaintGrey"
+   ],
+   "tris": 232
+  },
+  "K_ConcreteColumn_7": {
+   "pivot": "center",
+   "role": "column",
+   "collision": "complex",
+   "minimap": true,
+   "note": "0.8 m column, 7 m",
+   "min": [
+    -40.0,
+    -40.0,
+    0.0
+   ],
+   "max": [
+    40.0,
+    40.0,
+    700.0
+   ],
+   "materials": [
+    "Concrete"
+   ],
+   "tris": 12
+  },
+  "K_Deck_4": {
+   "pivot": "min",
+   "role": "walkway",
+   "collision": "complex",
+   "minimap": true,
+   "note": "4 x 4 m concrete slab, 0.4 m thick, top at z=0",
+   "min": [
+    0.0,
+    0.0,
+    -40.0
+   ],
+   "max": [
+    400.0,
+    400.0,
+    0.0
+   ],
+   "materials": [
+    "Concrete"
+   ],
+   "tris": 12
+  },
+  "K_Parapet_4": {
+   "pivot": "min",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "4 m parapet 0.25 x 1.1 m",
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    25.0,
+    110.0
+   ],
+   "materials": [
+    "ConcreteDark"
+   ],
+   "tris": 12
+  },
+  "K_Mark_Line_4": {
+   "pivot": "center",
+   "role": "decal",
+   "collision": "none",
+   "minimap": true,
+   "note": "road line 4 x 0.15 m",
+   "min": [
+    -200.0,
+    -7.5,
+    2.0
+   ],
+   "max": [
+    200.0,
+    7.5,
+    2.0
+   ],
+   "materials": [
+    "MarkWhite"
+   ],
+   "tris": 2
+  },
+  "K_Mark_Yellow_4": {
+   "pivot": "center",
+   "role": "decal",
+   "collision": "none",
+   "minimap": true,
+   "note": "",
+   "min": [
+    -200.0,
+    -15.0,
+    2.0
+   ],
+   "max": [
+    200.0,
+    16.0,
+    2.0
+   ],
+   "materials": [
+    "MarkYellow"
+   ],
+   "tris": 4
+  },
+  "K_Mark_Crosswalk_8": {
+   "pivot": "center",
+   "role": "decal",
+   "collision": "none",
+   "minimap": true,
+   "note": "zebra crossing 8 m (across Y) x 4 m (X)",
+   "min": [
+    -200.0,
+    -380.0,
+    2.0
+   ],
+   "max": [
+    200.0,
+    375.0,
+    2.0
+   ],
+   "materials": [
+    "MarkWhite"
+   ],
+   "tris": 16
+  },
+  "K_Ground_Asphalt_20": {
+   "pivot": "min",
+   "role": "ground",
+   "collision": "complex",
+   "minimap": true,
+   "note": "20 x 20 m ground tile, top at z=0",
+   "min": [
+    0.0,
+    0.0,
+    -30.0
+   ],
+   "max": [
+    2000.0,
+    2000.0,
+    0.0
+   ],
+   "materials": [
+    "Asphalt"
+   ],
+   "tris": 10
+  },
+  "K_Ground_Concrete_20": {
+   "pivot": "min",
+   "role": "ground",
+   "collision": "complex",
+   "minimap": true,
+   "note": "20 x 20 m ground tile, top at z=0",
+   "min": [
+    0.0,
+    0.0,
+    -30.0
+   ],
+   "max": [
+    2000.0,
+    2000.0,
+    0.0
+   ],
+   "materials": [
+    "ConcreteFloor"
+   ],
+   "tris": 10
+  },
+  "K_Ground_Pavers_20": {
+   "pivot": "min",
+   "role": "ground",
+   "collision": "complex",
+   "minimap": true,
+   "note": "20 x 20 m ground tile, top at z=0",
+   "min": [
+    0.0,
+    0.0,
+    -30.0
+   ],
+   "max": [
+    2000.0,
+    2000.0,
+    0.0
+   ],
+   "materials": [
+    "Pavers"
+   ],
+   "tris": 10
+  },
+  "K_Ground_Grass_20": {
+   "pivot": "min",
+   "role": "ground",
+   "collision": "complex",
+   "minimap": true,
+   "note": "20 x 20 m ground tile, top at z=0",
+   "min": [
+    0.0,
+    0.0,
+    -30.0
+   ],
+   "max": [
+    2000.0,
+    2000.0,
+    0.0
+   ],
+   "materials": [
+    "Grass"
+   ],
+   "tris": 10
+  },
+  "K_Ground_Dirt_20": {
+   "pivot": "min",
+   "role": "ground",
+   "collision": "complex",
+   "minimap": true,
+   "note": "20 x 20 m ground tile, top at z=0",
+   "min": [
+    0.0,
+    0.0,
+    -30.0
+   ],
+   "max": [
+    2000.0,
+    2000.0,
+    0.0
+   ],
+   "materials": [
+    "Dirt"
+   ],
+   "tris": 10
+  },
+  "K_Ground_ConcreteDark_20": {
+   "pivot": "min",
+   "role": "ground",
+   "collision": "complex",
+   "minimap": true,
+   "note": "20 x 20 m ground tile, top at z=0",
+   "min": [
+    0.0,
+    0.0,
+    -30.0
+   ],
+   "max": [
+    2000.0,
+    2000.0,
+    0.0
+   ],
+   "materials": [
+    "ConcreteDark"
+   ],
+   "tris": 10
+  },
+  "K_Kerb_4": {
+   "pivot": "min",
+   "role": "decal",
+   "collision": "complex",
+   "minimap": true,
+   "note": "4 m kerb 0.3 x 0.15 (walkable)",
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    30.0,
+    15.0
+   ],
+   "materials": [
+    "Concrete"
+   ],
+   "tris": 12
+  },
+  "K_Rock_A": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "boulder ~3.4 x 2.6 x 2.2 m: full cover",
+   "min": [
+    -151.5,
+    -122.7,
+    -20.0
+   ],
+   "max": [
+    166.5,
+    127.4,
+    220.0
+   ],
+   "materials": [
+    "Rock"
+   ],
+   "tris": 25
+  },
+  "K_Rock_B": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "rock ~2.4 x 1.8 x 1.0 m: low cover, double-jump on",
+   "min": [
+    -119.0,
+    -72.6,
+    -20.0
+   ],
+   "max": [
+    107.0,
+    96.2,
+    100.0
+   ],
+   "materials": [
+    "Rock"
+   ],
+   "tris": 25
+  },
+  "K_Rock_C": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "rock slab ~5 x 2.4 x 2.8 m",
+   "min": [
+    -223.6,
+    -101.1,
+    -20.0
+   ],
+   "max": [
+    207.5,
+    127.7,
+    280.0
+   ],
+   "materials": [
+    "Rock"
+   ],
+   "tris": 25
+  },
+  "K_Bush_A": {
+   "pivot": "center",
+   "role": "conceal",
+   "collision": "sight_only",
+   "minimap": true,
+   "note": "bush 2.4 m: blocks enemy sight only",
+   "min": [
+    -130.0,
+    -130.0,
+    0.0
+   ],
+   "max": [
+    130.0,
+    130.0,
+    170.0
+   ],
+   "materials": [
+    "Foliage"
+   ],
+   "tris": 10
+  },
+  "K_Bush_B": {
+   "pivot": "center",
+   "role": "conceal",
+   "collision": "sight_only",
+   "minimap": true,
+   "note": "wide hedge bush 4 x 1.6 m",
+   "min": [
+    -215.0,
+    -82.3,
+    0.0
+   ],
+   "max": [
+    215.0,
+    82.3,
+    160.0
+   ],
+   "materials": [
+    "Foliage"
+   ],
+   "tris": 18
+  },
+  "K_TallGrass": {
+   "pivot": "center",
+   "role": "conceal",
+   "collision": "sight_only",
+   "minimap": true,
+   "note": "tall grass patch 4 x 4 m, 1.3 m",
+   "min": [
+    -239.3,
+    -215.1,
+    0.0
+   ],
+   "max": [
+    212.9,
+    219.2,
+    139.5
+   ],
+   "materials": [
+    "TallGrass"
+   ],
+   "tris": 52
+  },
+  "K_GrassBlock_4": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "grass berm 4 x 2 m, 1.1 m high: low cover, double-jump on",
+   "min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "max": [
+    200.0,
+    100.0,
+    110.0
+   ],
+   "materials": [
+    "Dirt",
+    "Grass"
+   ],
+   "tris": 22
+  },
+  "K_GrassBlock_8": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "grass berm 8 x 3 m, 1.4 m high, ramped ends (walk up)",
+   "min": [
+    -400.0,
+    -150.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    150.0,
+    140.0
+   ],
+   "materials": [
+    "Grass"
+   ],
+   "tris": 10
+  },
+  "K_Knoll": {
+   "pivot": "center",
+   "role": "walkway",
+   "collision": "complex",
+   "minimap": true,
+   "note": "grass knoll 24 m dia, flat top 8 m dia at 3 m, ~21 deg slopes",
+   "min": [
+    -1200.0,
+    -1200.0,
+    -20.0
+   ],
+   "max": [
+    1200.0,
+    1200.0,
+    300.0
+   ],
+   "materials": [
+    "Grass"
+   ],
+   "tris": 46
+  },
+  "K_HayBale_Round": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "round bale 1.6 m dia, lying: 1.6 m (double-jump)",
+   "min": [
+    -80.0,
+    -60.0,
+    2.0
+   ],
+   "max": [
+    80.0,
+    60.0,
+    158.0
+   ],
+   "materials": [
+    "Hay"
+   ],
+   "tris": 52
+  },
+  "K_HayStack": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "square bales stack 3 x 1.2 x 1.0 m (low cover)",
+   "min": [
+    -148.0,
+    -58.0,
+    0.0
+   ],
+   "max": [
+    148.0,
+    58.0,
+    100.0
+   ],
+   "materials": [
+    "Hay"
+   ],
+   "tris": 60
+  },
+  "K_Log_Fallen": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "fallen trunk 8 m, 0.9 m high",
+   "min": [
+    -400.0,
+    -45.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    93.0,
+    140.0
+   ],
+   "materials": [
+    "Bark"
+   ],
+   "tris": 56
+  },
+  "K_StoneWall_4": {
+   "pivot": "min",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "field stone wall 4 x 0.7 x 1.0 m",
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    70.0,
+    105.0
+   ],
+   "materials": [
+    "Rock"
+   ],
+   "tris": 24
+  },
+  "K_StoneWall_Broken_4": {
+   "pivot": "min",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "broken stone wall, gap in middle",
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    70.0,
+    100.0
+   ],
+   "materials": [
+    "Rock"
+   ],
+   "tris": 36
+  },
+  "K_Fence_Wood_4": {
+   "pivot": "min",
+   "role": "fence",
+   "collision": "pawn_only",
+   "minimap": true,
+   "note": "rail fence 4 x 1.2 m (blocks movement only)",
+   "min": [
+    0.0,
+    -7.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    7.0,
+    125.0
+   ],
+   "materials": [
+    "Wood"
+   ],
+   "tris": 60
+  },
+  "K_Barn_Ruin": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "ruined barn 10 x 7 m: 3 walls, gaps, half roof at 5.2 m; loft deck at 2.8 m (2.2 m headroom)",
+   "min": [
+    -500.0,
+    -360.0,
+    -12.0
+   ],
+   "max": [
+    500.0,
+    350.0,
+    540.0
+   ],
+   "materials": [
+    "Wood",
+    "RoofMetal"
+   ],
+   "tris": 258
+  },
+  "K_Tree_A": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "tree: trunk 0.6 m blocks; canopy blocks sight",
+   "min": [
+    -280.0,
+    -280.0,
+    0.0
+   ],
+   "max": [
+    280.0,
+    280.0,
+    844.0
+   ],
+   "materials": [
+    "Bark",
+    "Foliage"
+   ],
+   "tris": 52
+  },
+  "K_TreeLine_20": {
+   "pivot": "center",
+   "role": "backdrop",
+   "collision": "none",
+   "minimap": true,
+   "note": "20 m tree-line card cluster (boundary dressing)",
+   "min": [
+    -1226.2,
+    -267.1,
+    0.0
+   ],
+   "max": [
+    1173.6,
+    267.1,
+    1154.7
+   ],
+   "materials": [
+    "Bark",
+    "Foliage"
+   ],
+   "tris": 182
+  },
+  "K_Windpump": {
+   "pivot": "center",
+   "role": "decor",
+   "collision": "complex",
+   "minimap": true,
+   "note": "farm wind pump tower 10 m (landmark)",
+   "min": [
+    -130.0,
+    -120.0,
+    0.0
+   ],
+   "max": [
+    230.0,
+    120.0,
+    1140.0
+   ],
+   "materials": [
+    "SteelDark",
+    "PaintWhite",
+    "PaintGrey"
+   ],
+   "tris": 66
+  },
+  "K_Sandbag_2": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "sandbag wall 2 x 0.7 x 1.0 m (shoot-over cover)",
+   "min": [
+    -100.0,
+    -35.0,
+    0.0
+   ],
+   "max": [
+    100.0,
+    35.0,
+    100.0
+   ],
+   "materials": [
+    "Sandbag"
+   ],
+   "tris": 36
+  },
+  "K_Sandbag_Ring": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "sandbag nest ring 4 m dia, 1 m high, opening to -X",
+   "min": [
+    -225.0,
+    -225.0,
+    0.0
+   ],
+   "max": [
+    194.9,
+    225.0,
+    100.0
+   ],
+   "materials": [
+    "Sandbag"
+   ],
+   "tris": 102
+  },
+  "K_Hesco_4": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "HESCO barrier 4 x 1.1 x 1.4 m (shoot-over when standing on 0.6 m step)",
+   "min": [
+    -200.0,
+    -55.0,
+    0.0
+   ],
+   "max": [
+    198.0,
+    55.0,
+    140.0
+   ],
+   "materials": [
+    "Hesco"
+   ],
+   "tris": 48
+  },
+  "K_Hesco_Tall_4": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "stacked HESCO 4 x 1.1 x 2.6 m: full cover",
+   "min": [
+    -200.0,
+    -55.0,
+    0.0
+   ],
+   "max": [
+    198.0,
+    55.0,
+    260.0
+   ],
+   "materials": [
+    "Hesco"
+   ],
+   "tris": 96
+  },
+  "K_Watchtower": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "watchtower: 4 x 4 m cabin deck at 6 m, stair to -X, sandbag rim",
+   "min": [
+    -1120.0,
+    -240.0,
+    -12.0
+   ],
+   "max": [
+    240.0,
+    240.0,
+    860.0
+   ],
+   "materials": [
+    "Wood",
+    "Sandbag",
+    "RoofMetal"
+   ],
+   "tris": 546
+  },
+  "K_Tent": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "army tent 6 x 10 x 3.8 m (closed)",
+   "min": [
+    -300.0,
+    -500.0,
+    0.0
+   ],
+   "max": [
+    300.0,
+    500.0,
+    380.0
+   ],
+   "materials": [
+    "Canvas"
+   ],
+   "tris": 18
+  },
+  "K_Barracks": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "barracks 24 x 8 x 4 m; flat roof walkable at 4 m with parapet; stairs placed in layout",
+   "min": [
+    -1210.0,
+    -410.0,
+    0.0
+   ],
+   "max": [
+    1210.0,
+    410.0,
+    490.0
+   ],
+   "materials": [
+    "Concrete",
+    "ConcreteDark",
+    "GlassDark",
+    "PaintOlive"
+   ],
+   "tris": 168
+  },
+  "K_Bunker": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "command bunker 12 x 9 m, roof 1.6 m (ramp on -X side), sandbag rim, firing slit +X",
+   "min": [
+    -1000.0,
+    -450.0,
+    -160.0
+   ],
+   "max": [
+    602.0,
+    450.0,
+    800.0
+   ],
+   "materials": [
+    "ConcreteDark",
+    "SteelDark",
+    "Sandbag"
+   ],
+   "tris": 102
+  },
+  "K_Hangar": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "hangar 30 x 24 x 11 m arched; open front (+X) and back gap; walls 0.4 m",
+   "min": [
+    -1530.0,
+    -1220.0,
+    0.0
+   ],
+   "max": [
+    1500.0,
+    1220.0,
+    1100.0
+   ],
+   "materials": [
+    "RoofMetal",
+    "Siding",
+    "ConcreteDark"
+   ],
+   "tris": 188
+  },
+  "K_MilTruck": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "military truck 7.4 x 2.5 x 3.1 m",
+   "min": [
+    -370.0,
+    -135.0,
+    0.0
+   ],
+   "max": [
+    372.0,
+    135.0,
+    310.0
+   ],
+   "materials": [
+    "PaintOlive",
+    "GlassDark",
+    "Canvas",
+    "Rubber"
+   ],
+   "tris": 120
+  },
+  "K_TankTrap": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "steel hedgehog 1.6 m (blocks vehicles; see-through cover)",
+   "min": [
+    -90.0,
+    -69.3,
+    -14.1
+   ],
+   "max": [
+    124.5,
+    69.3,
+    150.0
+   ],
+   "materials": [
+    "Rust"
+   ],
+   "tris": 48
+  },
+  "K_Helipad": {
+   "pivot": "min",
+   "role": "decal",
+   "collision": "complex",
+   "minimap": true,
+   "note": "20 x 20 m helipad slab 0.1 m, x/y 0..20",
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    2000.0,
+    2000.0,
+    10.0
+   ],
+   "materials": [
+    "Helipad"
+   ],
+   "tris": 10
+  },
+  "K_PerimeterWall_4": {
+   "pivot": "min",
+   "role": "wall",
+   "collision": "complex",
+   "minimap": true,
+   "note": "base wall 4 x 0.5 x 3.5 m with wire",
+   "min": [
+    0.0,
+    -5.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    55.0,
+    430.0
+   ],
+   "materials": [
+    "Concrete",
+    "ConcreteDark",
+    "SteelDark"
+   ],
+   "tris": 72
+  },
+  "K_GateHouse": {
+   "pivot": "center",
+   "role": "hide",
+   "collision": "complex",
+   "minimap": true,
+   "note": "guard post 4 x 4 x 3 m with boom gate to +Y",
+   "min": [
+    -210.0,
+    -210.0,
+    0.0
+   ],
+   "max": [
+    210.0,
+    1000.0,
+    325.0
+   ],
+   "materials": [
+    "PaintWhite",
+    "ConcreteDark",
+    "GlassDark",
+    "PaintRed",
+    "Hazard"
+   ],
+   "tris": 60
+  },
+  "K_AmmoCrate": {
+   "pivot": "center",
+   "role": "low",
+   "collision": "complex",
+   "minimap": true,
+   "note": "ammo crates 1.2 x 0.6 x 0.5 (x2 stack)",
+   "min": [
+    -60.0,
+    -30.0,
+    0.0
+   ],
+   "max": [
+    65.0,
+    32.0,
+    100.0
+   ],
+   "materials": [
+    "PaintOlive"
+   ],
+   "tris": 24
+  },
+  "K_RadioMast": {
+   "pivot": "center",
+   "role": "decor",
+   "collision": "complex",
+   "minimap": true,
+   "note": "lattice radio mast 18 m",
+   "min": [
+    -65.0,
+    -65.0,
+    0.0
+   ],
+   "max": [
+    65.0,
+    65.0,
+    1800.0
+   ],
+   "materials": [
+    "PaintRed",
+    "PaintWhite"
+   ],
+   "tris": 156
+  },
+  "K_CamoNet": {
+   "pivot": "center",
+   "role": "decor",
+   "collision": "sight_only",
+   "minimap": true,
+   "note": "camo net canopy 8 x 6 m at 3 m (hides from snipers above)",
+   "min": [
+    -400.0,
+    -300.0,
+    0.0
+   ],
+   "max": [
+    400.0,
+    300.0,
+    300.0
+   ],
+   "materials": [
+    "Wood",
+    "Camo"
+   ],
+   "tris": 84
+  },
+  "K_BlockingWall_20": {
+   "pivot": "min",
+   "role": "invisible",
+   "collision": "blocking",
+   "minimap": false,
+   "note": "invisible 20 x 0.5 x 12 m player boundary",
+   "min": [
+    0.0,
+    0.0,
+    -100.0
+   ],
+   "max": [
+    2000.0,
+    50.0,
+    1200.0
+   ],
+   "materials": [
+    "ConcreteDark"
+   ],
+   "tris": 12
+  }
+ },
+ "materials": {
+  "Concrete": 4,
+  "ConcreteDark": 4,
+  "ConcreteFloor": 4,
+  "Asphalt": 6,
+  "Pavers": 4,
+  "PaintYellow": 3,
+  "PaintBlue": 3,
+  "PaintRed": 3,
+  "PaintGreen": 3,
+  "PaintOrange": 3,
+  "PaintGrey": 3,
+  "PaintOlive": 3,
+  "PaintWhite": 3,
+  "SteelDark": 2,
+  "Rust": 2,
+  "Rubber": 1,
+  "ContainerRed": 2.44,
+  "ContainerBlue": 2.44,
+  "ContainerGreen": 2.44,
+  "ContainerOrange": 2.44,
+  "ContainerGrey": 2.44,
+  "ContainerTeal": 2.44,
+  "Siding": 4,
+  "RoofMetal": 4,
+  "Grating": 1,
+  "Hazard": 1,
+  "Wood": 1.2,
+  "TowerGlass": 4,
+  "FactoryFacade": 8,
+  "Brick": 2,
+  "GlassDark": 2,
+  "Sandbag": 1,
+  "Hesco": 1,
+  "Canvas": 3,
+  "Camo": 3,
+  "Grass": 4,
+  "Dirt": 4,
+  "Rock": 2,
+  "Hay": 1,
+  "Bark": 1,
+  "Foliage": 2,
+  "TallGrass": 2,
+  "ChainLink": 1,
+  "Water": 8,
+  "MarkWhite": 1,
+  "MarkYellow": 1,
+  "Helipad": 20
+ }
+}
