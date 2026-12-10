@@ -210,9 +210,9 @@ def add(wb, cls, name, parent=None, variable=False, **props):
     return widget, info.get_editor_property('slot')
 
 
-def font(size, typeface='Regular', mono=True, letter_spacing=0):
+def font(size, typeface='Regular', letter_spacing=0):
     f = unreal.SlateFontInfo()
-    f.set_editor_property('font_object', unreal.load_asset('/Engine/EngineFonts/RobotoMono' if mono else '/Engine/EngineFonts/Roboto'))
+    f.set_editor_property('font_object', unreal.load_asset('/Engine/EngineFonts/Roboto'))
     f.set_editor_property('typeface_font_name', typeface)
     f.set_editor_property('size', size)
     f.set_editor_property('letter_spacing', letter_spacing)
@@ -223,10 +223,10 @@ def color(r, g, b, a=1.0):
     return unreal.SlateColor(specified_color=unreal.LinearColor(r, g, b, a))
 
 
-def place(slot, anchor=(0, 0), pos=(0, 0), size=(100, 40), align=(0, 0), auto=False, z=0):
-    """Configure a CanvasPanelSlot."""
+def place(slot, anchor=(0, 0), pos=(0, 0), size=(100, 40), align=(0, 0), auto=False, z=0, anchor_max=None):
+    """Configure a CanvasPanelSlot. With anchor_max the slot stretches and pos/size are margins."""
     ld = unreal.AnchorData()
-    ld.set_editor_property('anchors', unreal.Anchors(minimum=unreal.Vector2D(*anchor), maximum=unreal.Vector2D(*anchor)))
+    ld.set_editor_property('anchors', unreal.Anchors(minimum=unreal.Vector2D(*anchor), maximum=unreal.Vector2D(*(anchor_max or anchor))))
     ld.set_editor_property('offsets', unreal.Margin(pos[0], pos[1], size[0], size[1]))
     ld.set_editor_property('alignment', unreal.Vector2D(*align))
     slot.set_editor_property('layout_data', ld)
@@ -239,3 +239,21 @@ def compile_widget(wb):
     path = wb.get_path_name().split('.')[0]
     assert EAL.save_asset(path, only_if_is_dirty=False), path
     return ok
+
+
+def brush(r, g, b, a=1.0, outline=None, radius=0.0):
+    """Flat (optionally rounded/outlined) SlateBrush for panels and buttons."""
+    br = unreal.SlateBrush()
+    br.set_editor_property('tint_color', color(r, g, b, a))
+    if outline or radius:
+        br.set_editor_property('draw_as', unreal.SlateBrushDrawType.ROUNDED_BOX)
+        o = unreal.SlateBrushOutlineSettings()
+        o.set_editor_property('corner_radii', unreal.Vector4(radius, radius, radius, radius))
+        o.set_editor_property('rounding_type', unreal.SlateBrushRoundingType.FIXED_RADIUS)
+        if outline:
+            o.set_editor_property('color', color(*outline))
+            o.set_editor_property('width', 1.0)
+        br.set_editor_property('outline_settings', o)
+    else:
+        br.set_editor_property('draw_as', unreal.SlateBrushDrawType.BOX)
+    return br

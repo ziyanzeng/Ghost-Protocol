@@ -20,7 +20,7 @@ importlib.reload(k)
 W = '/Game/GroupD/UI/WBP_LoreFeed'
 L = '/Game/GroupD/Lore/BP_LoreDirector'
 PC = '/Game/Variant_Shooter/Blueprints/Alpha/BP_AlphaPlayerController.BP_AlphaPlayerController_C'
-CYAN, TEXT, PANEL = (0.25, 0.92, 1.0), (0.78, 0.86, 0.9), (0.015, 0.025, 0.04, 0.86)
+CYAN, TEXT, PANEL = (0.36, 0.66, 1.0), (0.80, 0.87, 0.95), (0.01, 0.02, 0.04, 0.78)
 
 DEATH_LINES = [
     'Rolling back to last stable checkpoint...',
@@ -53,11 +53,13 @@ wb = k.widget_bp(W)
 k.add(wb, unreal.CanvasPanel, 'Root')
 panel, slot = k.add(wb, unreal.Border, 'Panel', 'Root', variable=True,
                     brush_color=unreal.LinearColor(*PANEL), padding=unreal.Margin(22, 14, 22, 16))
-k.place(slot, anchor=(0.5, 0), pos=(0, 96), size=(760, 0), align=(0.5, 0), auto=True, z=50)
+panel.set_render_opacity(0.0)
+k.place(slot, anchor=(0, 0), pos=(36, 36), size=(540, 0), align=(0, 0), auto=False, z=50)
+slot.set_editor_property('auto_size', False)
 k.add(wb, unreal.VerticalBox, 'Stack', 'Panel')
-k.add(wb, unreal.TextBlock, 'Header', 'Stack', variable=True, font=k.font(13, 'Bold', letter_spacing=220),
+k.add(wb, unreal.TextBlock, 'Header', 'Stack', variable=True, font=k.font(12, 'Bold', letter_spacing=260),
       color_and_opacity=k.color(*CYAN), text='// SIGNAL INTERCEPT')
-k.add(wb, unreal.TextBlock, 'Body', 'Stack', variable=True, font=k.font(17), color_and_opacity=k.color(*TEXT),
+k.add(wb, unreal.TextBlock, 'Body', 'Stack', variable=True, font=k.font(16), color_and_opacity=k.color(*TEXT),
       auto_wrap_text=True, text='')
 k.compile_widget(wb)
 k.write(k.function(wb, 'SetLore', inputs=[('HeaderText', 'string'), ('BodyText', 'string'), ('Opacity', 'float')]), '''
@@ -105,7 +107,7 @@ k.write(k.function(bp, 'ObserveController', inputs=[('Controller', unreal.load_c
     (Variables|Default|SetLastStageShown 0)
     (Variables|Default|SetRevealShown false))
   (Variables|Default|SetLastFlow flow)
-  (if (and (== flow 1) (Utilities|IsValid director))
+  (if (== flow 1)
     (bind stage (Class|BPWaveDirector|GetWaveIndex director))
     (if (and (== (Class|BPWaveDirector|GetPhase director) 2) (!= stage (Variables|Default|GetLastStageShown)))
       (Variables|Default|SetLastStageShown stage)
@@ -125,10 +127,8 @@ k.write(k.function(bp, 'ObserveRun'), f'''
     (:CastFailed)))
 ''')
 
-k.write(k.function(bp, 'RenderFeed', inputs=[('DeltaSeconds', 'float')]), '''
-(fn RenderFeed (DeltaSeconds)
-  (if (not (Utilities|IsValid (Variables|Default|GetFeed)))
-    (return))
+k.write(k.function(bp, 'DrawFeed', inputs=[('DeltaSeconds', 'float')]), '''
+(fn DrawFeed (DeltaSeconds)
   (bind length (Utilities|String|Len (Variables|Default|GetShown)))
   (if (== length 0)
     (Class|WBPLoreFeed|SetLore (Variables|Default|GetFeed) "" "" 0.0)
@@ -141,11 +141,20 @@ k.write(k.function(bp, 'RenderFeed', inputs=[('DeltaSeconds', 'float')]), '''
     (Variables|Default|SetShown "")))
 ''')
 
+k.write(k.function(bp, 'RenderFeed', inputs=[('DeltaSeconds', 'float')]), '''
+(fn RenderFeed (DeltaSeconds)
+  (Utilities|IsValid (Variables|Default|GetFeed)
+    (:"Is Valid"
+      (CallFunction|DrawFeed :DeltaSeconds DeltaSeconds))
+    (:"Is Not Valid")))
+''')
+
+
 k.write(k.event_graph(bp), f'''
 (event EventBeginPlay
   (bind feed (UserInterface|CreateWidget :Class "{k.bp_class(W)}" :OwningPlayer (Game|GetPlayerController 0)))
   (Variables|Default|SetFeed feed)
-  (UserInterface|Viewport|AddtoViewport feed 40)
+  (UserInterface|Viewport|AddtoViewport :self feed :ZOrder 90)
   (Variables|Default|SetLastFlow -1))
 (event EventTick (DeltaSeconds)
   (CallFunction|ObserveRun)

@@ -1,4 +1,4 @@
-# Progression and story clues (NewMap)
+# Progression, story clues and game UI (NewMap)
 
 ## Buy-to-open barriers
 `/Game/GroupD/Progression/BP_ProgressionBarrier` is one purchasable gate. Stand within its
@@ -24,10 +24,26 @@ Tune prices/labels on the placed `GP_Barrier_*` actors or in `Tools/GroupD/place
 shows `WBP_LoreFeed`: a memory fragment on every death, a signal intercept every other stage,
 and the reveal at stage 10. Lines live in the director's class defaults.
 
+## Game UI
+`/Game/GroupD/UI/BP_GameUI` (placed once as `GP_GameUI`) follows `FlowState` and owns menus and cursor:
+
+| State | Screen |
+| --- | --- |
+| 0 start | `WBP_GameMenu` start mode: title, Mission Control line, ENTER SIMULATION / QUIT, controls panel |
+| 2 pause | PAUSED: RESUME / RESTART RUN (`BP_AlphaPlayerController.RestartAlphaRun`) / QUIT, controls panel |
+| 4 run over | TERMINATED: sector, kills and tokens; RE-ESTABLISH LINK / QUIT; the memory fragment shows top-left |
+| 1 combat | `WBP_GameHUD`: crosshair, plus an "OPEN <ZONE>" prompt with price, dimmed when unaffordable |
+
+Keyboard flow (Enter / Esc) is unchanged. The style follows the blue Mission Control language of Zi's
+`BP_TacticalAwarenessHUD`; its minimap is switched off at runtime through `MinimapEnabled`
+(that asset is locked by its owner and is not edited). The legacy "+" crosshair is hidden.
+
 ## Scripts (run in an open editor via `py "<project>/Tools/GroupD/<script>.py"`)
 - `build_progression.py`: barrier Blueprint + controller wiring.
 - `place_progression.py`: places barriers in NewMap, assigns zone spawn points.
 - `build_lore.py`: lore widget + director, places it in NewMap.
+- `build_game_ui.py`: menus, HUD prompt/crosshair, `BP_GameUI`, `RestartAlphaRun`; places `GP_GameUI`.
+- `capture_states.py`: PIE screenshots of start/combat/barrier/pause/death into `Saved/GroupD/Shots`.
 - `check_progression.py`: PIE smoke check, writes `Saved/GroupD/progression-check.json`.
 - `bpkit.py`: helpers over Epic's MCP Blueprint/UMG toolsets (the GroupBEditor plugin does not
   build on machines without the .NET Framework SDK).

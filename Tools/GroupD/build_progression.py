@@ -49,7 +49,7 @@ boards = k.component(bp, 'Boards', unreal.StaticMeshComponent, static_mesh=board
 boards.set_collision_profile_name('NoCollision')
 for name, side in [('PriceFront', 1), ('PriceBack', -1)]:
     k.component(bp, name, unreal.TextRenderComponent, relative_location=unreal.Vector(0, 45 * side, 245),
-                relative_rotation=unreal.Rotator(yaw=90 * side), world_size=34.0,
+                relative_rotation=unreal.Rotator(yaw=90 * side), world_size=18.0,
                 horizontal_alignment=unreal.HorizTextAligment.EHTA_CENTER,
                 vertical_alignment=unreal.VerticalTextAligment.EVRTA_TEXT_CENTER,
                 text_render_color=unreal.Color(255, 214, 120, 255))
@@ -57,7 +57,7 @@ unreal.BlueprintEditorLibrary.compile_blueprint(bp)
 
 k.write(k.function(bp, 'RefreshLabel'), '''
 (fn RefreshLabel ()
-  (bind label (Utilities|String|Append (Utilities|String|Append (Variables|Default|GetZoneLabel) "<br>[E]  ") (Utilities|String|ToString(Integer) (Variables|Default|GetCost))))
+  (bind label (Utilities|String|Append (Utilities|String|Append (Variables|Default|GetZoneLabel) "<br>") (Utilities|String|ToString(Integer) (Variables|Default|GetCost))))
   (Rendering|Components|TextRender|SetText (Variables|Default|GetPriceFront) label)
   (Rendering|Components|TextRender|SetText (Variables|Default|GetPriceBack) label))
 ''')
@@ -123,6 +123,7 @@ print('barrier ok')
 
 # ---------------------------------------------------------------- controller wiring
 pc = unreal.load_asset(C)
+k.var(pc, 'BarrierHandled', 'bool')
 k.write(k.function(pc, 'ResetProgression'), f'''
 (fn ResetProgression ()
   (for barrier (Actor|GetAllActorsOfClass "{BC}")
@@ -130,15 +131,16 @@ k.write(k.function(pc, 'ResetProgression'), f'''
 ''')
 k.write(k.function(pc, 'TryAlphaBarrierPurchase', outputs=[('Handled', 'bool')]), f'''
 (fn TryAlphaBarrierPurchase ()
+  (Variables|Default|SetBarrierHandled false)
   (if (!= (Variables|Alpha|RunFlow|GetFlowState) 1)
     (return false))
   (bind origin (Transformation|GetActorLocation (Variables|Alpha|RunFlow|GetAlphaPlayer)))
   (for barrier (Actor|GetAllActorsOfClass "{BC}")
-    (if (and (Class|BPProgressionBarrier|GetLocked barrier) (< (Math|Vector|Distance(Vector) origin (Transformation|GetActorLocation barrier)) (Class|BPProgressionBarrier|GetInteractRadius barrier)))
+    (if (and (not (Variables|Default|GetBarrierHandled)) (and (Class|BPProgressionBarrier|GetLocked barrier) (and (< (Math|Vector|Distance2D(Vector) origin (Transformation|GetActorLocation barrier)) (Class|BPProgressionBarrier|GetInteractRadius barrier)) (< (Math|Float|Absolute(Float) (- (.z origin) (.z (Transformation|GetActorLocation barrier)))) 300.0))))
+      (Variables|Default|SetBarrierHandled true)
       (Class|BPProgressionBarrier|Purchase barrier (Variables|Alpha|RunFlow|GetAlphaWallet))
-      (CallFunction|RefreshAlphaDisplay)
-      (return true)))
-  (return false))
+      (CallFunction|RefreshAlphaDisplay)))
+  (return (Variables|Default|GetBarrierHandled)))
 ''')
 k.write(unreal.BlueprintEditorLibrary.find_graph(pc, 'ToggleAlphaShop'), '''
 (fn ToggleAlphaShop ()
